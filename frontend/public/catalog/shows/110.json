@@ -189,6 +189,42 @@
         "modified": false
       }
     },
+    "dirty-dancing": {
+      "slug": "dirty-dancing",
+      "title": "Dirty Dancing",
+      "qid": "Q446174",
+      "enwiki": "Dirty Dancing (musical)",
+      "composers": [
+        {
+          "name": "Conrad Helfrich",
+          "qid": "Q706168"
+        }
+      ],
+      "lyricists": [],
+      "librettists": [
+        {
+          "name": "Eleanor Bergstein",
+          "qid": "Q514210",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/505147"
+        }
+      ],
+      "premiere": {
+        "date": "2005-11-18",
+        "venue": "Sydney"
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/505141",
+        "wikipedia": "https://en.wikipedia.org/wiki/Dirty_Dancing_(musical)",
+        "wikidata": "https://www.wikidata.org/wiki/Q446174"
+      },
+      "summary": {
+        "text": "Dirty Dancing is a jukebox musical featuring a pop music score and a book by Eleanor Bergstein. The musical is based on the 1987 film of the same name also written by Bergstein.\nThe show tells the story of Frances Houseman, a 17 year old Jewish woman also known in her family as \"Baby\". When she goes on a vacation with her family to Kellerman's, a borscht belt resort in the Catskill Mountains, her life changes when she meets members of the resort staff, including Johnny Castle, a dance instructor.\nThe score includes (I've Had) The Time of My Life, which won the Academy Award for Best Original Song for the original film, written by Franke Previte, John DeNicola, and Donald Markowitz.\nThe show will premiere on Broadway at the Lena Horne Theatre in February 2027.",
+        "source_url": "https://en.wikipedia.org/wiki/Dirty_Dancing_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "eugenius": {
       "slug": "eugenius",
       "title": "Eugenius!",
@@ -255,7 +291,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q17430993"
       },
       "summary": {
-        "text": "\"Holler If Ya Hear Me is a jukebox musical written by Todd Kreidler featuring the hip-hop music of Tupac Shakur.\nAccording to Playbill, the musical is \"a non-biographical story about friendship, family, revenge, change and hope. Inner city lives struggle for peace against the daily challenges they face in this entertaining and original musical\".",
+        "text": "Holler If Ya Hear Me is a jukebox musical written by Todd Kreidler featuring the hip-hop music of Tupac Shakur.\nAccording to Playbill, the musical is \"a non-biographical story about friendship, family, revenge, change and hope. Inner city lives struggle for peace against the daily challenges they face in this entertaining and original musical\".",
         "source_url": "https://en.wikipedia.org/wiki/Holler_If_Ya_Hear_Me_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -397,6 +433,30 @@
         "modified": false
       }
     },
+    "paddington-the-musical": {
+      "slug": "paddington-the-musical",
+      "title": "Paddington: The Musical",
+      "qid": "Q124022523",
+      "enwiki": "Paddington: The Musical",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Paddington%3A_The_Musical",
+        "wikidata": "https://www.wikidata.org/wiki/Q124022523"
+      },
+      "summary": {
+        "text": "Paddington: The Musical is a musical with music and lyrics by Tom Fletcher and a book by Jessica Swale. It is based on the 1958 children's book A Bear Called Paddington by Michael Bond and the 2014 film Paddington distributed by StudioCanal. It is the second stage adaptation of the book series, following the 1983 musical Paddington Bear's Magical Musical by Shirlie Roden.\nThe musical premiered in previews at the Savoy Theatre in London's West End on 1 November 2025 and officially opened on 30 November 2025. It will premiere on Broadway in 2027 at the Al Hirschfeld Theatre. In 2027, the production will also be transferring to Sydney where it will premiere at the Capitol Theatre.",
+        "source_url": "https://en.wikipedia.org/wiki/Paddington%3A_The_Musical",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "pump-boys-and-dinettes": {
       "slug": "pump-boys-and-dinettes",
       "title": "Pump Boys and Dinettes",
@@ -406,7 +466,7 @@
       "lyricists": [],
       "librettists": [],
       "premiere": {
-        "date": null,
+        "date": "1982-02",
         "venue": null
       },
       "awards": [],
@@ -631,7 +691,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q137673343"
       },
       "summary": {
-        "text": "Wanted (originally titled Gun & Powder) is a 2020 musical based on the real story of Mary and Martha Clarke, two Black sisters who became outlaws in 1893. Developed by Angelica Chéri and Ross Baum, the musical began Broadway previews at the James Earl Jones Theatre on October 15, 2026, and is set to open on November 8, 2026.",
+        "text": "Wanted (originally titled Gun & Powder) is a 2020 musical based on the real story of Mary and Martha Clarke, two Black sisters who became outlaws in 1893. Developed by Angelica Chéri and Ross Baum, the musical began Broadway previews at the James Earl Jones Theatre on October 15, 2026, and officially opened on November 8, 2026. The production received mixed reviews.",
         "source_url": "https://en.wikipedia.org/wiki/Wanted_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false

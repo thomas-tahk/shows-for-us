@@ -645,6 +645,30 @@
         "modified": false
       }
     },
+    "thespians-greece-the-musical": {
+      "slug": "thespians-greece-the-musical",
+      "title": "Thespians: Greece The Musical",
+      "qid": "Q139761781",
+      "enwiki": "Thespians: Greece The Musical (But Not That One)",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Thespians%3A_Greece_The_Musical_(But_Not_That_One)",
+        "wikidata": "https://www.wikidata.org/wiki/Q139761781"
+      },
+      "summary": {
+        "text": "Thespians: Greece The Musical (But Not That One) is a stage musical comedy produced by Mischief Theatre. The story takes place in 534 G.C. in Greece and follows a group of bards who accidentally invent acting during a prayer competition.",
+        "source_url": "https://en.wikipedia.org/wiki/Thespians%3A_Greece_The_Musical_(But_Not_That_One)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "they-re-playing-our-song": {
       "slug": "they-re-playing-our-song",
       "title": "They're Playing Our Song",
@@ -672,7 +696,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1979",
         "venue": null
       },
       "awards": [],

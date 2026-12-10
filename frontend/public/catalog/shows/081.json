@@ -396,6 +396,53 @@
         "modified": false
       }
     },
+    "shady-lady": {
+      "slug": "shady-lady",
+      "title": "Shady Lady",
+      "qid": "Q142213506",
+      "enwiki": "Shady Lady (musical)",
+      "composers": [
+        {
+          "name": "Jesse Greer",
+          "qid": "Q16006764",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11791"
+        },
+        {
+          "name": "Sam H. Stept",
+          "qid": "Q7407557",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12443"
+        }
+      ],
+      "lyricists": [
+        {
+          "name": "Bud Green",
+          "qid": "Q4983853",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11784"
+        },
+        {
+          "name": "Stanley Adams",
+          "qid": "Q978307",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11285"
+        }
+      ],
+      "librettists": [],
+      "premiere": {
+        "date": "1933",
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/7907",
+        "wikipedia": "https://en.wikipedia.org/wiki/Shady_Lady_(musical)",
+        "wikidata": "https://www.wikidata.org/wiki/Q142213506"
+      },
+      "summary": {
+        "text": "Shady Lady is a musical in two acts with a book by Estelle Morando, music by Sam H. Stept and Jesse Greer and lyrics by Bud Green and Stanley Adams. It premiered on Broadway at the Shubert Theatre on July 5, 1933. It ran for a total of 30 performances; closing on July 29, 1933. The cast included Charles Purcell as Richard Brandt, Helen Kane as Millie Mack, Lester Allen as Al Darcy, Max Hoffman, Jr. as Geoffrey Benson, Louise Kirtland as Peggy Stetson, and Audrey Christie as Francine among others. Critic Burns Mantle stated, \"The humor of Shady Lady is of the curbs and the honky-tonks. Common and cheap and course.\" The song \"Everything But My Man\" with music and lyrics by Serge Walter was interpolated into the show.",
+        "source_url": "https://en.wikipedia.org/wiki/Shady_Lady_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "something-for-the-boys": {
       "slug": "something-for-the-boys",
       "title": "Something for the Boys",

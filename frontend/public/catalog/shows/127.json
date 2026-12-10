@@ -393,7 +393,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q656285"
       },
       "summary": {
-        "text": "Chicago is an American musical with music by John Kander, lyrics by Fred Ebb, and book by Ebb and Bob Fosse. Set in Chicago in the Jazz Age, the musical is based on the 1926 play of the same name by Maurine Dallas Watkins, then a journalist covering the city's courthouse beat. A satire on corruption in the administration of criminal justice, the plot follows felons who manipulate their stories to develop celebrity status.\nThe original Broadway production opened in June 1975 at the 46th Street Theatre and ran for 936 performances, closing in August 1977. Fosse directed and choreographed the original production, and his style is strongly identified with the show. The original West End production opened in 1979, running for 600 performances.\nThe ongoing 1996 revival of Chicago is the longest-running show currently on Broadway, holding the record as the longest-running musical revival and the longest-running American musical in Broadway history. The lengthy run ranks second only to The Phantom of the Opera, having surpassed Cats on November 23, 2014, upon its 7,486th performance. The 1997 West End revival became the longest-running American musical in West End history. Chicago has been staged in numerous productions around the world, and has toured extensively in the United States and United Kingdom. The musical's 2002 film adaptation won the Academy Award for Best Picture.",
+        "text": "Chicago is an American musical with music by John Kander, lyrics by Fred Ebb, and book by Ebb and Bob Fosse. Set in Chicago in the Jazz Age, the musical is based on the 1926 play of the same name by Maurine Dallas Watkins, then a journalist covering the city's courthouse beat. A satire on corruption in the administration of criminal justice, the plot follows felons who manipulate their stories to develop celebrity status.\nThe original Broadway production opened in June 1975 at the 46th Street Theatre and ran for 936 performances, closing in August 1977. Fosse directed and choreographed the original production, and his style is strongly identified with the show. The original West End production opened in 1979, running for 600 performances.\nThe ongoing 1996 revival of Chicago is the longest-running show currently on Broadway, holding the record as the longest-running musical revival and the longest-running American musical in Broadway history. The lengthy run ranks second only to The Phantom of the Opera, having surpassed Cats on November 23, 2014, upon its 7,486th performance. The 1997 West End revival became the longest-running American musical in West End history.\nChicago has been staged in 525 cities and nearly 40 countries around the world, has toured extensively in the United States and United Kingdom and has been seen by more than 35 million people. The musical's 2002 film adaptation won the Academy Award for Best Picture.",
         "source_url": "https://en.wikipedia.org/wiki/Chicago_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -718,6 +718,49 @@
         "modified": false
       }
     },
+    "the-threepenny-opera": {
+      "slug": "the-threepenny-opera",
+      "title": "The Threepenny Opera",
+      "qid": "Q212495",
+      "enwiki": "The Threepenny Opera",
+      "composers": [
+        {
+          "name": "Kurt Weill",
+          "qid": "Q55004",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/7112"
+        }
+      ],
+      "lyricists": [
+        {
+          "name": "Bertolt Brecht",
+          "qid": "Q38757",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4511"
+        }
+      ],
+      "librettists": [
+        {
+          "name": "Bertolt Brecht",
+          "qid": "Q38757",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4511"
+        }
+      ],
+      "premiere": {
+        "date": "1928-08-31",
+        "venue": "Theater am Schiffbauerdamm"
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/10596",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Threepenny_Opera",
+        "wikidata": "https://www.wikidata.org/wiki/Q212495"
+      },
+      "summary": {
+        "text": "The Threepenny Opera (Die Dreigroschenoper [diː dʁaɪˈɡʁɔʃn̩ˌʔoːpɐ]) is a 1928 German \"play with music.\" Kurt Weill wrote the music, while the libretto by Bertolt Brecht and Elisabeth Hauptmann was adapted from Hauptmann's translation of John Gay's 18th-century English ballad opera The Beggar's Opera. The libretto also incorporates four ballads by François Villon. Although the first edition of the work credits Hauptmann only as the translator of the source material, in 1955 Brecht acknowledged that she had been a full partner in the creation of the play, stating that \"The ongoing work with Weill and Elisabeth Hauptmann was a true collaboration that progressed step by step.\"\nThe work offers a socialist critique of the capitalist world. It opened on 31 August 1928 at Berlin's Theater am Schiffbauerdamm.\nWith influences from jazz and German dance music, songs from The Threepenny Opera have been widely covered and become standards, most notably \"Die Moritat von Mackie Messer\" (\"The Ballad of Mack the Knife\") and \"Seeräuberjenny\" (\"Pirate Jenny\").\nThe Threepenny Opera has been performed in the United Kingdom, the United States, France, Russia, Italy, and Hungary. It has also been adapted to film and radio. The German-language version from 1928 entered the public domain in the United States in 2024.",
+        "source_url": "https://en.wikipedia.org/wiki/The_Threepenny_Opera",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "zombies-from-the-beyond": {
       "slug": "zombies-from-the-beyond",
       "title": "Zombies from The Beyond",
@@ -766,7 +809,7 @@
       "lyricists": [],
       "librettists": [],
       "premiere": {
-        "date": null,
+        "date": "2008-07-02",
         "venue": null
       },
       "awards": [],

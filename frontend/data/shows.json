@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-04T12:39:53.438Z",
+    "generated_at": "2026-12-10T10:39:58.132Z",
     "mode": "live",
     "live": true,
     "skipped": []
@@ -288,7 +288,7 @@
         "ibdb": "https://www.ibdb.com/broadway-show/7448"
       },
       "summary": {
-        "text": "Rent is a rock musical with music, lyrics, and book by Jonathan Larson. Loosely based on the 1896 opera La bohème by Giacomo Puccini, Luigi Illica, and Giuseppe Giacosa, it tells the story of a group of impoverished young artists struggling to survive and create a life in Lower Manhattan's East Village, in the thriving days of the bohemian culture of Alphabet City, under the shadow of HIV/AIDS.",
+        "text": "Rent is an American rock musical with music, lyrics, and book by Jonathan Larson. Loosely based on the 1896 opera La bohème by Giacomo Puccini, Luigi Illica, and Giuseppe Giacosa, it tells the story of a group of impoverished young artists struggling to survive and create a life in Lower Manhattan's East Village, in the thriving days of the bohemian culture of Alphabet City, under the shadow of HIV/AIDS.",
         "source_url": "https://en.wikipedia.org/wiki/Rent_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -742,8 +742,8 @@
         "official_site": "http://www.thephantomoftheopera.com"
       },
       "summary": {
-        "text": "The Phantom of the Opera is a musical with music by Andrew Lloyd Webber, lyrics by Charles Hart, and additional lyrics by Richard Stilgoe, with a libretto by Lloyd Webber and Stilgoe, inspired by the 1910 novel by Gaston Leroux, it tells the tragic story of beautiful soprano Christine Daaé, who becomes the obsession of a mysterious and disfigured musical genius living in the subterranean labyrinth beneath the Paris Opera House.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)",
+        "text": "The Phantom of the Opera is a musical with music by Andrew Lloyd Webber, lyrics by Charles Hart, additional lyrics by Richard Stilgoe, and a libretto by Lloyd Webber and Stilgoe. Based on the 1910 novel by Gaston Leroux, it tells the tragic story of beautiful soprano Christine Daaé, who becomes the obsession of a mysterious and disfigured musical genius living in the subterranean labyrinth beneath the Paris Opera House.",
+        "source_url": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       },

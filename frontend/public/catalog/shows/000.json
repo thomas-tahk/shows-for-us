@@ -100,7 +100,7 @@
       "lyricists": [],
       "librettists": [],
       "premiere": {
-        "date": null,
+        "date": "2012",
         "venue": null
       },
       "awards": [],
@@ -498,6 +498,48 @@
       "summary": {
         "text": "Tip-Toes is a musical with a book by Guy Bolton and Fred Thompson, lyrics by Ira Gershwin, and music by George Gershwin. It centers on a vaudeville act composed of Tip-Toes, her brother and her uncle, who try to pass her off as an aristocrat to snare a millionaire husband. Farcical complications ensue involving Tip-Toes' temporary amnesia and a marital infidelity subplot.\nThe musical was modestly successful on Broadway in 1925 and in London in 1926.  It was quickly adapted as a silent film starring Dorothy Gish and Will Rogers.",
         "source_url": "https://en.wikipedia.org/wiki/Tip-Toes",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "tom-dick-and-harry": {
+      "slug": "tom-dick-and-harry",
+      "title": "Tom, Dick and Harry",
+      "qid": "Q142213475",
+      "enwiki": "Tom, Dick and Harry (musical)",
+      "composers": [
+        {
+          "name": "Egbert Van Alstyne",
+          "qid": "Q290109",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/392666"
+        }
+      ],
+      "lyricists": [],
+      "librettists": [
+        {
+          "name": "Aaron Hoffman",
+          "qid": "Q4662098",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/3866"
+        },
+        {
+          "name": "Harry Williams",
+          "qid": "Q5673421",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/13404"
+        }
+      ],
+      "premiere": {
+        "date": "1905",
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/410647",
+        "wikipedia": "https://en.wikipedia.org/wiki/Tom%2C_Dick_and_Harry_(musical)",
+        "wikidata": "https://www.wikidata.org/wiki/Q142213475"
+      },
+      "summary": {
+        "text": "Tom, Dick and Harry is a musical two acts with music by Egbert Van Alstyne. The show's book and lyrics were co-authored by Aaron Hoffman and Harry Williams. Written not long after the Wright brothers made their first historic flights, the musical is about three spies from the fictional Port O'Domingo who attempt to steel a flying machine from the United States Military Academy in West Point, New York.\nTom, Dick and Harry opened on Broadway at the American Theatre on September 25, 1905. It ran for just 8 performances at this theatre in a planned limited engagement, and then toured both in and out of New York. It was ultimately performed a total of 41 times on Broadway collectively across short runs at a variety of Broadway playhouses. It starred comedians George L. Bickel (as Tom), Harry Watson Jr. (as Dick), and Ed Lee Wrothe (as Harry). It was a sequel of sorts to the earlier musical Me, Him and I which played on Broadway with the same trio of comedians in the 1904–1905 season.",
+        "source_url": "https://en.wikipedia.org/wiki/Tom%2C_Dick_and_Harry_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

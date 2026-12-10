@@ -366,7 +366,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q6411075"
       },
       "summary": {
-        "text": "King's Rhapsody is a musical with book and music by Ivor Novello and lyrics by Christopher Hassall.\nThe musical was first produced at the Palace Theatre, London, on 15 September 1949 and ran for 841 performances, surviving its author, who died in 1951. It starred Novello in the title role of the heir to the throne under pressure from his long-lived mother, Queen Elana, to abdicate in favour of his infant son, with Phyllis Dare as his mistress Marta Karillos, Zena Dare as Queen Elana, Vanessa Lee as Princess Cristiane, Robert Andrews as Vanescu, and Olive Gilbert as Countess Vera.\nA 1955 film adaptation was made, starring Errol Flynn.",
+        "text": "King's Rhapsody is a musical with book and music by Ivor Novello and lyrics by Christopher Hassall. After his father's death, Prince Nikki is called back from exile with the woman he loves, and his mother the queen pressures him into a political marriage with a neighboring princess Cristiane to produce an heir; as the Cristiane gains popularity, Nikki is now pressured to abdicate in favor of his own son.\nThe musical was first produced at the Palace Theatre, London, on 15 September 1949 and ran for 841 performances, surviving its author, who died in 1951. It starred Novello in the title role of the heir to the throne under pressure from his long-lived mother, Queen Elana, to abdicate in favour of his infant son, with Phyllis Dare as his mistress Marta Karillos, Zena Dare as Queen Elana, Vanessa Lee as Princess Cristiane, Robert Andrews as Vanescu, and Olive Gilbert as Countess Vera.\nA 1955 film adaptation was made, starring Errol Flynn.",
         "source_url": "https://en.wikipedia.org/wiki/King's_Rhapsody",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -402,6 +402,30 @@
       "summary": {
         "text": "Local Hero is a musical with music and lyrics by Mark Knopfler, and a book by Bill Forsyth and David Greig. The musical is based on the 1983 film of the same name, written by Bill Forsyth. It tells the story of an American oil company representative who is sent to the fictional village of Furness on the west coast of Scotland to purchase the town and surrounding property for his company. The musical made its world premiere at the Royal Lyceum Theatre in Edinburgh in March 2019.",
         "source_url": "https://en.wikipedia.org/wiki/Local_Hero_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "nalapanima": {
+      "slug": "nalapanima",
+      "title": "Nalapanima",
+      "qid": "Q6960815",
+      "enwiki": "Nalapanima",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nalapanima",
+        "wikidata": "https://www.wikidata.org/wiki/Q6960815"
+      },
+      "summary": {
+        "text": "Nalapanima is a musical play (Geeti Natak) about the patriotism of a Nepalese soldier during the Battle of Nalapani in 1814 in the Anglo-Nepalese War, fought under the command of Balbhadra Kunwar. Lyrics were written by Bala Krishna ‘Sama’ and music composed by Shiva Shankar Manandhar.",
+        "source_url": "https://en.wikipedia.org/wiki/Nalapanima",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -579,6 +603,31 @@
       "summary": {
         "text": "Six (stylised SIX in all caps) is a British musical with music, book, and lyrics by Toby Marlow and Lucy Moss. It is a modern retelling of the lives of the six wives of Henry VIII, presented in the form of a singing competition and pop concert. In the show, the wives take turns telling their stories to determine who suffered the most from their shared husband, but ultimately seek to reclaim their individual identities and rewrite their stories.\nThe musical premiered at the Edinburgh Festival Fringe in 2017, where it was performed by students from Cambridge University. Six premiered in the West End at the Arts Theatre in January 2019, and has since embarked on a UK tour. It premiered in North America in May 2019 and on Broadway in February 2020. Following a hiatus due to the COVID-19 pandemic, it officially opened at the Brooks Atkinson Theatre on 3 October 2021 and has since launched additional touring companies. \nA filmed stage production titled SIX The Musical Live!, featuring the original West End cast, was released in UK & Ireland cinemas by Universal Pictures on 6 April 2025. It was released in theaters in the US and Canada on 14 August 2026.",
         "source_url": "https://en.wikipedia.org/wiki/Six_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "swept-away": {
+      "slug": "swept-away",
+      "title": "Swept Away",
+      "qid": "Q126922610",
+      "enwiki": "Swept Away (musical)",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/539887",
+        "wikipedia": "https://en.wikipedia.org/wiki/Swept_Away_(musical)",
+        "wikidata": "https://www.wikidata.org/wiki/Q126922610"
+      },
+      "summary": {
+        "text": "Swept Away is a jukebox musical featuring the music of The Avett Brothers, primarily from the album Mignonette. The show's book is by John Logan. It premiered at the Berkeley Repertory Theatre in 2022 before moving to Arena Stage in Washington, D.C., where it ran from November 25 to January 14, 2024. It began previews on Broadway at the Longacre Theatre on October 29, 2024, opening on November 19, 2024. It announced a closing date of December 15, 2024. A two week extension was added, setting the new closing date for December 29, 2024.\nThe show follows four sailors, who are shipwrecked off the coast of New Bedford, Massachusetts in 1888. The story is drawn from the 1884 shipwreck which also inspired the Avett Brothers' album. The show is 90 minutes in total runtime with no intermission.",
+        "source_url": "https://en.wikipedia.org/wiki/Swept_Away_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

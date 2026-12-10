@@ -347,8 +347,38 @@
         "wikidata": "https://www.wikidata.org/wiki/Q85847682"
       },
       "summary": {
-        "text": "The Curious Case of Benjamin Button is a musical with book and lyrics by Jethro Compton, music and lyrics by Darren Clark, and based on the 1922 short story of the same name by F. Scott Fitzgerald.\nThe musical begins at the end of World War I in a small Cornish fishing village and follows Benjamin's life as he ages in reverse through the twentieth century. As in the original short story, Benjamin Button is born as an old man and ages backwards. The relationship between Benjamin and Elowen progresses as she ages and he grows younger.",
+        "text": "The Curious Case of Benjamin Button is a British musical with book and lyrics by Jethro Compton, music and lyrics by Darren Clark, and based on the 1922 American short story of the same name by F. Scott Fitzgerald.\nThe musical begins at the end of World War I in a small Cornish fishing village and follows Benjamin's life as he ages in reverse through the twentieth century. As in the original short story, Benjamin Button is born as an old man and ages backwards until he vanishes from existence as a newborn. The relationship between Benjamin and Elowen Keene, his love interest throughout his life who ages normally, is explored.",
         "source_url": "https://en.wikipedia.org/wiki/The_Curious_Case_of_Benjamin_Button_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "the-greenwich-village-follies-of-1919": {
+      "slug": "the-greenwich-village-follies-of-1919",
+      "title": "The Greenwich Village Follies of 1919",
+      "qid": "Q131742777",
+      "enwiki": "The Greenwich Village Follies of 1919",
+      "composers": [
+        {
+          "name": "Alfred Baldwin Sloane",
+          "qid": "Q4722282",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/3819"
+        }
+      ],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Greenwich_Village_Follies_of_1919",
+        "wikidata": "https://www.wikidata.org/wiki/Q131742777"
+      },
+      "summary": {
+        "text": "The Greenwich Village Follies of 1919 is a musical revue in two acts with music by A. Baldwin Sloane and lyrics co-authored by John Murray Anderson and Arthur Swanstrom. Anderson also wrote the book in collaboration with Philip Bartholomae. The first of The Greenwich Village Follies series of revues, the work premiered Off-Broadway at the Greenwich Village Theatre on July 15, 1919. Theatre scholar Thomas S. Hischak described it as \"the first Off-Broadway musical to gain wide recognition in New York\", and credited designer Charles Buckles Falls for adopting many new innovations in set design both original to him and from Europe which had a significant impact on future set design on Broadway. Shirley Baker was also praised for her costume designs.\nThe Greenwich Village Follies transferred to Broadway where it opened at the Nora Bayes Theatre on September 9, 1919. Its final performance on Broadway was on January 31, 1920. Collectively, the show was performed a total of 232 times between the two theaters. The production starred  Bessie McCoy Davis, Cecil Cunningham, Harry Delf, Bobby Edwards, Harry K. Morton, and Ted Lewis and his Orchestra.",
+        "source_url": "https://en.wikipedia.org/wiki/The_Greenwich_Village_Follies_of_1919",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

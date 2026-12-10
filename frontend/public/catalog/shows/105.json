@@ -129,7 +129,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q5016299"
       },
       "summary": {
-        "text": "Caddie Woodlawn a Musical Drama is a musical based on the novel Caddie Woodlawn by Carol Ryrie Brink. The book, music and lyrics are by Tom Shelton and Susan C. Hunter.\nIn 1935 Carol Ryrie Brink wrote the Newbery Medal —winning novel,Caddie Woodlawn, based on the childhood of her grandmother, Caroline Woodhouse. She had collected the stories that her grandmother had often recounted of her adventures as a pioneer child settling the wilderness of western Wisconsin in the mid-1800s. It won the Newbery Medal in 1936.\nIn the musical, as in the original novel, Caddie, a high-spirited Wisconsin pioneer girl beloved by generations of readers, leads her willing siblings in a series of adventures, not always with the approval of her traditional Bostonian mother. Her father, however, encourages her antics, that she might thrive in the new, tougher ways of the west. In a  climax, Caddie single-handedly diffuses a potentially deadly clash between the terrified settlers and the local Dakota tribe through a daring and dangerous act. But her action only deepens her conflict with her mother. Ultimately, Caddie learns invaluable lessons about reconciling the head-strong child she's been, and the responsible adult she is soon to be. Through it all, the sacredness of tradition—passed from one generation to the next—is powerfully dramatized. As one wise friend tells Caddie: \"families -- they're our link to forever, lass.\" [1]",
+        "text": "Caddie Woodlawn a Musical Drama is a musical based on the novel Caddie Woodlawn by Carol Ryrie Brink. The book, music and lyrics are by Tom Shelton and Susan C. Hunter.\nIn 1935 Carol Ryrie Brink wrote the Newbery Medal-winning novel Caddie Woodlawn, based on the childhood of her grandmother, Caroline Woodhouse. She had collected the stories that her grandmother had often recounted of her adventures as a pioneer child settling the wilderness of western Wisconsin in the mid-1800s. It won the Newbery Medal in 1936.\nIn the musical, as in the original novel, Caddie, a high-spirited Wisconsin pioneer girl beloved by generations of readers, leads her willing siblings in a series of adventures, not always with the approval of her traditional Bostonian mother. Her father, however, encourages her antics, that she might thrive in the new, tougher ways of the west. In a  climax, Caddie single-handedly diffuses a potentially deadly clash between the terrified settlers and the local Dakota tribe through a daring and dangerous act. But her action only deepens her conflict with her mother. Ultimately, Caddie learns invaluable lessons about reconciling the head-strong child she's been, and the responsible adult she is soon to be. Through it all, the sacredness of tradition—passed from one generation to the next—is powerfully dramatized. As one wise friend tells Caddie: \"families -- they're our link to forever, lass.\" [1]",
         "source_url": "https://en.wikipedia.org/wiki/Caddie_Woodlawn_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -293,7 +293,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1956-11-12",
         "venue": null
       },
       "awards": [],
@@ -370,12 +370,7 @@
         "wikipedia": "https://en.wikipedia.org/wiki/Keep_Off_the_Grass",
         "wikidata": "https://www.wikidata.org/wiki/Q6383037"
       },
-      "summary": {
-        "text": "Keep Off the Grass is a musical revue with sketches by Mort Lewis, Parke Levy, Alan Lipscott, S. Jay Kaufman, and Panama & Frank, lyrics by Al Dubin and Howard Dietz, and music by Jimmy McHugh.  The choreography was by George Balanchine.\nProduced by Lee Shubert and J. J. Shubert, the Broadway production, opened on May 23, 1940, at the Broadhurst Theatre and ran for a total of 44 performances. The cast included Jimmy Durante, Ray Bolger, Jane Froman, Virginia O'Brien, Emmett Kelly, Jackie Gleason and Ilka Chase.  O'Brien recorded four of the songs for Columbia Records in 1940 and they are included as bonus tracks on her CD \"Virginia O'Brien Salutes the Great MGM Musicals\".\nDespite the star power of Durante and Bolger, Keep Off the Grass did not receive good notices. The only positive review came from the Time critic who wrote: \"...and there's a bum, Emmett Kelly, who would leisurely proceed to eat a ham sandwich out of a paper poke while a bunch of other bums sang a park bench song; then he would lazily brush his teeth with the dry stub of a toothbrush, which provides the one moment of an otherwise uninspired show.\"",
-        "source_url": "https://en.wikipedia.org/wiki/Keep_Off_the_Grass",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
+      "summary": null
     },
     "little-house-on-the-prairie": {
       "slug": "little-house-on-the-prairie",
@@ -475,6 +470,30 @@
       "summary": {
         "text": "Saravá is a musical with a book and lyrics by N. Richard Nash and music by Mitch Leigh. The musical was based on the book Dona Flor and Her Two Husbands by Brazilian writer Jorge Amado, published in 1966.",
         "source_url": "https://en.wikipedia.org/wiki/Sarav%C3%A1_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "the-big-gay-jamboree": {
+      "slug": "the-big-gay-jamboree",
+      "title": "The Big Gay Jamboree",
+      "qid": "Q133567754",
+      "enwiki": "The Big Gay Jamboree",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Big_Gay_Jamboree",
+        "wikidata": "https://www.wikidata.org/wiki/Q133567754"
+      },
+      "summary": {
+        "text": "The Big Gay Jamboree is an off-Broadway comedy musical meta-drama starring Marla Mindelle, who also co-wrote the music, book and lyrics of the show. The book and music were co-written with Jonathan Parks-Ramage, with lyrics by both Mindelle and Philip Drennen. The Big Gay Jamboree began previews on September 14, 2024, and opened officially on October 6, 2024, at the Orpheum Theatre in New York City. It closed on December 15, 2024, after 103 performances.\nThe musical was produced by LuckyChap Entertainment.",
+        "source_url": "https://en.wikipedia.org/wiki/The_Big_Gay_Jamboree",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

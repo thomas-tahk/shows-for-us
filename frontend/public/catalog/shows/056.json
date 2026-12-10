@@ -115,7 +115,7 @@
       "lyricists": [],
       "librettists": [],
       "premiere": {
-        "date": null,
+        "date": "2018",
         "venue": null
       },
       "awards": [],
@@ -330,7 +330,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q2210892"
       },
       "summary": {
-        "text": "Mary Poppins is a musical with music and lyrics by the Sherman Brothers and additional music and lyrics by George Stiles and Anthony Drewe, and a book by Julian Fellowes. The musical is based on the similarly titled Mary Poppins children's books by P. L. Travers and the 1964 Disney film starring Julie Andrews, Dick Van Dyke, David Tomlinson and Glynis Johns and is a fusion of various elements from the two, including songs from the film.\nProduced by Cameron Mackintosh and Disney Theatrical Productions and directed by Richard Eyre with co-direction from Matthew Bourne who also acted as co-choreographer with Stephen Mear, the original West End production opened in December 2004 and won two Olivier Awards, one for Best Actress in a Musical and the other for Best Theatre Choreographer. A Broadway production with a near-identical creative team opened in November 2006, with only minor changes from the West End version. It received seven Tony nominations, including Best Musical, and won for Best Scenic Design in a Musical. The original Broadway production closed in March 2013, after 2,619 performances. Touring and international productions followed.\nThe musical has become a popular choice for schools and community theatres to produce.",
+        "text": "Mary Poppins is a musical with music and lyrics by the Sherman Brothers and additional music and lyrics by George Stiles and Anthony Drewe, and a book by Julian Fellowes. The musical is based on the similarly titled Mary Poppins children's books by P. L. Travers and the 1964 Disney film and is a fusion of various elements from the two, including songs from the film.\nProduced by Cameron Mackintosh and Disney Theatrical Productions and directed by Richard Eyre with co-direction from Matthew Bourne who also acted as co-choreographer with Stephen Mear, the original West End production opened in December 2004 and won two Olivier Awards, one for Best Actress in a Musical and the other for Best Theatre Choreographer. A Broadway production with a near-identical creative team opened in November 2006, with only minor changes from the West End version. It received seven Tony nominations, including Best Musical, and won for Best Scenic Design in a Musical. The original Broadway production closed in March 2013, after 2,619 performances. Touring and international productions followed.\nThe musical has become a popular choice for schools and community theatres to produce.",
         "source_url": "https://en.wikipedia.org/wiki/Mary_Poppins_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -423,48 +423,6 @@
       "summary": {
         "text": "Vigil is a one-woman Australian musical with book and lyrics by Steve Vizard and music by Joe Chindamo.",
         "source_url": "https://en.wikipedia.org/wiki/Vigil_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "words-and-music": {
-      "slug": "words-and-music",
-      "title": "Words and Music",
-      "qid": "Q8034451",
-      "enwiki": "Words and Music (Noël Coward)",
-      "composers": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Words_and_Music_(No%C3%ABl_Coward)",
-        "wikidata": "https://www.wikidata.org/wiki/Q8034451"
-      },
-      "summary": {
-        "text": "Words and Music is a musical revue with sketches, music, lyrics and direction by Noël Coward.  The revue introduced the song \"Mad About the Boy\", which, according to The Noël Coward Society's website, is Coward's most popular song.  The critics praised the show's sharp satire and verbal cleverness.",
-        "source_url": "https://en.wikipedia.org/wiki/Words_and_Music_(No%C3%ABl_Coward)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

@@ -68,6 +68,30 @@
         "modified": false
       }
     },
+    "capping-show": {
+      "slug": "capping-show",
+      "title": "Capping Show",
+      "qid": "Q5036183",
+      "enwiki": "Capping Show",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Capping_Show",
+        "wikidata": "https://www.wikidata.org/wiki/Q5036183"
+      },
+      "summary": {
+        "text": "The Capping Show is the name given to the Otago University Students' Association revue. It has run since 1894, making it the world's longest continuously running student revue. Each year the Capping Show is roughly 2 hours long and made up of comedy sketches and musical numbers. It touches on many of the current and not so current events of the past few years, satirizing people and problems in an uncommonly brash manner. Since the University of Otago is located in Dunedin, a good section of the show makes fun of the  Dunedin and the university. \nIt is currently being performed at the College Auditorium at the University of Otago. Previous locations include the Princess (later the St James) Theatre, His Majesty's Theatre (later Sammy's nightclub), the Mayfair Theatre, the Regent Theatre, the Town Hall and Castle lecture theatre.\nThe Capping Show also features the comic talents of the Sexytet, the traditional Capping Sextet, and the Selwyn Ballet. At the height of its popularity, the Capping Concert produced almost half the yearly income of the Otago University Students' Association. In 1909, one performance was used a fundraiser for the projected Students' Union Building (the building on the corner of Leith and Union Streets now occupied by the Allen Hall Theatre).",
+        "source_url": "https://en.wikipedia.org/wiki/Capping_Show",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "fela": {
       "slug": "fela",
       "title": "Fela!",
@@ -381,6 +405,48 @@
       "summary": {
         "text": "Much Ado, Bernard J. Taylor's musical version of Shakespeare's Much Ado About Nothing, was recorded as a concept album in 1995, featuring Paul McGann, Peter Karrie and other West End stars.  It received its world premiere at Stratford-on-Avon in 1996. It was partly inspired by the Kenneth Branagh film version.  The most recent production was in Budapest, Hungary, opening in June 2007.\nTerry Wardrope, critic for the European musicals magazine Words and Music, wrote: \"The usual fine cast once again give full throat to a grand selection of songs. One of the strongest facets of Mr Taylor's musical talents I have found is his ability to write music in the style befitting the age his work is set, as MUCH ADO so admirably demonstrates. Paul McGann's singing voice adds style. and panache to his solo numbers (If I Could Write A Sonnet and The Strange Affliction Called Love) as well as a pleasing accompaniment to the redoubtable Claire Moore In Disdain\" and Then Kill For Me. Of course, as always Claire Moore gives a breathtaking performance with (among others) I'll Never Marry and How Can This Be, but then that lady can do no wrong in my book. It's another impressive piece from Bernard Taylor, reinforcing my impression that he is one of the finest British musical talents we have.\"\nMike Gibb, editor of Masquerade, the British musicals review magazine, wrote: \"It proves to be yet another fine slab of musical writing, full of invention and, as with all BJT offerings, dripping with melody. It also succeeds in capturing the mood of the period courtesy of a medieval English feel amongst the diverse musical influences. Paul McGann and Simon Burke must have been delighted with the quality of the material they were offered with the likes of I'll Never Love Again and If I Could Write A Sonnet - both grade 'A' Taylor ballads - gentle, flowing, melodious.\"",
         "source_url": "https://en.wikipedia.org/wiki/Much_Ado",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "oh-please": {
+      "slug": "oh-please",
+      "title": "Oh, Please!",
+      "qid": "Q142213211",
+      "enwiki": "Oh, Please!",
+      "composers": [
+        {
+          "name": "Vincent Youmans",
+          "qid": "Q746951",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12607"
+        }
+      ],
+      "lyricists": [],
+      "librettists": [
+        {
+          "name": "Otto Harbach",
+          "qid": "Q1231720",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6056"
+        },
+        {
+          "name": "Anne Caldwell",
+          "qid": "Q4768205",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4167"
+        }
+      ],
+      "premiere": {
+        "date": "1926",
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/6693",
+        "wikipedia": "https://en.wikipedia.org/wiki/Oh%2C_Please!",
+        "wikidata": "https://www.wikidata.org/wiki/Q142213211"
+      },
+      "summary": {
+        "text": "Oh, Please! is a musical in two acts with music by Vincent Youmans and a libretto co-authored by Anne Caldwell and Otto Harbach that was based on the French play La Présidente (1912) by Maurice Hennequin and Pierre Veber. It premiered on Broadway at the Fulton Theatre on December 17, 1926. It ran there for a total of 75 performances; closing on February 26, 1927. It was produced by Charles Dillingham, staged by Hassard Short, and choreographed by David Bennett. The costumes and sets were designed by James Reynolds. One of the show's more successful songs was \"I Know That You Know\".\nThe cast included Beatrice Lillie as Lily Valli, Charles Purcell as Robert Vandeleur, Charles Winninger as Nicodemus Bliss, Helen Broderick as Emma Bliss, Charles Angle as Billy Lan, Robert Baldwin as Peter Perkins, Richard Bennett as Sammy Sands, Dorothie Bigelow as Marjorie Kenyon, Leon Canova as Chester Case, Kitty Kelly as Fay Follette, Gertrude McDonald as Thelma Tiffany, Lloyd Carder as Dick Mason, Cynthia MacVae as Clarice Cartier, Nick Long as Jack Gates, Irma Irving as Jane Jones, Dolores Farris as Ruth King, Charles Columbus as Buddy Trescott, James Garrett as Ted Foster, Josephine Sabel as Miss Walla Walla, Pearl Hight as Miss Fall River, Blanche Latell as Miss South Bend, Jack Wilson as Joe Dillard, and Gertrude Clemens as Miss Topeka.",
+        "source_url": "https://en.wikipedia.org/wiki/Oh%2C_Please!",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

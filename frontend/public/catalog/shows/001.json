@@ -599,6 +599,30 @@
         "license": "CC BY-SA 4.0",
         "modified": false
       }
+    },
+    "words-and-music-hitchcock-and-goetz": {
+      "slug": "words-and-music-hitchcock-and-goetz",
+      "title": "Words and Music",
+      "qid": "Q139760249",
+      "enwiki": "Words and Music (Hitchcock and Goetz)",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Words_and_Music_(Hitchcock_and_Goetz)",
+        "wikidata": "https://www.wikidata.org/wiki/Q139760249"
+      },
+      "summary": {
+        "text": "Words and Music is a musical revue in two acts and 10 scenes with a book by Raymond Hitchcock. The musical contained some original music and lyrics by E. Ray Goetz, but also contained music by Ludwig van Beethoven and lyrics by William Shakespeare. It opened on Broadway at the Fulton Theatre on Christmas Eve of 1917. It ran for 24 performances; closing on January 12, 1918.",
+        "source_url": "https://en.wikipedia.org/wiki/Words_and_Music_(Hitchcock_and_Goetz)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
     }
   }
 }

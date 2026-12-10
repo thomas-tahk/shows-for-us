@@ -239,7 +239,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1982",
         "venue": null
       },
       "awards": [],
@@ -275,6 +275,30 @@
       "summary": {
         "text": "Pearls Before Swine is an Australian musical with book and lyrics by Dennis Watkins and music by Chris Harriott. Billed as \"in the tradition of South Pacific and Apocalypse Now\", it is a satirical take on Australia's involvement in the Vietnam War, suggesting that one of the world's worst cabaret entertainers, Lamont Cranston, was responsible for the My Lai Massacre.",
         "source_url": "https://en.wikipedia.org/wiki/Pearls_Before_Swine_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "plantation-revue": {
+      "slug": "plantation-revue",
+      "title": "Plantation Revue",
+      "qid": "Q115945800",
+      "enwiki": "Plantation Revue",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Plantation_Revue",
+        "wikidata": "https://www.wikidata.org/wiki/Q115945800"
+      },
+      "summary": {
+        "text": "Plantation Revue was a 1922 revue put together by Lew Leslie, featuring some of the more popular musical numbers and comedy acts that he had hired at Harlem's Plantation Club.\nThe original revue underwent other versions, with minor or major changes to the cast: Dover Street to Dixie (pairing-up with a British production in London); Dixie to Broadway (pairing-up with a one-act white revue) and Dixie to Paris.",
+        "source_url": "https://en.wikipedia.org/wiki/Plantation_Revue",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

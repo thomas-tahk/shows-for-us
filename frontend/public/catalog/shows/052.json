@@ -94,7 +94,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q5286034"
       },
       "summary": {
-        "text": "Do I Hear a Waltz? is a musical with a book by Arthur Laurents, music by Richard Rodgers, and lyrics by Stephen Sondheim. It was adapted from Laurents' 1952 play The Time of the Cuckoo, which was the basis for the 1955 film Summertime starring Katharine Hepburn.",
+        "text": "Do I Hear a Waltz? is a musical with a book by Arthur Laurents, music by Richard Rodgers, and lyrics by Stephen Sondheim. It was adapted from Laurents's 1952 play The Time of the Cuckoo, the basis for David Lean's 1955 film Summertime.",
         "source_url": "https://en.wikipedia.org/wiki/Do_I_Hear_a_Waltz%3F",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -430,6 +430,48 @@
       "summary": {
         "text": "The Wizard of Oz was a 1902 musical extravaganza based on the 1900 novel The Wonderful Wizard of Oz by L. Frank Baum. Although Baum is the credited book writer, Glen MacDonough was hired on as ghostwriter after Baum had finished the script. Much of the original music was by Paul Tietjens, some of which has been lost, although it was still well-remembered and in discussion at MGM in 1939 when the classic film version of the story was made. The original show was particularly popular because of its two comedy stars: Fred Stone playing the Scarecrow, and David C. Montgomery as the Tin Woodman.\nThe show premiered at the Chicago Grand Opera House on June 16, 1902, and then went on tour throughout the upper Midwest before moving to the Majestic Theatre on Broadway on January 20, 1903, where it ran for 293 performances through October 3. A second company was established, and the show went on tour from September 1903 through March 1904 before returning to the Majestic with an updated \"Edition De Luxe\". This version played through May and then moved on to the New York Theater for three weeks before returning to Chicago for a five-week run to finish the season.\nThe two companies toured the country from August 1904 to April 1905, and again from September 1905 to May 1906. By this time, demand had slowed, and the second company was disbanded on February 28, 1906. The main \"Company A\" had one final tour from August to November 1906 before the rights were sold to Hurtig and Seamon. The new production resumed the tour through May 1907, and continued for the 1907–08 and 1908–09 seasons. Finally, the show was released to stock theater companies in 1911.\nThe show's history is covered in more than 100 pages of the book Oz Before the Rainbow: L. Frank Baum's 'The Wonderful Wizard of Oz' on stage and screen to 1939 by Mark Evan Swartz.",
         "source_url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1902_musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "words-and-music-noel-coward": {
+      "slug": "words-and-music-noel-coward",
+      "title": "Words and Music",
+      "qid": "Q8034451",
+      "enwiki": "Words and Music (Noël Coward)",
+      "composers": [
+        {
+          "name": "Noël Coward",
+          "qid": "Q298388",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
+        }
+      ],
+      "lyricists": [
+        {
+          "name": "Noël Coward",
+          "qid": "Q298388",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
+        }
+      ],
+      "librettists": [
+        {
+          "name": "Noël Coward",
+          "qid": "Q298388",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
+        }
+      ],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Words_and_Music_(No%C3%ABl_Coward)",
+        "wikidata": "https://www.wikidata.org/wiki/Q8034451"
+      },
+      "summary": {
+        "text": "Words and Music is a musical revue with sketches, music, lyrics and direction by Noël Coward.  The revue introduced the song \"Mad About the Boy\", which, according to The Noël Coward Society's website, is Coward's most popular song.  The critics praised the show's sharp satire and verbal cleverness.",
+        "source_url": "https://en.wikipedia.org/wiki/Words_and_Music_(No%C3%ABl_Coward)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

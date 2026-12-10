@@ -338,7 +338,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1990-05-24",
         "venue": "Alley Theatre"
       },
       "awards": [],
@@ -483,7 +483,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q7457059"
       },
       "summary": {
-        "text": "Seussical, sometimes Seussical the Musical, is a musical with lyrics by Lynn Ahrens, music by Stephen Flaherty, and a story co-written by both. It is based on the works of Dr. Seuss, with most of its plot drawing from Horton Hears a Who!, Gertrude McFuzz, and Horton Hatches the Egg. The title is a portmanteau of \"Seuss\" and \"musical\". Despite a negative critical reception and significant financial losses during its initial Broadway run in 2000, Seussical has since had a revival in popularity, with two US national tours, a West End production, and numerous adaptations for schools and regional theaters.",
+        "text": "Seussical, sometimes called Seussical the Musical, is a musical with lyrics by Lynn Ahrens, music by Stephen Flaherty, and a story co-written by both. It is based on the works of Dr. Seuss, with most of its plot drawing from Horton Hears a Who!, Gertrude McFuzz, and Horton Hatches the Egg. The title is a portmanteau of \"Seuss\" and \"musical\". Despite a negative critical reception and significant financial losses during its initial Broadway run in 2000, Seussical has since had a revival in popularity, with two US national tours, a West End production, and numerous adaptations for schools and regional theaters.",
         "source_url": "https://en.wikipedia.org/wiki/Seussical",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -545,6 +545,30 @@
       "summary": {
         "text": "Songs for a New World is a work of musical theatre written and composed by Jason Robert Brown. This was Jason Robert Brown's first produced show, originally produced Off-Broadway at the WPA Theatre in 1995. Brown and director Daisy Prince put together songs he had written for other venues and events, resulting in \"neither musical play nor revue, it is closer to a theatrical song cycle, a very theatrical song cycle.\"\nThe show lies between musical and song cycle, but it is neither; it is an abstract musical, a series of songs all connected by a theme: \"the moment of decision.\" The show has four performers who do not play the same characters throughout the show but who do have consistently developing character arcs nonetheless. Composer Brown has said, \"It's about one moment. It's about hitting the wall and having to make a choice, or take a stand, or turn around and go back.\"\nBecause of its small cast and orchestra, Songs for a New World has become a favorite small show for colleges and local theatres.",
         "source_url": "https://en.wikipedia.org/wiki/Songs_for_a_New_World",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "spring-thaw": {
+      "slug": "spring-thaw",
+      "title": "Spring Thaw",
+      "qid": "Q140610597",
+      "enwiki": "Spring Thaw",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Spring_Thaw",
+        "wikidata": "https://www.wikidata.org/wiki/Q140610597"
+      },
+      "summary": {
+        "text": "Spring Thaw was an annual Canadian theatrical revue first produced in Toronto, Ontario, in 1948 by the New Play Society. Combining topical sketches, songs, solos and impersonations, the show satirized Canadian politics, culture and current events and became one of the best-known Canadian revues of the postwar period. It ran annually from 1948 to 1971 and was later revived in the 1980s.\nThe revue was closely associated with Dora Mavor Moore and her son Mavor Moore, and became a showcase for Canadian performers and writers including Don Harron, Jane Mallett, Eric Christmas, Alfie Scopp, Dave Broadfoot, Barbara Hamilton, Don Francks, Robert Goulet, Norman Jewison, Lou Jacobi, Alan Lund and others.",
+        "source_url": "https://en.wikipedia.org/wiki/Spring_Thaw",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

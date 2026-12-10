@@ -1,6 +1,30 @@
 {
   "live": true,
   "shows": {
+    "a-cup-of-tea-a-bex-and-a-good-lie-down": {
+      "slug": "a-cup-of-tea-a-bex-and-a-good-lie-down",
+      "title": "A Cup of Tea, a Bex and a Good Lie Down",
+      "qid": "Q124625281",
+      "enwiki": "A Cup of Tea, a Bex and a Good Lie Down",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/A_Cup_of_Tea%2C_a_Bex_and_a_Good_Lie_Down",
+        "wikidata": "https://www.wikidata.org/wiki/Q124625281"
+      },
+      "summary": {
+        "text": "A Cup of Tea, a Bex and a Good Lie Down is a 1965 Australian stage revue by John McKellar. The title references Bex, which was a popular compound analgesic in Australia at the time. The play popularised the phrase, \"A Cup of Tea, a Bex and a Good Lie Down\", which \"quickly became a common Australian saying\".\nThe play premiered at Phillip Street Theatre and ran for more than 250 performances. The cast included John Ewart, Gloria Dawn, Ruth Cracknell and Reg Livermore. The play is McKellar's most critically acclaimed and popularly attended work. The Bulletin called it \"good, clean fun\" with \"some brilliant spots and an enlivening finale.\"",
+        "source_url": "https://en.wikipedia.org/wiki/A_Cup_of_Tea%2C_a_Bex_and_a_Good_Lie_Down",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "allegiance": {
       "slug": "allegiance",
       "title": "Allegiance",
@@ -951,7 +975,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1928-03-13",
         "venue": null
       },
       "awards": [],
