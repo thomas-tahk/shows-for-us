@@ -34,3 +34,7 @@ I search a musical I love, read its history and who wrote it and starred in it, 
 - **Curated hover/summary text** instead of raw Wikipedia excerpts, with a deeper per-person and per-musical page to read more.
 - **Narrative layer (the differentiator):** a very short, true story of who made each musical and how their careers connect. Never fabricated: every claim traceable to a source. Needs Shape (what a "narrative" is on this site) before Plan.
 - **Open question:** why Wikipedia/Wikidata/IBDB as the main sources (he asked). Answer: free, structured, linkable and licence-clear; IBDB is the Broadway authority. Revisit in Research for richer narrative sources.
+
+## M3 Shape (2026-12-10) — awaiting his answers on #23
+Proposed M3: new visual direction (A Playbill / B Marquee / C per-show worlds, mockups at https://thomas-tahk.github.io/mockups/shows-for-us/23/), person pages with Commons photos, curated summaries where every sentence cites an opened source, re-sourcing the 15 flagship write-ups, a labelled test set for the musical filter, deleting backend/. Narrative/connections layer → M4.
+Proposed done-gate: I open Hamilton on my phone and it feels like stepping into the show; I tap Lin-Manuel Miranda, see his photo and two true, sourced lines, open his page, and jump to another show he made.
