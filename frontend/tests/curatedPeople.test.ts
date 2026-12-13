@@ -1,4 +1,4 @@
-import { existsSync, readFileSync, readdirSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { load } from 'js-yaml'
@@ -11,7 +11,7 @@ const index = JSON.parse(readFileSync(join(root, 'public/people/index.json'), 'u
   people: Record<string, unknown>
 }
 const known = new Set(Object.keys(index.people))
-const KNOWN_QID = 'Q1010077' // Péter Geszti, first entry of the people index
+const KNOWN_QID = [...known][0]
 const fixture = (name: string) => load(readFileSync(join(root, 'fixtures/content/people', name), 'utf8'))
 const errorsOf = (r: ReturnType<typeof parseCuratedPerson>) => (r.ok ? [] : r.errors)
 
@@ -39,6 +39,22 @@ describe('curated person summaries', () => {
     expect(errorsOf(off).join()).toMatch(/sources_opened/)
   })
 
+  it('rejects an unparseable URL', () => {
+    const valid = fixture('valid.yaml') as { sentences: object[] }
+    const bad = { ...valid, sentences: [{ ...valid.sentences[0], source: 'https://ibdb.com:abc/x' }] }
+    expect(isBannedSource('https://ibdb.com:abc/x')).toBe(true)
+    expect(errorsOf(parseCuratedPerson(bad, KNOWN_QID, known))).toContain('sentences[0].source: not a parseable URL')
+  })
+
+  it('rejects an unknown key', () => {
+    const valid = fixture('valid.yaml') as object
+    expect(errorsOf(parseCuratedPerson({ ...valid, bio: 'x' }, KNOWN_QID, known))).toContain('bio: unknown key')
+  })
+
+  it('rejects a file name that is not a Q-id', () => {
+    expect(errorsOf(parseCuratedPerson(fixture('valid.yaml'), 'lin-manuel', known))).toContain('qid: "lin-manuel" is not a Q-id')
+  })
+
   it('rejects a qid not in the people index', () => {
     const r = parseCuratedPerson(fixture('valid.yaml'), 'Q999999999', known)
     expect(errorsOf(r)).toContain('qid: Q999999999 is not in the people index')
@@ -47,13 +63,14 @@ describe('curated person summaries', () => {
   it('matches banned domains and subdomains, not look-alikes', () => {
     expect(isBannedSource('https://www.playbill.com/person/x')).toBe(true)
     expect(isBannedSource('https://broadwayworld.com/x')).toBe(true)
+    expect(isBannedSource('https://www.ibdb.com./x')).toBe(true)
     expect(isBannedSource('https://notibdb.com/x')).toBe(false)
     expect(isBannedSource('https://en.wikipedia.org/wiki/X')).toBe(false)
   })
 
   describe('real content/people folder', () => {
     const dir = join(root, 'content/people')
-    const files = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.yaml')) : []
+    const files = readdirSync(dir).filter((f) => f.endsWith('.yaml'))
     it.each(files)('%s passes', (f) => {
       const r = parseCuratedPerson(load(readFileSync(join(dir, f), 'utf8')), f.replace(/\.yaml$/, ''), known)
       expect(errorsOf(r)).toEqual([])

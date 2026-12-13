@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { load } from 'js-yaml'
 import { parseWriteup, draftNote } from '../src/data/writeup'
+import { isBannedSource } from '../src/data/bannedSources'
 import { getWriteup } from '../src/data/loadWriteups'
 
 const root = join(__dirname, '..')
@@ -48,7 +49,7 @@ describe('curated write-ups', () => {
       ].map((x) => x.source)
       const wiki = `https://en.wikipedia.org/wiki/${enwiki.replace(/ /g, '_')}`
       for (const u of urls) {
-        expect(u).not.toMatch(/ibdb|playbill|broadwayworld/i)
+        expect(isBannedSource(u), u).toBe(false)
         if (!v.sources_opened) expect(u === wiki || u === v.tickets?.official_url, u).toBe(true)
       }
     })

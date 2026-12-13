@@ -20,6 +20,14 @@ const QID_RE = /^Q[1-9]\d*$/
 const URL_RE = /^https?:\/\/[^\s/]+\.[^\s]+$/
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v)
 
+function canParse(url: string): boolean {
+  try {
+    return Boolean(new URL(url))
+  } catch {
+    return false
+  }
+}
+
 function checkSentence(item: unknown, path: string, errors: string[]): CuratedSentence {
   if (!isObj(item)) {
     errors.push(`${path}: must be an object`)
@@ -30,6 +38,7 @@ function checkSentence(item: unknown, path: string, errors: string[]): CuratedSe
   if (typeof text !== 'string' || text.trim() === '') errors.push(`${path}.text: required non-empty string`)
   if (typeof source !== 'string' || source.trim() === '') errors.push(`${path}.source: required non-empty string`)
   else if (!URL_RE.test(source)) errors.push(`${path}.source: must be an http(s) URL`)
+  else if (!canParse(source)) errors.push(`${path}.source: not a parseable URL`)
   else if (isBannedSource(source)) errors.push(`${path}.source: banned domain (IBDB/Playbill/BroadwayWorld are link-only)`)
   return { text: typeof text === 'string' ? text : '', source: typeof source === 'string' ? source : '' }
 }

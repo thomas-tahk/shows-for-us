@@ -1,7 +1,8 @@
 import { load } from 'js-yaml'
 import { parseCuratedPerson, type CuratedSentence } from './curatedPerson'
 
-// Resolved at build time by Vite, like loadWriteups.ts; a bad file fails the build.
+// Resolved at build time by Vite, like loadWriteups.ts. `npm test` is the gate (schema and
+// index check); the build only catches schema errors once a page imports this loader.
 // The people index is not bundled here (1000+ entries); tests check file names against it.
 const files = import.meta.glob('/content/people/*.yaml', {
   query: '?raw',
