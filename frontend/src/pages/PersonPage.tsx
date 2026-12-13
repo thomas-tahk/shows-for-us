@@ -9,6 +9,7 @@ import { getCuratedSentences } from '../data/loadPeopleSummaries'
 import { useCatalogIndex } from '../data/useCatalogIndex'
 import { usePerson } from '../data/usePerson'
 import ShowHero, { HeroSkeleton } from '../components/show/ShowHero'
+import PhotoCredit from '../components/PhotoCredit'
 import Section from '../components/show/Section'
 import NotFoundPage from './NotFoundPage'
 
@@ -78,15 +79,9 @@ function Portrait({ photo, name }: { photo: PersonPhoto; name: string }) {
   )
 }
 
-function PhotoCredit({ photo }: { photo: PersonPhoto }) {
-  const image = photo.image
-  if (!image || !photo.src) return null
-  return (
-    <p className="mt-6 text-xs text-[var(--hero-ink-soft)] break-words">
-      Photo by {image.author} (<a className={heroLink} href={image.source_url} rel="noopener noreferrer">source</a>),{' '}
-      {image.license_url ? <a className={heroLink} href={image.license_url} rel="noopener noreferrer">{image.license}</a> : image.license}
-    </p>
-  )
+function PersonPhotoCredit({ photo }: { photo: PersonPhoto }) {
+  if (!photo.image || !photo.src) return null
+  return <PhotoCredit image={photo.image} linkClass={heroLink} className="mt-6" />
 }
 
 interface ShowCredit {
@@ -173,7 +168,7 @@ export function PersonBody({ person }: { person: Person }) {
   const photo = usePersonPhoto(person)
   return (
     <>
-      <ShowHero compact title={person.name} eyebrow={rolesLine(person.credits)} subtitle={person.description ?? undefined} lead={<Portrait photo={photo} name={person.name} />} credit={<PhotoCredit photo={photo} />}>
+      <ShowHero compact title={person.name} eyebrow={rolesLine(person.credits)} subtitle={person.description ?? undefined} lead={<Portrait photo={photo} name={person.name} />} credit={<PersonPhotoCredit photo={photo} />}>
         <p className="mt-3 flex flex-wrap gap-x-5">
           {person.wikipedia_url && (
             <a className={`inline-flex min-h-11 items-center ${heroLink}`} href={person.wikipedia_url} rel="noopener noreferrer">Wikipedia</a>
