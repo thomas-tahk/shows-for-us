@@ -1,4 +1,3 @@
-import axios from 'axios';
 import dotenv from 'dotenv';
 
 dotenv.config();
@@ -194,8 +193,9 @@ export class TicketmasterService {
     });
 
     try {
-      const response = await axios.get(`${this.baseUrl}/events.json?${queryParams}`);
-      return response.data;
+      const response = await fetch(`${this.baseUrl}/events.json?${queryParams}`);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
     } catch (error) {
       console.error('Ticketmaster API error:', error);
       throw new Error('Failed to fetch events from Ticketmaster');
@@ -236,10 +236,11 @@ export class TicketmasterService {
     }
 
     try {
-      const response = await axios.get(
+      const response = await fetch(
         `${this.baseUrl}/events/${eventId}.json?apikey=${this.apiKey}`
       );
-      return response.data;
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
     } catch (error) {
       console.error('Ticketmaster API error:', error);
       throw new Error('Failed to fetch event details from Ticketmaster');
@@ -273,8 +274,9 @@ export class TicketmasterService {
     });
 
     try {
-      const response = await axios.get(`${this.baseUrl}/venues.json?${queryParams}`);
-      return response.data;
+      const response = await fetch(`${this.baseUrl}/venues.json?${queryParams}`);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
     } catch (error) {
       console.error('Ticketmaster API error:', error);
       throw new Error('Failed to fetch venues from Ticketmaster');
@@ -290,8 +292,9 @@ export class TicketmasterService {
     }
 
     try {
-      const response = await axios.get(`${this.baseUrl}/markets.json?apikey=${this.apiKey}`);
-      return response.data;
+      const response = await fetch(`${this.baseUrl}/markets.json?apikey=${this.apiKey}`);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
     } catch (error) {
       console.error('Ticketmaster API error:', error);
       throw new Error('Failed to fetch markets from Ticketmaster');
