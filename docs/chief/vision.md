@@ -38,3 +38,14 @@ I search a musical I love, read its history and who wrote it and starred in it, 
 ## M3 Shape (2026-12-10) — awaiting his answers on #23
 Proposed M3: new visual direction (A Playbill / B Marquee / C per-show worlds, mockups at https://thomas-tahk.github.io/mockups/shows-for-us/23/), person pages with Commons photos, curated summaries where every sentence cites an opened source, re-sourcing the 15 flagship write-ups, a labelled test set for the musical filter, deleting backend/. Narrative/connections layer → M4.
 Proposed done-gate: I open Hamilton on my phone and it feels like stepping into the show; I tap Lin-Manuel Miranda, see his photo and two true, sourced lines, open his page, and jump to another show he made.
+
+### His design picks (2026-12-12, parts page)
+`T1 T2 C2 H1 P3 L1 L3 S2 S4 M4 X2 X3`
+- Type: headline/subtitle fonts from T1 (programme serif) + T2 (marquee display)
+- Colour: C2 velvet red & black, least offensive; not sold on any palette — offer alternatives
+- Hero: H1 full-bleed spotlit photo
+- Person hover: P3 floating photo bubble (tentative)
+- Cast list: hybrid of L1 dotted-leader programme + L3 headshot grid
+- Story: S2 numbered-chapters look carrying S4 timeline history content
+- Motion: M4 subtle parallax (M1 curtain rise rejected: starts with view obscured)
+- Home: hybrid X2 poster wall + X3 tonight's marquee, with X1 search prominent
