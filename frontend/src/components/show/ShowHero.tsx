@@ -37,15 +37,17 @@ export default function ShowHero({ title, eyebrow, subtitle, byline, chips, imag
       data-hero={photo ? 'photo' : 'placeholder'}
       className="relative isolate overflow-hidden bg-[var(--hero-deep)] text-[var(--hero-ink)]"
     >
-      <div ref={layer} aria-hidden={photo ? undefined : true} className="absolute inset-x-0 -top-1/3 bottom-0 -z-20 will-change-transform" data-parallax>
-        {photo ? (
-          <ShowImage image={photo} title={title} onFail={() => setFailed(true)} />
-        ) : (
-          <div className="h-full w-full" style={{ backgroundImage: SPOTLIGHT, backgroundColor: 'var(--hero-deep)' }} />
-        )}
+      <div className="relative -z-20 aspect-[4/3] overflow-hidden sm:absolute sm:inset-0 sm:aspect-auto">
+        <div ref={layer} aria-hidden={photo ? undefined : true} className="absolute inset-x-0 -top-1/3 bottom-0 will-change-transform" data-parallax>
+          {photo ? (
+            <ShowImage image={photo} title={title} onFail={() => setFailed(true)} />
+          ) : (
+            <div className="h-full w-full" style={{ backgroundImage: SPOTLIGHT, backgroundColor: 'var(--hero-deep)' }} />
+          )}
+        </div>
+        <div aria-hidden className="hero-scrim absolute inset-0" />
       </div>
-      <div aria-hidden className="hero-scrim absolute inset-0 -z-10" />
-      <div className="mx-auto flex min-h-[26rem] max-w-4xl flex-col justify-end px-4 pb-8 pt-24 sm:min-h-[30rem] sm:pb-12 sm:*:max-w-lg">
+      <div className="mx-auto flex max-w-4xl flex-col justify-end px-4 pb-8 -mt-[4.5rem] sm:mt-0 sm:min-h-[30rem] sm:pb-12 sm:pt-24 sm:*:max-w-lg">
         {eyebrow && <p className="text-sm font-bold uppercase tracking-widest text-[var(--hero-brass)]">{eyebrow}</p>}
         <h1 className="mt-1 text-4xl font-extrabold leading-tight break-words sm:text-6xl">{title}</h1>
         {subtitle && <p className="mt-3 text-lg text-[var(--hero-ink-soft)] break-words">{subtitle}</p>}
@@ -69,7 +71,7 @@ export default function ShowHero({ title, eyebrow, subtitle, byline, chips, imag
 /** The draft / sample-data notice, readable on the hero's dark stage in either theme. */
 export function HeroNote({ children }: { children: ReactNode }) {
   return (
-    <p role="note" className="mt-4 rounded-lg border border-[var(--hero-ink-soft)]/25 bg-black/30 px-3 py-2 text-sm text-[var(--hero-ink-soft)]">
+    <p role="note" className="mt-4 rounded-lg border border-[var(--hero-brass)] bg-black/40 px-3 py-2 text-sm text-[var(--hero-ink)]">
       {children}
     </p>
   )
