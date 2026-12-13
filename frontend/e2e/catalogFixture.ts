@@ -6,8 +6,12 @@ import { test as base, expect } from '@playwright/test'
 // Every test serves e2e/fixtures/catalog/ instead (a copy of the sample catalogue),
 // and gets a stub for Wikimedia images.
 const FIXTURE_DIR = join(import.meta.dirname, 'fixtures', 'catalog')
-// 1x1 transparent PNG: show images come from upload.wikimedia.org, which e2e must not depend on.
-const PIXEL = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=', 'base64')
+// Opaque, clearly visible stand-in for Wikimedia images (a real run must not depend on upload.wikimedia.org).
+export const IMAGE_STUB = {
+  status: 200,
+  contentType: 'image/svg+xml',
+  body: '<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a560a"/><stop offset="1" stop-color="#1d4a3c"/></linearGradient></defs><rect width="1600" height="900" fill="url(#g)"/><circle cx="800" cy="450" r="260" fill="#c9d6cf"/></svg>',
+}
 const SPA_FALLBACK = '<!doctype html><html><head><title>Shows For Us</title></head><body><div id="root"></div></body></html>'
 
 export function readFixture(path: string): string | null {
@@ -31,7 +35,7 @@ export const test = base.extend<{ catalogFixture: void }>({
         return route.fulfill({ status: 200, contentType: 'application/json', body })
       })
       await page.route('https://upload.wikimedia.org/**', route =>
-        route.fulfill({ status: 200, contentType: 'image/png', body: PIXEL }),
+        route.fulfill(IMAGE_STUB),
       )
       await use()
     },

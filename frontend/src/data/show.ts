@@ -78,5 +78,7 @@ export interface Flagship {
   qids?: string[]
   /** The English-version item, whose credits win when items are merged. */
   prefer_qid?: string
+  /** From the write-up's `hero_file`: Commons file used instead of the Wikidata image. */
+  hero_file?: string
   reason: string
 }

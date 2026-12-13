@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 import type { Flagship, ShowsFile } from '../src/data/show.ts'
 import { liveFetcher, offlineFetcher, recordingFetcher } from './fetchers.ts'
+import { load } from 'js-yaml'
 import { pullShows } from './pull-lib.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -23,6 +24,12 @@ const fetcher = offline
     : liveFetcher()
 
 const flagships = JSON.parse(await readFile(join(root, 'data/flagships.json'), 'utf8')) as Flagship[]
+// A write-up's optional hero_file overrides the Wikidata image.
+for (const f of flagships) {
+  const raw = await readFile(join(root, 'content/shows', `${f.slug}.yaml`), 'utf8').catch(() => '')
+  const heroFile = (load(raw) as { hero_file?: string } | undefined)?.hero_file
+  if (heroFile) f.hero_file = heroFile
+}
 const { shows, skipped } = await pullShows(flagships, fetcher, (m) => console.log(m))
 
 const out: ShowsFile = {

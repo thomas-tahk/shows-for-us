@@ -111,6 +111,14 @@ describe('curated write-ups', () => {
     }
   })
 
+  it('accepts an optional hero_file (bare Commons name) and rejects a File: prefix', () => {
+    const base = read(join(dir, 'hamilton.yaml')) as Record<string, unknown>
+    const ok = parseWriteup({ ...base, hero_file: 'Hamilton stage.jpg' })
+    expect(ok.ok && ok.value.hero_file).toBe('Hamilton stage.jpg')
+    const bad = parseWriteup({ ...base, hero_file: 'File:Hamilton stage.jpg' })
+    expect(bad.ok ? [] : bad.errors).toEqual(['hero_file: give the file name without the "File:" prefix'])
+  })
+
   it('loads through import.meta.glob', () => {
     const w = getWriteup('hamilton')
     expect(w?.title).toBe('Hamilton')

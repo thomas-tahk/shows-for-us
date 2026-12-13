@@ -77,6 +77,8 @@ export interface Writeup {
   awards: Award[]
   runs: Run[]
   tickets?: Tickets
+  /** Commons file name (no "File:" prefix) that overrides the pulled hero image. */
+  hero_file?: string
 }
 
 export type WriteupResult = { ok: true; value: Writeup } | { ok: false; errors: string[] }
@@ -145,7 +147,7 @@ export function parseWriteup(input: unknown): WriteupResult {
 
   noExtra(
     o,
-    ['slug', 'title', 'status', 'sources_opened', 'creators', 'history', 'original_cast', 'productions', 'awards', 'runs', 'tickets'],
+    ['slug', 'title', 'status', 'sources_opened', 'creators', 'history', 'original_cast', 'productions', 'awards', 'runs', 'tickets', 'hero_file'],
     '',
   )
   const slug = str(o, 'slug', '')
@@ -208,6 +210,9 @@ export function parseWriteup(input: unknown): WriteupResult {
     checked: date(r, 'checked', p, true, false) ?? '',
   }))
 
+  const hero_file = optStr(o, 'hero_file', '')
+  if (hero_file !== undefined && /^file:/i.test(hero_file)) errors.push('hero_file: give the file name without the "File:" prefix')
+
   let tickets: Tickets | undefined
   if (o.tickets !== undefined) {
     if (!isObj(o.tickets)) errors.push('tickets: must be an object')
@@ -235,6 +240,7 @@ export function parseWriteup(input: unknown): WriteupResult {
       awards,
       runs,
       ...(tickets ? { tickets } : {}),
+      ...(hero_file ? { hero_file } : {}),
     },
   }
 }

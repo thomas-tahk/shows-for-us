@@ -100,3 +100,12 @@
     font-family: var(--font-heading);
   }
 }
+
+/* The show hero is a lit stage in BOTH themes, so its text colours do not flip with the theme. */
+:root {
+  --hero-deep: #05160f;
+  --hero-emerald: #0e4a39;
+  --hero-ink: #fbf7ea;
+  --hero-ink-soft: #e3ece6;
+  --hero-brass: #f0cd6e;
+}

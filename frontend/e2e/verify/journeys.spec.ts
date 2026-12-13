@@ -2,16 +2,16 @@ import { mkdirSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Page } from '@playwright/test'
 import { test, expect } from '@playwright/test'
+import { IMAGE_STUB } from '../catalogFixture'
 
 // Named journeys against the REAL public/ catalogue and data/ (no catalogue fixture).
 // Only upload.wikimedia.org is stubbed, so runs need no internet.
 // Screenshots: frontend/verify-screenshots/<journey>-<project>.png
 const SHOTS = join(import.meta.dirname, '..', '..', 'verify-screenshots')
-const PIXEL = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=', 'base64')
 
 test.beforeEach(async ({ page }) => {
   await page.route('https://upload.wikimedia.org/**', route =>
-    route.fulfill({ status: 200, contentType: 'image/png', body: PIXEL }),
+    route.fulfill(IMAGE_STUB),
   )
 })
 
