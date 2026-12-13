@@ -40,3 +40,16 @@ Unknown keys are rejected anywhere, so extra fields cannot slip in unsourced. Ev
 2. Add `runs` from the official site, with `checked:` today's date.
 3. When satisfied, set `sources_opened: true` and `status: owner-checked`.
 4. Run `npm test` (from `frontend/`) and commit. Once `sources_opened` is `true`, sources other than Wikipedia or the official site are allowed; IBDB, Playbill and BroadwayWorld stay banned.
+
+# Curated person summaries
+
+One file per person: `content/people/<qid>.yaml`, the file name is the Wikidata Q-id and must be in `public/people/index.json`. Schema and validator: `src/data/curatedPerson.ts`; loader: `src/data/loadPeopleSummaries.ts` (`getCuratedSentences(qid)`, build-time glob like write-ups). `tests/curatedPeople.test.ts` validates every file.
+
+```yaml
+sources_opened: true   # required; you opened every source below
+sentences:
+  - text: One sentence in your own words.
+    source: https://en.wikipedia.org/wiki/...
+```
+
+Rejected: a sentence without `source`, a source on IBDB/Playbill/BroadwayWorld (`src/data/bannedSources.ts`), `sources_opened` missing or not `true`, unknown keys, a Q-id not in the people index.
