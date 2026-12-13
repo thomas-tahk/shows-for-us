@@ -139,20 +139,26 @@ function Credits({ credits }: { credits: PersonCredit[] }) {
 export function Summary({ qid }: { qid: string }) {
   const sentences = getCuratedSentences(qid)
   if (sentences.length === 0) return null
+  const sharedSource = sentences.every(s => s.source === sentences[0].source)
   return (
     <Section id="summary-h" title="About">
       <p className="leading-relaxed text-neutral-100">
         {sentences.map((s, i) => (
           <span key={i}>
             {s.text}
-            <sup>
+            {!sharedSource && <sup>
               <a className={`${link} relative px-1 after:absolute after:-inset-x-2 after:-inset-y-3 after:content-['']`} href={s.source} rel="noopener noreferrer" aria-label={`Source ${i + 1}`}>
                 {i + 1}
               </a>
-            </sup>{' '}
+            </sup>}{' '}
           </span>
         ))}
       </p>
+      {sharedSource ? (
+        <p className="mt-3 text-sm text-neutral-300">
+          <a className={link} href={sentences[0].source} rel="noopener noreferrer">{sourceLabel(sentences[0].source)}</a>
+        </p>
+      ) : (
       <ol className="mt-3 list-decimal space-y-1 pl-5 text-sm text-neutral-300">
         {sentences.map((s, i) => (
           <li key={i} className="break-words">
@@ -160,6 +166,7 @@ export function Summary({ qid }: { qid: string }) {
           </li>
         ))}
       </ol>
+      )}
     </Section>
   )
 }
