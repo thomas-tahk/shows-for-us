@@ -2,6 +2,7 @@
 // (names in cast-unresolved.json are absent, so they get initials, never a namesake's photo).
 import castQids from '../../data/cast-qids.json'
 import { fetchPerson } from './person'
+import { displayAuthor } from './photoAuthor'
 import type { ShowImage } from './show'
 
 const QIDS = castQids as Record<string, Record<string, string>>
@@ -34,7 +35,7 @@ export const castQid = (slug: string, name: string): string | undefined => QIDS[
 
 export const toCastPhoto = (image: ShowImage): CastPhoto => ({
   thumbUrl: thumbUrl(image.url),
-  author: image.author,
+  author: displayAuthor(image.author),
   license: image.license,
   licenseUrl: image.license_url,
   sourceUrl: image.source_url,

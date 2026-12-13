@@ -21,7 +21,7 @@ const withHero = readdirSync('content/shows')
 describe('hero_file overrides', () => {
   it('exist for the shows with a better photo than the Wikidata image', () => {
     expect(withHero.map((x) => x.slug).sort()).toEqual([
-      'hadestown', 'jersey-boys', 'kinky-boots', 'les-miserables', 'next-to-normal', 'rent',
+      'hadestown', 'jersey-boys', 'kinky-boots', 'les-miserables', 'next-to-normal', 'rent', 'the-phantom-of-the-opera',
     ])
   })
 
