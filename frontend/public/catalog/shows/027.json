@@ -653,36 +653,6 @@
         "license": "CC BY-SA 4.0",
         "modified": false
       }
-    },
-    "time-and-the-wind": {
-      "slug": "time-and-the-wind",
-      "title": "Time and the Wind",
-      "qid": "Q48741924",
-      "enwiki": "Time and the Wind (musical)",
-      "composers": [
-        {
-          "name": "Galt MacDermot",
-          "qid": "Q1346345",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12086"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Time_and_the_Wind_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q48741924"
-      },
-      "summary": {
-        "text": "Time and the Wind is a musical revue by composer Galt MacDermot and lyricist by Norman Matlock. Directed and choreographed by Louis Johnson with musical direction by MacDermot, the show premiered Off-Broadway at the John Houseman Studio Theater on July 27, 1995, with costumes by Bernard Johnson and lighting by Deborah Constantine. The show was produced by Eric Krebs and AMAS Musical Theater Inc. It starred  Christopher Jackson, Carol Denise, Russell Joel Brown, Suzanne Griffin, Johnetta Alston, and Carl Hall. In his review in The New York Times, Stephen Holden wrote, \"The show calls itself \"a New York musical revue,\" but aside from \"Gentle Rain,\" which compares people to cockroaches, the lyrics include few references to urban life. The predominant musical style is the gospel-flavored pop-soul that flourished 25 years ago but has long since been usurped by funk, rap and hip-hop.\"",
-        "source_url": "https://en.wikipedia.org/wiki/Time_and_the_Wind_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
     }
   }
 }

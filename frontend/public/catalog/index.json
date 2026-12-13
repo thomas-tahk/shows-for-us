@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T10:34:54.177Z",
+    "generated_at": "2026-12-13T10:55:15.158Z",
     "mode": "live",
     "live": true,
-    "count": 2221
+    "count": 2196
   },
   "shows": [
     {
@@ -1251,15 +1251,6 @@
       ]
     },
     {
-      "slug": "as-thousands-cheer",
-      "title": "As Thousands Cheer",
-      "year": null,
-      "creators": [
-        "Irving Berlin",
-        "Moss Hart"
-      ]
-    },
-    {
       "slug": "as-the-girls-go",
       "title": "As the Girls Go",
       "year": null,
@@ -1611,14 +1602,6 @@
       "title": "Bathhouse: The Musical!",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "bats",
-      "title": "Bats",
-      "year": null,
-      "creators": [
-        "Ian Dorricott"
-      ]
     },
     {
       "slug": "battling-buttler",
@@ -2008,12 +1991,6 @@
     {
       "slug": "blackbeard",
       "title": "Blackbeard",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "blackbirds-of-1933",
-      "title": "Blackbirds of 1933",
       "year": null,
       "creators": []
     },
@@ -2611,12 +2588,6 @@
       ]
     },
     {
-      "slug": "calling-all-stars",
-      "title": "Calling All Stars",
-      "year": "1934",
-      "creators": []
-    },
-    {
       "slug": "calvin-berger",
       "title": "Calvin Berger",
       "year": "2006",
@@ -3137,15 +3108,6 @@
       ]
     },
     {
-      "slug": "closer-than-ever",
-      "title": "Closer Than Ever",
-      "year": null,
-      "creators": [
-        "David Shire",
-        "Richard Maltby, Jr."
-      ]
-    },
-    {
       "slug": "closer-to-heaven",
       "title": "Closer to Heaven",
       "year": null,
@@ -3167,14 +3129,6 @@
         "KT Tunstall",
         "Glenn Slater",
         "Amy Heckerling"
-      ]
-    },
-    {
-      "slug": "co-ed-prison-sluts",
-      "title": "Co-Ed Prison Sluts",
-      "year": null,
-      "creators": [
-        "Faith Soloway"
       ]
     },
     {
@@ -3704,14 +3658,6 @@
       "year": null,
       "creators": [
         "David Bryan"
-      ]
-    },
-    {
-      "slug": "die-verwandelten-weiber",
-      "title": "Die verwandelten Weiber",
-      "year": null,
-      "creators": [
-        "Johann Adam Hiller"
       ]
     },
     {
@@ -4658,12 +4604,6 @@
       ]
     },
     {
-      "slug": "floss",
-      "title": "Floss",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "flower-drum-song",
       "title": "Flower Drum Song",
       "year": null,
@@ -4826,12 +4766,6 @@
       "creators": [
         "George M. Cohan"
       ]
-    },
-    {
-      "slug": "fosse",
-      "title": "Fosse",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "foxy",
@@ -5107,14 +5041,6 @@
       "creators": [
         "Michael John LaChiusa",
         "Sybille Pearson"
-      ]
-    },
-    {
-      "slug": "giant-green-lizard-the-musical",
-      "title": "Giant Green Lizard! The Musical",
-      "year": null,
-      "creators": [
-        "Jeremy Gable"
       ]
     },
     {
@@ -6563,12 +6489,6 @@
       ]
     },
     {
-      "slug": "innocent-eyes",
-      "title": "Innocent Eyes",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "instant-marriage",
       "title": "Instant Marriage",
       "year": null,
@@ -7335,12 +7255,6 @@
       ]
     },
     {
-      "slug": "kristin-chenoweth-my-love-letter-to-broadway",
-      "title": "Kristin Chenoweth: My Love Letter to Broadway",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "kristina-fran-duvemala",
       "title": "Kristina från Duvemåla",
       "year": "1995",
@@ -7946,14 +7860,6 @@
       "creators": [
         "Vincent Youmans",
         "Zelda Sears"
-      ]
-    },
-    {
-      "slug": "london-calling",
-      "title": "London Calling!",
-      "year": null,
-      "creators": [
-        "Noël Coward"
       ]
     },
     {
@@ -8737,12 +8643,6 @@
       "creators": []
     },
     {
-      "slug": "medora-musical",
-      "title": "Medora Musical",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "meet-me-in-st-louis",
       "title": "Meet Me in St. Louis",
       "year": "1989",
@@ -9402,12 +9302,6 @@
       "creators": []
     },
     {
-      "slug": "naked-boys-singing",
-      "title": "Naked Boys Singing!",
-      "year": "1999",
-      "creators": []
-    },
-    {
       "slug": "nalapanima",
       "title": "Nalapanima",
       "year": null,
@@ -9895,16 +9789,6 @@
       "creators": [
         "Burton Lane",
         "Alan Jay Lerner"
-      ]
-    },
-    {
-      "slug": "on-the-record",
-      "title": "On the Record",
-      "year": null,
-      "creators": [
-        "Leigh Harline",
-        "Sherman Brothers",
-        "Jack Lawrence"
       ]
     },
     {
@@ -10487,18 +10371,6 @@
         "Albert Hague",
         "Joseph Stein"
       ]
-    },
-    {
-      "slug": "plantation-days",
-      "title": "Plantation Days",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "plantation-revue",
-      "title": "Plantation Revue",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "platinum",
@@ -14644,12 +14516,6 @@
       ]
     },
     {
-      "slug": "the-liturgy-of-the-heathens",
-      "title": "The Liturgy of the Heathens",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "the-lord-of-the-rings",
       "title": "The Lord of the Rings",
       "year": null,
@@ -14928,14 +14794,6 @@
       "creators": [
         "Jerome Kern",
         "Anne Caldwell"
-      ]
-    },
-    {
-      "slug": "the-night-that-made-america-famous",
-      "title": "The Night That Made America Famous",
-      "year": null,
-      "creators": [
-        "Harry Chapin"
       ]
     },
     {
@@ -15415,12 +15273,6 @@
       "creators": []
     },
     {
-      "slug": "the-streets-of-paris",
-      "title": "The Streets of Paris",
-      "year": "1939",
-      "creators": []
-    },
-    {
       "slug": "the-strollers",
       "title": "The Strollers",
       "year": "1901",
@@ -15692,15 +15544,6 @@
       "title": "The Whirl of Society",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "the-whirl-of-the-world",
-      "title": "The Whirl of the World",
-      "year": null,
-      "creators": [
-        "Sigmund Romberg",
-        "Harold R. Atteridge"
-      ]
     },
     {
       "slug": "the-white-chrysanthemum",
@@ -16083,14 +15926,6 @@
       ]
     },
     {
-      "slug": "time-and-the-wind",
-      "title": "Time and the Wind",
-      "year": null,
-      "creators": [
-        "Galt MacDermot"
-      ]
-    },
-    {
       "slug": "tina",
       "title": "Tina",
       "year": "2018",
@@ -16459,12 +16294,6 @@
     {
       "slug": "unlock-d",
       "title": "Unlock'd",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "up-and-down-broadway",
-      "title": "Up and Down Broadway",
       "year": null,
       "creators": []
     },
@@ -17067,12 +16896,6 @@
     {
       "slug": "wonderworld",
       "title": "Wonderworld",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "words-and-music",
-      "title": "Words and Music",
       "year": null,
       "creators": []
     },

@@ -136,29 +136,6 @@
         }
       ]
     },
-    "Q432299": {
-      "qid": "Q432299",
-      "name": "Johann Adam Hiller",
-      "enwiki": "Johann Adam Hiller",
-      "description": "German composer and conductor (1728–1804)",
-      "image": {
-        "commons_file": "Johann Adam Hiller.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Johann_Adam_Hiller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Johann Paul Singer",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Adam_Hiller.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q432299",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Johann_Adam_Hiller",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "die-verwandelten-weiber",
-          "role": "composer"
-        }
-      ]
-    },
     "Q61999058": {
       "qid": "Q61999058",
       "name": "Irene Sankoff",
