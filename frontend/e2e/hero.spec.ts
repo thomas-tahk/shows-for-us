@@ -68,6 +68,22 @@ for (const [width, height] of [[390, 844], [1280, 800]]) {
       await page.screenshot({ path: test.info().outputPath(`hero-placeholder-${width}.png`) })
     })
 
+    test('Hamilton: hero button jumps to the tickets block with a ticket link', async ({ page }) => {
+      await page.route('**/api/events?show=hamilton*', route =>
+        route.fulfill({ json: { events: [{ id: 'tm1', name: 'Hamilton', date: '2026-12-30', time: '19:30:00', url: 'https://tm.example/tm1', venue: 'Hobby Center', city: 'Houston', state: 'TX' }] } }),
+      )
+      await page.goto('/show/hamilton')
+      const button = page.locator('header[data-hero]').getByRole('link', { name: 'Tickets / playing near you' })
+      await expect(button).toBeVisible()
+      await button.click()
+      const block = page.locator('#tickets')
+      await expect(block).toBeInViewport()
+      await expect(block).toBeFocused()
+      await expect(block.getByText('Houston, TX', { exact: false })).toBeVisible()
+      await expect(block.getByRole('link', { name: /Tickets for/ })).toHaveAttribute('href', 'https://tm.example/tm1')
+      await page.screenshot({ path: test.info().outputPath(`tickets-${width}.png`) })
+    })
+
     test('hero layer moves on scroll', async ({ page }) => {
       await page.goto('/show/hamilton')
       const before = await layerTransform(page)

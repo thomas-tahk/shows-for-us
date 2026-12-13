@@ -1,14 +1,12 @@
 import { Link } from 'react-router-dom'
 import { flagships } from '../data/catalog'
 import { formatLocalDate, formatLocalTime } from '../data/events'
-import { useNextEvents } from '../data/useNextEvents'
+import type { NextEvent } from '../data/useNextEvents'
 
-const slugs = flagships.map(f => f.slug)
 const titleOf = (slug: string) => flagships.find(f => f.slug === slug)?.title ?? slug
 
 /** "Playing next": a swipeable strip of each flagship's soonest date. Renders nothing when there is none. */
-export default function PlayingNextMarquee() {
-  const events = useNextEvents(slugs)
+export default function PlayingNextMarquee({ events }: { events: NextEvent[] | null }) {
   if (events === null) return <div aria-hidden="true" className="mt-8 h-[8.5rem]" />
   if (events.length === 0) return null
 

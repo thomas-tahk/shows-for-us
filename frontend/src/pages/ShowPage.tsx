@@ -11,7 +11,7 @@ import Awards from '../components/show/Awards'
 import ShowLinks from '../components/show/ShowLinks'
 import PlayingNext from '../components/show/PlayingNext'
 import { useShowEvents } from '../data/useShowEvents'
-import ShowHero, { HeroNote } from '../components/show/ShowHero'
+import ShowHero, { HeroNote, TicketsJump } from '../components/show/ShowHero'
 import WikipediaSummary from '../components/show/WikipediaSummary'
 import WikipediaAttribution from '../components/show/WikipediaAttribution'
 
@@ -46,6 +46,7 @@ function FlagshipShowPage({ slug, flagship }: { slug: string; flagship: NonNulla
         chips={writeup?.awards.slice(0, 4).map(a => `${a.name} (${a.year})`)}
         image={live && data.image ? data.image : undefined}
       >
+        <TicketsJump />
         {note && <HeroNote>{note}</HeroNote>}
       </ShowHero>
     <main className="mx-auto max-w-4xl px-4 py-6 sm:py-10 space-y-6">

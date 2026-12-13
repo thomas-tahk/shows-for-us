@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react'
+import { useState, type MouseEvent, type ReactNode } from 'react'
 import type { ShowImage as Img } from '../../data/show'
 import ShowImage from './ShowImage'
 import { useParallax } from './useParallax'
@@ -77,5 +77,26 @@ export function HeroNote({ children }: { children: ReactNode }) {
     <p role="note" className="mt-4 rounded-lg border border-[var(--hero-brass)] bg-black/40 px-3 py-2 text-sm text-[var(--hero-ink)]">
       {children}
     </p>
+  )
+}
+
+/** Hero call to action: jumps to the tickets block (#tickets) and moves focus there. */
+export function TicketsJump() {
+  const jump = (e: MouseEvent<HTMLAnchorElement>) => {
+    const target = document.getElementById('tickets')
+    if (!target) return
+    e.preventDefault()
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    target.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' })
+    target.focus({ preventScroll: true })
+  }
+  return (
+    <a
+      href="#tickets"
+      onClick={jump}
+      className="mt-5 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-[var(--hero-brass)] px-6 text-base font-bold text-[var(--hero-deep)] hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--hero-ink)] sm:w-auto sm:self-start"
+    >
+      Tickets / playing near you
+    </a>
   )
 }

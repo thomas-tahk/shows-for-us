@@ -4,9 +4,12 @@ import { searchIndex } from '../data/catalog'
 import { search, type SearchableEntry } from '../data/search'
 import PlayingNextMarquee from '../components/PlayingNextMarquee'
 import PosterWall from '../components/PosterWall'
+import { flagships } from '../data/catalog'
+import { useNextEvents } from '../data/useNextEvents'
 import { useCatalogIndex } from '../data/useCatalogIndex'
 
 const RESULT_LIMIT = 50
+const flagshipSlugs = flagships.map(f => f.slug)
 
 const flagshipEntries: SearchableEntry[] = searchIndex.map(f => ({
   slug: f.slug,
@@ -18,6 +21,7 @@ const flagshipEntries: SearchableEntry[] = searchIndex.map(f => ({
 
 export default function HomePage() {
   const [query, setQuery] = useState('')
+  const nextEvents = useNextEvents(flagshipSlugs)
   const catalog = useCatalogIndex()
   // The catalogue never holds a flagship slug (assignSlugs avoids them), so no de-duplication.
   const entries = useMemo(() => [...flagshipEntries, ...catalog.entries], [catalog.entries])
@@ -58,8 +62,8 @@ export default function HomePage() {
         </div>
       </header>
 
-      {isEmptyQuery && <PlayingNextMarquee />}
-      {isEmptyQuery && <PosterWall />}
+      {isEmptyQuery && <PlayingNextMarquee events={nextEvents} />}
+      {isEmptyQuery && <PosterWall events={nextEvents} />}
       <p className={`${isEmptyQuery ? 'sr-only' : 'mt-6'} text-sm text-neutral-300`} role="status" aria-live="polite">
         {isEmptyQuery
           ? `${total} featured shows`
