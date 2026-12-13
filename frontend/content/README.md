@@ -15,6 +15,7 @@ One file per flagship: `content/shows/<slug>.yaml`. The slug must match `data/fl
 | `productions[]` | yes (may be empty) | `name`, `chapter` (exact title of a `history[]` chapter; this is the timeline link), `venue`, `city`, `opened?`, `closed?` (each `YYYY`, `YYYY-MM` or `YYYY-MM-DD`, a real calendar date), `note?`, `source`. |
 | `awards[]` | yes (may be empty) | `name`, `year`, `source`. |
 | `runs[]` | yes (may be empty) | Current or announced productions: `name`, `venue`, `city`, `start?`, `end?`, `ticket_url`, `source`, `checked` (`YYYY-MM-DD`). |
+| `hero_file` | no | Commons file name (no `File:` prefix) for the show-page hero photo. The next `npm run pull` fetches it, with author and licence, instead of the Wikidata image. Omit to keep the pulled image. |
 | `tickets` | no | `{ official_url, source }`: the show's official website. Omit if unsure. |
 
 Unknown keys are rejected anywhere, so extra fields cannot slip in unsourced. Every fact carries a `source` http(s) URL. A fact without one fails validation and is cut, not guessed.

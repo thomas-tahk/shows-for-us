@@ -1,11 +1,15 @@
 // @vitest-environment jsdom
-import { afterEach, describe, expect, it } from 'vitest'
+import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { cleanup, render, screen } from '@testing-library/react'
 import { formatPremiereDate } from '../../data/catalogShard'
 import type { CatalogShow } from '../../data/catalogShow'
 import CatalogShowBody from './CatalogShowBody'
 
 afterEach(cleanup)
+// jsdom has no matchMedia; the hero's parallax asks for prefers-reduced-motion.
+beforeAll(() => {
+  vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener: () => {}, removeEventListener: () => {} }))
+})
 
 const show: CatalogShow = {
   slug: 'x',
@@ -30,7 +34,7 @@ describe('CatalogShowBody', () => {
     expect(screen.getByRole('link', { name: 'Ann Composer' }).getAttribute('href')).toBe(show.composers[0].ibdb_url)
     expect(screen.getByText('Bo Writer').closest('a')).toBeNull()
     expect(screen.getByText('27 December 1927, Ziegfeld Theatre')).toBeTruthy()
-    expect(screen.getByText('Tony Award for Best Musical')).toBeTruthy()
+    expect(screen.getAllByText('Tony Award for Best Musical')).toHaveLength(2) // hero chip + Awards section
     expect(screen.getByRole('link', { name: 'Wikipedia' }).getAttribute('rel')).toBe('noopener noreferrer')
     expect(screen.queryByRole('link', { name: 'IBDB' })).toBeNull()
     expect(screen.queryByRole('note')).toBeNull()

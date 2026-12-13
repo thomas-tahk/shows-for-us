@@ -286,15 +286,16 @@ export async function pullShows(
       // Image and summary are optional: a missing fixture leaves the field null.
       let image: ShowImage | null = null
       const imgRow = pick(rows, 'image', qids, f.prefer_qid)[0]
-      if (imgRow) {
-        const file = commonsFileName(imgRow.v.value)
+      const imageFile = f.hero_commons_file ?? (imgRow ? commonsFileName(imgRow.v.value) : undefined)
+      if (imageFile) {
+        const file = imageFile
         const url =
           'https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&formatversion=2&titles=' +
           encodeURIComponent(`File:${file}`)
         try {
           image = parseImage(
             file,
-            await fetcher({ path: `commons/${f.slug}.imageinfo.json`, url, accept: 'application/json' }),
+            await fetcher({ path: `commons/${f.slug}${f.hero_commons_file ? '.hero' : ''}.imageinfo.json`, url, accept: 'application/json' }),
           )
         } catch (e) {
           if (!(e instanceof FixtureMissing)) throw e

@@ -3,7 +3,7 @@ import { formatPremiereDate } from '../../data/catalogShard'
 import PersonHoverCard from '../PersonHoverCard'
 import AwardChips from './AwardChips'
 import Section from './Section'
-import ShowHero from './ShowHero'
+import ShowHero, { HeroNote } from './ShowHero'
 import ShowLinks from './ShowLinks'
 import WikipediaSummary from './WikipediaSummary'
 
@@ -51,17 +51,28 @@ export default function CatalogShowBody({ show, live }: { show: CatalogShow; liv
     { href: links.wikidata, label: 'Wikidata' },
   ].filter((x): x is { href: string; label: string } => Boolean(x))
   const year = show.premiere.date?.slice(0, 4)
+  const byline = [
+    { role: 'Music', people: show.composers },
+    { role: 'Lyrics', people: show.lyricists },
+    { role: 'Book', people: show.librettists },
+  ]
+    .filter(g => g.people.length > 0)
+    .map(g => `${g.role} by ${g.people.map(p => p.name).join(', ')}`)
+    .join(' · ')
   const subtitle = [year, show.premiere.venue].filter(Boolean).join(' · ')
 
   return (
-    <main className="mx-auto max-w-4xl px-4 py-6 sm:py-10 space-y-6">
-      <ShowHero title={show.title} eyebrow="Musical" subtitle={subtitle || undefined}>
-        {live === false && (
-          <p role="note" className="mt-4 rounded-lg border border-amber-400 bg-amber-400/10 px-3 py-2 text-sm text-amber-200">
-            Sample data: this page was built from test fixtures, not live Wikipedia data.
-          </p>
-        )}
+    <>
+      <ShowHero
+        title={show.title}
+        eyebrow="Musical"
+        subtitle={subtitle || undefined}
+        byline={byline || undefined}
+        chips={show.awards.slice(0, 4).map(a => a.name)}
+      >
+        {live === false && <HeroNote>Sample data: this page was built from test fixtures, not live Wikipedia data.</HeroNote>}
       </ShowHero>
+    <main className="mx-auto max-w-4xl px-4 py-6 sm:py-10 space-y-6">
 
       <div className="grid gap-6 md:grid-cols-2 md:items-start">
         <CreatedBy show={show} />
@@ -78,5 +89,6 @@ export default function CatalogShowBody({ show, live }: { show: CatalogShow; liv
       {summary && <WikipediaSummary summary={summary} />}
       <ShowLinks ibdb={links.ibdb} playbill={links.playbill} extra={extra} />
     </main>
+    </>
   )
 }

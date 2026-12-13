@@ -3,7 +3,6 @@ import { dataIsLive, getFlagship, getShowData } from '../data/catalog'
 import { getWriteup } from '../data/loadWriteups'
 import { draftNote } from '../data/writeup'
 import CatalogShowPage from './CatalogShowPage'
-import ShowImage from '../components/show/ShowImage'
 import Creators from '../components/show/Creators'
 import History from '../components/show/History'
 import OriginalCast from '../components/show/OriginalCast'
@@ -12,7 +11,7 @@ import Awards from '../components/show/Awards'
 import ShowLinks from '../components/show/ShowLinks'
 import PlayingNext from '../components/show/PlayingNext'
 import { useShowEvents } from '../data/useShowEvents'
-import ShowHero from '../components/show/ShowHero'
+import ShowHero, { HeroNote } from '../components/show/ShowHero'
 import WikipediaSummary from '../components/show/WikipediaSummary'
 import WikipediaAttribution from '../components/show/WikipediaAttribution'
 
@@ -21,6 +20,11 @@ export default function ShowPage() {
   const flagship = getFlagship(slug)
   if (!flagship) return <CatalogShowPage slug={slug} />
   return <FlagshipShowPage slug={slug} flagship={flagship} />
+}
+
+function creatorsByline(creators: { name: string; role: string }[]): string | undefined {
+  const parts = creators.slice(0, 3).map(c => `${c.role.charAt(0).toUpperCase()}${c.role.slice(1)} by ${c.name}`)
+  return parts.length > 0 ? parts.join(' · ') : undefined
 }
 
 function FlagshipShowPage({ slug, flagship }: { slug: string; flagship: NonNullable<ReturnType<typeof getFlagship>> }) {
@@ -34,21 +38,17 @@ function FlagshipShowPage({ slug, flagship }: { slug: string; flagship: NonNulla
   const officialUrl = writeup?.tickets?.official_url ?? (live ? data.links.official_site : undefined)
 
   return (
-    <main className="mx-auto max-w-4xl px-4 py-6 sm:py-10 space-y-6">
+    <>
       <ShowHero
         title={flagship.title}
         eyebrow="Featured musical"
-        image={live && data.image ? <ShowImage image={data.image} title={flagship.title} /> : undefined}
+        byline={writeup ? creatorsByline(writeup.creators) : undefined}
+        chips={writeup?.awards.slice(0, 4).map(a => `${a.name} (${a.year})`)}
+        image={live && data.image ? data.image : undefined}
       >
-        {note && (
-          <p
-            role="note"
-            className="mt-4 rounded-lg border border-amber-400 bg-amber-400/10 px-3 py-2 text-sm text-amber-200"
-          >
-            {note}
-          </p>
-        )}
+        {note && <HeroNote>{note}</HeroNote>}
       </ShowHero>
+    <main className="mx-auto max-w-4xl px-4 py-6 sm:py-10 space-y-6">
 
       <div className="grid gap-6 md:grid-cols-2 md:items-start">
         {writeup && <Creators creators={writeup.creators} known={live ? [...data.composers, ...data.lyricists, ...data.librettists] : []} />}
@@ -74,5 +74,6 @@ function FlagshipShowPage({ slug, flagship }: { slug: string; flagship: NonNulla
 
       <WikipediaAttribution enwiki={flagship.enwiki} />
     </main>
+    </>
   )
 }
