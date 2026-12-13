@@ -24,13 +24,15 @@ function Credit({ image }: { image: Img }) {
  * Full-bleed stage: a spotlit photo (or, with no photo, a gradient spotlight), then eyebrow, title,
  * subtitle, byline and chips over a dark scrim. A photo that fails to load takes its credit with it.
  */
-export default function ShowHero({ title, eyebrow, subtitle, byline, chips, image, children }: {
+export default function ShowHero({ title, eyebrow, subtitle, byline, chips, image, lead, children }: {
   title: string
   eyebrow?: string
   subtitle?: string
   byline?: string
   chips?: string[]
   image?: Img
+  /** Rendered above the eyebrow (a portrait, for a person). */
+  lead?: ReactNode
   children?: ReactNode
 }) {
   const [failed, setFailed] = useState(false)
@@ -50,6 +52,7 @@ export default function ShowHero({ title, eyebrow, subtitle, byline, chips, imag
       </div>
       <div style={{ backgroundImage: TEXT_BACKING }}>
       <div className="mx-auto flex min-h-[26rem] max-w-4xl flex-col justify-end px-4 pb-8 pt-24 sm:min-h-[30rem] sm:pb-12">
+        {lead}
         {eyebrow && <p className="text-sm font-bold uppercase tracking-widest text-[var(--hero-brass)]">{eyebrow}</p>}
         <h1 className="mt-1 text-4xl font-extrabold leading-tight break-words sm:text-6xl">{title}</h1>
         {subtitle && <p className="mt-3 text-lg text-[var(--hero-ink-soft)] break-words">{subtitle}</p>}

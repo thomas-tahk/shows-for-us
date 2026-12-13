@@ -157,15 +157,15 @@ export default function PersonHoverCard({ name, qid, href, to, className = '' }:
     >
       {href || to ? (
         <>
-          {to ? (
-            <Link ref={triggerRef as Ref<HTMLAnchorElement>} className={`${triggerClass} ${linkClass}`} to={to} aria-describedby={open ? cardId : undefined}>
-              {name}
-            </Link>
-          ) : (
-            <a ref={triggerRef as Ref<HTMLAnchorElement>} className={`${triggerClass} ${linkClass}`} href={href} rel="noopener noreferrer" aria-describedby={open ? cardId : undefined}>
-              {name}
-            </a>
-          )}
+          <Link
+            ref={triggerRef as Ref<HTMLAnchorElement>}
+            className={`${triggerClass} ${linkClass}`}
+            to={(to ?? href) as string}
+            rel={to ? undefined : 'noopener noreferrer'}
+            aria-describedby={open ? cardId : undefined}
+          >
+            {name}
+          </Link>
           <button
             type="button"
             aria-label={`About ${name}`}

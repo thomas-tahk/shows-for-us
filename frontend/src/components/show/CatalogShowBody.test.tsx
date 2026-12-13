@@ -3,6 +3,7 @@ import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { cleanup, render, screen } from '@testing-library/react'
 import { formatPremiereDate } from '../../data/catalogShard'
 import type { CatalogShow } from '../../data/catalogShow'
+import { MemoryRouter } from 'react-router-dom'
 import CatalogShowBody from './CatalogShowBody'
 
 afterEach(cleanup)
@@ -27,12 +28,12 @@ const show: CatalogShow = {
 
 describe('CatalogShowBody', () => {
   it('renders the record', () => {
-    render(<CatalogShowBody show={show} />)
+    render(<MemoryRouter><CatalogShowBody show={show} /></MemoryRouter>)
     expect(screen.getByRole('heading', { level: 1, name: 'X Musical' })).toBeTruthy()
     expect(screen.getByText('A summary.')).toBeTruthy()
     expect(screen.getByRole('link', { name: 'CC BY-SA 4.0' })).toBeTruthy()
-    expect(screen.getByRole('link', { name: 'Ann Composer' }).getAttribute('href')).toBe(show.composers[0].ibdb_url)
-    expect(screen.getByText('Bo Writer').closest('a')).toBeNull()
+    expect(screen.getByRole('link', { name: 'Ann Composer' }).getAttribute('href')).toBe('/person/Q2/ann-composer')
+    expect(screen.getByRole('link', { name: 'Bo Writer' }).getAttribute('href')).toBe('/person/Q3/bo-writer')
     expect(screen.getByText('27 December 1927, Ziegfeld Theatre')).toBeTruthy()
     expect(screen.getAllByText('Tony Award for Best Musical')).toHaveLength(2) // hero chip + Awards section
     expect(screen.getByRole('link', { name: 'Wikipedia' }).getAttribute('rel')).toBe('noopener noreferrer')
@@ -42,13 +43,13 @@ describe('CatalogShowBody', () => {
 
   it('renders a summary with newlines as separate paragraphs', () => {
     const two = { ...show, summary: { ...show.summary!, text: 'One.\nTwo.' } }
-    render(<CatalogShowBody show={two} />)
+    render(<MemoryRouter><CatalogShowBody show={two} /></MemoryRouter>)
     expect(screen.getByText('One.').tagName).toBe('P')
     expect(screen.getByText('Two.').tagName).toBe('P')
   })
 
   it('shows the sample-data note only when live is false', () => {
-    render(<CatalogShowBody show={show} live={false} />)
+    render(<MemoryRouter><CatalogShowBody show={show} live={false} /></MemoryRouter>)
     expect(screen.getByRole('note').textContent).toContain('Sample data: this page was built from test fixtures')
   })
 })

@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import type { Person, PersonCredit, CreditRole } from '../data/person'
-import { commonsThumbUrl } from '../data/personPath'
+import type { Person, PersonCredit } from '../data/person'
+import { ROLE_ORDER, rolesLine } from '../data/personRoles'
+import { initialsOf, thumbUrl } from '../data/castPhotos'
 import { getFlagship } from '../data/catalog'
 import { getCuratedSentences } from '../data/loadPeopleSummaries'
 import { useCatalogIndex } from '../data/useCatalogIndex'
 import { usePerson } from '../data/usePerson'
+import ShowHero from '../components/show/ShowHero'
 import Section from '../components/show/Section'
 import NotFoundPage from './NotFoundPage'
 
@@ -33,64 +35,61 @@ function LoadedPerson({ qid }: { qid: string }) {
   }
   return (
     <main className="mx-auto max-w-3xl px-4 py-12">
-      <p role="alert" className="text-neutral-200">Couldn&apos;t load this person. Try again.</p>
+      <p role="alert" className="text-neutral-200">This page didn&apos;t load. Check your connection.</p>
       <button type="button" onClick={retry} className={buttonClass}>Try again</button>
     </main>
   )
 }
 
-function initials(name: string): string {
-  const words = name.split(/\s+/).filter(Boolean)
-  return (words.length > 1 ? words[0][0] + words[words.length - 1][0] : words[0]?.slice(0, 2) ?? '?').toUpperCase()
-}
+const heroLink = 'text-[var(--hero-brass)] underline'
 
 function Photo({ person }: { person: Person }) {
   const image = person.image
-  const thumb = image ? commonsThumbUrl(image.url) : null
-  const [src, setSrc] = useState(thumb ?? image?.url)
+  const [src, setSrc] = useState(image ? thumbUrl(image.url, 400) : undefined)
   const [failed, setFailed] = useState(false)
   if (!image || failed || !src) {
     return (
-      <div aria-hidden="true" className="flex h-40 w-40 shrink-0 items-center justify-center rounded-xl border border-neutral-700 bg-neutral-800 font-heading text-5xl font-bold text-amber-400">
-        {initials(person.name)}
+      <div aria-hidden="true" className="mb-5 flex h-40 w-40 items-center justify-center rounded-2xl border-2 border-[var(--hero-brass)] bg-black/30 font-heading text-5xl font-bold text-[var(--hero-brass)]">
+        {initialsOf(person.name)}
       </div>
     )
   }
   return (
-    <figure className="w-40 shrink-0">
+    <figure className="mb-5 w-40">
       <img
         src={src}
         alt={`Photo of ${person.name}`}
         onError={() => (src !== image.url ? setSrc(image.url) : setFailed(true))}
-        className="h-40 w-40 rounded-xl bg-neutral-800 object-cover"
+        className="h-40 w-40 rounded-2xl border-2 border-[var(--hero-brass)] bg-[var(--hero-deep)] object-cover shadow-2xl shadow-black/60"
       />
-      <figcaption className="mt-2 text-xs text-neutral-300 break-words">
-        Photo by {image.author} (<a className={link} href={image.source_url} rel="noopener noreferrer">source</a>),{' '}
-        {image.license_url ? <a className={link} href={image.license_url} rel="noopener noreferrer">{image.license}</a> : image.license}
+      <figcaption className="mt-2 text-xs text-[var(--hero-ink-soft)] break-words">
+        Photo by {image.author} (<a className={heroLink} href={image.source_url} rel="noopener noreferrer">source</a>),{' '}
+        {image.license_url ? <a className={heroLink} href={image.license_url} rel="noopener noreferrer">{image.license}</a> : image.license}
       </figcaption>
     </figure>
   )
 }
 
-const ROLE_ORDER: CreditRole[] = ['composer', 'lyricist', 'librettist', 'cast']
 
 interface ShowCredit {
   slug: string
-  roles: string[]
+  roles: string
 }
 
 function groupCredits(credits: PersonCredit[]): ShowCredit[] {
   const bySlug = new Map<string, PersonCredit[]>()
   for (const c of credits) bySlug.set(c.slug, [...(bySlug.get(c.slug) ?? []), c])
-  return [...bySlug].map(([slug, list]) => ({
-    slug,
-    roles: [...list]
-      .sort((a, b) => ROLE_ORDER.indexOf(a.role) - ROLE_ORDER.indexOf(b.role))
-      .map(c => (c.role === 'cast' ? (c.character ? `cast, as ${c.character}` : 'cast') : c.role)),
-  }))
+  return [...bySlug].map(([slug, list]) => {
+    const sorted = [...list].sort((x, y) => ROLE_ORDER.indexOf(x.role) - ROLE_ORDER.indexOf(y.role))
+    const made = sorted.filter(c => c.role !== 'cast').map(c => c.role)
+    const cast = sorted.find(c => c.role === 'cast')
+    const head = made.length > 0 ? [`${made[0][0].toUpperCase()}${made[0].slice(1)}`, ...made.slice(1)].join(', ') : ''
+    const played = cast ? (cast.character ? `played ${cast.character}` : 'in the cast') : ''
+    return { slug, roles: [head, played].filter(Boolean).join(' · ') }
+  })
 }
 
-const titleFromSlug = (slug: string) => slug.replace(/-/g, ' ')
+const titleFromSlug = (slug: string) => slug.replace(/-/g, ' ').replace(/\b\p{L}/gu, c => c.toUpperCase())
 
 function Credits({ credits }: { credits: PersonCredit[] }) {
   const { entries, state, load } = useCatalogIndex()
@@ -106,16 +105,16 @@ function Credits({ credits }: { credits: PersonCredit[] }) {
             <Link to={`/show/${c.slug}`} className={`inline-flex min-h-11 items-center text-lg font-semibold break-words ${link}`}>
               {titles.get(c.slug) ?? getFlagship(c.slug)?.title ?? titleFromSlug(c.slug)}
             </Link>
-            <span className="block pb-2 text-sm text-neutral-300 first-letter:uppercase">{c.roles.join(', ')}</span>
+            <span className="block pb-2 text-sm text-neutral-300">{c.roles}</span>
           </li>
         ))}
       </ul>
-      {state === 'failed' && <p className="mt-2 text-sm text-neutral-300">Show titles couldn&apos;t be loaded; showing addresses instead.</p>}
+      {state === 'failed' && <p className="mt-2 text-sm text-neutral-300">Show names didn&apos;t load.</p>}
     </Section>
   )
 }
 
-function Summary({ qid }: { qid: string }) {
+export function Summary({ qid }: { qid: string }) {
   const sentences = getCuratedSentences(qid)
   if (sentences.length === 0) return null
   return (
@@ -125,7 +124,7 @@ function Summary({ qid }: { qid: string }) {
           <span key={i}>
             {s.text}
             <sup>
-              <a className={`${link} inline-flex min-h-11 min-w-6 items-center justify-center px-1`} href={s.source} rel="noopener noreferrer" aria-label={`Source ${i + 1}`}>
+              <a className={`${link} relative px-1 after:absolute after:-inset-x-2 after:-inset-y-3 after:content-['']`} href={s.source} rel="noopener noreferrer" aria-label={`Source ${i + 1}`}>
                 {i + 1}
               </a>
             </sup>{' '}
@@ -143,25 +142,21 @@ function Summary({ qid }: { qid: string }) {
   )
 }
 
-function PersonBody({ person }: { person: Person }) {
+export function PersonBody({ person }: { person: Person }) {
   return (
-    <main className="mx-auto max-w-4xl px-4 py-6 sm:py-10 space-y-6">
-      <header className="flex flex-col gap-5 sm:flex-row sm:items-start">
-        <Photo person={person} />
-        <div className="min-w-0">
-          <p className="text-xs font-semibold uppercase tracking-wide text-amber-400">Person</p>
-          <h1 className="font-heading text-4xl font-extrabold leading-tight text-white break-words sm:text-5xl">{person.name}</h1>
-          {person.description && <p className="mt-2 text-lg text-neutral-100">{person.description}</p>}
-          <p className="mt-3 flex flex-wrap gap-x-5">
-            {person.wikipedia_url && (
-              <a className={`inline-flex min-h-11 items-center ${link}`} href={person.wikipedia_url} rel="noopener noreferrer">Wikipedia</a>
-            )}
-            <a className={`inline-flex min-h-11 items-center ${link}`} href={person.wikidata_url} rel="noopener noreferrer">Wikidata</a>
-          </p>
-        </div>
-      </header>
-      <Summary qid={person.qid} />
-      <Credits credits={person.credits} />
-    </main>
+    <>
+      <ShowHero title={person.name} eyebrow={rolesLine(person.credits)} subtitle={person.description ?? undefined} lead={<Photo person={person} />}>
+        <p className="mt-3 flex flex-wrap gap-x-5">
+          {person.wikipedia_url && (
+            <a className={`inline-flex min-h-11 items-center ${heroLink}`} href={person.wikipedia_url} rel="noopener noreferrer">Wikipedia</a>
+          )}
+          <a className={`inline-flex min-h-11 items-center ${heroLink}`} href={person.wikidata_url} rel="noopener noreferrer">Wikidata</a>
+        </p>
+      </ShowHero>
+      <main className="mx-auto max-w-4xl px-4 py-6 sm:py-10 space-y-6">
+        <Summary qid={person.qid} />
+        <Credits credits={person.credits} />
+      </main>
+    </>
   )
 }

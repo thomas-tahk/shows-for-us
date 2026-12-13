@@ -57,6 +57,28 @@ test('journey: theme toggle sticks across reload', async ({ page }) => {
   await shoot(page, 'theme-light')
 })
 
+test('journey: open a person (Hamilton creator, person page, In the Heights)', async ({ page }) => {
+  const errors: string[] = []
+  page.on('console', m => m.type() === 'error' && errors.push(m.text()))
+  page.on('pageerror', e => errors.push(String(e)))
+  await page.goto('/show/hamilton')
+  const miranda = page.locator('section[aria-labelledby="creators-h"]').getByRole('link', { name: 'Lin-Manuel Miranda', exact: true })
+  if (test.info().project.use.hasTouch) await miranda.tap()
+  else await miranda.click()
+  await expect(page).toHaveURL(/\/person\/Q1646482\/lin-manuel-miranda$/)
+  await expect(page.getByRole('heading', { level: 1, name: 'Lin-Manuel Miranda', exact: true })).toBeVisible()
+  await expect(page.getByAltText('Photo of Lin-Manuel Miranda')).toBeVisible()
+  await expect(page.getByText(/^Photo by /)).toBeVisible()
+  await expectNoHScroll(page)
+  await shoot(page, 'open-person')
+  const heights = page.getByRole('link', { name: 'In the Heights', exact: true })
+  if (test.info().project.use.hasTouch) await heights.tap()
+  else await heights.click()
+  await expect(page).toHaveURL(/\/show\/in-the-heights$/)
+  await expect(page.getByRole('heading', { level: 1, name: 'In the Heights' })).toBeVisible()
+  expect(errors).toEqual([])
+})
+
 // Every show with a curated `hero_file` must serve that file (not the pulled Wikidata image), plus Hamilton,
 // which deliberately keeps its pulled photo. js-yaml's types are not in the e2e tsconfig, hence the casts.
 const CONTENT = join(import.meta.dirname, '..', '..', 'content', 'shows')
