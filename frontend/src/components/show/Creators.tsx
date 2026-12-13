@@ -1,13 +1,14 @@
 import { matchCredit } from '../../data/matchCredit'
 import type { PersonCredit } from '../../data/show'
 import type { Creator } from '../../data/writeup'
+import { personPath } from '../../data/personPath'
 import PersonHoverCard from '../PersonHoverCard'
 import Section from './Section'
 
 function CreatorName({ name, known }: { name: string; known: PersonCredit[] }) {
   const match = matchCredit(name, known)
   if (!match) return <span className="text-lg font-semibold">{name}</span>
-  return <PersonHoverCard name={name} qid={match.qid} href={match.ibdb_url} className="text-lg" />
+  return <PersonHoverCard name={name} qid={match.qid} to={personPath(match.qid, name)} className="text-lg" />
 }
 
 /** Write-ups name creators without a Wikidata id: only an exact name match in the show's data gets a hover card. */

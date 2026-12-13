@@ -101,6 +101,8 @@ interface Props {
   qid: string
   /** When set, the name is a normal link (never blocked by the card). */
   href?: string
+  /** In-site path; takes the place of `href` as the name's link. */
+  to?: string
   className?: string
 }
 
@@ -109,7 +111,7 @@ interface Props {
  * The card is absolutely positioned: opening it never moves page content.
  * Data is fetched in the browser on first open; if that fails the card shows the name only.
  */
-export default function PersonHoverCard({ name, qid, href, className = '' }: Props) {
+export default function PersonHoverCard({ name, qid, href, to, className = '' }: Props) {
   const { open, schedule, set } = useOpenState()
   const wrapper = useRef<HTMLSpanElement>(null)
   const cardRef = useClampToViewport(open)
@@ -153,11 +155,17 @@ export default function PersonHoverCard({ name, qid, href, className = '' }: Pro
         if (!wrapper.current?.contains(e.relatedTarget as Node | null)) set(false)
       }}
     >
-      {href ? (
+      {href || to ? (
         <>
-          <a ref={triggerRef as Ref<HTMLAnchorElement>} className={`${triggerClass} ${linkClass}`} href={href} rel="noopener noreferrer" aria-describedby={open ? cardId : undefined}>
-            {name}
-          </a>
+          {to ? (
+            <Link ref={triggerRef as Ref<HTMLAnchorElement>} className={`${triggerClass} ${linkClass}`} to={to} aria-describedby={open ? cardId : undefined}>
+              {name}
+            </Link>
+          ) : (
+            <a ref={triggerRef as Ref<HTMLAnchorElement>} className={`${triggerClass} ${linkClass}`} href={href} rel="noopener noreferrer" aria-describedby={open ? cardId : undefined}>
+              {name}
+            </a>
+          )}
           <button
             type="button"
             aria-label={`About ${name}`}
