@@ -15,11 +15,14 @@ creators:
     role: "music and lyrics"
     source: https://en.wikipedia.org/wiki/Dear_Evan_Hansen
 history:
-  - text: "The musical follows a socially anxious high school student whose private letter to himself is mistaken for a note by a classmate who has died. Steven Levenson wrote the book, and Benj Pasek and Justin Paul wrote the songs."
+  - chapter: "The story"
+    text: "The musical follows a socially anxious high school student whose private letter to himself is mistaken for a note by a classmate who has died. Steven Levenson wrote the book, and Benj Pasek and Justin Paul wrote the songs."
     source: https://en.wikipedia.org/wiki/Dear_Evan_Hansen
-  - text: "It premiered at Arena Stage in Washington, D.C., in 2015, played Off-Broadway at Second Stage Theatre in 2016, and opened on Broadway at the Music Box Theatre in December 2016. A West End production followed in 2019."
+  - chapter: "Premiere and transfers"
+    text: "It premiered at Arena Stage in Washington, D.C., in 2015, played Off-Broadway at Second Stage Theatre in 2016, and opened on Broadway at the Music Box Theatre in December 2016. A West End production followed in 2019."
     source: https://en.wikipedia.org/wiki/Dear_Evan_Hansen
-  - text: "It won the Tony Award for Best Musical in 2017."
+  - chapter: "Awards"
+    text: "It won the Tony Award for Best Musical in 2017."
     source: https://en.wikipedia.org/wiki/Dear_Evan_Hansen
 original_cast:
   - person: "Ben Platt"
@@ -40,21 +43,25 @@ original_cast:
     source: https://en.wikipedia.org/wiki/Dear_Evan_Hansen
 productions:
   - name: "World premiere"
+    chapter: "Premiere and transfers"
     venue: "Arena Stage"
     city: "Washington, D.C."
     opened: "2015"
     source: https://en.wikipedia.org/wiki/Dear_Evan_Hansen
   - name: "Off-Broadway"
+    chapter: "Premiere and transfers"
     venue: "Second Stage Theatre"
     city: "New York"
     opened: "2016"
     source: https://en.wikipedia.org/wiki/Dear_Evan_Hansen
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Music Box Theatre"
     city: "New York"
     opened: "2016-12-04"
     source: https://en.wikipedia.org/wiki/Dear_Evan_Hansen
   - name: "West End"
+    chapter: "Premiere and transfers"
     venue: "No\u00ebl Coward Theatre"
     city: "London"
     opened: "2019"

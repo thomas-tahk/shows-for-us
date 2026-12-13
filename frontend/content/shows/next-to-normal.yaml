@@ -12,11 +12,14 @@ creators:
     role: "book and lyrics"
     source: https://en.wikipedia.org/wiki/Next_to_Normal
 history:
-  - text: "The rock musical centres on a suburban mother living with bipolar disorder and the effect of her illness and treatment on her family. Tom Kitt wrote the music and Brian Yorkey the book and lyrics."
+  - chapter: "The story"
+    text: "The rock musical centres on a suburban mother living with bipolar disorder and the effect of her illness and treatment on her family. Tom Kitt wrote the music and Brian Yorkey the book and lyrics."
     source: https://en.wikipedia.org/wiki/Next_to_Normal
-  - text: "It played Off-Broadway at Second Stage Theatre in 2008 and opened on Broadway at the Booth Theatre in April 2009."
+  - chapter: "Premiere and transfers"
+    text: "It played Off-Broadway at Second Stage Theatre in 2008 and opened on Broadway at the Booth Theatre in April 2009."
     source: https://en.wikipedia.org/wiki/Next_to_Normal
-  - text: "It won the Pulitzer Prize for Drama in 2010, one of few musicals to do so, as well as Tony Awards for its score and its lead actress."
+  - chapter: "Awards"
+    text: "It won the Pulitzer Prize for Drama in 2010, one of few musicals to do so, as well as Tony Awards for its score and its lead actress."
     source: https://en.wikipedia.org/wiki/Next_to_Normal
 original_cast:
   - person: "Alice Ripley"
@@ -41,11 +44,13 @@ original_cast:
     source: https://en.wikipedia.org/wiki/Next_to_Normal
 productions:
   - name: "Off-Broadway"
+    chapter: "Premiere and transfers"
     venue: "Second Stage Theatre"
     city: "New York"
     opened: "2008"
     source: https://en.wikipedia.org/wiki/Next_to_Normal
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Booth Theatre"
     city: "New York"
     opened: "2009-04-15"

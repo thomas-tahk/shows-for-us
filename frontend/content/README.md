@@ -10,9 +10,9 @@ One file per flagship: `content/shows/<slug>.yaml`. The slug must match `data/fl
 | `status` | yes | `awaiting-owner-check` or `owner-checked`. See below. |
 | `sources_opened` | yes (boolean) | `false` = the cited URLs were not opened when drafting. See below. |
 | `creators[]` | yes (may be empty) | `name`, `role`, `source`. |
-| `history[]` | yes, 2 to 4 | `text` (own words, short paragraph), `source`. Each paragraph has its own source. |
+| `history[]` | yes, 2 to 4 | A chapter: `chapter` (short title, unique in the file), `dates?` (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), `text` (own words, short paragraph), `source`. Each chapter has its own source. |
 | `original_cast[]` | yes (may be empty) | `person`, `role`, `production?` (e.g. "Broadway 2015"), `source`. |
-| `productions[]` | yes (may be empty) | `name`, `venue`, `city`, `opened?`, `closed?` (each `YYYY`, `YYYY-MM` or `YYYY-MM-DD`, a real calendar date), `note?`, `source`. |
+| `productions[]` | yes (may be empty) | `name`, `chapter` (exact title of a `history[]` chapter; this is the timeline link), `venue`, `city`, `opened?`, `closed?` (each `YYYY`, `YYYY-MM` or `YYYY-MM-DD`, a real calendar date), `note?`, `source`. |
 | `awards[]` | yes (may be empty) | `name`, `year`, `source`. |
 | `runs[]` | yes (may be empty) | Current or announced productions: `name`, `venue`, `city`, `start?`, `end?`, `ticket_url`, `source`, `checked` (`YYYY-MM-DD`). |
 | `tickets` | no | `{ official_url, source }`: the show's official website. Omit if unsure. |
@@ -30,6 +30,7 @@ Unknown keys are rejected anywhere, so extra fields cannot slip in unsourced. Ev
 ## `status` and `sources_opened`
 
 - `status: awaiting-owner-check` is set on every drafted file. Only the owner changes it, to `owner-checked`, after reading the file against its sources.
+- The show page note follows both fields: `sources_opened: false` shows "Draft"; `sources_opened: true` with `status: awaiting-owner-check` shows "Sources checked by the curator · not yet read by owner"; only `status: owner-checked` removes the note.
 - `sources_opened: false` means the drafter wrote from memory and did not open the cited URLs. All 15 initial files are in this state. `runs: []` everywhere for the same reason: official sites could not be read, so Ticketmaster live dates cover "playing next" until runs are added.
 
 ## How the owner flips them

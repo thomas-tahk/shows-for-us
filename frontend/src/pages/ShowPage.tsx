@@ -1,6 +1,7 @@
 import { useParams } from 'react-router-dom'
 import { dataIsLive, getFlagship, getShowData } from '../data/catalog'
 import { getWriteup } from '../data/loadWriteups'
+import { draftNote } from '../data/writeup'
 import CatalogShowPage from './CatalogShowPage'
 import ShowImage from '../components/show/ShowImage'
 import Creators from '../components/show/Creators'
@@ -15,11 +16,6 @@ import ShowHero from '../components/show/ShowHero'
 import WikipediaSummary from '../components/show/WikipediaSummary'
 import WikipediaAttribution from '../components/show/WikipediaAttribution'
 
-/** A write-up is a draft until the owner has opened the sources and signed it off. */
-function isDraft(w: { sources_opened: boolean; status: string }): boolean {
-  return !w.sources_opened || w.status !== 'owner-checked'
-}
-
 export default function ShowPage() {
   const { slug = '' } = useParams()
   const flagship = getFlagship(slug)
@@ -31,6 +27,7 @@ function FlagshipShowPage({ slug, flagship }: { slug: string; flagship: NonNulla
   const events = useShowEvents(slug)
 
   const writeup = getWriteup(slug)
+  const note = writeup && draftNote(writeup)
   const data = getShowData(slug)
   // Fixture-built data (meta.live false) has a fake image and placeholder summary: never show it.
   const live = dataIsLive && data !== undefined
@@ -43,12 +40,12 @@ function FlagshipShowPage({ slug, flagship }: { slug: string; flagship: NonNulla
         eyebrow="Featured musical"
         image={live && data.image ? <ShowImage image={data.image} title={flagship.title} /> : undefined}
       >
-        {writeup && isDraft(writeup) && (
+        {note && (
           <p
             role="note"
             className="mt-4 rounded-lg border border-amber-400 bg-amber-400/10 px-3 py-2 text-sm text-amber-200"
           >
-            Draft: these facts haven&apos;t been checked against their sources yet.
+            {note}
           </p>
         )}
       </ShowHero>

@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { load } from 'js-yaml'
-import { parseWriteup } from '../src/data/writeup'
+import { parseWriteup, draftNote } from '../src/data/writeup'
 import { getWriteup } from '../src/data/loadWriteups'
 
 const root = join(__dirname, '..')
@@ -58,6 +58,30 @@ describe('curated write-ups', () => {
     const result = parseWriteup(read(join(root, 'fixtures/content/missing-source.yaml')))
     expect(result.ok).toBe(false)
     if (!result.ok) expect(result.errors).toContain('history[0].source: required non-empty string')
+  })
+
+  it('rejects a history paragraph with no chapter, a duplicate chapter, and an unknown production chapter', () => {
+    const good = read(join(dir, 'hamilton.yaml')) as Good
+    const [h0, h1] = good.history
+    const noChapter = { ...h0 } as Record<string, unknown>
+    delete noChapter.chapter
+    const r1 = parseWriteup({ ...good, history: [noChapter, h1] })
+    expect(r1.ok ? [] : r1.errors).toContain('history[0].chapter: required non-empty string')
+    const r2 = parseWriteup({ ...good, history: [h0, { ...h1, chapter: (h0 as { chapter: string }).chapter }] })
+    expect(r2.ok ? [] : r2.errors).toContain('history[1].chapter: duplicate chapter title')
+    const r3 = parseWriteup({ ...good, productions: [{ ...good.productions[0], chapter: 'Nope' }] })
+    expect(r3.ok ? [] : r3.errors).toContain('productions[0].chapter: no history chapter titled "Nope"')
+    const r4 = parseWriteup({ ...good, history: [{ ...h0, dates: '1996-13' }, h1] })
+    expect(r4.ok ? [] : r4.errors).toContain('history[0].dates: must be a real date, YYYY, YYYY-MM or YYYY-MM-DD')
+  })
+
+  it('draft note: Draft until sources opened, curator line after, gone only when owner-checked', () => {
+    expect(draftNote({ sources_opened: false, status: 'awaiting-owner-check' })).toMatch(/^Draft/)
+    expect(draftNote({ sources_opened: true, status: 'awaiting-owner-check' })).toBe(
+      'Sources checked by the curator · not yet read by owner',
+    )
+    expect(draftNote({ sources_opened: true, status: 'owner-checked' })).toBeUndefined()
+    expect(draftNote({ sources_opened: false, status: 'owner-checked' })).toBeUndefined()
   })
 
   it('rejects a missing sources_opened flag and a non-object root', () => {
