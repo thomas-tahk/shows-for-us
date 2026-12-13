@@ -118,6 +118,7 @@ export default function PersonHoverCard({ name, qid, href, to, className = '' }:
   const cardId = useId()
   const triggerRef = useRef<HTMLElement | null>(null)
   const suppressFocus = useRef(false)
+  const pressed = useRef(false)
   const closeAndRefocus = useCallback(() => {
     set(false)
     const trigger = triggerRef.current
@@ -144,10 +145,16 @@ export default function PersonHoverCard({ name, qid, href, to, className = '' }:
     <span
       ref={wrapper}
       className="relative inline-block"
+      onPointerDownCapture={() => {
+        pressed.current = true
+        window.setTimeout(() => (pressed.current = false), 0)
+      }}
       onPointerEnter={e => e.pointerType === 'mouse' && schedule(true, OPEN_DELAY_MS)}
       onPointerLeave={e => e.pointerType === 'mouse' && schedule(false, CLOSE_DELAY_MS)}
-      onFocus={() => {
+      onFocus={e => {
         if (suppressFocus.current) return
+        // A pointer press on a link must navigate, not open a sheet over it: only keyboard focus opens the card.
+        if ((href || to) && e.target === triggerRef.current && pressed.current) return
         focusedAt.current = Date.now()
         set(true)
       }}
