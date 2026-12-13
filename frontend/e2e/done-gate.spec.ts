@@ -49,6 +49,15 @@ test('done-gate: Hamilton, tap Miranda, photo and two sourced lines, full page, 
 
   await page.getByRole('link', { name: 'In the Heights', exact: true }).tap()
   await expect(page).toHaveURL(/\/show\/in-the-heights$/)
-  await expect(page.getByRole('heading', { level: 1, name: 'In the Heights' })).toBeVisible()
+  const h1 = page.getByRole('heading', { level: 1, name: 'In the Heights' })
+  await expect(h1).toBeVisible()
+  await expect.poll(async () => (await h1.boundingBox())?.y ?? -1).toBeGreaterThanOrEqual(0)
+  const top = (await h1.boundingBox())!.y
+  expect(top).toBeLessThan(844)
   await shoot('4-in-the-heights')
+
+  await page.goBack()
+  await expect(page).toHaveURL(new RegExp(`/person/${QID}/lin-manuel-miranda$`))
+  await expect.poll(() => page.evaluate('window.scrollY')).toBeGreaterThan(300)
+  await expect(page.getByRole('link', { name: 'In the Heights', exact: true })).toBeInViewport()
 })

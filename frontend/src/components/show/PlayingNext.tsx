@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import type { Run } from '../../data/writeup'
 import { formatLocalDate, formatLocalTime, formatPartialDate, localToday, upcomingRuns, type ShowEvent } from '../../data/events'
 import Section from './Section'
@@ -36,12 +37,19 @@ function runDates(run: Run): string {
   return ''
 }
 
+const VISIBLE_RUNS = 3
+
+const toggleClass =
+  'mt-3 inline-flex min-h-11 items-center rounded-md border border-amber-400 px-3 text-sm font-semibold text-amber-300 hover:bg-amber-400/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300'
+
 const itemClass =
   'flex flex-col items-start gap-3 rounded-lg border border-neutral-700 bg-neutral-950 p-4 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between'
 
 export default function PlayingNext({ state, events, runs: allRuns, officialUrl, title, today }: Props) {
   const showEvents = state === 'ok' && events.length > 0
+  const [expanded, setExpanded] = useState(false)
   const runs = upcomingRuns(allRuns, today ?? localToday())
+  const shownRuns = expanded ? runs : runs.slice(0, VISIBLE_RUNS)
   const status =
     state === 'loading'
       ? 'Checking live dates…'
@@ -79,7 +87,7 @@ export default function PlayingNext({ state, events, runs: allRuns, officialUrl,
         <div className={state === 'loading' ? '' : 'mt-5'}>
           <h3 className="text-base font-semibold text-white">Runs we know about</h3>
           <ul className="mt-2 space-y-3">
-            {runs.map(r => (
+            {shownRuns.map(r => (
               <li key={`${r.name}-${r.ticket_url}`} className={itemClass}>
                 <div className="min-w-0">
                   <p className="font-semibold text-white break-words">{r.name}</p>
@@ -90,6 +98,11 @@ export default function PlayingNext({ state, events, runs: allRuns, officialUrl,
               </li>
             ))}
           </ul>
+          {runs.length > VISIBLE_RUNS && (
+            <button type="button" className={toggleClass} aria-expanded={expanded} onClick={() => setExpanded(v => !v)}>
+              {expanded ? 'Show fewer runs' : `Show all ${runs.length} runs`}
+            </button>
+          )}
         </div>
       )}
 

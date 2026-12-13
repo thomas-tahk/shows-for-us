@@ -1,7 +1,7 @@
 /// <reference types="node" />
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it } from 'vitest'
-import { cleanup, render, screen } from '@testing-library/react'
+import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import PlayingNext from './PlayingNext'
 import type { ShowEvent } from '../../data/events'
 import type { Run } from '../../data/writeup'
@@ -123,5 +123,23 @@ describe('PlayingNext', () => {
   it('does not show the search fallback when there is an official link', () => {
     render(<PlayingNext title="Hamilton" state="ok" events={[]} runs={[]} officialUrl={official} />)
     expect(screen.queryByRole('link', { name: /Search Ticketmaster/ })).toBeNull()
+  })
+
+  const many = (n: number): Run[] => Array.from({ length: n }, (_, i) => ({ ...run, name: `Run ${i + 1}`, ticket_url: `https://example.com/t${i}` }))
+
+  it('shows 3 runs and an expanding toggle when there are more', () => {
+    render(<PlayingNext title="X" state="ok" events={[]} runs={many(7)} officialUrl={official} today="2026-12-01" />)
+    expect(screen.getAllByText(/^Run \d+$/)).toHaveLength(3)
+    const toggle = screen.getByRole('button', { name: 'Show all 7 runs' })
+    expect(toggle.getAttribute('aria-expanded')).toBe('false')
+    fireEvent.click(toggle)
+    expect(screen.getAllByText(/^Run \d+$/)).toHaveLength(7)
+    expect(screen.getByRole('button', { name: 'Show fewer runs' }).getAttribute('aria-expanded')).toBe('true')
+  })
+
+  it('has no toggle with 3 or fewer runs', () => {
+    render(<PlayingNext title="X" state="ok" events={[]} runs={many(3)} officialUrl={official} today="2026-12-01" />)
+    expect(screen.getAllByText(/^Run \d+$/)).toHaveLength(3)
+    expect(screen.queryByRole('button')).toBeNull()
   })
 })
