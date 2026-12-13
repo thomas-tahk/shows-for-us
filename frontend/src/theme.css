@@ -109,3 +109,20 @@
   --hero-ink-soft: #e3ece6;
   --hero-brass: #f0cd6e;
 }
+
+/* Hero scrim: photo stays lit; dark only behind the left text column (right on desktop, bottom on phones),
+   a soft fade from the navbar edge (no seam) and a gentle bottom fade. */
+.hero-scrim {
+  --scrim: color-mix(in srgb, var(--hero-deep) 88%, transparent);
+  background-image:
+    linear-gradient(to bottom, color-mix(in srgb, var(--hero-deep) 45%, transparent), transparent 7rem),
+    linear-gradient(to top, var(--scrim), color-mix(in srgb, var(--hero-deep) 84%, transparent) 82%, transparent);
+}
+@media (min-width: 40rem) {
+  .hero-scrim {
+    background-image:
+      linear-gradient(to bottom, color-mix(in srgb, var(--hero-deep) 45%, transparent), transparent 7rem),
+      linear-gradient(to top, color-mix(in srgb, var(--hero-deep) 55%, transparent), transparent 35%),
+      linear-gradient(to right, var(--scrim) 0, var(--scrim) 50%, transparent 82%);
+  }
+}

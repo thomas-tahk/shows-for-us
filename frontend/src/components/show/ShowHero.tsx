@@ -6,10 +6,6 @@ import { useParallax } from './useParallax'
 const SPOTLIGHT =
   'radial-gradient(ellipse 55% 55% at 72% 42%, color-mix(in srgb, var(--hero-brass) 55%, transparent), transparent 70%), ' +
   'radial-gradient(ellipse 90% 60% at 10% 90%, var(--hero-emerald), transparent 70%)'
-// Solid-enough backing behind the whole text block, so legibility never depends on the photo.
-const TEXT_BACKING =
-  'linear-gradient(to bottom, transparent 0, color-mix(in srgb, var(--hero-deep) 90%, transparent) 4rem)'
-
 function Credit({ image }: { image: Img }) {
   const link = 'text-[var(--hero-brass)] underline'
   return (
@@ -22,7 +18,7 @@ function Credit({ image }: { image: Img }) {
 
 /**
  * Full-bleed stage: a spotlit photo (or, with no photo, a gradient spotlight), then eyebrow, title,
- * subtitle, byline and chips over a dark scrim. A photo that fails to load takes its credit with it.
+ * subtitle, byline and chips over a scrim that darkens only behind the text. A photo that fails to load takes its credit with it.
  */
 export default function ShowHero({ title, eyebrow, subtitle, byline, chips, image, children }: {
   title: string
@@ -48,8 +44,8 @@ export default function ShowHero({ title, eyebrow, subtitle, byline, chips, imag
           <div className="h-full w-full" style={{ backgroundImage: SPOTLIGHT, backgroundColor: 'var(--hero-deep)' }} />
         )}
       </div>
-      <div style={{ backgroundImage: TEXT_BACKING }}>
-      <div className="mx-auto flex min-h-[26rem] max-w-4xl flex-col justify-end px-4 pb-8 pt-24 sm:min-h-[30rem] sm:pb-12">
+      <div aria-hidden className="hero-scrim absolute inset-0 -z-10" />
+      <div className="mx-auto flex min-h-[26rem] max-w-4xl flex-col justify-end px-4 pb-8 pt-24 sm:min-h-[30rem] sm:pb-12 sm:*:max-w-lg">
         {eyebrow && <p className="text-sm font-bold uppercase tracking-widest text-[var(--hero-brass)]">{eyebrow}</p>}
         <h1 className="mt-1 text-4xl font-extrabold leading-tight break-words sm:text-6xl">{title}</h1>
         {subtitle && <p className="mt-3 text-lg text-[var(--hero-ink-soft)] break-words">{subtitle}</p>}
@@ -66,7 +62,6 @@ export default function ShowHero({ title, eyebrow, subtitle, byline, chips, imag
         {children}
         {photo && <Credit image={photo} />}
       </div>
-      </div>
     </header>
   )
 }
@@ -74,7 +69,7 @@ export default function ShowHero({ title, eyebrow, subtitle, byline, chips, imag
 /** The draft / sample-data notice, readable on the hero's dark stage in either theme. */
 export function HeroNote({ children }: { children: ReactNode }) {
   return (
-    <p role="note" className="mt-4 rounded-lg border border-[var(--hero-brass)] bg-black/40 px-3 py-2 text-sm text-[var(--hero-ink)]">
+    <p role="note" className="mt-4 rounded-lg border border-[var(--hero-ink-soft)]/25 bg-black/30 px-3 py-2 text-sm text-[var(--hero-ink-soft)]">
       {children}
     </p>
   )
