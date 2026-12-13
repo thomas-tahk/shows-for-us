@@ -1,19 +1,17 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: rent
 title: "Rent"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Jonathan Larson"
     role: "book, music and lyrics"
     source: https://en.wikipedia.org/wiki/Rent_(musical)
 history:
   - chapter: "The story"
-    text: "Jonathan Larson's rock musical is loosely based on Puccini's opera La bohème and follows a group of struggling artists in New York's East Village. Larson died early on 25 January 1996, the day of the first Off-Broadway preview, and never saw it performed."
+    text: "Rent transplants Puccini's opera La bohème, written in 1896, to the East Village, where a circle of young artists and friends cope with poverty and the AIDS epidemic. Jonathan Larson wrote the book, music and lyrics. He died of an undiagnosed aortic dissection in the early hours of 25 January 1996, the day after the final dress rehearsal and before the show opened to audiences."
     source: https://en.wikipedia.org/wiki/Rent_(musical)
   - chapter: "Premiere and transfers"
-    text: "It opened Off-Broadway at New York Theatre Workshop in February 1996 and moved to Broadway's Nederlander Theatre in April 1996. A West End production and national tours followed."
+    text: "Off-Broadway performances at the 150-seat New York Theatre Workshop began the day after Larson's death, and the first preview was turned into a sing-through in his memory. The run sold out, and the show moved to Broadway's Nederlander Theatre, opening on 29 April 1996. It closed there on 7 September 2008 after 5,123 performances. London's Shaftesbury Theatre staged it from 1998 to 1999, and anniversary tours later crossed the US."
     source: https://en.wikipedia.org/wiki/Rent_(musical)
 original_cast:
   - person: "Anthony Rapp"
@@ -45,22 +43,31 @@ productions:
     chapter: "Premiere and transfers"
     venue: "New York Theatre Workshop"
     city: "New York"
-    opened: "1996-02"
+    opened: "1996-01"
     source: https://en.wikipedia.org/wiki/Rent_(musical)
   - name: "Broadway"
     chapter: "Premiere and transfers"
     venue: "Nederlander Theatre"
     city: "New York"
     opened: "1996-04-29"
+    closed: "2008-09-07"
+    source: https://en.wikipedia.org/wiki/Rent_(musical)
+  - name: "West End"
+    chapter: "Premiere and transfers"
+    venue: "Shaftesbury Theatre"
+    city: "London"
+    opened: "1998-05-12"
+    closed: "1999-10-30"
     source: https://en.wikipedia.org/wiki/Rent_(musical)
 awards:
   - name: "Pulitzer Prize for Drama"
     year: 1996
-    source: https://en.wikipedia.org/wiki/Rent_(musical)
+    source: https://en.wikipedia.org/wiki/Jonathan_Larson
   - name: "Tony Award for Best Musical"
     year: 1996
     source: https://en.wikipedia.org/wiki/Rent_(musical)
 # Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
 # Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
+# Official site not opened in this pass, so no run is entered.
 runs: []
 hero_file: "RENT 2015 (21222113053).jpg"
