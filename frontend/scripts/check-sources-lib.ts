@@ -26,8 +26,9 @@ export function visibleText(html: string): string {
   return decodeHTML(body)
 }
 
+/** A leading "The" is optional: official sites often write "Phantom of the Opera". */
 export function pageContains(html: string, needle: string): boolean {
-  const n = normalize(needle)
+  const n = normalize(needle).replace(/^the (?=\S)/, '')
   return n !== '' && ` ${normalize(visibleText(html))} `.includes(` ${n} `)
 }
 

@@ -26,6 +26,12 @@ describe('pageContains', () => {
   it('never matches an empty needle', () => {
     expect(pageContains(html, '')).toBe(false)
   })
+  it('treats a leading "The" in the needle as optional', () => {
+    const page = '<p>Phantom of the Opera tour dates</p>'
+    expect(pageContains(page, 'The Phantom of the Opera')).toBe(true)
+    expect(pageContains(page, 'The Lion King')).toBe(false)
+    expect(pageContains('<p>The</p>', 'The')).toBe(true)
+  })
 })
 
 describe('source collection', () => {
