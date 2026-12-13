@@ -1,15 +1,13 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: jersey-boys
 title: "Jersey Boys"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Bob Gaudio"
-    role: "music"
+    role: "music and lyrics"
     source: https://en.wikipedia.org/wiki/Jersey_Boys
   - name: "Bob Crewe"
-    role: "lyrics"
+    role: "music and lyrics"
     source: https://en.wikipedia.org/wiki/Jersey_Boys
   - name: "Marshall Brickman"
     role: "book"
@@ -19,13 +17,13 @@ creators:
     source: https://en.wikipedia.org/wiki/Jersey_Boys
 history:
   - chapter: "The story"
-    text: "Jersey Boys is a jukebox musical telling the story of the 1960s pop group the Four Seasons, built around the group's hit songs and framed as four members each narrating a part of the story. It was directed by Des McAnuff."
+    text: "Four men take turns telling this story. Tommy DeVito narrates Spring, the early years, Bob Gaudio takes Summer, Nick Massi Fall and Frankie Valli Winter, and each closes the show with a monologue about life when the musical was written. Staged as a jukebox musical with the group's songs, it charts the Four Seasons' climb and split, and Des McAnuff directed it on Broadway."
     source: https://en.wikipedia.org/wiki/Jersey_Boys
   - chapter: "Premiere and transfers"
-    text: "After a run at La Jolla Playhouse in 2004, it opened on Broadway at the August Wilson Theatre in November 2005. A West End production opened in 2008 at the Prince Edward Theatre, and the show has toured widely."
+    text: "The tryout at La Jolla Playhouse began on 5 October 2004 and ran into January 2005. On Broadway, previews started on 4 October 2005 and the show officially opened at the August Wilson Theatre on 6 November. The first US tour began in San Francisco in December 2006, and the West End opened at the Prince Edward Theatre in February 2008 before moving to the Piccadilly Theatre in 2014. The Broadway run closed in January 2017, after which an Off-Broadway production opened at New World Stages in November 2017."
     source: https://en.wikipedia.org/wiki/Jersey_Boys
   - chapter: "Awards"
-    text: "It won the Tony Award for Best Musical in 2006."
+    text: "At the 2006 Tony Awards it won four prizes: Best Musical, Best Actor in a Musical for John Lloyd Young, Best Featured Actor for Christian Hoff and Best Lighting Design."
     source: https://en.wikipedia.org/wiki/Jersey_Boys
 original_cast:
   - person: "John Lloyd Young"
@@ -49,19 +47,27 @@ productions:
     chapter: "Premiere and transfers"
     venue: "La Jolla Playhouse"
     city: "San Diego"
-    opened: "2004"
+    opened: "2004-10-05"
+    closed: "2005-01-16"
     source: https://en.wikipedia.org/wiki/Jersey_Boys
   - name: "Broadway"
     chapter: "Premiere and transfers"
     venue: "August Wilson Theatre"
     city: "New York"
     opened: "2005-11-06"
+    closed: "2017-01-15"
+    source: https://en.wikipedia.org/wiki/Jersey_Boys
+  - name: "Off-Broadway"
+    chapter: "Premiere and transfers"
+    venue: "New World Stages"
+    city: "New York"
+    opened: "2017-11-22"
     source: https://en.wikipedia.org/wiki/Jersey_Boys
   - name: "West End"
     chapter: "Premiere and transfers"
     venue: "Prince Edward Theatre"
     city: "London"
-    opened: "2008"
+    opened: "2008-02"
     source: https://en.wikipedia.org/wiki/Jersey_Boys
 awards:
   - name: "Tony Award for Best Musical"
@@ -69,5 +75,6 @@ awards:
     source: https://en.wikipedia.org/wiki/Jersey_Boys
 # Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
 # Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
+# Checked 2026-12-13: jerseyboysinfo.com links US Tour and UK Tour pages but shows no dates or venues on its home page, so no run is entered.
 runs: []
 hero_file: "054-Jersey Boys Cast.jpg"

@@ -1,25 +1,23 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: hadestown
 title: "Hadestown"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Anaïs Mitchell"
-    role: "book, music and lyrics"
+    role: "music, lyrics and book"
     source: https://en.wikipedia.org/wiki/Hadestown
   - name: "Rachel Chavkin"
     role: "director"
     source: https://en.wikipedia.org/wiki/Hadestown
 history:
   - chapter: "The story"
-    text: "Anaïs Mitchell developed Hadestown from a folk-opera song cycle into a stage musical that retells the Greek myth of Orpheus and Eurydice in a Depression-era, post-apocalyptic world, with a jazz- and folk-flavoured score."
+    text: "Mitchell first staged Hadestown as a sung-through piece in Vermont in 2006, then released it as a concept album in March 2010 with Justin Vernon of Bon Iver among the guest voices. After she met the director Rachel Chavkin in 2012 the two reworked it for the stage, and Mitchell wrote about fifteen new songs. The story pairs two Greek myths, the lovers Orpheus and Eurydice and the god-king Hades with Persephone, and uses them to look at poverty and love."
     source: https://en.wikipedia.org/wiki/Hadestown
   - chapter: "Premiere and transfers"
-    text: "A staged version played Off-Broadway at New York Theatre Workshop in 2016, followed by productions in Edmonton and at London's National Theatre before it reached Broadway's Walter Kerr Theatre in April 2019. A separate West End production opened at the Lyric Theatre in 2024."
+    text: "The revised version opened Off-Broadway at New York Theatre Workshop in May 2016. A tryout at the Citadel Theatre in Edmonton ran from 11 November to 3 December 2017, and the National Theatre in London staged it in the Olivier from November 2018. Previews began on Broadway on 22 March 2019 and the show officially opened at the Walter Kerr Theatre on 17 April. The West End production at the Lyric Theatre opened on 21 February 2024."
     source: https://en.wikipedia.org/wiki/Hadestown
   - chapter: "Awards"
-    text: "It won the Tony Award for Best Musical in 2019."
+    text: "The Broadway production led the 2019 Tony Awards with 14 nominations and won eight, among them Best Musical and Best Original Score, with Chavkin winning for direction."
     source: https://en.wikipedia.org/wiki/Hadestown
 original_cast:
   - person: "Reeve Carney"
@@ -47,13 +45,20 @@ productions:
     chapter: "Premiere and transfers"
     venue: "New York Theatre Workshop"
     city: "New York"
-    opened: "2016"
+    opened: "2016-05"
+    source: https://en.wikipedia.org/wiki/Hadestown
+  - name: "Edmonton"
+    chapter: "Premiere and transfers"
+    venue: "Citadel Theatre"
+    city: "Edmonton"
+    opened: "2017-11-11"
+    closed: "2017-12-03"
     source: https://en.wikipedia.org/wiki/Hadestown
   - name: "National Theatre"
     chapter: "Premiere and transfers"
     venue: "Olivier Theatre"
     city: "London"
-    opened: "2018"
+    opened: "2018-11"
     source: https://en.wikipedia.org/wiki/Hadestown
   - name: "Broadway"
     chapter: "Premiere and transfers"
@@ -65,7 +70,7 @@ productions:
     chapter: "Premiere and transfers"
     venue: "Lyric Theatre"
     city: "London"
-    opened: "2024-02"
+    opened: "2024-02-21"
     source: https://en.wikipedia.org/wiki/Hadestown
 awards:
   - name: "Tony Award for Best Musical"
@@ -73,6 +78,7 @@ awards:
     source: https://en.wikipedia.org/wiki/Hadestown
 # Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
 # Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
+# Checked 2026-12-13: hadestown.com lists Broadway (Walter Kerr), London, a UK & Ireland tour and Brazil but no dates or venues on its home page, so no run is entered.
 runs: []
 tickets:
   official_url: https://hadestown.com
