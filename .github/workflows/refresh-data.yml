@@ -9,6 +9,8 @@ name: Refresh data
 #   3. `npm run pull:people` re-fetches every credited person (frontend/public/people/:
 #      one index plus 128 shards) from Wikidata and Commons, for the shows pulled in
 #      steps 1 and 2. ~1 minute; fails the run if any request fails.
+#      The original casts are read from the committed data/cast-qids.json, never re-resolved here
+#      (that is `npm run pull:cast`, run by hand on a dev machine).
 #   4. Files whose only change is the generated_at timestamp are put back, so a
 #      week with no real change opens no PR.
 #   5. The same checks as CI run (PRs made with GITHUB_TOKEN trigger no CI).

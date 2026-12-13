@@ -7,6 +7,8 @@ import type { Fetcher } from './pull-lib.ts'
 
 /** Where the original casts come from and where the resolution goes. Omit to skip cast. */
 export interface CastOptions {
+  /** true: re-resolve live and rewrite the two output files. false: read qidsFile as committed, no cast requests. */
+  resolve: boolean
   /** content/shows (<slug>.yaml with original_cast). */
   contentDir: string
   /** data/flagships.json (slug -> enwiki title). */
@@ -55,18 +57,31 @@ export async function loadCastEntries(contentDir: string): Promise<CastEntry[]> 
   return out
 }
 
+/** The committed data/cast-qids.json, applied to the shows. Nothing is requested and nothing is rewritten. */
+async function readCommittedCast(cast: CastOptions, shows: CreditedShow[], log: (msg: string) => void): Promise<null> {
+  const resolved = await readJson<Record<string, Record<string, string>>>(cast.qidsFile)
+  attachCast(shows, await loadCastEntries(cast.contentDir), resolved)
+  log(`cast: using committed ${cast.qidsFile} (not re-resolved)`)
+  return null
+}
+
+function attachCast(shows: CreditedShow[], entries: CastEntry[], resolved: Record<string, Record<string, string>>): void {
+  for (const show of shows) {
+    show.cast = entries.flatMap((e) => {
+      const qid = e.slug === show.slug ? resolved[e.slug]?.[e.name] : undefined
+      return qid ? [{ name: e.name, qid, character: e.character }] : []
+    })
+  }
+}
+
 async function resolveCastFor(o: PeopleRunOptions, shows: CreditedShow[]): Promise<CastResolution | null> {
   if (!o.cast) return null
+  if (!o.cast.resolve) return readCommittedCast(o.cast, shows, o.log)
   const flagships = await readJson<{ slug: string; enwiki: string }[]>(o.cast.flagshipsFile)
   const enwiki = Object.fromEntries(flagships.map((f) => [f.slug, f.enwiki]))
   const entries = await loadCastEntries(o.cast.contentDir)
   const result = await resolveCast(entries, enwiki, o.fetcher, o.log)
-  for (const show of shows) {
-    show.cast = entries.flatMap((e) => {
-      const qid = e.slug === show.slug ? result.resolved[e.slug]?.[e.name] : undefined
-      return qid ? [{ name: e.name, qid, character: e.character }] : []
-    })
-  }
+  attachCast(shows, entries, result.resolved)
   o.log(`cast: ${entries.length} names, ${entries.length - result.unresolved.length} resolved, ${result.unresolved.length} unresolved`)
   return result
 }

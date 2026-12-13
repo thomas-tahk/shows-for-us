@@ -19,6 +19,23 @@
       "has_entity": true,
       "credits": [
         {
+          "slug": "hamilton",
+          "role": "cast",
+          "character": "Alexander Hamilton"
+        },
+        {
+          "slug": "hamilton",
+          "role": "composer"
+        },
+        {
+          "slug": "hamilton",
+          "role": "librettist"
+        },
+        {
+          "slug": "hamilton",
+          "role": "lyricist"
+        },
+        {
           "slug": "in-the-heights",
           "role": "composer"
         },

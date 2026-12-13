@@ -11,6 +11,14 @@
         "to": "Chris Jackson"
       },
       {
+        "from": "Ben Platt (actor)",
+        "to": "Ben Platt"
+      },
+      {
+        "from": "Billy Porter (actor)",
+        "to": "Billy Porter"
+      },
+      {
         "from": "Helen J Shen",
         "to": "Helen J. Shen"
       }
@@ -37,14 +45,6 @@
         "title": "Michael Crawford",
         "pageprops": {
           "wikibase_item": "Q656035"
-        }
-      },
-      {
-        "pageid": 291795,
-        "ns": 0,
-        "title": "Patti LuPone",
-        "pageprops": {
-          "wikibase_item": "Q270324"
         }
       },
       {
@@ -160,11 +160,11 @@
         }
       },
       {
-        "pageid": 7619635,
+        "pageid": 6779776,
         "ns": 0,
-        "title": "Patrick Page",
+        "title": "John Vickery (actor)",
         "pageprops": {
-          "wikibase_item": "Q7147440"
+          "wikibase_item": "Q3182652"
         }
       },
       {
@@ -265,20 +265,20 @@
         }
       },
       {
-        "pageid": 31667711,
-        "ns": 0,
-        "title": "Nikki M. James",
-        "pageprops": {
-          "wikibase_item": "Q7035245"
-        }
-      },
-      {
         "pageid": 31967453,
         "ns": 0,
         "title": "Mike Potts",
         "pageprops": {
           "disambiguation": "",
           "wikibase_item": "Q6848433"
+        }
+      },
+      {
+        "pageid": 34545958,
+        "ns": 0,
+        "title": "Michael Potts (actor)",
+        "pageprops": {
+          "wikibase_item": "Q6833594"
         }
       },
       {
@@ -323,19 +323,19 @@
         }
       },
       {
-        "pageid": 47502400,
-        "ns": 0,
-        "title": "Phillipa Soo",
-        "pageprops": {
-          "wikibase_item": "Q20974033"
-        }
-      },
-      {
         "pageid": 47502475,
         "ns": 0,
         "title": "Daveed Diggs",
         "pageprops": {
           "wikibase_item": "Q20973977"
+        }
+      },
+      {
+        "pageid": 47507452,
+        "ns": 0,
+        "title": "Christopher Jackson (actor)",
+        "pageprops": {
+          "wikibase_item": "Q20973972"
         }
       },
       {
@@ -347,27 +347,19 @@
         }
       },
       {
-        "pageid": 52717972,
-        "ns": 0,
-        "title": "Rachel Bay Jones",
-        "pageprops": {
-          "wikibase_item": "Q27553642"
-        }
-      },
-      {
-        "pageid": 53944964,
-        "ns": 0,
-        "title": "Mike Faist",
-        "pageprops": {
-          "wikibase_item": "Q29650179"
-        }
-      },
-      {
         "pageid": 54360780,
         "ns": 0,
         "title": "Eva Noblezada",
         "pageprops": {
           "wikibase_item": "Q27553608"
+        }
+      },
+      {
+        "pageid": 70462111,
+        "ns": 0,
+        "title": "Larry Owens (actor)",
+        "pageprops": {
+          "wikibase_item": "Q111952573"
         }
       },
       {

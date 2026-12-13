@@ -1,6 +1,7 @@
 import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync, mkdirSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import { load } from 'js-yaml'
 import { afterAll, describe, expect, it } from 'vitest'
 import { shardOf } from '../src/data/catalogShow.ts'
 import type { PeopleIndex, PeopleShard, Person } from '../src/data/person.ts'
@@ -117,6 +118,53 @@ describe('pullPeople (recorded fixtures)', () => {
     expect(b.map((x) => x.qid)).toEqual(a.map((x) => x.qid))
     expect(b.map((x) => x.credits)).toEqual(a.map((x) => x.credits))
     expect(b[0].enwiki).toBe('Renamed Page')
+  })
+})
+
+describe('cast resolution is opt-in (the weekly job runs the default people pull)', () => {
+  const dataFile = join(tmp, 'cast-shows.json')
+  const catalogDir = join(tmp, 'cast-catalog')
+  mkdirSync(join(catalogDir, 'shows'), { recursive: true })
+  writeFileSync(dataFile, JSON.stringify({ shows: [CANDIDE] }))
+  writeFileSync(join(catalogDir, 'shows/105.json'), JSON.stringify({ shows: { [HEIGHTS.slug]: HEIGHTS } }))
+  const castFiles = (name: string) => ({
+    contentDir: 'content/shows',
+    flagshipsFile: 'data/flagships.json',
+    qidsFile: join(tmp, `${name}-qids.json`),
+    unresolvedFile: join(tmp, `${name}-unresolved.json`),
+  })
+  const seen: string[] = []
+  const spy: typeof fixtures = async (req) => {
+    seen.push(req.path)
+    return fixtures(req)
+  }
+
+  it('does not request or rewrite anything cast-related when resolve is false', async () => {
+    const cast = { ...castFiles('off'), resolve: false }
+    writeFileSync(cast.qidsFile, readFileSync('data/cast-qids.json'))
+    const before = readFileSync(cast.qidsFile, 'utf8')
+    const code = await runPeople({ dataFile, catalogDir, outDir: join(tmp, 'cast-off'), now: () => 'T', log: () => {}, fetcher: spy, cast })
+    expect(code).toBe(0)
+    expect(seen.length).toBeGreaterThan(0)
+    expect(seen.filter((path) => path.startsWith('cast/'))).toEqual([])
+    expect(readFileSync(cast.qidsFile, 'utf8')).toBe(before)
+    expect(existsSync(cast.unresolvedFile)).toBe(false)
+  })
+
+  it('does request the cast resolver when resolve is true', async () => {
+    seen.length = 0
+    const cast = { ...castFiles('on'), resolve: true }
+    await runPeople({ dataFile, catalogDir, outDir: join(tmp, 'cast-on'), now: () => 'T', log: () => {}, fetcher: spy, cast })
+    expect(seen.some((path) => path.startsWith('cast/'))).toBe(true)
+  })
+
+  it('wires the scripts so: pull:people never resolves, pull:cast does', () => {
+    const scripts = (JSON.parse(readFileSync('package.json', 'utf8')) as { scripts: Record<string, string> }).scripts
+    expect(scripts['pull:people']).not.toContain('--resolve-cast')
+    expect(scripts['pull:cast']).toContain('--resolve-cast')
+    expect(readFileSync('scripts/pull-people.ts', 'utf8')).toContain("resolve: resolveCast")
+    const workflow = load(readFileSync('../.github/workflows/refresh-data.yml', 'utf8')) as { jobs: { refresh: { steps: { run?: string }[] } } }
+    expect(workflow.jobs.refresh.steps.filter((st) => st.run?.includes('pull:cast') || st.run?.includes('--resolve-cast'))).toEqual([])
   })
 })
 

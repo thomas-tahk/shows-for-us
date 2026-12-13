@@ -1,5 +1,6 @@
 // Original-cast names (content/shows/*.yaml `original_cast[].person`) -> Wikidata Q-ids.
-// Rule 1: the name is linked from the show's English Wikipedia article (name, or the page it redirects to).
+// Rule 1: the name is linked from the show's English Wikipedia article: as the name, as the page it redirects to,
+//         or as "Name (...)" (a disambiguated title such as "Christopher Jackson (actor)"; its own page is resolved).
 // Rule 2: otherwise exactly one Wikidata item has this English label.
 // Either way the item must be human (P31 = Q5) with a performer occupation, else the name stays unresolved.
 import { cmp, qidOf, sparqlRequest, type Fetcher, type PullRequest } from './pull-lib.ts'
@@ -152,6 +153,13 @@ async function articleLinks(slugs: string[], enwiki: Record<string, string>, fet
   return out
 }
 
+const withoutQualifier = (t: string) => t.replace(/\s*\([^)]*\)$/, '')
+
+/** The article's links of the form "Name (...)": disambiguated titles for this name. */
+function qualifiedLinks(name: string, links: Set<string>): string[] {
+  return [...links].filter((l) => l !== name && withoutQualifier(l) === title(name)).sort(cmp)
+}
+
 async function pagesByName(names: string[], fetcher: Fetcher): Promise<Map<string, PageInfo>> {
   const out = new Map<string, PageInfo>()
   for (const [i, batch] of chunks(names, WIKIPEDIA_BATCH).entries()) {
@@ -176,6 +184,13 @@ async function nameMatches(names: string[], fetcher: Fetcher): Promise<Map<strin
   return out
 }
 
+/** Pages of the article's links that stand for this name: the exact link first, else the qualified "Name (...)" links. */
+function linkedPages(e: CastEntry, links: Set<string>, pages: Map<string, PageInfo>): PageInfo[] {
+  const page = pages.get(e.name)
+  if (page && (links.has(title(e.name)) || links.has(page.title))) return [page]
+  return qualifiedLinks(e.name, links).flatMap((l) => pages.get(l) ?? []).filter((p) => !p.disambiguation)
+}
+
 /** Sequential. Any failed request throws. Deterministic: sorted input, sorted output. */
 export async function resolveCast(
   entries: CastEntry[],
@@ -186,18 +201,20 @@ export async function resolveCast(
   const slugs = [...new Set(entries.map((e) => e.slug))].sort(cmp)
   const names = [...new Set(entries.map((e) => e.name))].sort(cmp)
   const links = await articleLinks(slugs, enwiki, fetcher)
-  const pages = await pagesByName(names, fetcher)
+  const qualified = entries.flatMap((e) => qualifiedLinks(e.name, links.get(e.slug)!))
+  const pages = await pagesByName([...new Set([...names, ...qualified])].sort(cmp), fetcher)
 
   // Rule 1: linked from the show's article.
   const linked = new Map<string, string>() // `${slug}\0${name}` -> qid
   const unresolved: UnresolvedCast[] = []
   const pending: CastEntry[] = []
   for (const e of entries) {
-    const page = pages.get(e.name)
-    const isLinked = !!page && (links.get(e.slug)!.has(title(e.name)) || links.get(e.slug)!.has(page.title))
-    if (!isLinked) pending.push(e)
-    else if (page.disambiguation || !page.qid) unresolved.push({ ...e, reason: 'linked page is a disambiguation page or has no Wikidata item' })
-    else linked.set(`${e.slug}\0${e.name}`, page.qid)
+    const found = linkedPages(e, links.get(e.slug)!, pages)
+    const qids = new Set(found.map((p) => p.qid))
+    if (!found.length) pending.push(e)
+    else if (qids.size > 1) unresolved.push({ ...e, reason: `linked as several pages: ${[...qids].join(', ')}` })
+    else if (found[0].disambiguation || !found[0].qid) unresolved.push({ ...e, reason: 'linked page is a disambiguation page or has no Wikidata item' })
+    else linked.set(`${e.slug}\0${e.name}`, found[0].qid)
   }
   const performers = await verifiedPerformers([...new Set(linked.values())].sort(cmp), fetcher)
   log(`cast: ${linked.size} linked from articles, ${pending.length} to match by name`)
