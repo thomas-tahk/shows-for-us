@@ -234,55 +234,6 @@
         "modified": false
       }
     },
-    "splinters": {
-      "slug": "splinters",
-      "title": "Splinters",
-      "qid": "Q116371553",
-      "enwiki": "Splinters (revue)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Splinters_(revue)",
-        "wikidata": "https://www.wikidata.org/wiki/Q116371553"
-      },
-      "summary": {
-        "text": "Splinters was a popular theatrical revue that ran in several versions in Britain between the First World War and the 1930s.  It featured female impersonators, and men cross-dressing as women, and was originally developed in the First Army by a concert party, Les Rouges et Noirs.  A film version was made in 1929, with sequels.",
-        "source_url": "https://en.wikipedia.org/wiki/Splinters_(revue)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "star-and-garter": {
-      "slug": "star-and-garter",
-      "title": "Star and Garter",
-      "qid": "Q16886988",
-      "enwiki": "Star and Garter (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/10148",
-        "wikipedia": "https://en.wikipedia.org/wiki/Star_and_Garter_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q16886988"
-      },
-      "summary": {
-        "text": "Star and Garter is a 1942 American musical revue starring comedian Bobby Clark and produced by Mike Todd. The show, which opened at Broadway's Music Box Theatre on 24 June 1942, was a smash hit, closing on 4 December 1943 after 609 performances.\nNumerous performers were included in the show including burlesque striptease artists Gypsy Rose Lee and Georgia Sothern.\nReviewer John Anderson called the show \"the season's most anatomical spectacle\". Sothern's performance was captured in the short Film Theatarettes film.",
-        "source_url": "https://en.wikipedia.org/wiki/Star_and_Garter_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "sugar": {
       "slug": "sugar",
       "title": "Sugar",
@@ -501,97 +452,27 @@
         "modified": false
       }
     },
-    "three-s-a-crowd": {
-      "slug": "three-s-a-crowd",
-      "title": "Three's a Crowd",
-      "qid": "Q24130631",
-      "enwiki": "Three's a Crowd (musical)",
-      "composers": [
-        {
-          "name": "Arthur Schwartz",
-          "qid": "Q711473",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4324"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Howard Dietz",
-          "qid": "Q1631780",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6363"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Howard Dietz",
-          "qid": "Q1631780",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6363"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/10158",
-        "playbill": "https://playbill.com/production/threes-a-crowd-selwyn-theatre-vault-0000010412",
-        "wikipedia": "https://en.wikipedia.org/wiki/Three's_a_Crowd_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q24130631"
-      },
-      "summary": {
-        "text": "Three's A Crowd is a 1930 Broadway revue with songs primarily by Howard Dietz and Arthur Schwartz. It included the first performance in the United States of the Johnny Green-composed jazz standard \"Body and Soul\".",
-        "source_url": "https://en.wikipedia.org/wiki/Three's_a_Crowd_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "two-for-the-show": {
-      "slug": "two-for-the-show",
-      "title": "Two for the Show",
-      "qid": "Q7859389",
-      "enwiki": "Two for the Show (musical)",
-      "composers": [
-        {
-          "name": "Morgan Lewis",
-          "qid": "Q6911746",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12061"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Nancy Hamilton",
-          "qid": "Q13560398",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/7862"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": "1940-02-08",
-        "venue": "Booth Theatre"
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/10907",
-        "wikipedia": "https://en.wikipedia.org/wiki/Two_for_the_Show_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q7859389"
-      },
-      "summary": {
-        "text": "Two for the Show is a musical revue with sketches and lyrics by Nancy Hamilton and music by Morgan Lewis.  The production was conceived by John Murray Anderson.",
-        "source_url": "https://en.wikipedia.org/wiki/Two_for_the_Show_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "wind-in-the-willows": {
       "slug": "wind-in-the-willows",
       "title": "Wind in the Willows",
       "qid": "Q121143521",
       "enwiki": "Wind in the Willows (1985 musical)",
-      "composers": [],
-      "lyricists": [],
+      "composers": [
+        {
+          "name": "William P. Perry",
+          "qid": "Q8016489",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12238"
+        }
+      ],
+      "lyricists": [
+        {
+          "name": "Roger McGough",
+          "qid": "Q1741508"
+        }
+      ],
       "librettists": [],
       "premiere": {
-        "date": null,
+        "date": "1983-08",
         "venue": null
       },
       "awards": [],

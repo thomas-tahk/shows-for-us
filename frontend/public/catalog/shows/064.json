@@ -593,38 +593,6 @@
         "modified": false
       }
     },
-    "rock-n-roll-the-first-5-000-years": {
-      "slug": "rock-n-roll-the-first-5-000-years",
-      "title": "Rock 'N Roll! The First 5,000 Years",
-      "qid": "Q7354213",
-      "enwiki": "Rock 'N Roll! The First 5,000 Years",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "Bob Gill",
-          "qid": "Q4932541",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4565"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/7575",
-        "playbill": "https://playbill.com/production/rock-n-roll-the-first-5-000-years-st-james-theatre-vault-0000004183",
-        "wikipedia": "https://en.wikipedia.org/wiki/Rock_'N_Roll!_The_First_5%2C000_Years",
-        "wikidata": "https://www.wikidata.org/wiki/Q7354213"
-      },
-      "summary": {
-        "text": "Rock 'N Roll! The First 5,000 Years was a Broadway musical revue conceived by Bob Gill and Robert Rabinowitz, who also conceived Beatlemania.",
-        "source_url": "https://en.wikipedia.org/wiki/Rock_'N_Roll!_The_First_5%2C000_Years",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "romeo-et-juliette": {
       "slug": "romeo-et-juliette",
       "title": "Roméo et Juliette",
@@ -747,37 +715,6 @@
         "modified": false
       }
     },
-    "swinging-on-a-star": {
-      "slug": "swinging-on-a-star",
-      "title": "Swinging on a Star",
-      "qid": "Q7658704",
-      "enwiki": "Swinging on a Star (musical)",
-      "composers": [
-        {
-          "name": "Johnny Burke",
-          "qid": "Q743229",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11462"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/8481",
-        "wikipedia": "https://en.wikipedia.org/wiki/Swinging_on_a_Star_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q7658704"
-      },
-      "summary": {
-        "text": "Swinging on a Star  is a musical revue, featuring the music of Johnny Burke, with the lyrics by Burke and the music by Burke and several of his partners, such as Erroll Garner and Jimmy Van Heusen. The name of the revue is from the Oscar-winning song that Burke wrote with Jimmy Van Heusen for the 1944 film Going My Way.",
-        "source_url": "https://en.wikipedia.org/wiki/Swinging_on_a_Star_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "the-capeman": {
       "slug": "the-capeman",
       "title": "The Capeman",
@@ -814,50 +751,8 @@
         "wikidata": "https://www.wikidata.org/wiki/Q1507807"
       },
       "summary": {
-        "text": "The Capeman is a musical play with music by Paul Simon and book and lyrics by Simon and Derek Walcott based on the life of convicted murderer Salvador Agrón. The play opened  at the Marquis Theatre in 1998 to poor reviews and ran for 68 performances.\nA blend of doo-wop, gospel, and Latin music, it received Tony Award nominations for Best Original Score, Best Orchestrations and Best Scenic Design.  Renoly Santiago received a Drama Desk nomination for Outstanding Featured Performer in a Musical.  Ednita Nazario won the Theater World Award for her performance.\nIn 2008, Simon and the Spanish Harlem Orchestra performed The Capeman at the Brooklyn Academy of Music with some of the original cast and other well-known artists. Simon also devoted a section of his two-night performances at the Beacon Theatre to The Capeman. The NY Public Theater presented a concert production of the musical in the Summer of 2010 at Central Park's Delacorte Theater, directed by Diane Paulus.",
+        "text": "The Capeman is a musical play with music by Paul Simon and book and lyrics by Simon and Derek Walcott based on the life of convicted murderer Salvador Agrón. The play opened at the Marquis Theatre in 1998 to poor reviews and ran for 68 performances.\nA blend of doo-wop, gospel, and Latin music, it received Tony Award nominations for Best Original Score, Best Orchestrations and Best Scenic Design.  Renoly Santiago received a Drama Desk nomination for Outstanding Featured Performer in a Musical.  Ednita Nazario won the Theater World Award for her performance.\nIn 2008, Simon and the Spanish Harlem Orchestra performed The Capeman at the Brooklyn Academy of Music with some of the original cast and other well-known artists. Simon also devoted a section of his two-night performances at the Beacon Theatre to The Capeman. The NY Public Theater presented a concert production of the musical in the Summer of 2010 at Central Park's Delacorte Theater, directed by Diane Paulus.",
         "source_url": "https://en.wikipedia.org/wiki/The_Capeman",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "the-dirtiest-show-in-town": {
-      "slug": "the-dirtiest-show-in-town",
-      "title": "The Dirtiest Show in Town",
-      "qid": "Q7730261",
-      "enwiki": "The Dirtiest Show in Town",
-      "composers": [
-        {
-          "name": "Jeff Barry",
-          "qid": "Q339458",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12683"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Tom Eyen",
-          "qid": "Q3530721",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/8902"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Tom Eyen",
-          "qid": "Q3530721",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/8902"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Dirtiest_Show_in_Town",
-        "wikidata": "https://www.wikidata.org/wiki/Q7730261"
-      },
-      "summary": {
-        "text": "The Dirtiest Show in Town is a musical revue with a book and lyrics by Tom Eyen and music by Jeff Barry.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Dirtiest_Show_in_Town",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -967,78 +862,6 @@
       "summary": {
         "text": "The Pajama Game is a musical based on the 1953 novel 7½ Cents by Richard Bissell.\nThe book is by George Abbott and Richard Bissell; the music and lyrics are by Richard Adler and Jerry Ross. Dances were staged by Bob Fosse in his choreography debut. The story deals with labor troubles and romance in a pajama factory.\nThe original Broadway production opened on May 13, 1954, at the St. James Theatre, and ran for 1,063 performances, with a brief stop at the Shubert Theatre at the end of the run. It was revived in 1973, and again in 2006 by The Roundabout Theatre Company. The original production, produced by Frederick Brisson, Robert E. Griffith and Harold S. Prince, won a Tony Award for Best Musical. The 2006 Broadway revival won a Tony Award for Best Revival of a Musical.  The musical is a popular choice for community and school group productions.\nThe original West End production opened at the London Coliseum on October 13, 1955, where it ran for 588 performances.",
         "source_url": "https://en.wikipedia.org/wiki/The_Pajama_Game",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "the-second-little-show": {
-      "slug": "the-second-little-show",
-      "title": "The Second Little Show",
-      "qid": "Q7762936",
-      "enwiki": "The Second Little Show",
-      "composers": [
-        {
-          "name": "Arthur Schwartz",
-          "qid": "Q711473",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4324"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Howard Dietz",
-          "qid": "Q1631780",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6363"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Dwight Deere Wiman",
-          "qid": "Q5318139",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/5149"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/7819",
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Second_Little_Show",
-        "wikidata": "https://www.wikidata.org/wiki/Q7762936"
-      },
-      "summary": {
-        "text": "The Second Little Show is a musical revue with lyrics by Howard Dietz and music mostly by Arthur Schwartz.\nProduced by William A. Brady, Jr. and Dwight Deere Wiman, in association with Tom Weatherly, the Broadway production opened at the Royale Theatre on September 2, 1930 and closed in October 1930, after 63 performances. Directed by Wiman and Monty Woolley and choreographed by Dave Gould, with scenic design by Jo Mielziner, the cast included Jay C. Flippen, Gloria Grafton, and Al Trahan.\nThis was the second in a series of Little Shows, notable for the song \"Sing Something Simple\" with words and music by Herman Hupfeld, introduced by Ruth Tester.\nOther songs include \"I Like Your Face\" (originally \"Foolish Face\"), \"Lucky Seven\", \"What a Case I've Got On You\", and \"You're the Sunrise\".\nIn staging this production, producers of the first Little Show chose a cast of unknowns, and sales suffered as a result. At the same time, the stars of the first Little Show went on to success.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Second_Little_Show",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "the-staffan-stolle-story": {
-      "slug": "the-staffan-stolle-story",
-      "title": "The Staffan Stolle Story",
-      "qid": "Q7766164",
-      "enwiki": "The Staffan Stolle Story",
-      "composers": [
-        {
-          "name": "Harry Arnold",
-          "qid": "Q24731"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Staffan_Stolle_Story",
-        "wikidata": "https://www.wikidata.org/wiki/Q7766164"
-      },
-      "summary": {
-        "text": "The Staffan Stolle Story (Swedish: Ratataa eller The Staffan Stolle Story) is a 1956 Swedish musical comedy film directed by Hasse Ekman. The film was selected as the Swedish entry for the Best Foreign Language Film at the 29th Academy Awards, but was not accepted as a nominee. The film stars Povel Ramel in a leading role, and features many scenes where Ramel performs musical numbers.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Staffan_Stolle_Story",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

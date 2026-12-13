@@ -83,43 +83,6 @@
         "modified": false
       }
     },
-    "blackbirds-of-1928": {
-      "slug": "blackbirds-of-1928",
-      "title": "Blackbirds of 1928",
-      "qid": "Q4922597",
-      "enwiki": "Blackbirds of 1928",
-      "composers": [
-        {
-          "name": "Jimmy McHugh",
-          "qid": "Q1283031",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12130"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Dorothy Fields",
-          "qid": "Q435241",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/5113"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/2073",
-        "wikipedia": "https://en.wikipedia.org/wiki/Blackbirds_of_1928",
-        "wikidata": "https://www.wikidata.org/wiki/Q4922597"
-      },
-      "summary": {
-        "text": "Blackbirds of 1928 was a hit Broadway musical revue that starred Adelaide Hall, Bill Bojangles Robinson, Tim Moore and Aida Ward, with music by Jimmy McHugh and lyrics by Dorothy Fields. It contained the hit songs \"Diga Diga Do\", the duo's  first hit, \"I Can't Give You Anything But Love\", \"Bandanna Babies\" and \"I Must Have That Man\" all sung by Hall.",
-        "source_url": "https://en.wikipedia.org/wiki/Blackbirds_of_1928",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "come-rain-or-come-shine": {
       "slug": "come-rain-or-come-shine",
       "title": "Come Rain or Come Shine",
@@ -162,7 +125,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q116457244"
       },
       "summary": {
-        "text": "Cool Rider (originally titled Cool Rider Live) is a 2014 musical that was first presented as a single performance on 27 January 2014, at the Lyric Theatre, London. It was staged again for one week only, 15 April – 19 April 2014, at the Duchess Theatre, in London. The musical was adapted from the 1982 film Grease 2.",
+        "text": "Cool Rider (originally titled Cool Rider Live) is a 2014 musical that was first presented as a single performance on 27 January 2014, at the Lyric Theatre, London. It was staged again for one week only, 15 April – 19 April 2014, at the Duchess Theatre, in London. The musical was adapted from the 1982 film Grease 2. Produced by Christopher D. Clegg and James DP Drury.",
         "source_url": "https://en.wikipedia.org/wiki/Cool_Rider",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -239,43 +202,6 @@
       "summary": {
         "text": "Grey Gardens is a musical with book by Doug Wright, music by Scott Frankel, and lyrics by Michael Korie, produced in 2006 and based on the 1975 documentary of the same title about the lives of Edith Ewing Bouvier Beale (\"Big Edie\") and her daughter Edith Bouvier Beale (\"Little Edie\") by Albert and David Maysles. The Beales were Jacqueline Kennedy's aunt and cousin, respectively.  Set at Grey Gardens, the Bouviers' mansion in East Hampton, New York, the musical tracks the progression of the two women's lives from their original status as rich and socially polished aristocrats to their eventual largely isolated existence in a home overrun by cats and cited for repeated health code violations. However, its more central purpose is to untangle the complicated dynamics of their dysfunctional mother/daughter relationship.",
         "source_url": "https://en.wikipedia.org/wiki/Grey_Gardens_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "hellzapoppin": {
-      "slug": "hellzapoppin",
-      "title": "Hellzapoppin",
-      "qid": "Q2275909",
-      "enwiki": "Hellzapoppin (musical)",
-      "composers": [
-        {
-          "name": "Sammy Fain",
-          "qid": "Q742896",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11649"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "Chic Johnson",
-          "qid": "Q82116",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/24399"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/10069",
-        "wikipedia": "https://en.wikipedia.org/wiki/Hellzapoppin_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q2275909"
-      },
-      "summary": {
-        "text": "Hellzapoppin is a musical revue written by the comedy team of Olsen and Johnson, consisting of John \"Ole\" Olsen and Harold \"Chic\" Johnson, with music and lyrics by Sammy Fain and Charles Tobias. The revue was a hit, running for over three years, and was at the time the longest-running Broadway musical, with 1,404 performances, making it one of only three plays to run more than 500 performances in the 1930s.",
-        "source_url": "https://en.wikipedia.org/wiki/Hellzapoppin_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

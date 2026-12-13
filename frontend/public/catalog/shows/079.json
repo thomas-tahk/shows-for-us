@@ -44,30 +44,6 @@
         "modified": false
       }
     },
-    "a-my-name-is-alice": {
-      "slug": "a-my-name-is-alice",
-      "title": "A... My Name Is Alice",
-      "qid": "Q4647013",
-      "enwiki": "A... My Name Is Alice",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/A..._My_Name_Is_Alice",
-        "wikidata": "https://www.wikidata.org/wiki/Q4647013"
-      },
-      "summary": {
-        "text": "A... My Name Is Alice is a musical revue conceived by Joan Micklin Silver and Julianne Boyd, first produced in 1983. It won the Outer Critics Circle Award for Best Revue. It consists of some 21 songs by composers such as David Zippel, Doug Katsaros, Winnie Holzman, and Lucy Simon, along with scenes penned by Cassandra Medley, Marta Kauffman, Anne Meara, and others.",
-        "source_url": "https://en.wikipedia.org/wiki/A..._My_Name_Is_Alice",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "behold-the-man-la-opera-de-cecilia": {
       "slug": "behold-the-man-la-opera-de-cecilia",
       "title": "Behold the Man, La Ópera de Cecilia",
@@ -88,31 +64,6 @@
       "summary": {
         "text": "Behold the Man, La Ópera de Cecilia is a two-act, crossover musical comedy, in both English and Spanish, based on the true story of Cecilia Giménez and her failed 2012 restoration of the Ecce Homo fresco in Borja, Spain.",
         "source_url": "https://en.wikipedia.org/wiki/Behold_the_Man%2C_La_%C3%93pera_de_Cecilia",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "cambridge-footlights-revue": {
-      "slug": "cambridge-footlights-revue",
-      "title": "Cambridge Footlights Revue",
-      "qid": "Q5025421",
-      "enwiki": "Cambridge Footlights Revue",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/2366",
-        "wikipedia": "https://en.wikipedia.org/wiki/Cambridge_Footlights_Revue",
-        "wikidata": "https://www.wikidata.org/wiki/Q5025421"
-      },
-      "summary": {
-        "text": "The Cambridge Footlights Revue is an annual revue by the Footlights Club, a group of comedy writer-performers at the University of Cambridge.  Three of the more notable revues are detailed below.",
-        "source_url": "https://en.wikipedia.org/wiki/Cambridge_Footlights_Revue",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -338,7 +289,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1990-05-24",
         "venue": "Alley Theatre"
       },
       "awards": [],
@@ -483,7 +434,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q7457059"
       },
       "summary": {
-        "text": "Seussical, sometimes Seussical the Musical, is a musical with lyrics by Lynn Ahrens, music by Stephen Flaherty, and a story co-written by both. It is based on the works of Dr. Seuss, with most of its plot drawing from Horton Hears a Who!, Gertrude McFuzz, and Horton Hatches the Egg. The title is a portmanteau of \"Seuss\" and \"musical\". Despite a negative critical reception and significant financial losses during its initial Broadway run in 2000, Seussical has since had a revival in popularity, with two US national tours, a West End production, and numerous adaptations for schools and regional theaters.",
+        "text": "Seussical, sometimes called Seussical the Musical, is a musical with lyrics by Lynn Ahrens, music by Stephen Flaherty, and a story co-written by both. It is based on the works of Dr. Seuss, with most of its plot drawing from Horton Hears a Who!, Gertrude McFuzz, and Horton Hatches the Egg. The title is a portmanteau of \"Seuss\" and \"musical\". Despite a negative critical reception and significant financial losses during its initial Broadway run in 2000, Seussical has since had a revival in popularity, with two US national tours, a West End production, and numerous adaptations for schools and regional theaters.",
         "source_url": "https://en.wikipedia.org/wiki/Seussical",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -593,48 +544,6 @@
       "summary": {
         "text": "Sullivan and Gilbert is a jukebox musical by Ken Ludwig with music and lyrics by Gilbert and Sullivan.  Sullivan and Gilbert features over 15 Gilbert and Sullivan songs. It examines a fictional day in 1890 when the Victorian era composer and dramatist, while embroiled in their 1890 \"carpet quarrel\", are requested by Queen Victoria to present a revue of songs from their operas on short notice.\nThe musical premiered in 1983 in Milford, New Hampshire, United States, and it has been revived several times in various places in North America.",
         "source_url": "https://en.wikipedia.org/wiki/Sullivan_and_Gilbert",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "the-billy-barnes-revue": {
-      "slug": "the-billy-barnes-revue",
-      "title": "The Billy Barnes Revue",
-      "qid": "Q7718009",
-      "enwiki": "The Billy Barnes Revue",
-      "composers": [
-        {
-          "name": "Billy Barnes",
-          "qid": "Q4912155",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11346"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Billy Barnes",
-          "qid": "Q4912155",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11346"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Bob Rodgers",
-          "qid": "Q4933804"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/2029",
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Billy_Barnes_Revue",
-        "wikidata": "https://www.wikidata.org/wiki/Q7718009"
-      },
-      "summary": {
-        "text": "The Billy Barnes Revue is a 1959 musical comedy revue with music and lyrics by Billy Barnes and sketches by Bob Rodgers. The revue premiered in Los Angeles in 1959 and went on to be produced both on Broadway and Off Broadway.\nThe show is remembered for its acclaimed cast of newcomers, including Bert Convy and Ken Berry.  Barnes continued to produce successful revues in Los Angeles.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Billy_Barnes_Revue",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

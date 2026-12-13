@@ -105,30 +105,6 @@
         "modified": false
       }
     },
-    "forever-plaid": {
-      "slug": "forever-plaid",
-      "title": "Forever Plaid",
-      "qid": "Q5469434",
-      "enwiki": "Forever Plaid",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Forever_Plaid",
-        "wikidata": "https://www.wikidata.org/wiki/Q5469434"
-      },
-      "summary": {
-        "text": "Forever Plaid is an Off-Broadway musical revue written by Stuart Ross, first performed in New York in 1989 and now performed internationally.",
-        "source_url": "https://en.wikipedia.org/wiki/Forever_Plaid",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "hole": {
       "slug": "hole",
       "title": "Hole",
@@ -385,6 +361,48 @@
         "modified": false
       }
     },
+    "oh-please": {
+      "slug": "oh-please",
+      "title": "Oh, Please!",
+      "qid": "Q142213211",
+      "enwiki": "Oh, Please!",
+      "composers": [
+        {
+          "name": "Vincent Youmans",
+          "qid": "Q746951",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12607"
+        }
+      ],
+      "lyricists": [],
+      "librettists": [
+        {
+          "name": "Otto Harbach",
+          "qid": "Q1231720",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6056"
+        },
+        {
+          "name": "Anne Caldwell",
+          "qid": "Q4768205",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4167"
+        }
+      ],
+      "premiere": {
+        "date": "1926",
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/6693",
+        "wikipedia": "https://en.wikipedia.org/wiki/Oh%2C_Please!",
+        "wikidata": "https://www.wikidata.org/wiki/Q142213211"
+      },
+      "summary": {
+        "text": "Oh, Please! is a musical in two acts with music by Vincent Youmans and a libretto co-authored by Anne Caldwell and Otto Harbach that was based on the French play La Présidente (1912) by Maurice Hennequin and Pierre Veber. It premiered on Broadway at the Fulton Theatre on December 17, 1926. It ran there for a total of 75 performances; closing on February 26, 1927. It was produced by Charles Dillingham, staged by Hassard Short, and choreographed by David Bennett. The costumes and sets were designed by James Reynolds. One of the show's more successful songs was \"I Know That You Know\".\nThe cast included Beatrice Lillie as Lily Valli, Charles Purcell as Robert Vandeleur, Charles Winninger as Nicodemus Bliss, Helen Broderick as Emma Bliss, Charles Angle as Billy Lan, Robert Baldwin as Peter Perkins, Richard Bennett as Sammy Sands, Dorothie Bigelow as Marjorie Kenyon, Leon Canova as Chester Case, Kitty Kelly as Fay Follette, Gertrude McDonald as Thelma Tiffany, Lloyd Carder as Dick Mason, Cynthia MacVae as Clarice Cartier, Nick Long as Jack Gates, Irma Irving as Jane Jones, Dolores Farris as Ruth King, Charles Columbus as Buddy Trescott, James Garrett as Ted Foster, Josephine Sabel as Miss Walla Walla, Pearl Hight as Miss Fall River, Blanche Latell as Miss South Bend, Jack Wilson as Joe Dillard, and Gertrude Clemens as Miss Topeka.",
+        "source_url": "https://en.wikipedia.org/wiki/Oh%2C_Please!",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "queen-of-the-mist": {
       "slug": "queen-of-the-mist",
       "title": "Queen of the Mist",
@@ -502,30 +520,6 @@
       "summary": {
         "text": "Starship is a musical with music and lyrics by Darren Criss, and a book by Matt Lang, Nick Lang, Brian Holden, and Joe Walker.\nStarship is about an alien planet inhabited by giant insects, called Bug-World. One of these insects, named Bug, comes across a crashed human starship and becomes infatuated with the idea of becoming a Starship Ranger, and he gets his chance when a group of humans land on Bug-World in an attempt to colonize the planet.\nThe musical was performed February 11-23rd, 2011, at the Hoover-Leppen Theatre in Chicago, Illinois (this was the first StarKid stage production to not be performed on the University of Michigan campus). It was produced by StarKid Productions and directed by Matt Lang. The musical stars an ensemble cast featuring Joey Richter as the lead, Bug. The group put the entire musical up on YouTube on April 30, 2011. The musical's cast recording debuted at No. 134 on the Billboard 200 and No. 1 for Top Cast Albums.\nAn audio-only sequel, Starship: Requiem, was included as a perk for fans who contributed to Firebringer's funding and was intended to be released on Christmas of 2016 but was delayed until February 2018.",
         "source_url": "https://en.wikipedia.org/wiki/Starship_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "the-little-prince": {
-      "slug": "the-little-prince",
-      "title": "The Little Prince",
-      "qid": "Q111972944",
-      "enwiki": "The Little Prince (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Little_Prince_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q111972944"
-      },
-      "summary": {
-        "text": "The Little Prince is a theatrical production based on Antoine de Saint-Exupéry’s 1943 story The Little Prince that features dance, circus arts, video production and acrobatics. Tournié and Mouron began adapting the show for the stage in 2018. The show is directed and choreographed by Anne Tournié and ran in Paris, Dubai and Sydney before arriving on Broadway in spring 2022. The Sydney engagement marked the city's first major international production since the COVID-19 lockdown. \nCast included Lionel Zalachas as the Little Prince, co-director Chris Mouron as The Narrator, Aurélien Bednarek as The Aviator together with a large ensemble cast. The Broadway production was slated to run from March through August at the Broadway Theatre but on April 26, it announced it would close on May 8 after receiving poor reviews.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Little_Prince_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

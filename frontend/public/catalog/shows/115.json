@@ -1,37 +1,6 @@
 {
   "live": true,
   "shows": {
-    "an-evening-with-jerry-herman": {
-      "slug": "an-evening-with-jerry-herman",
-      "title": "An Evening with Jerry Herman",
-      "qid": "Q4749964",
-      "enwiki": "An Evening with Jerry Herman",
-      "composers": [
-        {
-          "name": "Jerry Herman",
-          "qid": "Q1363692",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6278"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/1560",
-        "wikipedia": "https://en.wikipedia.org/wiki/An_Evening_with_Jerry_Herman",
-        "wikidata": "https://www.wikidata.org/wiki/Q4749964"
-      },
-      "summary": {
-        "text": "An Evening with Jerry Herman is a musical revue of Jerry Herman's work and consists of songs written by him for several of his musicals and anecdotes about Herman's career.",
-        "source_url": "https://en.wikipedia.org/wiki/An_Evening_with_Jerry_Herman",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "church-basement-ladies": {
       "slug": "church-basement-ladies",
       "title": "Church Basement Ladies",
@@ -153,47 +122,6 @@
       "summary": {
         "text": "Fings Ain't Wot They Used T'be is a 1960 West End musical comedy about Cockney low-life characters in the 1950s, including spivs, prostitutes, teddy-boys and corrupt policemen. The work is  more of a play with music than a conventional musical. The original play, by Frank Norman, who though born in Bristol lived his adult life in London, was intended to be a straight theatrical piece, but was supplemented with music and lyrics by Lionel Bart, who also grew up in London's East End.",
         "source_url": "https://en.wikipedia.org/wiki/Fings_Ain't_Wot_They_Used_T'Be",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "forbidden-broadway-rude-awakening": {
-      "slug": "forbidden-broadway-rude-awakening",
-      "title": "Forbidden Broadway: Rude Awakening",
-      "qid": "Q5467306",
-      "enwiki": "Forbidden Broadway: Rude Awakening",
-      "composers": [
-        {
-          "name": "various artists",
-          "qid": "Q3108914"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Gerard Alessandrini",
-          "qid": "Q5549903",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/406896"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Gerard Alessandrini",
-          "qid": "Q5549903",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/406896"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Forbidden_Broadway%3A_Rude_Awakening",
-        "wikidata": "https://www.wikidata.org/wiki/Q5467306"
-      },
-      "summary": {
-        "text": "Forbidden Broadway: Rude Awakening is the 2007 incarnation of Gerard Alessandrini's long-running hit Off-Broadway musical revue Forbidden Broadway, which parodies notable current Broadway and Off-Broadway musicals.\nRude Awakening opened on October 2, 2007, at New York's 47th Street Theatre and closed on March 24, 2008. The show was conceived, created and written by Alessandrini and was directed by Alessandrini and Phillip George.\nThe musicals parodied in Rude Awakening include Wicked, A Chorus Line, Les Misérables, The Little Mermaid, Grey Gardens, Chicago, Spring Awakening, Jersey Boys, Spamalot and Mary Poppins.",
-        "source_url": "https://en.wikipedia.org/wiki/Forbidden_Broadway%3A_Rude_Awakening",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

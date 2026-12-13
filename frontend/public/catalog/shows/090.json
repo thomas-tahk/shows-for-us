@@ -437,30 +437,6 @@
         "modified": false
       }
     },
-    "personals": {
-      "slug": "personals",
-      "title": "Personals",
-      "qid": "Q106968340",
-      "enwiki": "Personals (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Personals_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q106968340"
-      },
-      "summary": {
-        "text": "Personals is a musical revue with comic scenes and songs about people writing and responding to newspaper personal advertisements. It is written by David Crane, Seth Friedman and Marta Kauffman, with songs by William Dreskin, Joel Phillip Friedman, Seth Friedman, Alan Menken, Stephen Schwartz and Michael Skloff.\nThe revue was first performed Off-Broadway at the Minetta Lane Theater opening in November 1985 with a cast including Jason Alexander, Laura Dean, Dee Hoty, Jeff Keller, Nancy Opel and Trey Wilson. It was nominated for the 1986 Drama Desk Award for Outstanding Musical.",
-        "source_url": "https://en.wikipedia.org/wiki/Personals_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "peter-pan-1954-musical": {
       "slug": "peter-pan-1954-musical",
       "title": "Peter Pan",

@@ -67,49 +67,6 @@
         "modified": false
       }
     },
-    "chita-rivera-the-dancer-s-life": {
-      "slug": "chita-rivera-the-dancer-s-life",
-      "title": "Chita Rivera: The Dancer's Life",
-      "qid": "Q5102192",
-      "enwiki": "Chita Rivera: The Dancer's Life",
-      "composers": [
-        {
-          "name": "Stephen Flaherty",
-          "qid": "Q3973178",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11668"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Lynn Ahrens",
-          "qid": "Q293323",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/7450"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Terrence McNally",
-          "qid": "Q1566335",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/8828"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/400386",
-        "wikipedia": "https://en.wikipedia.org/wiki/Chita_Rivera%3A_The_Dancer's_Life",
-        "wikidata": "https://www.wikidata.org/wiki/Q5102192"
-      },
-      "summary": {
-        "text": "Chita Rivera: The Dancer's Life is a musical revue based on the life of Chita Rivera, with a book by Terrence McNally, original songs by Stephen Flaherty and Lynn Ahrens, and additional songs from various other composers' catalogs. It earned Rivera her ninth Tony Award nomination (for Best Actress in a Musical).",
-        "source_url": "https://en.wikipedia.org/wiki/Chita_Rivera%3A_The_Dancer's_Life",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "dogman": {
       "slug": "dogman",
       "title": "Dogman",

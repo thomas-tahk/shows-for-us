@@ -212,6 +212,30 @@
         "modified": false
       }
     },
+    "grindr-the-opera": {
+      "slug": "grindr-the-opera",
+      "title": "Grindr: The Opera",
+      "qid": "Q141404872",
+      "enwiki": "Grindr: The Opera",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Grindr%3A_The_Opera",
+        "wikidata": "https://www.wikidata.org/wiki/Q141404872"
+      },
+      "summary": {
+        "text": "Grindr: The Opera, also known as Grindr: The Opera – An Unauthorized Parody, is a sung-through musical with a book, music and lyrics created by American composer and playwright Erik Ransom. The musical is based on the gay dating application Grindr and it satirises online dating, hookup culture and the way technology effects relationships among gay men.\nThe work personifies Grindr as a supernatural and manipulative figure who watches and intervenes in the lives of four app users. Its creators have characterised the work as like a rock operetta. After it started in the United States, the musical was put on in London, including shows at Above the Stag Theatre and the Union Theatre. The Above the Stag show won Best New Musical at the 2019 Off West End Theatre Awards.",
+        "source_url": "https://en.wikipedia.org/wiki/Grindr%3A_The_Opera",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "high-school-musical-2-on-stage": {
       "slug": "high-school-musical-2-on-stage",
       "title": "High School Musical 2: On Stage!",
@@ -294,37 +318,6 @@
       "summary": {
         "text": "Monte Cristo Jr.  was a Victorian burlesque with a libretto written by Richard Henry, a pseudonym for the writers Richard Butler and Henry Chance Newton. The score was composed by Meyer Lutz, Ivan Caryll, Hamilton Clarke, Tito Mattei, G. W. Hunt and Henry J. Leslie. The ballet and incidental dances were arranged by John D'Auban, and the theatre's musical director, Meyer Lutz, conducted. The play's doggerel verse was loosely based on The Count of Monte Cristo by Alexandre Dumas.\nThe piece was first performed under the management of George Edwardes, premiering at the Gaiety Theatre in London on 23 December 1886. Nellie Farren, E. J. Lonnen, Fred Leslie, Marion Hood and Jenny Lind appeared in the cast during the run, which ended in early October 1887. It was then toured in Britain, and the following year it was mounted in New York and toured in Australia.\nA separate musical of the same name (except with a comma after \"Cristo\") premiered on Broadway in 1919, composed by Sigmund Romberg.",
         "source_url": "https://en.wikipedia.org/wiki/Monte_Cristo_Jr._(Victorian_burlesque)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "oh-coward": {
-      "slug": "oh-coward",
-      "title": "Oh, Coward!",
-      "qid": "Q7080366",
-      "enwiki": "Oh, Coward!",
-      "composers": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/6674",
-        "wikipedia": "https://en.wikipedia.org/wiki/Oh%2C_Coward!",
-        "wikidata": "https://www.wikidata.org/wiki/Q7080366"
-      },
-      "summary": {
-        "text": "Oh, Coward! is a musical revue in two acts devised by Roderick Cook and containing music and lyrics by Noël Coward. The revue consists of two men and one woman in formal dress, performing songs based on the following themes: England, family album, travel, theatre, love and women. There are also sketches, such as  \"London Pastoral\" which tells of the joys of London in the spring, \"Family Album\" about relatives who \"were not excessively bright\", and a scene with excerpts from several of Coward's plays, such as Private Lives.\nIt ran Off-Broadway in 1972, in London in 1975 and on Broadway in 1986. Also in 1972 a revue along similar lines, Cowardy Custard played in London.",
-        "source_url": "https://en.wikipedia.org/wiki/Oh%2C_Coward!",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

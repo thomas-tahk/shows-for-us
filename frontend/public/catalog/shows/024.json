@@ -427,43 +427,6 @@
         "modified": false
       }
     },
-    "sondheim-on-sondheim": {
-      "slug": "sondheim-on-sondheim",
-      "title": "Sondheim on Sondheim",
-      "qid": "Q7560891",
-      "enwiki": "Sondheim on Sondheim",
-      "composers": [
-        {
-          "name": "Stephen Sondheim",
-          "qid": "Q153579",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12430"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "James Lapine",
-          "qid": "Q6137781",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6607"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/485091",
-        "wikipedia": "https://en.wikipedia.org/wiki/Sondheim_on_Sondheim",
-        "wikidata": "https://www.wikidata.org/wiki/Q7560891"
-      },
-      "summary": {
-        "text": "Sondheim on Sondheim is a musical revue consisting of music and lyrics written by Stephen Sondheim for his many shows.  It is conceived and directed by James Lapine.  The revue had a limited run on Broadway in 2010.",
-        "source_url": "https://en.wikipedia.org/wiki/Sondheim_on_Sondheim",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "st-louis-woman": {
       "slug": "st-louis-woman",
       "title": "St. Louis Woman",

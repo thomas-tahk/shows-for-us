@@ -1,6 +1,48 @@
 {
   "live": true,
   "shows": {
+    "a-christmas-carol": {
+      "slug": "a-christmas-carol",
+      "title": "A Christmas Carol",
+      "qid": "Q2282956",
+      "enwiki": "A Christmas Carol (musical)",
+      "composers": [
+        {
+          "name": "Alan Menken",
+          "qid": "Q317272",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12135"
+        }
+      ],
+      "lyricists": [
+        {
+          "name": "Lynn Ahrens",
+          "qid": "Q293323",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/7450"
+        }
+      ],
+      "librettists": [
+        {
+          "name": "Mike Ockrent",
+          "qid": "Q6848256",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/15804"
+        }
+      ],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(musical)",
+        "wikidata": "https://www.wikidata.org/wiki/Q2282956"
+      },
+      "summary": {
+        "text": "A Christmas Carol is a musical with music by Alan Menken, lyrics by Lynn Ahrens, and book by Mike Ockrent and Lynn Ahrens. The musical is based on Charles Dickens' 1843 novella of the same name. The show was presented annually at New York City's Theater at Madison Square Garden from December 1, 1994, to December 27, 2003.",
+        "source_url": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "evil-dead-the-musical": {
       "slug": "evil-dead-the-musical",
       "title": "Evil Dead The Musical",
@@ -37,30 +79,6 @@
       "summary": {
         "text": "Evil Dead: The Musical is a rock musical based on the Evil Dead franchise. First performed on stage in 2003 at the Tranzac club in Toronto, Ontario, the show instantly became a hit and eventually moved on to an off-Broadway run in 2006 at the New World Stages. Many regional productions of the show have been performed all over the world. Critics praised the show and one critic for The New York Times even hailed the musical as \"the next The Rocky Horror Show\".",
         "source_url": "https://en.wikipedia.org/wiki/Evil_Dead_The_Musical",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "joseph-mccarthy-is-alive-and-living-in-dade-county": {
-      "slug": "joseph-mccarthy-is-alive-and-living-in-dade-county",
-      "title": "Joseph McCarthy is Alive and Living in Dade County",
-      "qid": "Q116814451",
-      "enwiki": "Joseph McCarthy is Alive and Living in Dade County",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Joseph_McCarthy_is_Alive_and_Living_in_Dade_County",
-        "wikidata": "https://www.wikidata.org/wiki/Q116814451"
-      },
-      "summary": {
-        "text": "Joseph McCarthy is Alive and Living in Dade County is a 1977 musical revue featuring sketches, compositions, and lyrics by Ray Scantlin. It premiered on August 8, 1977, at the Caliboard Theater in Los Angeles.",
-        "source_url": "https://en.wikipedia.org/wiki/Joseph_McCarthy_is_Alive_and_Living_in_Dade_County",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -239,7 +257,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1982",
         "venue": null
       },
       "awards": [],
@@ -275,6 +293,30 @@
       "summary": {
         "text": "Pearls Before Swine is an Australian musical with book and lyrics by Dennis Watkins and music by Chris Harriott. Billed as \"in the tradition of South Pacific and Apocalypse Now\", it is a satirical take on Australia's involvement in the Vietnam War, suggesting that one of the world's worst cabaret entertainers, Lamont Cranston, was responsible for the My Lai Massacre.",
         "source_url": "https://en.wikipedia.org/wiki/Pearls_Before_Swine_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "plantation-revue": {
+      "slug": "plantation-revue",
+      "title": "Plantation Revue",
+      "qid": "Q115945800",
+      "enwiki": "Plantation Revue",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Plantation_Revue",
+        "wikidata": "https://www.wikidata.org/wiki/Q115945800"
+      },
+      "summary": {
+        "text": "Plantation Revue was a 1922 revue put together by Lew Leslie, featuring some of the more popular musical numbers and comedy acts that he had hired at Harlem's Plantation Club.\nThe original revue underwent other versions, with minor or major changes to the cast: Dover Street to Dixie (pairing-up with a British production in London); Dixie to Broadway (pairing-up with a one-act white revue) and Dixie to Paris.",
+        "source_url": "https://en.wikipedia.org/wiki/Plantation_Revue",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -379,31 +421,6 @@
         "modified": false
       }
     },
-    "the-follies-of-1907": {
-      "slug": "the-follies-of-1907",
-      "title": "The Follies of 1907",
-      "qid": "Q18668690",
-      "enwiki": "The Follies of 1907",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/9579",
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Follies_of_1907",
-        "wikidata": "https://www.wikidata.org/wiki/Q18668690"
-      },
-      "summary": {
-        "text": "The Follies of 1907 is a 1907 musical revue which was conceived and produced by Florenz Ziegfeld Jr. The first of two dozen theatrical revues that are collectively known as the Ziegfeld Follies, the work featured material written by a variety of individuals, including music by Seymour Furth, E. Ray Goetz, Gus Edwards, Billy Gaston, Jean Schwartz, Silvio Hein, Matt Woodward and Gertrude Hoffman; lyrics by Vincent Bryan, Edgar Selden, Will D. Cobb, Billy Gaston, William Jerome, Matt Woodward, Martin Brown and Paul West; and comic and dramatic sketches by Harry B. Smith used in-between and around the musical numbers; Smith also served as head lyricist. Herbert Gresham staged the production, and Max Hoffman, Sr. served as the musical director.\nThe Follies of 1907 premiered at the Savoy Theatre in Atlantic City, New Jersey, on July 3, 1907, for tryout performances prior to its presentation on Broadway. The revue premiered on Broadway at the Olympia Theatre on July 8, 1907. For these performances the Olympia Theatre was renamed the Jardin de Paris, after the Parisian theatre that housed the Moulin Rouge, a reflection of the Follies pulling inspiration from the Paris stage. It ran until November 10, 1907, transferring to two other theatres, and playing for 79 performances. The production included entertainers from vaudeville, such as singer Emma Carus, actresses Grace La Rue and Lillian Lee, actor Charley Ross, comediennes Florence Tempest and Harry Watson Jr., dancer Mademoiselle Dazie, and the troupe of chorus girls from Anna Held's touring company, among others.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Follies_of_1907",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "the-girl-of-my-dreams": {
       "slug": "the-girl-of-my-dreams",
       "title": "The Girl of My Dreams",
@@ -460,30 +477,6 @@
       "summary": {
         "text": "The Musical of Musicals (The Musical!) is a musical by Joanne Bogart and Eric Rockwell. It has five acts, each of which is a short musical parodying (and paying homage to) the style of an American or British musical theater composer or composer/lyricist team, all dealing with roughly the same classic melodrama plot: \"I can't pay the rent!\"\nThe musical premiered off-Broadway in 2003 at the York Theatre.  It again played off-Broadway in 2005 at the Dodger Stages V with the same cast.  It also had a production on London's West End, in Australia (Canberra - 2009 and February 2010) as well as numerous productions in U.S. regional theaters and in Canada.",
         "source_url": "https://en.wikipedia.org/wiki/The_Musical_of_Musicals_(The_Musical!)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "the-ring": {
-      "slug": "the-ring",
-      "title": "The Ring",
-      "qid": "Q85865438",
-      "enwiki": "The Ring (ballet)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Ring_(ballet)",
-        "wikidata": "https://www.wikidata.org/wiki/Q85865438"
-      },
-      "summary": {
-        "text": "The Ring (Russian: Ринг) is a ballet staged by choreographer Alexei Miroshnichenko and the musical group 2H Company (Ilya Baramia, Alexander Zaitsev and Mikhail Fenichev) with the participation of beatboxer Sergei Galunenko. The premiere took place in April 2007 at the Mariinsky Theatre in St. Petersburg. Many publications called The Ring the world's first rap ballet. The choreographer and musicians were awarded the Sobaka.ru TOP 50 award.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Ring_(ballet)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

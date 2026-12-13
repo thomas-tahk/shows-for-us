@@ -300,30 +300,6 @@
         "modified": false
       }
     },
-    "hello-muddah-hello-faddah": {
-      "slug": "hello-muddah-hello-faddah",
-      "title": "Hello Muddah, Hello Faddah!",
-      "qid": "Q5708822",
-      "enwiki": "Hello Muddah, Hello Faddah! (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Hello_Muddah%2C_Hello_Faddah!_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q5708822"
-      },
-      "summary": {
-        "text": "Hello Muddah, Hello Fadduh! is a musical revue based on the song \"Hello Muddah, Hello Fadduh\" by Allan Sherman and Lou Busch. It is the life story of Barry Brockman (Darrin Barker) and his lifelong sweetheart Sarah Jackman (Eliza Jane Scott) from birth to early education, summer camp to marriage, and parenthood in suburban New York to Florida retirement.  Songs include the title song, \"Harvey and Sheila\" (to the tune of \"Hava Nagila\"), and \"Glory, Glory Harry Lewis\" (\"Battle Hymn of the Republic\").",
-        "source_url": "https://en.wikipedia.org/wiki/Hello_Muddah%2C_Hello_Faddah!_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "into-the-hoods": {
       "slug": "into-the-hoods",
       "title": "Into the Hoods",
@@ -445,7 +421,13 @@
           "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/5813"
         }
       ],
-      "lyricists": [],
+      "lyricists": [
+        {
+          "name": "Ira Gershwin",
+          "qid": "Q61059",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12885"
+        }
+      ],
       "librettists": [
         {
           "name": "Morrie Ryskind",
@@ -582,7 +564,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1948",
         "venue": null
       },
       "awards": [],

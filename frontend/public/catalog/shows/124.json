@@ -33,7 +33,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q4646461"
       },
       "summary": {
-        "text": "9 to 5: The Musical is a musical based on the 1980 film of the same name, with music and lyrics by Dolly Parton. It features a book by Patricia Resnick, based on the screenplay by Resnick and Colin Higgins. The musical premiered in Los Angeles in September 2008, and opened on Broadway in April 2009. It received 15 Drama Desk Award nominations, the most received by a production in a single year, as well as four Tony Awards nominations. The Broadway production however was short-lived, closing in September 2009. A national tour of the US was launched in 2010, followed by a UK premiere in 2012. It opened in the West End in February 2019 and then launched a UK Tour in 2021.",
+        "text": "9 to 5: The Musical is a musical based on the 1980 film of the same name, with music and lyrics by Dolly Parton. It features a book by Patricia Resnick, based on the screenplay by Resnick and Colin Higgins. The musical premiered in Los Angeles in September 2008, and opened on Broadway in April 2009. It received 15 Drama Desk Award nominations, the most received by a production in a single year, as well as four Tony Awards nominations. The Broadway production however was short-lived, closing in September 2009. A national tour of the US was launched in 2010, followed by a UK premiere in 2012. It opened in the West End in February 2019 and then launched a UK Tour in 2021. In its 2026/27 season, Encore! Musicals Berlin e.V. will performe the show in Berlin.",
         "source_url": "https://en.wikipedia.org/wiki/9_to_5_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -118,6 +118,30 @@
       "summary": {
         "text": "Enter the Guardsman is a musical based on Ferenc Molnár's play The Guardsman, with music by Craig Bohmler, lyrics by Marion Adler, and a book by Scott Wentworth.\nThe story concerns an actor who tests his actress wife's love by sending her roses as a secret admirer and disguising himself as a guardsman to seduce her.\nEnter the Guardsman won the first Musical of the Year competition in Aarhus, Denmark in 1996. The musical was then presented in 1997 at London's Donmar Warehouse, under a sponsorship between Donmar and the Useful Group. It was nominated for the Olivier Award for Best New Musical in 1998. In 1999, Enter the Guardsman premiered in the U.S. at the New Jersey Shakespeare Festival. A limited engagement of fifteen performances subsequently took place at the Dimson Theater in New York City in 2000.",
         "source_url": "https://en.wikipedia.org/wiki/Enter_the_Guardsman",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "figaro-an-original-musical": {
+      "slug": "figaro-an-original-musical",
+      "title": "Figaro: An Original Musical",
+      "qid": "Q131176832",
+      "enwiki": "Figaro: An Original Musical",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Figaro%3A_An_Original_Musical",
+        "wikidata": "https://www.wikidata.org/wiki/Q131176832"
+      },
+      "summary": {
+        "text": "Figaro: An Original Musical is an original musical with music, lyrics, and book by Ashley Jana.\nDevelopment for the musical was announced in April 2023 when Figaro presented to the Broadway Shark Tank.",
+        "source_url": "https://en.wikipedia.org/wiki/Figaro%3A_An_Original_Musical",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -519,37 +543,6 @@
         "modified": false
       }
     },
-    "sweet-and-low": {
-      "slug": "sweet-and-low",
-      "title": "Sweet and Low",
-      "qid": "Q7655601",
-      "enwiki": "Sweet and Low (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "David Freedman",
-          "qid": "Q4492744",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4983"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/8471",
-        "wikipedia": "https://en.wikipedia.org/wiki/Sweet_and_Low_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q7655601"
-      },
-      "summary": {
-        "text": "Sweet and Low is a musical revue produced by Billy Rose and starring James Barton, Fanny Brice, George Jessel, and Arthur Treacher.  It features sketches by David Freedman and songs by various composers and lyricists.\nThe 1930 Broadway production was directed by Alexander Leftwich and choreographed by Danny Dare, with additional dances staged by Busby Berkeley. Scenic design was by Jo Mielziner. It ran for a week at the Majestic Theatre in Brooklyn before opening on November 17, 1930, at Chanin's 46th Street Theatre, where it ran for 184 performances. Although it rarely sold out, Rose transferred it to the 44th Street Theatre, where it was more successful at the box office.",
-        "source_url": "https://en.wikipedia.org/wiki/Sweet_and_Low_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "the-addams-family": {
       "slug": "the-addams-family",
       "title": "The Addams Family",
@@ -651,31 +644,6 @@
       "summary": {
         "text": "The Merchants of Bollywood is an Australian musical written and directed by Toby Gough.  The show is about the history of the Bollywood film industry, and it is named after Hiralalji Merchant and his grand daughter Vaibhavi Merchant, two notable Indian choreographers. The set and lighting design was by Liz Berry and the costumes were designed by Falguni Thakore and Bipin. The musical has been described as \"an Indian version of the Billy Elliot story\" and is choreographed by Vaibhavi Merchant. It was the first ever Bollywood production to tour straight from Film City in Mumbai.  When the show reached Australia in February 2008, there had been 400 performances seen by 500,000 patrons. The show toured the United Kingdom, various parts of Europe, the United States, Australia, Canada and various parts of Asia.",
         "source_url": "https://en.wikipedia.org/wiki/The_Merchants_of_Bollywood",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "the-passing-show": {
-      "slug": "the-passing-show",
-      "title": "The Passing Show",
-      "qid": "Q7756248",
-      "enwiki": "The Passing Show",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": "1894",
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/10751",
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Passing_Show",
-        "wikidata": "https://www.wikidata.org/wiki/Q7756248"
-      },
-      "summary": {
-        "text": "The Passing Show was a musical revue in three acts, billed as a \"topical extravaganza\", with a book and lyrics by Sydney Rosenfeld and music by Ludwig Engländer and various other composers.  It featured spoofs of theatrical productions of the past season.  The show was presented in 1894 by George Lederer at the Casino Theatre. It was one of the first musical revues on Broadway and led the fashion for such productions.  The Casino Theatre produced a revue each summer thereafter for several seasons.\nIn 1912, Lee and Jacob J. Shubert began an annual series of elaborate Broadway revues using the name The Passing Show of 19XX, designed to compete with the popular Ziegfeld Follies.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Passing_Show",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

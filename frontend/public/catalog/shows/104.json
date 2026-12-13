@@ -33,7 +33,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1934",
         "venue": null
       },
       "awards": [
@@ -328,80 +328,6 @@
         "modified": false
       }
     },
-    "sophisticated-ladies": {
-      "slug": "sophisticated-ladies",
-      "title": "Sophisticated Ladies",
-      "qid": "Q1146114",
-      "enwiki": "Sophisticated Ladies",
-      "composers": [
-        {
-          "name": "Duke Ellington",
-          "qid": "Q4030",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11631"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "Donald McKayle",
-          "qid": "Q5294846",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/89437"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/8190",
-        "wikipedia": "https://en.wikipedia.org/wiki/Sophisticated_Ladies",
-        "wikidata": "https://www.wikidata.org/wiki/Q1146114"
-      },
-      "summary": {
-        "text": "Sophisticated Ladies is a musical revue based on the music of Duke Ellington. The revue ran on Broadway in 1981–83, earning two awards and eight nominations at the 35th Tony Awards.",
-        "source_url": "https://en.wikipedia.org/wiki/Sophisticated_Ladies",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "sugar-babies": {
-      "slug": "sugar-babies",
-      "title": "Sugar Babies",
-      "qid": "Q7634746",
-      "enwiki": "Sugar Babies (musical)",
-      "composers": [
-        {
-          "name": "Jimmy McHugh",
-          "qid": "Q1283031",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12130"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Dorothy Fields",
-          "qid": "Q435241",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/5113"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/8396",
-        "wikipedia": "https://en.wikipedia.org/wiki/Sugar_Babies_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q7634746"
-      },
-      "summary": {
-        "text": "Sugar Babies is a musical revue conceived by Ralph G. Allen and Harry Rigby, with music by Jimmy McHugh, and lyrics by Dorothy Fields, Al Dubin and various others. The show is a tribute to the old burlesque era.  (The show's name is taken from one of many shows on the old Mutual Burlesque wheel of the Roaring Twenties.) First produced in 1979 on Broadway and running nearly three years, the revue attracted warm notices and was given subsequent touring productions.",
-        "source_url": "https://en.wikipedia.org/wiki/Sugar_Babies_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "the-bodyguard": {
       "slug": "the-bodyguard",
       "title": "The Bodyguard",
@@ -411,7 +337,7 @@
       "lyricists": [],
       "librettists": [],
       "premiere": {
-        "date": null,
+        "date": "2012",
         "venue": "Adelphi Theatre"
       },
       "awards": [],
@@ -424,30 +350,6 @@
       "summary": {
         "text": "The Bodyguard is a 2012 stage musical with a book by Alexander Dinelaris, based on the 1992 film The Bodyguard, with the score featuring songs recorded by Whitney Houston including \"One Moment in Time\", \"I Wanna Dance with Somebody\" and her pop version of Dolly Parton's \"I Will Always Love You\". The show began previews at the Adelphi Theatre in London's West End, on 6 November 2012, and officially opened on 5 December 2012.",
         "source_url": "https://en.wikipedia.org/wiki/The_Bodyguard_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "this-is-the-army": {
-      "slug": "this-is-the-army",
-      "title": "This Is the Army",
-      "qid": "Q104792049",
-      "enwiki": "This Is the Army (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/This_Is_the_Army_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q104792049"
-      },
-      "summary": {
-        "text": "This Is The Army is an American musical revue in two acts, designed to boost morale in the U.S. during World War II, with a book by James McColl and music and lyrics by Irving Berlin. It was produced by the U.S. Army on Broadway in 1942, with a cast of U.S. soldiers, for the benefit of the Army Emergency Relief Fund.",
-        "source_url": "https://en.wikipedia.org/wiki/This_Is_the_Army_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

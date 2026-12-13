@@ -165,42 +165,6 @@
         "modified": false
       }
     },
-    "diamonds": {
-      "slug": "diamonds",
-      "title": "Diamonds",
-      "qid": "Q5271000",
-      "enwiki": "Diamonds (musical)",
-      "composers": [
-        {
-          "name": "Gerard Alessandrini",
-          "qid": "Q5549903",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/406896"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "Bud Abbott",
-          "qid": "Q23888",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/84204"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Diamonds_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q5271000"
-      },
-      "summary": {
-        "text": "Diamonds is a musical revue  about baseball. The book and music were created by many writers, composers, and lyricists. Among them were Ellen Fitzhugh, Roy Blount, Jr., Alan Zweibel, and John Weidman (book); and Larry Grossman, Comden and Green, Howard Ashman, Alan Menken, Kander and Ebb, and Cy Coleman, music.\nThe musical ran Off Broadway at the Circle in the Square Downtown theater, beginning on December 16, 1984, and closing on March 31, 1985, after 122 performances.  The production was directed by Broadway veteran Harold Prince. The cast included Loni Ackerman, Susan Bigelow, Jackée Harry, Scott Holmes, Dick Latessa, Dwayne Markee, Wade Raley, Larry Riley, Nestor Serrano, Gordon Stanley and Chip Zien.\nThe musical won the Outer Critics Circle Award for Best Set Design, by Tony Straiges.",
-        "source_url": "https://en.wikipedia.org/wiki/Diamonds_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "jean-seberg": {
       "slug": "jean-seberg",
       "title": "Jean Seberg",
@@ -379,37 +343,6 @@
       "summary": {
         "text": "Purple Rain is a stage musical based on the 1984 film Purple Rain, featuring music and lyrics by Prince. The musical is adapted from the original screenplay by Albert Magnoli and William Blinn. The Minneapolis production featured a book by Branden Jacobs-Jenkins and was directed by Lileana Blain-Cruz, while the Broadway production will feature a new book by Peter Duchan and be directed by Saheem Ali. Ebony Williams choreographed the Minneapolis production and will continue with the Broadway production. The musical features music supervision, arrangements, and orchestrations by Jason Michael Webb.\nThe musical had its world-premiere pre-Broadway engagement at the State Theatre in Minneapolis, Minnesota, beginning previews on October 16, 2025, and officially opening on November 5, 2025. The production played its final performance on November 23, 2025. A Broadway production at the Majestic Theatre will begin previews on March 12, 2027, before officially opening on April 12, 2027.",
         "source_url": "https://en.wikipedia.org/wiki/Purple_Rain_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "side-by-side-by-sondheim": {
-      "slug": "side-by-side-by-sondheim",
-      "title": "Side by Side by Sondheim",
-      "qid": "Q7508319",
-      "enwiki": "Side by Side by Sondheim",
-      "composers": [
-        {
-          "name": "Stephen Sondheim",
-          "qid": "Q153579",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12430"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/7993",
-        "wikipedia": "https://en.wikipedia.org/wiki/Side_by_Side_by_Sondheim",
-        "wikidata": "https://www.wikidata.org/wiki/Q7508319"
-      },
-      "summary": {
-        "text": "Side by Side by Sondheim is a musical revue featuring the songs of composer Stephen Sondheim. Its title is derived from the song \"Side by Side by Side\" from Company.",
-        "source_url": "https://en.wikipedia.org/wiki/Side_by_Side_by_Sondheim",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
