@@ -50,35 +50,6 @@
         "modified": false
       }
     },
-    "bats": {
-      "slug": "bats",
-      "title": "Bats",
-      "qid": "Q4869620",
-      "enwiki": "Bats (musical)",
-      "composers": [
-        {
-          "name": "Ian Dorricott",
-          "qid": "Q5981428"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Bats_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q4869620"
-      },
-      "summary": {
-        "text": "Ian J. Dorricott (born 1949 in Brisbane, Australia) is an Australian composer for school music texts and stage musicals.\nDorricott attended West Bundaberg State School, Bundaberg State High School and the University of Queensland. He earned a B. A. (Hons.)/B. Music and A. Music from the University of Queensland in 1971. His teaching experience includes Yeronga High School, Brisbane Girls Grammar School and St Joseph's College, Gregory Terrace.",
-        "source_url": "https://en.wikipedia.org/wiki/Bats_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "chu-chem": {
       "slug": "chu-chem",
       "title": "Chu Chem",

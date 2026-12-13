@@ -267,29 +267,6 @@
           "role": "lyricist"
         }
       ]
-    },
-    "Q8704": {
-      "qid": "Q8704",
-      "name": "Walt Disney",
-      "enwiki": "Walt Disney",
-      "description": "American animator, producer, director, screenwriter, voice actor and entrepreneur, founder of The Walt Disney Company (1901–1966)",
-      "image": {
-        "commons_file": "Walt Disney 1946.JPG",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Walt_Disney_1946.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Boy Scouts of America",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Walt_Disney_1946.JPG"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q8704",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Walt_Disney",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "on-the-record",
-          "role": "lyricist"
-        }
-      ]
     }
   }
 }

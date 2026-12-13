@@ -81,10 +81,6 @@
           "role": "composer"
         },
         {
-          "slug": "on-the-record",
-          "role": "composer"
-        },
-        {
           "slug": "tammy-faye",
           "role": "composer"
         },
@@ -119,22 +115,6 @@
           "slug": "next-to-normal",
           "role": "cast",
           "character": "Gabe"
-        }
-      ]
-    },
-    "Q3218086": {
-      "qid": "Q3218086",
-      "name": "Larry Morey",
-      "enwiki": "Larry Morey",
-      "description": "American lyricist and screenwriter (1905-1971)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q3218086",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Larry_Morey",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "on-the-record",
-          "role": "lyricist"
         }
       ]
     },

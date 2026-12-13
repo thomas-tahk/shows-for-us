@@ -1,43 +1,6 @@
 {
   "live": true,
   "shows": {
-    "as-thousands-cheer": {
-      "slug": "as-thousands-cheer",
-      "title": "As Thousands Cheer",
-      "qid": "Q4803025",
-      "enwiki": "As Thousands Cheer",
-      "composers": [
-        {
-          "name": "Irving Berlin",
-          "qid": "Q128746",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6452"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "Moss Hart",
-          "qid": "Q728876",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6153"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/1705",
-        "wikipedia": "https://en.wikipedia.org/wiki/As_Thousands_Cheer",
-        "wikidata": "https://www.wikidata.org/wiki/Q4803025"
-      },
-      "summary": {
-        "text": "As Thousands Cheer is a revue with a book by Moss Hart and music and lyrics by Irving Berlin, first performed in 1933. The revue contained satirical sketches and witty or poignant musical numbers, several of which became standards, including \"Heat Wave\", \"Easter Parade\" and \"Harlem on my Mind\". The sketches were loosely based on the news and the lives and affairs of the rich and famous, as well as other prominent personalities of the day, such as Joan Crawford, John D. Rockefeller Jr., Noël Coward, Josephine Baker, and Aimee Semple McPherson.",
-        "source_url": "https://en.wikipedia.org/wiki/As_Thousands_Cheer",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "boys-own-mcbeth": {
       "slug": "boys-own-mcbeth",
       "title": "Boys Own McBeth",

@@ -123,6 +123,27 @@ describe('tuning (#65): general text rules', () => {
   })
 })
 
+describe('tuning round 2 (#65)', () => {
+  it('"musical numbers" is no musical signal; a revue is dropped', () => {
+    expect(classifyShow('Foo was a 1922 revue featuring popular musical numbers and comedy acts.', false, 'Bar')).toBe('text-drop')
+  })
+  it('a self-described musical revue/film drops even if a later sentence says "the musical"', () => {
+    expect(classifyShow('Foo is a musical revue in two acts. The musical contained songs by Bar.', false, 'Baz')).toBe('text-drop')
+    expect(classifyShow('Foo is a stage musical based on the 1980 musical film of the same name.', false, 'Baz')).toBe('text-keep')
+  })
+  it.each([
+    'Jo Bloggs (born 1949) is an Australian composer for stage musicals.',
+    'Jo Bloggs (born 1945) is a modern Russian composer. He wrote musicals.',
+    'Jo Bloggs is an English musician and songwriter.',
+  ])('a person intro drops, even if it mentions musicals: %s', (text) => {
+    expect(classifyShow(text, false, 'Foo')).toBe('text-drop')
+  })
+  it('"is a musical by composer X" is not a person intro', () => {
+    expect(classifyShow('Foo is a Hungarian musical by composer Bar.', true, 'Baz')).toBe('text-keep')
+    expect(classifyShow('Foo is a one-act musical by composer Bar and librettist Baz.', false, 'Q')).toBe('text-keep')
+  })
+})
+
 describe('listing keeps everything and reports excludedByClass', () => {
   it('parses the boolean; missing means false', async () => {
     const f: Fetcher = async () => ({ results: { bindings: [bind('Q1', 'A', 'true'), bind('Q2', 'B', 'false'), bind('Q3', 'C')] } })

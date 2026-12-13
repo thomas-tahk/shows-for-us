@@ -1,37 +1,6 @@
 {
   "live": true,
   "people": {
-    "Q16221741": {
-      "qid": "Q16221741",
-      "name": "Jeremy Gable",
-      "enwiki": "Jeremy Gable",
-      "description": "American writer",
-      "image": {
-        "commons_file": "JeremyGablePTC.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/JeremyGablePTC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 4.0",
-        "author": "Jennnosek",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:JeremyGablePTC.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q16221741",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Jeremy_Gable",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "giant-green-lizard-the-musical",
-          "role": "composer"
-        },
-        {
-          "slug": "giant-green-lizard-the-musical",
-          "role": "librettist"
-        },
-        {
-          "slug": "giant-green-lizard-the-musical",
-          "role": "lyricist"
-        }
-      ]
-    },
     "Q16749832": {
       "qid": "Q16749832",
       "name": "Jack McGowan",
