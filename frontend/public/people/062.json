@@ -1,0 +1,221 @@
+{
+  "live": true,
+  "people": {
+    "Q189015": {
+      "qid": "Q189015",
+      "name": "Ruggero Leoncavallo",
+      "enwiki": "Ruggero Leoncavallo",
+      "description": "Italian composer (1857–1919)",
+      "image": {
+        "commons_file": "Zonder titel PK-F-MM.5862 - recto.tiff",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Zonder_titel_PK-F-MM.5862_-_recto.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Schaarwächter, J.C. (1847-1904)",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zonder_titel_PK-F-MM.5862_-_recto.tiff"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q189015",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ruggero_Leoncavallo",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "are-you-there",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2071": {
+      "qid": "Q2071",
+      "name": "David Lynch",
+      "enwiki": "David Lynch",
+      "description": "American filmmaker (1946–2025)",
+      "image": {
+        "commons_file": "David Lynch at the 1990 Emmy Awards.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/David_Lynch_at_the_1990_Emmy_Awards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Alan Light",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Lynch_at_the_1990_Emmy_Awards.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2071",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Lynch",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "industrial-symphony-no-1",
+          "role": "composer"
+        },
+        {
+          "slug": "industrial-symphony-no-1",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2808": {
+      "qid": "Q2808",
+      "name": "Elton John",
+      "enwiki": "Elton John",
+      "description": "British singer, songwriter and musician (born 1947)",
+      "image": {
+        "commons_file": "Elton John 2023.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Elton_John_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Raph_PH",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Elton_John_2023.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2808",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Elton_John",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "aida",
+          "role": "composer"
+        },
+        {
+          "slug": "billy-elliot-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "lestat",
+          "role": "composer"
+        },
+        {
+          "slug": "on-the-record",
+          "role": "composer"
+        },
+        {
+          "slug": "tammy-faye",
+          "role": "composer"
+        },
+        {
+          "slug": "the-devil-wears-prada",
+          "role": "composer"
+        },
+        {
+          "slug": "the-lion-king",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3218086": {
+      "qid": "Q3218086",
+      "name": "Larry Morey",
+      "enwiki": "Larry Morey",
+      "description": "American lyricist and screenwriter (1905-1971)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3218086",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Larry_Morey",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "on-the-record",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3295377": {
+      "qid": "Q3295377",
+      "name": "Martin Charnin",
+      "enwiki": "Martin Charnin",
+      "description": "American lyricist, writer, and theatre director (1934–2019)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3295377",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Martin_Charnin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "annie",
+          "role": "lyricist"
+        },
+        {
+          "slug": "annie-warbucks",
+          "role": "lyricist"
+        },
+        {
+          "slug": "hot-spot",
+          "role": "lyricist"
+        },
+        {
+          "slug": "i-remember-mama",
+          "role": "lyricist"
+        },
+        {
+          "slug": "mata-hari-1967-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-first",
+          "role": "lyricist"
+        },
+        {
+          "slug": "two-by-two",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q548359": {
+      "qid": "Q548359",
+      "name": "Jiří Šlitr",
+      "enwiki": "Jiří Šlitr",
+      "description": "Czech actor, composer, pianist, artist and singer (1924-1969)",
+      "image": {
+        "commons_file": "Jiří Šlitr (ČTK, c. 1965).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ji%C5%99%C3%AD_%C5%A0litr_%28%C4%8CTK%2C_c._1965%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ji%C5%99%C3%AD_%C5%A0litr_(%C4%8CTK,_c._1965).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q548359",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ji%C5%99%C3%AD_%C5%A0litr",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dobre-placena-prochazka",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5541379": {
+      "qid": "Q5541379",
+      "name": "George Kleinsinger",
+      "enwiki": "George Kleinsinger",
+      "description": "American composer and conductor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5541379",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Kleinsinger",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shinbone-alley",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7436354": {
+      "qid": "Q7436354",
+      "name": "Scott Frankel",
+      "enwiki": "Scott Frankel",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7436354",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Scott_Frankel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "far-from-heaven",
+          "role": "composer"
+        },
+        {
+          "slug": "grey-gardens",
+          "role": "composer"
+        },
+        {
+          "slug": "war-paint",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

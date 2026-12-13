@@ -1,0 +1,368 @@
+{
+  "live": true,
+  "people": {
+    "Q1281750": {
+      "qid": "Q1281750",
+      "name": "Meredith Willson",
+      "enwiki": "Meredith Willson",
+      "description": "American composer, conductor, musical arranger, flautist, bandleader and playwright (1902-1984)",
+      "image": {
+        "commons_file": "Meredith Willson 1967.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Meredith_Willson_1967.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Rogers & Cowan-publicity agency in Beverly Hills",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Meredith_Willson_1967.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1281750",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Meredith_Willson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "here-s-love",
+          "role": "composer"
+        },
+        {
+          "slug": "here-s-love",
+          "role": "librettist"
+        },
+        {
+          "slug": "here-s-love",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-music-man",
+          "role": "composer"
+        },
+        {
+          "slug": "the-music-man",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-music-man",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-unsinkable-molly-brown",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1506831": {
+      "qid": "Q1506831",
+      "name": "George Abbott",
+      "enwiki": "George Abbott",
+      "description": "American writer and director (1887-1995)",
+      "image": {
+        "commons_file": "George Abbott 1928 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/George_Abbott_1928_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Theatre Magazine Company; Wide World, photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Abbott_1928_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1506831",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Abbott",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-tree-grows-in-brooklyn",
+          "role": "librettist"
+        },
+        {
+          "slug": "anya",
+          "role": "librettist"
+        },
+        {
+          "slug": "damn-yankees",
+          "role": "librettist"
+        },
+        {
+          "slug": "flora-the-red-menace",
+          "role": "librettist"
+        },
+        {
+          "slug": "music-is",
+          "role": "librettist"
+        },
+        {
+          "slug": "new-girl-in-town",
+          "role": "librettist"
+        },
+        {
+          "slug": "on-your-toes",
+          "role": "librettist"
+        },
+        {
+          "slug": "tenderloin",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-boys-from-syracuse",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-pajama-game",
+          "role": "librettist"
+        },
+        {
+          "slug": "where-s-charley",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1671519": {
+      "qid": "Q1671519",
+      "name": "Thomas Zaufke",
+      "enwiki": null,
+      "description": "German composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1671519",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "grimm",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q293323": {
+      "qid": "Q293323",
+      "name": "Lynn Ahrens",
+      "enwiki": "Lynn Ahrens",
+      "description": "American writer and lyricist (born 1948)",
+      "image": {
+        "commons_file": "LynnAhrens-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/LynnAhrens-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LynnAhrens-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q293323",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lynn_Ahrens",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-christmas-carol-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "a-man-of-no-importance",
+          "role": "lyricist"
+        },
+        {
+          "slug": "anastasia",
+          "role": "lyricist"
+        },
+        {
+          "slug": "chita-rivera-the-dancer-s-life",
+          "role": "lyricist"
+        },
+        {
+          "slug": "dessa-rose",
+          "role": "librettist"
+        },
+        {
+          "slug": "dessa-rose",
+          "role": "lyricist"
+        },
+        {
+          "slug": "lucky-stiff",
+          "role": "librettist"
+        },
+        {
+          "slug": "lucky-stiff",
+          "role": "lyricist"
+        },
+        {
+          "slug": "marie-dancing-still",
+          "role": "lyricist"
+        },
+        {
+          "slug": "my-favorite-year",
+          "role": "lyricist"
+        },
+        {
+          "slug": "once-on-this-island",
+          "role": "librettist"
+        },
+        {
+          "slug": "once-on-this-island",
+          "role": "lyricist"
+        },
+        {
+          "slug": "ragtime",
+          "role": "lyricist"
+        },
+        {
+          "slug": "rocky-the-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "seussical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-glorious-ones",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-glorious-ones",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3178843": {
+      "qid": "Q3178843",
+      "name": "Jim Jacobs",
+      "enwiki": "Jim Jacobs",
+      "description": "American composer, lyricist, and writer for the theatre",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3178843",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jim_Jacobs",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "grease",
+          "role": "librettist"
+        },
+        {
+          "slug": "grease",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4679169": {
+      "qid": "Q4679169",
+      "name": "Adam Guettel",
+      "enwiki": "Adam Guettel",
+      "description": "American composer (born 1964)",
+      "image": {
+        "commons_file": "Adam Guettel (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Adam_Guettel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "ASOASO2015",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adam_Guettel_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4679169",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Adam_Guettel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "floyd-collins",
+          "role": "composer"
+        },
+        {
+          "slug": "floyd-collins",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-light-in-the-piazza",
+          "role": "composer"
+        },
+        {
+          "slug": "the-light-in-the-piazza",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4707314": {
+      "qid": "Q4707314",
+      "name": "Alan Melville",
+      "enwiki": "Alan Melville (writer)",
+      "description": "English broadcaster, writer, playwright and wit (1910–1983)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4707314",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_Melville_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gay-s-the-word",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q543613": {
+      "qid": "Q543613",
+      "name": "Michel Berger",
+      "enwiki": "Michel Berger",
+      "description": "French singer and songwriter (1947–1992)",
+      "image": {
+        "commons_file": "Michel Berger.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Michel_Berger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "François Alquier",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michel_Berger.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q543613",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michel_Berger",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "starmania",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5462500": {
+      "qid": "Q5462500",
+      "name": "Floyd Mutrux",
+      "enwiki": "Floyd Mutrux",
+      "description": "American actor, author, director and producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5462500",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Floyd_Mutrux",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "baby-it-s-you",
+          "role": "librettist"
+        },
+        {
+          "slug": "million-dollar-quartet",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6115708": {
+      "qid": "Q6115708",
+      "name": "Jack Weinstock",
+      "enwiki": "Jack Weinstock",
+      "description": "American screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6115708",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jack_Weinstock",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hot-spot",
+          "role": "librettist"
+        },
+        {
+          "slug": "how-to-succeed-in-business-without-really-trying",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6766825": {
+      "qid": "Q6766825",
+      "name": "Mark Bramble",
+      "enwiki": "Mark Bramble",
+      "description": "Theatre director, author, and producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6766825",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mark_Bramble",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "barnum",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

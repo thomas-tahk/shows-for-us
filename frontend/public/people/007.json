@@ -1,0 +1,178 @@
+{
+  "live": true,
+  "people": {
+    "Q15462454": {
+      "qid": "Q15462454",
+      "name": "Ivy St. Helier",
+      "enwiki": "Ivy St. Helier",
+      "description": "British actress (1886-1971)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15462454",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ivy_St._Helier",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-co-optimists",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q22277175": {
+      "qid": "Q22277175",
+      "name": "Jon Brittain",
+      "enwiki": "Jon Brittain",
+      "description": "British playwright and director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22277175",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jon_Brittain",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kathy-and-stella-solve-a-murder",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q27576297": {
+      "qid": "Q27576297",
+      "name": "Bertha Egnos",
+      "enwiki": "Bertha Egnos",
+      "description": "South African musician, director, and composer in musical theatre",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q27576297",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bertha_Egnos",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ipi-tombi",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2903368": {
+      "qid": "Q2903368",
+      "name": "Bill T. Jones",
+      "enwiki": "Bill T. Jones",
+      "description": "American artist and dancer (born 1952)",
+      "image": {
+        "commons_file": "Bill T. Jones.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Bill_T._Jones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Russell Jenkins",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bill_T._Jones.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2903368",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bill_T._Jones",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "fela",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q41171146": {
+      "qid": "Q41171146",
+      "name": "James Heard",
+      "enwiki": null,
+      "description": "lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q41171146",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-better-ole",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5212838": {
+      "qid": "Q5212838",
+      "name": "Damon Intrabartolo",
+      "enwiki": "Damon Intrabartolo",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5212838",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Damon_Intrabartolo",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bare-a-pop-opera",
+          "role": "composer"
+        },
+        {
+          "slug": "bare-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6408634": {
+      "qid": "Q6408634",
+      "name": "Kim Gannon",
+      "enwiki": "Kim Gannon",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6408634",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kim_Gannon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "seventeen",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7292506": {
+      "qid": "Q7292506",
+      "name": "Randy Weiner",
+      "enwiki": "Randy Weiner",
+      "description": "American playwright, producer, and nightclub owner",
+      "image": {
+        "commons_file": "RandyWeiner-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/RandyWeiner-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:RandyWeiner-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7292506",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Randy_Weiner",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-best-of-both-worlds",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-best-of-both-worlds",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q81796": {
+      "qid": "Q81796",
+      "name": "J. M. Barrie",
+      "enwiki": "J. M. Barrie",
+      "description": "Scottish writer and playwright (1860–1937)",
+      "image": {
+        "commons_file": "James Matthew Barrie00.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/James_Matthew_Barrie00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Herbert Rose Barraud",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:James_Matthew_Barrie00.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q81796",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/J._M._Barrie",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "peter-pan-1954-musical",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "live": true,
+  "people": {
+    "Q1298036": {
+      "qid": "Q1298036",
+      "name": "Janusz Stoklosa",
+      "enwiki": "Janusz Stokłosa",
+      "description": "Polish composer and pianist",
+      "image": {
+        "commons_file": "Janusz Stoklosa.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Janusz_Stoklosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Sławek",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Janusz_Stoklosa.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1298036",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Janusz_Stok%C5%82osa",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "metro",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1615398": {
+      "qid": "Q1615398",
+      "name": "Roland Kibbee",
+      "enwiki": "Roland Kibbee",
+      "description": "American film and television screenwriter and producer (1914–1984)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1615398",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roland_Kibbee",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "home-sweet-homer",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5181167": {
+      "qid": "Q5181167",
+      "name": "Craig Lucas",
+      "enwiki": "Craig Lucas",
+      "description": "American writer and actor",
+      "image": {
+        "commons_file": "Craig Lucas at 2019 Pacific Playwrights Festival.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Craig_Lucas_at_2019_Pacific_Playwrights_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "HowlRound Theatre Commons",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Craig_Lucas_at_2019_Pacific_Playwrights_Festival.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5181167",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Craig_Lucas",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "amelie",
+          "role": "librettist"
+        },
+        {
+          "slug": "an-american-in-paris",
+          "role": "librettist"
+        },
+        {
+          "slug": "king-kong-2013-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-light-in-the-piazza",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q606593": {
+      "qid": "Q606593",
+      "name": "Peter Larson",
+      "enwiki": "Peter Larson",
+      "description": "American paleontologist",
+      "image": {
+        "commons_file": "Peter Larson 2014 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Peter_Larson_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Montclair Film Festival",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Larson_2014_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q606593",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Larson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "brownstone",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q61902700": {
+      "qid": "Q61902700",
+      "name": "Nell Benjamin",
+      "enwiki": "Nell Benjamin",
+      "description": "dramatist and composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q61902700",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nell_Benjamin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "mean-girls",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7184311": {
+      "qid": "Q7184311",
+      "name": "Philip Rose",
+      "enwiki": "Philip Rose (theatrical producer)",
+      "description": "American theatrical producer (1921-2011)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7184311",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Philip_Rose_(theatrical_producer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shenandoah",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7332345": {
+      "qid": "Q7332345",
+      "name": "Rida Johnson Young",
+      "enwiki": "Rida Johnson Young",
+      "description": "American playwright and songwriter (1869–1926)",
+      "image": {
+        "commons_file": "Rida Johnson Young.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Rida_Johnson_Young.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Locke, Robinson, 1856-1920 -- Collector",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rida_Johnson_Young.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7332345",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rida_Johnson_Young",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "maytime",
+          "role": "librettist"
+        },
+        {
+          "slug": "maytime",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sometime",
+          "role": "librettist"
+        },
+        {
+          "slug": "sometime",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "live": true,
+  "people": {
+    "Q191305": {
+      "qid": "Q191305",
+      "name": "Gérard de Nerval",
+      "enwiki": "Gérard de Nerval",
+      "description": "French writer, poet, essayist and translator (1808–1855)",
+      "image": {
+        "commons_file": "Félix Nadar 1820-1910 portraits Gérard de Nerval.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/F%C3%A9lix_Nadar_1820-1910_portraits_G%C3%A9rard_de_Nerval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Nadar / Adrien Alban Tournachon",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Nadar_1820-1910_portraits_G%C3%A9rard_de_Nerval.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q191305",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/G%C3%A9rard_de_Nerval",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "la-damnation-de-faust",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2157024": {
+      "qid": "Q2157024",
+      "name": "Robert E. Dolan",
+      "enwiki": "Robert E. Dolan",
+      "description": "American composer (1908–1972)",
+      "image": {
+        "commons_file": "Robert E. Dolan (Bobby Dolan), 1937.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Robert_E._Dolan_%28Bobby_Dolan%29%2C_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photographer not credited",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert_E._Dolan_(Bobby_Dolan),_1937.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2157024",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_E._Dolan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "foxy",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2271322": {
+      "qid": "Q2271322",
+      "name": "Harry Bloom",
+      "enwiki": "Harry Bloom",
+      "description": "South African journalist, novelist, and lecturer (1913–1981)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2271322",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Bloom",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "king-kong-1959-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3038061": {
+      "qid": "Q3038061",
+      "name": "Douglass Wallop",
+      "enwiki": "Douglass Wallop",
+      "description": "American writer (1920-1985)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3038061",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Douglass_Wallop",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "damn-yankees",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3760447": {
+      "qid": "Q3760447",
+      "name": "George Broadhurst",
+      "enwiki": "George Broadhurst",
+      "description": "American playwright (1866–1952)",
+      "image": {
+        "commons_file": "George Broadhurst (1866–1952).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/George_Broadhurst_%281866%E2%80%931952%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Boyce, Washington, D.C. (no individual credited)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Broadhurst_(1866%E2%80%931952).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3760447",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Broadhurst",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "nancy-brown",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q461011": {
+      "qid": "Q461011",
+      "name": "Louis Jordan",
+      "enwiki": "Louis Jordan",
+      "description": "American jazz, blues and rhythm and blues musician, songwriter and bandleader (1908–1975)",
+      "image": {
+        "commons_file": "Louis Jordan, New York, N.Y., ca. July 1946 (William P. Gottlieb 04721).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Louis_Jordan%2C_New_York%2C_N.Y.%2C_ca._July_1946_%28William_P._Gottlieb_04721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "William P. Gottlieb",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Louis_Jordan,_New_York,_N.Y.,_ca._July_1946_(William_P._Gottlieb_04721).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q461011",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Louis_Jordan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "five-guys-named-moe",
+          "role": "composer"
+        },
+        {
+          "slug": "five-guys-named-moe",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q471344": {
+      "qid": "Q471344",
+      "name": "Riccardo Cocciante",
+      "enwiki": "Riccardo Cocciante",
+      "description": "Italian singer",
+      "image": {
+        "commons_file": "Riccardo Cocciante 1974.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Riccardo_Cocciante_1974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Marcello Salustri (Mondadori Publishers)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Riccardo_Cocciante_1974.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q471344",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Riccardo_Cocciante",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "giulietta-e-romeo",
+          "role": "composer"
+        },
+        {
+          "slug": "notre-dame-de-paris",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4978032": {
+      "qid": "Q4978032",
+      "name": "Bruce Montgomery",
+      "enwiki": "Bruce Montgomery (musical director)",
+      "description": "American composer, conductor, writer and artist (1927-2008)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4978032",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bruce_Montgomery_(musical_director)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-amorous-flea",
+          "role": "composer"
+        },
+        {
+          "slug": "the-amorous-flea",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5605843": {
+      "qid": "Q5605843",
+      "name": "Greg Kotis",
+      "enwiki": "Greg Kotis",
+      "description": "American playwright",
+      "image": {
+        "commons_file": "Greg Kotis at The Tank, December 2018.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Greg_Kotis_at_The_Tank%2C_December_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Collin Knopp-Schwyn",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Greg_Kotis_at_The_Tank,_December_2018.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5605843",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Greg_Kotis",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "urinetown",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6254345": {
+      "qid": "Q6254345",
+      "name": "Raymond Hubbell",
+      "enwiki": "Raymond Hubbell",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6254345",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Raymond_Hubbell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "good-times",
+          "role": "composer"
+        },
+        {
+          "slug": "the-midnight-sons",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6317989": {
+      "qid": "Q6317989",
+      "name": "Justin Paul",
+      "enwiki": "Justin Paul",
+      "description": "American theater and television composer and lyricist",
+      "image": {
+        "commons_file": "Pasek and Paul - Justin Paul (cropped).JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Pasek_and_Paul_-_Justin_Paul_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Kerry Long",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pasek_and_Paul_-_Justin_Paul_(cropped).JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6317989",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Justin_Paul",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-evan-hansen",
+          "role": "composer"
+        },
+        {
+          "slug": "dear-evan-hansen",
+          "role": "lyricist"
+        },
+        {
+          "slug": "edges",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6380303": {
+      "qid": "Q6380303",
+      "name": "Kay Twomey",
+      "enwiki": "Kay Twomey",
+      "description": "American songwriter and music arranger (1914-1995)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6380303",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kay_Twomey",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-girl-from-nantucket",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7290595": {
+      "qid": "Q7290595",
+      "name": "Ran Eliran",
+      "enwiki": "Ran Eliran",
+      "description": "Israeli singer",
+      "image": {
+        "commons_file": "Ran Eliran - Jerusalem1958.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ran_Eliran_-_Jerusalem1958.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "David Eldan",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ran_Eliran_-_Jerusalem1958.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7290595",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ran_Eliran",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "don-t-step-on-my-olive-branch",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q865158": {
+      "qid": "Q865158",
+      "name": "Birger Heymann",
+      "enwiki": null,
+      "description": "German composer (1943–2012)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q865158",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "linie-1",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

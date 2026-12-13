@@ -6,10 +6,13 @@ name: Refresh data
 #      one index plus one file per show). It takes ~30 minutes and fails the run if
 #      anything fails or the catalogue shrank by more than 10% (unless the manual
 #      run ticked allow_shrink).
-#   3. Files whose only change is the generated_at timestamp are put back, so a
+#   3. `npm run pull:people` re-fetches every credited person (frontend/public/people/:
+#      one index plus 128 shards) from Wikidata and Commons, for the shows pulled in
+#      steps 1 and 2. ~1 minute; fails the run if any request fails.
+#   4. Files whose only change is the generated_at timestamp are put back, so a
 #      week with no real change opens no PR.
-#   4. The same checks as CI run (PRs made with GITHUB_TOKEN trigger no CI).
-#   5. A PR is opened from `data-refresh-<branch>` into the branch the run was on:
+#   5. The same checks as CI run (PRs made with GITHUB_TOKEN trigger no CI).
+#   6. A PR is opened from `data-refresh-<branch>` into the branch the run was on:
 #      a run on main targets main, a run on m2-every-musical targets that branch.
 on:
   schedule:
@@ -30,7 +33,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 60 # catalogue pull ~30 min, plus checks
+    timeout-minutes: 75 # catalogue pull ~30 min, people pull ~1 min, plus checks
     defaults:
       run:
         working-directory: frontend
@@ -47,12 +50,15 @@ jobs:
       # Writes frontend/public/catalog/index.json and shows/*.json; exits 1 on any
       # failure or if the catalogue shrank by more than 10%.
       - run: npm run pull:catalog${{ inputs.allow_shrink && ' -- --allow-shrink' || '' }}
-      # Both pulls always rewrite generated_at. Put back every file whose only change
+      # Writes frontend/public/people/index.json and <shard>.json for every person credited
+      # in the data just pulled; exits 1 on any failed request. Must run after the catalogue pull.
+      - run: npm run pull:people
+      # All three pulls always rewrite generated_at. Put back every file whose only change
       # is that timestamp, so no PR opens for nothing. `git add -N` first so new
       # (untracked) files show up in the diff and are kept; deleted files already do.
       - run: |
-          git add -N -- data/ public/catalog/
-          git diff --name-only --relative -- data/ public/catalog/ | while IFS= read -r f; do
+          git add -N -- data/ public/catalog/ public/people/
+          git diff --name-only --relative -- data/ public/catalog/ public/people/ | while IFS= read -r f; do
             if git diff --quiet -I'"generated_at":' -- "$f"; then git checkout -- "$f"; fi
           done
       # PRs made with GITHUB_TOKEN trigger no CI, so check here before opening one.
@@ -71,7 +77,8 @@ jobs:
           add-paths: |
             frontend/data/
             frontend/public/catalog/
+            frontend/public/people/
           commit-message: 'chore: refresh Wikidata/Wikipedia data'
           title: 'chore: weekly data refresh'
-          body: Automated weekly refresh of `frontend/data/` and `frontend/public/catalog/` from Wikidata and Wikipedia.
+          body: Automated weekly refresh of `frontend/data/`, `frontend/public/catalog/` and `frontend/public/people/` from Wikidata and Wikipedia.
           delete-branch: true

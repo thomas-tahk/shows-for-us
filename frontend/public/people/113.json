@@ -1,0 +1,276 @@
+{
+  "live": true,
+  "people": {
+    "Q119976": {
+      "qid": "Q119976",
+      "name": "Tobias Künzel",
+      "enwiki": "Tobias Künzel",
+      "description": "German singer",
+      "image": {
+        "commons_file": "Tobiaskuenzel.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Tobiaskuenzel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Uploaded by The weaver",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tobiaskuenzel.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q119976",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tobias_K%C3%BCnzel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "elixier",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q220010": {
+      "qid": "Q220010",
+      "name": "Glen Hansard",
+      "enwiki": "Glen Hansard",
+      "description": "Irish musician and songwriter (1970–2026)",
+      "image": {
+        "commons_file": "WP2016 GlenHansard FFM.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/WP2016_GlenHansard_FFM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Sven-Sebastian Sajak",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:WP2016_GlenHansard_FFM.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q220010",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Glen_Hansard",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "once",
+          "role": "composer"
+        },
+        {
+          "slug": "once",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q23888": {
+      "qid": "Q23888",
+      "name": "Bud Abbott",
+      "enwiki": "Bud Abbott",
+      "description": "American actor, producer and comedian (1897–1974)",
+      "image": {
+        "commons_file": "Bud Abbott in a crop from a promotional photograph for Abbott and Costello Meet Frankenstein in 1948.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Bud_Abbott_in_a_crop_from_a_promotional_photograph_for_Abbott_and_Costello_Meet_Frankenstein_in_1948.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Universal-International",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bud_Abbott_in_a_crop_from_a_promotional_photograph_for_Abbott_and_Costello_Meet_Frankenstein_in_1948.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q23888",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bud_Abbott",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "diamonds",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q293092": {
+      "qid": "Q293092",
+      "name": "Marguerite Monnot",
+      "enwiki": "Marguerite Monnot",
+      "description": "French composer, songwriter, concert pianist (1903-1961)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q293092",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marguerite_Monnot",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "irma-la-douce",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q295502": {
+      "qid": "Q295502",
+      "name": "Darren Criss",
+      "enwiki": "Darren Criss",
+      "description": "American actor and singer",
+      "image": {
+        "commons_file": "13 - Darren Criss at People Convention's \"Believin' Fan Meet\" in Paris on November 11, 2023 (Portrait).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/13_-_Darren_Criss_at_People_Convention%27s_%22Believin%27_Fan_Meet%22_in_Paris_on_November_11%2C_2023_%28Portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Laviru Koruwakankanamge",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:13_-_Darren_Criss_at_People_Convention%27s_%22Believin%27_Fan_Meet%22_in_Paris_on_November_11,_2023_(Portrait).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q295502",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Darren_Criss",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-very-potter-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "a-very-potter-sequel",
+          "role": "composer"
+        },
+        {
+          "slug": "me-and-my-dick",
+          "role": "composer"
+        },
+        {
+          "slug": "me-and-my-dick",
+          "role": "lyricist"
+        },
+        {
+          "slug": "starship",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q312801": {
+      "qid": "Q312801",
+      "name": "Per Gessle",
+      "enwiki": "Per Gessle",
+      "description": "Swedish musician and songwriter",
+      "image": {
+        "commons_file": "Per Gessle-Roxette at Bospop festival The Netherlands 2011.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Per_Gessle-Roxette_at_Bospop_festival_The_Netherlands_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Colinvdbel",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Per_Gessle-Roxette_at_Bospop_festival_The_Netherlands_2011.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q312801",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Per_Gessle",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "joyride-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3530721": {
+      "qid": "Q3530721",
+      "name": "Tom Eyen",
+      "enwiki": "Tom Eyen",
+      "description": "American writer (1940-1991)",
+      "image": {
+        "commons_file": "Tom Eyen 1986.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Tom_Eyen_1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "User:Eeyen -- Eric Eyen, Nephew of the subject.",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Eyen_1986.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3530721",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_Eyen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dreamgirls",
+          "role": "librettist"
+        },
+        {
+          "slug": "dreamgirls",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-dirtiest-show-in-town",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-dirtiest-show-in-town",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3531436": {
+      "qid": "Q3531436",
+      "name": "Tomson Highway",
+      "enwiki": "Tomson Highway",
+      "description": "Canadian playwright and novelist (born 1951)",
+      "image": {
+        "commons_file": "TomsonHighway.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/TomsonHighway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Gabriel Kirkley",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TomsonHighway.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3531436",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tomson_Highway",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-post-mistress",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q59085": {
+      "qid": "Q59085",
+      "name": "Robert Benton",
+      "enwiki": "Robert Benton",
+      "description": "American screenwriter and film director (1932–2025)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q59085",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Benton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "it-s-a-bird-it-s-a-plane-it-s-superman",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q707340": {
+      "qid": "Q707340",
+      "name": "Henry Kimball Hadley",
+      "enwiki": "Henry Kimball Hadley",
+      "description": "American composer (1871-1937)",
+      "image": {
+        "commons_file": "HenryHadley.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/HenryHadley.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:HenryHadley.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q707340",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Henry_Kimball_Hadley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "nancy-brown",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7087706": {
+      "qid": "Q7087706",
+      "name": "Oliver Morosco",
+      "enwiki": "Oliver Morosco",
+      "description": "American theatre director, producer and actor (1875–1945)",
+      "image": {
+        "commons_file": "Olivermorosco-1915-newspaper.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Olivermorosco-1915-newspaper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "The day book",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Olivermorosco-1915-newspaper.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7087706",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Oliver_Morosco",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-tik-tok-man-of-oz",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

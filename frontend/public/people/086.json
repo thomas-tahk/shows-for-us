@@ -1,0 +1,403 @@
+{
+  "live": true,
+  "people": {
+    "Q16206708": {
+      "qid": "Q16206708",
+      "name": "Fred Tobias",
+      "enwiki": "Fred Tobias",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16206708",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fred_Tobias",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gantry",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q180975": {
+      "qid": "Q180975",
+      "name": "Andrew Lloyd Webber",
+      "enwiki": "Andrew Lloyd Webber",
+      "description": "British theatre composer (born 1948)",
+      "image": {
+        "commons_file": "AndrewLloydWebber-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/AndrewLloydWebber-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AndrewLloydWebber-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q180975",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Andrew_Lloyd_Webber",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "aspects-of-love",
+          "role": "composer"
+        },
+        {
+          "slug": "aspects-of-love",
+          "role": "librettist"
+        },
+        {
+          "slug": "by-jeeves",
+          "role": "composer"
+        },
+        {
+          "slug": "cats",
+          "role": "composer"
+        },
+        {
+          "slug": "cricket",
+          "role": "composer"
+        },
+        {
+          "slug": "evita",
+          "role": "composer"
+        },
+        {
+          "slug": "jesus-christ-superstar",
+          "role": "composer"
+        },
+        {
+          "slug": "joseph-and-the-amazing-technicolor-dreamcoat",
+          "role": "composer"
+        },
+        {
+          "slug": "love-never-dies",
+          "role": "composer"
+        },
+        {
+          "slug": "school-of-rock",
+          "role": "composer"
+        },
+        {
+          "slug": "song-and-dance",
+          "role": "composer"
+        },
+        {
+          "slug": "starlight-express",
+          "role": "composer"
+        },
+        {
+          "slug": "stephen-ward",
+          "role": "composer"
+        },
+        {
+          "slug": "sunset-boulevard",
+          "role": "composer"
+        },
+        {
+          "slug": "tell-me-on-a-sunday",
+          "role": "composer"
+        },
+        {
+          "slug": "the-beautiful-game",
+          "role": "composer"
+        },
+        {
+          "slug": "the-likes-of-us",
+          "role": "composer"
+        },
+        {
+          "slug": "the-phantom-of-the-opera",
+          "role": "composer"
+        },
+        {
+          "slug": "the-wizard-of-oz-2011-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-woman-in-white",
+          "role": "composer"
+        },
+        {
+          "slug": "whistle-down-the-wind-1996-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "whistle-down-the-wind-1996-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q213592": {
+      "qid": "Q213592",
+      "name": "Ralph Benatzky",
+      "enwiki": "Ralph Benatzky",
+      "description": "Czech Austrian composer",
+      "image": {
+        "commons_file": "Ralph Benatzky (1884-1957).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Ralph_Benatzky_%281884-1957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "AnonymousUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ralph_Benatzky_(1884-1957).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q213592",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ralph_Benatzky",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "meine-schwester-und-ich",
+          "role": "composer"
+        },
+        {
+          "slug": "meine-schwester-und-ich",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q325389": {
+      "qid": "Q325389",
+      "name": "David A. Stewart",
+      "enwiki": "Dave Stewart (Eurythmics)",
+      "description": "English musician, songwriter and record producer (born 1952)",
+      "image": {
+        "commons_file": "David A. Stewart Rock am Ring 1987.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/David_A._Stewart_Rock_am_Ring_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0 de",
+        "author": "Elmar J. Lordemann",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_A._Stewart_Rock_am_Ring_1987.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q325389",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dave_Stewart_(Eurythmics)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "barbarella",
+          "role": "composer"
+        },
+        {
+          "slug": "barbarella",
+          "role": "lyricist"
+        },
+        {
+          "slug": "ghost",
+          "role": "composer"
+        },
+        {
+          "slug": "the-time-traveller-s-wife",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3958616": {
+      "qid": "Q3958616",
+      "name": "Seymour Hicks",
+      "enwiki": "Seymour Hicks",
+      "description": "British actor (1871–1949)",
+      "image": {
+        "commons_file": "Hicks.title.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Hicks.title.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unknown",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hicks.title.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3958616",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Seymour_Hicks",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bluebell-in-fairyland",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-beauty-of-bath",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-catch-of-the-season",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-earl-and-the-girl",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-gay-gordons",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-happy-day",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4197092": {
+      "qid": "Q4197092",
+      "name": "Aleksey Ivashchenko",
+      "enwiki": null,
+      "description": "Russian actor and composer",
+      "image": {
+        "commons_file": "Alexey Ivashchenko 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Alexey_Ivashchenko_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Julia Burmistrova",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alexey_Ivashchenko_1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4197092",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "nord-ost",
+          "role": "composer"
+        },
+        {
+          "slug": "nord-ost",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5933059": {
+      "qid": "Q5933059",
+      "name": "Hugh Williams",
+      "enwiki": "Hugh Williams",
+      "description": "British actor (1904-1969)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5933059",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hugh_Williams",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "charlie-girl",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q961893": {
+      "qid": "Q961893",
+      "name": "Alan Jay Lerner",
+      "enwiki": "Alan Jay Lerner",
+      "description": "American lyricist and librettist (1918-1986)",
+      "image": {
+        "commons_file": "Alan Jay Lerner (1962).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Alan_Jay_Lerner_%281962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Distributed by NBC (Motown). Photographer uncredited and unknown.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alan_Jay_Lerner_(1962).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q961893",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_Jay_Lerner",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "1600-pennsylvania-avenue",
+          "role": "librettist"
+        },
+        {
+          "slug": "1600-pennsylvania-avenue",
+          "role": "lyricist"
+        },
+        {
+          "slug": "brigadoon",
+          "role": "librettist"
+        },
+        {
+          "slug": "brigadoon",
+          "role": "lyricist"
+        },
+        {
+          "slug": "camelot",
+          "role": "librettist"
+        },
+        {
+          "slug": "camelot",
+          "role": "lyricist"
+        },
+        {
+          "slug": "carmelina",
+          "role": "lyricist"
+        },
+        {
+          "slug": "coco",
+          "role": "librettist"
+        },
+        {
+          "slug": "coco",
+          "role": "lyricist"
+        },
+        {
+          "slug": "dance-a-little-closer",
+          "role": "librettist"
+        },
+        {
+          "slug": "dance-a-little-closer",
+          "role": "lyricist"
+        },
+        {
+          "slug": "gigi",
+          "role": "librettist"
+        },
+        {
+          "slug": "gigi",
+          "role": "lyricist"
+        },
+        {
+          "slug": "lolita-my-love",
+          "role": "librettist"
+        },
+        {
+          "slug": "lolita-my-love",
+          "role": "lyricist"
+        },
+        {
+          "slug": "love-life",
+          "role": "librettist"
+        },
+        {
+          "slug": "love-life",
+          "role": "lyricist"
+        },
+        {
+          "slug": "my-fair-lady",
+          "role": "librettist"
+        },
+        {
+          "slug": "my-fair-lady",
+          "role": "lyricist"
+        },
+        {
+          "slug": "on-a-clear-day-you-can-see-forever",
+          "role": "librettist"
+        },
+        {
+          "slug": "on-a-clear-day-you-can-see-forever",
+          "role": "lyricist"
+        },
+        {
+          "slug": "paint-your-wagon",
+          "role": "librettist"
+        },
+        {
+          "slug": "paint-your-wagon",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-day-before-spring",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-day-before-spring",
+          "role": "lyricist"
+        },
+        {
+          "slug": "what-s-up",
+          "role": "librettist"
+        },
+        {
+          "slug": "what-s-up",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

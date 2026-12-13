@@ -1,0 +1,249 @@
+{
+  "live": true,
+  "people": {
+    "Q112507364": {
+      "qid": "Q112507364",
+      "name": "Christopher Curtis",
+      "enwiki": null,
+      "description": "American composer and lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q112507364",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "chaplin-2006-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "chaplin-2006-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "chaplin-2006-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1334509": {
+      "qid": "Q1334509",
+      "name": "Trevor Nunn",
+      "enwiki": "Trevor Nunn",
+      "description": "British theatre, film and television director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1334509",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Trevor_Nunn",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cats",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-comedy-of-errors",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-comedy-of-errors",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2829347": {
+      "qid": "Q2829347",
+      "name": "Al Hoffman",
+      "enwiki": "Al Hoffman",
+      "description": "Russian-born American song composer (1902-1960). He composed over 1,500 registered songs and was posthumously inducted into the Songwriters Hall of Fame in 1984. He is the great-great uncle of the poet Dora J.Zelig.",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2829347",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Al_Hoffman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "on-the-record",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2830587": {
+      "qid": "Q2830587",
+      "name": "Alan Simon",
+      "enwiki": "Alan Simon (musician)",
+      "description": "French composer",
+      "image": {
+        "commons_file": "Alan Simon par Giorgio Cesare Tagliafico (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Alan_Simon_par_Giorgio_Cesare_Tagliafico_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0 fr",
+        "author": "Giorgio Cesare Tagliafico",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alan_Simon_par_Giorgio_Cesare_Tagliafico_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2830587",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_Simon_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "anne-de-bretagne",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q284540": {
+      "qid": "Q284540",
+      "name": "Alain Boublil",
+      "enwiki": "Alain Boublil",
+      "description": "French musical theatre lyricist and librettist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q284540",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alain_Boublil",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "abbacadabra",
+          "role": "librettist"
+        },
+        {
+          "slug": "abbacadabra",
+          "role": "lyricist"
+        },
+        {
+          "slug": "les-miserables",
+          "role": "librettist"
+        },
+        {
+          "slug": "marguerite",
+          "role": "lyricist"
+        },
+        {
+          "slug": "martin-guerre",
+          "role": "librettist"
+        },
+        {
+          "slug": "martin-guerre",
+          "role": "lyricist"
+        },
+        {
+          "slug": "miss-saigon",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-pirate-queen",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-pirate-queen",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5543790": {
+      "qid": "Q5543790",
+      "name": "George Reinblatt",
+      "enwiki": "George Reinblatt",
+      "description": "Canadian playwright, television writer, and comedy writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5543790",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Reinblatt",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "evil-dead-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "evil-dead-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "evil-dead-the-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q56093": {
+      "qid": "Q56093",
+      "name": "Blake Edwards",
+      "enwiki": "Blake Edwards",
+      "description": "American film director, screenwriter and producer (1922-2010)",
+      "image": {
+        "commons_file": "Blake Edwards 1966.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Blake_Edwards_1966.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photo by G. K. Austin, Burbank, CA",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Blake_Edwards_1966.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q56093",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Blake_Edwards",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "victor-victoria",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7346991": {
+      "qid": "Q7346991",
+      "name": "Robert Lorick",
+      "enwiki": "Robert Lorick",
+      "description": "American actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7346991",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Lorick",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-tap-dance-kid",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q912564": {
+      "qid": "Q912564",
+      "name": "Gorni Kramer",
+      "enwiki": "Gorni Kramer",
+      "description": "Italian musician (1913–1995)",
+      "image": {
+        "commons_file": "Gorni Kramer 1962.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Gorni_Kramer_1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown (Mondadori Publishers)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gorni_Kramer_1962.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q912564",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gorni_Kramer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "buonanotte-bettina",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q991554": {
+      "qid": "Q991554",
+      "name": "Bruce Brown",
+      "enwiki": "Bruce Brown (director)",
+      "description": "American filmmaker (1937-2017)",
+      "image": {
+        "commons_file": "Bruce Brown (Endless Summer).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Bruce_Brown_%28Endless_Summer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photographer unknown. Distributed by Cinema V.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bruce_Brown_(Endless_Summer).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q991554",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bruce_Brown_(director)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "breast-wishes",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

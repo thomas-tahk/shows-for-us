@@ -1,0 +1,252 @@
+{
+  "live": true,
+  "people": {
+    "Q1346345": {
+      "qid": "Q1346345",
+      "name": "Galt MacDermot",
+      "enwiki": "Galt MacDermot",
+      "description": "Canadian-American composer, pianist and writer of musical theatre",
+      "image": {
+        "commons_file": "Galt MacDermot 1972.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Galt_MacDermot_1972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "AP",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Galt_MacDermot_1972.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1346345",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Galt_MacDermot",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dude",
+          "role": "composer"
+        },
+        {
+          "slug": "goddess-wheel",
+          "role": "composer"
+        },
+        {
+          "slug": "hair",
+          "role": "composer"
+        },
+        {
+          "slug": "isabel-s-a-jezebel",
+          "role": "composer"
+        },
+        {
+          "slug": "the-human-comedy",
+          "role": "composer"
+        },
+        {
+          "slug": "time-and-the-wind",
+          "role": "composer"
+        },
+        {
+          "slug": "two-gentlemen-of-verona",
+          "role": "composer"
+        },
+        {
+          "slug": "via-galactica",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1677193": {
+      "qid": "Q1677193",
+      "name": "Jack Rosenthal",
+      "enwiki": "Jack Rosenthal",
+      "description": "British playwright (1931-2004)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1677193",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jack_Rosenthal",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bar-mitzvah-boy",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1683976": {
+      "qid": "Q1683976",
+      "name": "Jason Robert Brown",
+      "enwiki": "Jason Robert Brown",
+      "description": "American musician",
+      "image": {
+        "commons_file": "JasonRobertBrown-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/JasonRobertBrown-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JasonRobertBrown-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1683976",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jason_Robert_Brown",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "13",
+          "role": "composer"
+        },
+        {
+          "slug": "honeymoon-in-vegas",
+          "role": "composer"
+        },
+        {
+          "slug": "honeymoon-in-vegas",
+          "role": "lyricist"
+        },
+        {
+          "slug": "midnight-in-the-garden-of-good-and-evil",
+          "role": "composer"
+        },
+        {
+          "slug": "parade",
+          "role": "composer"
+        },
+        {
+          "slug": "parade",
+          "role": "lyricist"
+        },
+        {
+          "slug": "songs-for-a-new-world",
+          "role": "composer"
+        },
+        {
+          "slug": "songs-for-a-new-world",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-bridges-of-madison-county",
+          "role": "composer"
+        },
+        {
+          "slug": "the-last-five-years",
+          "role": "composer"
+        },
+        {
+          "slug": "the-last-five-years",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-last-five-years",
+          "role": "lyricist"
+        },
+        {
+          "slug": "urban-cowboy",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q285045": {
+      "qid": "Q285045",
+      "name": "Kate Miller-Heidke",
+      "enwiki": "Kate Miller-Heidke",
+      "description": "Australian singer",
+      "image": {
+        "commons_file": "ESC-Australia-2019-KateMiller-Heidke-002.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/ESC-Australia-2019-KateMiller-Heidke-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Martin Fjellanger, Eurovision Norway, EuroVisionary",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ESC-Australia-2019-KateMiller-Heidke-002.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q285045",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kate_Miller-Heidke",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bananaland",
+          "role": "composer"
+        },
+        {
+          "slug": "muriel-s-wedding",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q507947": {
+      "qid": "Q507947",
+      "name": "Harry Ruby",
+      "enwiki": "Harry Ruby",
+      "description": "American composer and screenwriter (1895–1974)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q507947",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Ruby",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-five-o-clock-girl",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q721417": {
+      "qid": "Q721417",
+      "name": "Tom Mankiewicz",
+      "enwiki": "Tom Mankiewicz",
+      "description": "American writer, producer and director (1942–2010)",
+      "image": {
+        "commons_file": "Tom Mankiewicz in 2007 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Tom_Mankiewicz_in_2007_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Erik Hustad",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Mankiewicz_in_2007_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q721417",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_Mankiewicz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "georgy",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q8008754": {
+      "qid": "Q8008754",
+      "name": "William F. Brown",
+      "enwiki": "William F. Brown (writer)",
+      "description": "American playwright (1928–2019)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8008754",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_F._Brown_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-broadway-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-wiz",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q869751": {
+      "qid": "Q869751",
+      "name": "George Dreyfus",
+      "enwiki": "George Dreyfus",
+      "description": "Australian bassoonist and composer",
+      "image": {
+        "commons_file": "George Dreyfus 1972 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/George_Dreyfus_1972_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Australian Information Service",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Dreyfus_1972_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q869751",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Dreyfus",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-sentimental-bloke",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

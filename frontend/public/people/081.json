@@ -1,0 +1,399 @@
+{
+  "live": true,
+  "people": {
+    "Q123829": {
+      "qid": "Q123829",
+      "name": "George Gershwin",
+      "enwiki": "George Gershwin",
+      "description": "American composer and pianist (1898–1937)",
+      "image": {
+        "commons_file": "George Gershwin 1937.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/George_Gershwin_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Carl Van Vechten",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Gershwin_1937.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q123829",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Gershwin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-damsel-in-distress",
+          "role": "composer"
+        },
+        {
+          "slug": "a-dangerous-maid",
+          "role": "composer"
+        },
+        {
+          "slug": "an-american-in-paris",
+          "role": "composer"
+        },
+        {
+          "slug": "crazy-for-you",
+          "role": "composer"
+        },
+        {
+          "slug": "funny-face",
+          "role": "composer"
+        },
+        {
+          "slug": "girl-crazy",
+          "role": "composer"
+        },
+        {
+          "slug": "la-la-lucille",
+          "role": "composer"
+        },
+        {
+          "slug": "lady-be-good",
+          "role": "composer"
+        },
+        {
+          "slug": "let-em-eat-cake",
+          "role": "composer"
+        },
+        {
+          "slug": "my-one-and-only",
+          "role": "composer"
+        },
+        {
+          "slug": "nice-work-if-you-can-get-it",
+          "role": "composer"
+        },
+        {
+          "slug": "of-thee-i-sing",
+          "role": "composer"
+        },
+        {
+          "slug": "oh-kay",
+          "role": "composer"
+        },
+        {
+          "slug": "pardon-my-english",
+          "role": "composer"
+        },
+        {
+          "slug": "primrose",
+          "role": "composer"
+        },
+        {
+          "slug": "rosalie",
+          "role": "composer"
+        },
+        {
+          "slug": "show-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "strike-up-the-band",
+          "role": "composer"
+        },
+        {
+          "slug": "tell-me-more",
+          "role": "composer"
+        },
+        {
+          "slug": "tip-toes",
+          "role": "composer"
+        },
+        {
+          "slug": "treasure-girl",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q185928": {
+      "qid": "Q185928",
+      "name": "Henry Mancini",
+      "enwiki": "Henry Mancini",
+      "description": "American film composer (1924–1994)",
+      "image": {
+        "commons_file": "Henry Mancini.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Henry_Mancini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "RCA Records",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Mancini.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q185928",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Henry_Mancini",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "victor-victoria",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q19359572": {
+      "qid": "Q19359572",
+      "name": "Alexander Dinelaris Jr.",
+      "enwiki": "Alexander Dinelaris Jr.",
+      "description": "screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q19359572",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Dinelaris_Jr.",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "zanna-don-t",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2623963": {
+      "qid": "Q2623963",
+      "name": "Steve Antin",
+      "enwiki": "Steve Antin",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Steve Antin (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Steve_Antin_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Alan Light",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Steve_Antin_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2623963",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Steve_Antin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "burlesque",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q313868": {
+      "qid": "Q313868",
+      "name": "Fela Kuti",
+      "enwiki": "Fela Kuti",
+      "description": "Nigerian musician and activist (1938–1997)",
+      "image": {
+        "commons_file": "Fela Kuti circa 1986.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Fela_Kuti_circa_1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Distributed by Celluloid Records",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fela_Kuti_circa_1986.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q313868",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fela_Kuti",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "fela",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q446481": {
+      "qid": "Q446481",
+      "name": "Harvey Fierstein",
+      "enwiki": "Harvey Fierstein",
+      "description": "American actor and playwright",
+      "image": {
+        "commons_file": "Harvey Fierstein Shankbone Metropolitan Opera 2009.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Harvey_Fierstein_Shankbone_Metropolitan_Opera_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "David Shankbone",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harvey_Fierstein_Shankbone_Metropolitan_Opera_2009.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q446481",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harvey_Fierstein",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-catered-affair",
+          "role": "librettist"
+        },
+        {
+          "slug": "kinky-boots",
+          "role": "librettist"
+        },
+        {
+          "slug": "la-cage-aux-folles",
+          "role": "librettist"
+        },
+        {
+          "slug": "legs-diamond",
+          "role": "librettist"
+        },
+        {
+          "slug": "newsies",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5342706": {
+      "qid": "Q5342706",
+      "name": "Edward E. Rice",
+      "enwiki": "Edward E. Rice",
+      "description": "American composer (1847–1924)",
+      "image": {
+        "commons_file": "Edward Everett Rice 1847 1924.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Edward_Everett_Rice_1847_1924.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Author unknown",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Edward_Everett_Rice_1847_1924.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5342706",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edward_E._Rice",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "evangeline-1874-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5348678": {
+      "qid": "Q5348678",
+      "name": "Ehud Banai",
+      "enwiki": "Ehud Banai",
+      "description": "Israeli singer",
+      "image": {
+        "commons_file": "Ehud Banai performing at Zappa.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Ehud_Banai_performing_at_Zappa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Whistling in the Dark",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ehud_Banai_performing_at_Zappa.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5348678",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ehud_Banai",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "mami",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6698499": {
+      "qid": "Q6698499",
+      "name": "Lucy Simon",
+      "enwiki": "Lucy Simon",
+      "description": "American composer (1940–2022)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6698499",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lucy_Simon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "doctor-zhivago",
+          "role": "composer"
+        },
+        {
+          "slug": "the-secret-garden",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6894703": {
+      "qid": "Q6894703",
+      "name": "Moira Buffini",
+      "enwiki": "Moira Buffini",
+      "description": "British dramatist and author",
+      "image": {
+        "commons_file": "MoiraBuffini EIBF2025 i472.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/MoiraBuffini_EIBF2025_i472.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "TimDuncan",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MoiraBuffini_EIBF2025_i472.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6894703",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Moira_Buffini",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "wonder-land",
+          "role": "librettist"
+        },
+        {
+          "slug": "wonder-land",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q706286": {
+      "qid": "Q706286",
+      "name": "Ben Adams",
+      "enwiki": "Ben Adams",
+      "description": "English singer, songwriter and record producer",
+      "image": {
+        "commons_file": "Ben Adams 2010.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Ben_Adams_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Ernst Vikne",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ben_Adams_2010.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q706286",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ben_Adams",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "eugenius",
+          "role": "composer"
+        },
+        {
+          "slug": "eugenius",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7152677": {
+      "qid": "Q7152677",
+      "name": "Paul Nassau",
+      "enwiki": "Paul Nassau",
+      "description": "American composer (1930–2013)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7152677",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Nassau",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-joyful-noise",
+          "role": "composer"
+        },
+        {
+          "slug": "a-joyful-noise",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q974678": {
+      "qid": "Q974678",
+      "name": "Paul Laurence Dunbar",
+      "enwiki": "Paul Laurence Dunbar",
+      "description": "American poet, novelist, dramatist",
+      "image": {
+        "commons_file": "Paul Laurence Dunbar circa 1890.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Paul_Laurence_Dunbar_circa_1890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "The African-American Experience in Ohio, 1850-1920,",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Laurence_Dunbar_circa_1890.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q974678",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Laurence_Dunbar",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "clorindy-or-the-origin-of-the-cake-walk",
+          "role": "librettist"
+        },
+        {
+          "slug": "in-dahomey",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

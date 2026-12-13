@@ -21,3 +21,7 @@ That writes `data/shows.json` from live responses and leaves these fixtures alon
 ## fixtures/catalog
 
 Hand-built for `npm run pull:catalog` (same caveats: placeholder Q-ids, ids and `extract` text, shapes follow the real SPARQL / MediaWiki action API responses). `list.json` = the single listing query, `items.NNN.json` = detail batch, `extracts.NNN.P.json` = extracts batch NNN, continuation part P. They deliberately include a flagship by Q-id, a flagship by title only, a slug collision (Aladdin), a Q-id-as-label credit, a redirect, a `missing` page and an `extracts` continuation. `npm run pull:catalog -- --offline` writes `public/catalog/` from them (`live: false`).
+
+## fixtures/people
+
+**Recorded**, not hand-built (unlike the rest): the real Wikidata SPARQL and Commons `imageinfo` responses for Q1646482 (Lin-Manuel Miranda), Q7271638 (Quiara Alegría Hudes) and Q152505 (Leonard Bernstein), recorded 2026-12 with the same fetchers as `npm run pull:people`. `wikidata.N.json` / `commons.N.json` are batch N. Photo licences and authors are the live ones. `e2e/fixtures/people/` is `runPeople` output built from these (`live: false`).

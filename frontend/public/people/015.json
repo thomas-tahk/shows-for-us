@@ -1,0 +1,405 @@
+{
+  "live": true,
+  "people": {
+    "Q1159074": {
+      "qid": "Q1159074",
+      "name": "Dan Goggin",
+      "enwiki": "Dan Goggin (composer)",
+      "description": "American dramatist (born 1943)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1159074",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dan_Goggin_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "nunsense",
+          "role": "composer"
+        },
+        {
+          "slug": "nunsense",
+          "role": "librettist"
+        },
+        {
+          "slug": "nunsense",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q117741": {
+      "qid": "Q117741",
+      "name": "Andy Razaf",
+      "enwiki": "Andy Razaf",
+      "description": "Malagasy-American poet, composer and lyricist (1895-1973)",
+      "image": {
+        "commons_file": "Andy Razaf, 1954.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Andy_Razaf%2C_1954.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Los Angeles Daily News",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Andy_Razaf,_1954.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q117741",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Andy_Razaf",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hot-chocolates",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1566335": {
+      "qid": "Q1566335",
+      "name": "Terrence McNally",
+      "enwiki": "Terrence McNally",
+      "description": "American playwright (1938–2020)",
+      "image": {
+        "commons_file": "Terrence McNally.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Terrence_McNally.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "ReadingReed43",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Terrence_McNally.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1566335",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Terrence_McNally",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-man-of-no-importance",
+          "role": "librettist"
+        },
+        {
+          "slug": "anastasia",
+          "role": "librettist"
+        },
+        {
+          "slug": "catch-me-if-you-can",
+          "role": "librettist"
+        },
+        {
+          "slug": "chita-rivera-the-dancer-s-life",
+          "role": "librettist"
+        },
+        {
+          "slug": "here-s-where-i-belong",
+          "role": "librettist"
+        },
+        {
+          "slug": "kiss-of-the-spider-woman",
+          "role": "librettist"
+        },
+        {
+          "slug": "ragtime",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-full-monty",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-rink",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-visit",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1585912": {
+      "qid": "Q1585912",
+      "name": "Harold Rome",
+      "enwiki": "Harold Rome",
+      "description": "American composer, lyricist, and writer for musical theater (1908-1993)",
+      "image": {
+        "commons_file": "Harold Rome (1950).JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Harold_Rome_%281950%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harold_Rome_(1950).JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1585912",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harold_Rome",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "destry-rides-again",
+          "role": "composer"
+        },
+        {
+          "slug": "fanny",
+          "role": "composer"
+        },
+        {
+          "slug": "i-can-get-it-for-you-wholesale",
+          "role": "composer"
+        },
+        {
+          "slug": "pins-and-needles",
+          "role": "composer"
+        },
+        {
+          "slug": "pins-and-needles",
+          "role": "lyricist"
+        },
+        {
+          "slug": "scarlett",
+          "role": "composer"
+        },
+        {
+          "slug": "the-zulu-and-the-zayda",
+          "role": "composer"
+        },
+        {
+          "slug": "the-zulu-and-the-zayda",
+          "role": "lyricist"
+        },
+        {
+          "slug": "wish-you-were-here",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1691721": {
+      "qid": "Q1691721",
+      "name": "Joel Hirschhorn",
+      "enwiki": "Joel Hirschhorn",
+      "description": "American songwriter (1937-2005)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1691721",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joel_Hirschhorn",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "copperfield",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1820899": {
+      "qid": "Q1820899",
+      "name": "Lesser Samuels",
+      "enwiki": "Lesser Samuels",
+      "description": "American screenwriter (1894-1980)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1820899",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lesser_Samuels",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "greenwillow",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1980821": {
+      "qid": "Q1980821",
+      "name": "Ray Henderson",
+      "enwiki": "Ray Henderson",
+      "description": "American songwriter (1896–1970)",
+      "image": {
+        "commons_file": "Ray Henderson (1896–1970).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ray_Henderson_%281896%E2%80%931970%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ray_Henderson_(1896%E2%80%931970).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1980821",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ray_Henderson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "flying-high",
+          "role": "composer"
+        },
+        {
+          "slug": "follow-thru",
+          "role": "composer"
+        },
+        {
+          "slug": "good-news",
+          "role": "composer"
+        },
+        {
+          "slug": "hold-everything",
+          "role": "composer"
+        },
+        {
+          "slug": "say-when",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q240490": {
+      "qid": "Q240490",
+      "name": "Julie Taymor",
+      "enwiki": "Julie Taymor",
+      "description": "American film and theatre director (born 1952)",
+      "image": {
+        "commons_file": "Julie Taymor at Opening Ceremony of the Tokyo International Film Festival 2022 (52461091576).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Julie_Taymor_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2022_%2852461091576%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Dick Thomas Johnson from Tokyo, Japan",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Julie_Taymor_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2022_(52461091576).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q240490",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Julie_Taymor",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "spider-man-turn-off-the-dark",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3706975": {
+      "qid": "Q3706975",
+      "name": "Dick Vosburgh",
+      "enwiki": "Dick Vosburgh",
+      "description": "American-born comedy writer and lyricist working chiefly in Britain",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3706975",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dick_Vosburgh",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-day-in-hollywood-a-night-in-the-ukraine",
+          "role": "librettist"
+        },
+        {
+          "slug": "a-day-in-hollywood-a-night-in-the-ukraine",
+          "role": "lyricist"
+        },
+        {
+          "slug": "a-saint-she-ain-t",
+          "role": "librettist"
+        },
+        {
+          "slug": "a-saint-she-ain-t",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4703654": {
+      "qid": "Q4703654",
+      "name": "Al Carmines",
+      "enwiki": "Al Carmines",
+      "description": "American composer (1936–2005)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4703654",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Al_Carmines",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "home-movies",
+          "role": "composer"
+        },
+        {
+          "slug": "promenade",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q548345": {
+      "qid": "Q548345",
+      "name": "John O'Hara",
+      "enwiki": "John O'Hara",
+      "description": "American journalist and writer (1905–1970)",
+      "image": {
+        "commons_file": "John O'Hara cph.3b08576.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/John_O%27Hara_cph.3b08576.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_O%27Hara_cph.3b08576.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q548345",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_O'Hara",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "pal-joey",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7350792": {
+      "qid": "Q7350792",
+      "name": "Robert Waldman",
+      "enwiki": "Robert Waldman",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7350792",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Waldman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "here-s-where-i-belong",
+          "role": "composer"
+        },
+        {
+          "slug": "the-robber-bridegroom",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7811844": {
+      "qid": "Q7811844",
+      "name": "Toby Marlow",
+      "enwiki": "Toby Marlow",
+      "description": "British composer, writer and actor",
+      "image": {
+        "commons_file": "Toby marlow 2022 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Toby_marlow_2022_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "The Tony Awards",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toby_marlow_2022_1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7811844",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Toby_Marlow",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "six",
+          "role": "composer"
+        },
+        {
+          "slug": "six",
+          "role": "librettist"
+        },
+        {
+          "slug": "six",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q913341": {
+      "qid": "Q913341",
+      "name": "John Farrar",
+      "enwiki": "John Farrar",
+      "description": "Australian musician and record producer",
+      "image": {
+        "commons_file": "John Farrar (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/John_Farrar_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Majalah Varianada",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Farrar_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q913341",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Farrar",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "heathcliff",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

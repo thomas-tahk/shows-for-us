@@ -1,0 +1,201 @@
+{
+  "live": true,
+  "people": {
+    "Q129558305": {
+      "qid": "Q129558305",
+      "name": "Malvin M. Franklin",
+      "enwiki": null,
+      "description": "American composer and songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q129558305",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "all-aboard",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q443047": {
+      "qid": "Q443047",
+      "name": "Con Conrad",
+      "enwiki": "Con Conrad",
+      "description": "American songwriter, record producer (1891-1938)",
+      "image": {
+        "commons_file": "Con Conrad circa September 1929 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Con_Conrad_circa_September_1929_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photoplay",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Con_Conrad_circa_September_1929_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q443047",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Con_Conrad",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "americana",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4864509": {
+      "qid": "Q4864509",
+      "name": "Barry Harman",
+      "enwiki": "Barry Harman",
+      "description": "American screenwriter, lyricist, director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4864509",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Barry_Harman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "olympus-on-my-mind",
+          "role": "librettist"
+        },
+        {
+          "slug": "olympus-on-my-mind",
+          "role": "lyricist"
+        },
+        {
+          "slug": "romance-romance",
+          "role": "librettist"
+        },
+        {
+          "slug": "romance-romance",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5213566": {
+      "qid": "Q5213566",
+      "name": "Dan Gillespie Sells",
+      "enwiki": "Dan Gillespie Sells",
+      "description": "British singer",
+      "image": {
+        "commons_file": "DanGillespieSells.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/DanGillespieSells.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Greg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DanGillespieSells.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5213566",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dan_Gillespie_Sells",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "everybody-s-talking-about-jamie",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5669219": {
+      "qid": "Q5669219",
+      "name": "Harry Graham",
+      "enwiki": "Harry Graham (poet)",
+      "description": "British writer (1874–1936)",
+      "image": {
+        "commons_file": "Portrait of Harry Graham.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Portrait_of_Harry_Graham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "not stated",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Harry_Graham.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5669219",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Graham_(poet)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "whirled-into-happiness",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5992748": {
+      "qid": "Q5992748",
+      "name": "Ignatius Jones",
+      "enwiki": "Ignatius Jones",
+      "description": "Filipino-Australian events director, journalist, and musician (1957–2024)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5992748",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ignatius_Jones",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-man-from-snowy-river-arena-spectacular",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6248925": {
+      "qid": "Q6248925",
+      "name": "John Miner",
+      "enwiki": "John Miner (musician)",
+      "description": "American musician",
+      "image": {
+        "commons_file": "John Miner in concert, 1997.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/John_Miner_in_concert%2C_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unknown",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Miner_in_concert,_1997.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6248925",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Miner_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "heavens-cafe",
+          "role": "composer"
+        },
+        {
+          "slug": "heavens-cafe",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q65926767": {
+      "qid": "Q65926767",
+      "name": "Grace McLean",
+      "enwiki": "Grace McLean",
+      "description": "musical artist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q65926767",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Grace_McLean",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "in-the-green",
+          "role": "composer"
+        },
+        {
+          "slug": "in-the-green",
+          "role": "librettist"
+        },
+        {
+          "slug": "in-the-green",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q710073": {
+      "qid": "Q710073",
+      "name": "Arthur Johnston",
+      "enwiki": "Arthur Johnston (composer)",
+      "description": "American composer (1898-1954)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q710073",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Johnston_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "blackbirds-of-1926",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

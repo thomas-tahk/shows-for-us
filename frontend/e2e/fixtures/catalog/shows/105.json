@@ -1,0 +1,49 @@
+{
+  "live": false,
+  "shows": {
+    "in-the-heights": {
+      "slug": "in-the-heights",
+      "title": "In the Heights",
+      "qid": "Q12810054",
+      "enwiki": "In the Heights",
+      "composers": [
+        {
+          "name": "Lin-Manuel Miranda",
+          "qid": "Q1646482",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/459893"
+        }
+      ],
+      "lyricists": [
+        {
+          "name": "Lin-Manuel Miranda",
+          "qid": "Q1646482",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/459893"
+        }
+      ],
+      "librettists": [
+        {
+          "name": "Quiara Alegría Hudes",
+          "qid": "Q7271638",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/459483"
+        }
+      ],
+      "premiere": {
+        "date": "2005-07-23",
+        "venue": "Eugene O'Neill Theater Center"
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/465744",
+        "official_site": "http://www.intheheightsthemusical.com/",
+        "wikipedia": "https://en.wikipedia.org/wiki/In_the_Heights",
+        "wikidata": "https://www.wikidata.org/wiki/Q12810054"
+      },
+      "summary": {
+        "text": "In the Heights is a musical with concept, music, and lyrics by Lin-Manuel Miranda and a book by Quiara Alegría Hudes. The story is a romance as well as a celebration of community, culture, and aspirations. It is set over the course of three days, involving characters in the largely Hispanic and Latino neighborhood of Washington Heights in Upper Manhattan, New York City. The score blends hip-hop, salsa, merengue, and soul.\nAfter a 2005 tryout in Waterford, Connecticut and a 2007 Off-Broadway run, the show opened on Broadway in March 2008. It was nominated for thirteen Tony Awards and won four, including Best Musical. A film adaptation of the musical was released in June 2021.",
+        "source_url": "https://en.wikipedia.org/wiki/In_the_Heights",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    }
+  }
+}

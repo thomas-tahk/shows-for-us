@@ -1,0 +1,281 @@
+{
+  "live": true,
+  "people": {
+    "Q111572": {
+      "qid": "Q111572",
+      "name": "Stephen Trask",
+      "enwiki": "Stephen Trask",
+      "description": "American composer",
+      "image": {
+        "commons_file": "Stephen Trask at the 2008 Tribeca Film Festival.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Stephen_Trask_at_the_2008_Tribeca_Film_Festival.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "David Shankbone",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stephen_Trask_at_the_2008_Tribeca_Film_Festival.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q111572",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stephen_Trask",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hedwig-and-the-angry-inch",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1173155": {
+      "qid": "Q1173155",
+      "name": "Dave Clark",
+      "enwiki": "Dave Clark (musician)",
+      "description": "British drummer, rock singer, songwriter, record producer",
+      "image": {
+        "commons_file": "Dave Clark Dave Clark Five 1965.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Dave_Clark_Dave_Clark_Five_1965.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "ABC Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dave_Clark_Dave_Clark_Five_1965.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1173155",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dave_Clark_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "time",
+          "role": "librettist"
+        },
+        {
+          "slug": "time",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1272131": {
+      "qid": "Q1272131",
+      "name": "Bruce Rowland",
+      "enwiki": "Bruce Rowland (composer)",
+      "description": "Australian composer (born May 9, 1942 in Melbourne)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1272131",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bruce_Rowland_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-man-from-snowy-river-arena-spectacular",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1274807": {
+      "qid": "Q1274807",
+      "name": "Fred Ebb",
+      "enwiki": "Fred Ebb",
+      "description": "American musical theatre composer (1928-2004)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1274807",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fred_Ebb",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "70-girls-70",
+          "role": "lyricist"
+        },
+        {
+          "slug": "all-about-us",
+          "role": "lyricist"
+        },
+        {
+          "slug": "and-the-world-goes-round",
+          "role": "lyricist"
+        },
+        {
+          "slug": "cabaret",
+          "role": "lyricist"
+        },
+        {
+          "slug": "chicago",
+          "role": "librettist"
+        },
+        {
+          "slug": "chicago",
+          "role": "lyricist"
+        },
+        {
+          "slug": "curtains",
+          "role": "lyricist"
+        },
+        {
+          "slug": "flora-the-red-menace",
+          "role": "lyricist"
+        },
+        {
+          "slug": "kiss-of-the-spider-woman",
+          "role": "lyricist"
+        },
+        {
+          "slug": "steel-pier",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-act",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-happy-time",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-rink",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-scottsboro-boys",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-visit",
+          "role": "lyricist"
+        },
+        {
+          "slug": "woman-of-the-year",
+          "role": "lyricist"
+        },
+        {
+          "slug": "zorba",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q21104205": {
+      "qid": "Q21104205",
+      "name": "Jim Haines",
+      "enwiki": "Jim Haines",
+      "description": "Australian rules footballer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q21104205",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jim_Haines",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "chu-chem",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q261314": {
+      "qid": "Q261314",
+      "name": "Rachel Portman",
+      "enwiki": "Rachel Portman",
+      "description": "British composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q261314",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rachel_Portman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "little-house-on-the-prairie",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q435241": {
+      "qid": "Q435241",
+      "name": "Dorothy Fields",
+      "enwiki": "Dorothy Fields",
+      "description": "American librettist and lyricist (1905-1974)",
+      "image": {
+        "commons_file": "Dorothy Fields NYWTS (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Dorothy_Fields_NYWTS_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "New York World-Telegram and the Sun staff photographer: Albertin, Walter, photographer.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dorothy_Fields_NYWTS_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q435241",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dorothy_Fields",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-tree-grows-in-brooklyn",
+          "role": "lyricist"
+        },
+        {
+          "slug": "annie-get-your-gun",
+          "role": "librettist"
+        },
+        {
+          "slug": "blackbirds-of-1928",
+          "role": "lyricist"
+        },
+        {
+          "slug": "by-the-beautiful-sea",
+          "role": "lyricist"
+        },
+        {
+          "slug": "redhead",
+          "role": "librettist"
+        },
+        {
+          "slug": "redhead",
+          "role": "lyricist"
+        },
+        {
+          "slug": "seesaw",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sugar-babies",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sweet-charity",
+          "role": "lyricist"
+        },
+        {
+          "slug": "up-in-central-park",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q707999": {
+      "qid": "Q707999",
+      "name": "Victor Schertzinger",
+      "enwiki": "Victor Schertzinger",
+      "description": "American composer, film director, film producer, and screenwriter (1888-1941)",
+      "image": {
+        "commons_file": "Victor schertzinger.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Victor_schertzinger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Victor_schertzinger.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q707999",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Victor_Schertzinger",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-tik-tok-man-of-oz",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q8021529": {
+      "qid": "Q8021529",
+      "name": "Willie Gilbert",
+      "enwiki": "Willie Gilbert",
+      "description": "American writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8021529",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Willie_Gilbert",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "how-to-succeed-in-business-without-really-trying",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

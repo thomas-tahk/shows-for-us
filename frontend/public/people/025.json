@@ -1,0 +1,273 @@
+{
+  "live": true,
+  "people": {
+    "Q155712": {
+      "qid": "Q155712",
+      "name": "André Previn",
+      "enwiki": "André Previn",
+      "description": "German-American conductor, pianist, and composer (1929–2019)",
+      "image": {
+        "commons_file": "Andre Previn (on In Tune, BBC Radio, 2012).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Andre_Previn_%28on_In_Tune%2C_BBC_Radio%2C_2012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Steve Bowbrick (cropped - lossless - by HaeB)",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Andre_Previn_(on_In_Tune,_BBC_Radio,_2012).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q155712",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Previn",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "coco",
+          "role": "composer"
+        },
+        {
+          "slug": "penelope",
+          "role": "composer"
+        },
+        {
+          "slug": "the-good-companions",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q436693": {
+      "qid": "Q436693",
+      "name": "Ivor Novello",
+      "enwiki": "Ivor Novello",
+      "description": "Welsh composer and actor (1893–1951)",
+      "image": {
+        "commons_file": "Novello LCCN2014715473.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Novello_LCCN2014715473.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Bain News Service, publisher",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Novello_LCCN2014715473.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q436693",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ivor_Novello",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "careless-rapture",
+          "role": "composer"
+        },
+        {
+          "slug": "crest-of-the-wave",
+          "role": "composer"
+        },
+        {
+          "slug": "gay-s-the-word",
+          "role": "composer"
+        },
+        {
+          "slug": "gay-s-the-word",
+          "role": "librettist"
+        },
+        {
+          "slug": "glamorous-night",
+          "role": "composer"
+        },
+        {
+          "slug": "glamorous-night",
+          "role": "librettist"
+        },
+        {
+          "slug": "king-s-rhapsody",
+          "role": "composer"
+        },
+        {
+          "slug": "king-s-rhapsody",
+          "role": "librettist"
+        },
+        {
+          "slug": "perchance-to-dream",
+          "role": "composer"
+        },
+        {
+          "slug": "perchance-to-dream",
+          "role": "librettist"
+        },
+        {
+          "slug": "perchance-to-dream",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-dancing-years",
+          "role": "composer"
+        },
+        {
+          "slug": "the-dancing-years",
+          "role": "librettist"
+        },
+        {
+          "slug": "theodore-co",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5171067": {
+      "qid": "Q5171067",
+      "name": "Hugh Wheeler",
+      "enwiki": "Hugh Wheeler",
+      "description": "British screenwriter and playwright (1912–1987)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5171067",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hugh_Wheeler",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-little-night-music",
+          "role": "librettist"
+        },
+        {
+          "slug": "meet-me-in-st-louis",
+          "role": "librettist"
+        },
+        {
+          "slug": "sweeney-todd-the-demon-barber-of-fleet-street",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-little-prince-and-the-aviator",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5383": {
+      "qid": "Q5383",
+      "name": "David Bowie",
+      "enwiki": "David Bowie",
+      "description": "English musician and actor (1947–2016)",
+      "image": {
+        "commons_file": "David-Bowie Chicago 2002-08-08 photoby Adam-Bielawski-cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Adam Bielawski",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5383",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Bowie",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lazarus",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5496997": {
+      "qid": "Q5496997",
+      "name": "Frederic Chapin",
+      "enwiki": "Frederic Chapin",
+      "description": "American composer and screenwriter (1873-1947)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5496997",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frederic_Chapin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-woggle-bug",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5567594": {
+      "qid": "Q5567594",
+      "name": "Glen Berger",
+      "enwiki": "Glen Berger",
+      "description": "American writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5567594",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Glen_Berger",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "spider-man-turn-off-the-dark",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q65718624": {
+      "qid": "Q65718624",
+      "name": "Alma M. Sanders",
+      "enwiki": "Alma Sanders",
+      "description": "American composer",
+      "image": {
+        "commons_file": "AlmaSanders1921.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/AlmaSanders1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "No photographer credited.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:AlmaSanders1921.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q65718624",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alma_Sanders",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "tangerine",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q8673090": {
+      "qid": "Q8673090",
+      "name": "Hideki Mitsui",
+      "enwiki": "Hideki Mitsui",
+      "description": "Japanese screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8673090",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hideki_Mitsui",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "musical-the-prince-of-tennis",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q888339": {
+      "qid": "Q888339",
+      "name": "Robert Wright",
+      "enwiki": "Robert Wright (musical writer)",
+      "description": "American composer and lyricist (1914-2005)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q888339",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Wright_(musical_writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "anya",
+          "role": "composer"
+        },
+        {
+          "slug": "anya",
+          "role": "lyricist"
+        },
+        {
+          "slug": "grand-hotel",
+          "role": "composer"
+        },
+        {
+          "slug": "grand-hotel",
+          "role": "lyricist"
+        },
+        {
+          "slug": "kean",
+          "role": "composer"
+        },
+        {
+          "slug": "kean",
+          "role": "lyricist"
+        },
+        {
+          "slug": "kismet",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

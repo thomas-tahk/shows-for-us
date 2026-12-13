@@ -1,0 +1,376 @@
+{
+  "live": true,
+  "people": {
+    "Q1363692": {
+      "qid": "Q1363692",
+      "name": "Jerry Herman",
+      "enwiki": "Jerry Herman",
+      "description": "American composer and lyricist (1931-2019)",
+      "image": {
+        "commons_file": "Jerry Herman 2010.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Jerry_Herman_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "U.S. federal government",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jerry_Herman_2010.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1363692",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jerry_Herman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "an-evening-with-jerry-herman",
+          "role": "composer"
+        },
+        {
+          "slug": "dear-world",
+          "role": "composer"
+        },
+        {
+          "slug": "dear-world",
+          "role": "lyricist"
+        },
+        {
+          "slug": "hello-dolly",
+          "role": "composer"
+        },
+        {
+          "slug": "hello-dolly",
+          "role": "lyricist"
+        },
+        {
+          "slug": "jerry-s-girls",
+          "role": "composer"
+        },
+        {
+          "slug": "la-cage-aux-folles",
+          "role": "composer"
+        },
+        {
+          "slug": "la-cage-aux-folles",
+          "role": "lyricist"
+        },
+        {
+          "slug": "mack-and-mabel",
+          "role": "composer"
+        },
+        {
+          "slug": "mack-and-mabel",
+          "role": "lyricist"
+        },
+        {
+          "slug": "madame-aphrodite",
+          "role": "composer"
+        },
+        {
+          "slug": "madame-aphrodite",
+          "role": "lyricist"
+        },
+        {
+          "slug": "mame",
+          "role": "composer"
+        },
+        {
+          "slug": "mame",
+          "role": "lyricist"
+        },
+        {
+          "slug": "milk-and-honey",
+          "role": "composer"
+        },
+        {
+          "slug": "milk-and-honey",
+          "role": "lyricist"
+        },
+        {
+          "slug": "miss-spectacular",
+          "role": "composer"
+        },
+        {
+          "slug": "miss-spectacular",
+          "role": "lyricist"
+        },
+        {
+          "slug": "showtune",
+          "role": "composer"
+        },
+        {
+          "slug": "showtune",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-grand-tour",
+          "role": "composer"
+        },
+        {
+          "slug": "the-grand-tour",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1631780": {
+      "qid": "Q1631780",
+      "name": "Howard Dietz",
+      "enwiki": "Howard Dietz",
+      "description": "American publicist, lyricist, and librettist (1896-1983)",
+      "image": {
+        "commons_file": "Howard Dietz - Dec 1920 EH.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Howard_Dietz_-_Dec_1920_EH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Howard_Dietz_-_Dec_1920_EH.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1631780",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Howard_Dietz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "at-home-abroad",
+          "role": "lyricist"
+        },
+        {
+          "slug": "between-the-devil",
+          "role": "librettist"
+        },
+        {
+          "slug": "between-the-devil",
+          "role": "lyricist"
+        },
+        {
+          "slug": "flying-colors",
+          "role": "composer"
+        },
+        {
+          "slug": "flying-colors",
+          "role": "librettist"
+        },
+        {
+          "slug": "flying-colors",
+          "role": "lyricist"
+        },
+        {
+          "slug": "inside-u-s-a",
+          "role": "lyricist"
+        },
+        {
+          "slug": "jackpot",
+          "role": "lyricist"
+        },
+        {
+          "slug": "jennie",
+          "role": "lyricist"
+        },
+        {
+          "slug": "revenge-with-music",
+          "role": "librettist"
+        },
+        {
+          "slug": "revenge-with-music",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-band-wagon",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-band-wagon",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-gay-life",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-little-show",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-second-little-show",
+          "role": "lyricist"
+        },
+        {
+          "slug": "three-s-a-crowd",
+          "role": "librettist"
+        },
+        {
+          "slug": "three-s-a-crowd",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2903747": {
+      "qid": "Q2903747",
+      "name": "José María Vitier",
+      "enwiki": "José María Vitier",
+      "description": "Cuban composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2903747",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Vitier",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "besame-mucho-el-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3441813": {
+      "qid": "Q3441813",
+      "name": "Ronny Graham",
+      "enwiki": "Ronny Graham",
+      "description": "American actor and director (1919–1999)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3441813",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ronny_Graham",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bravo-giovanni",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4932103": {
+      "qid": "Q4932103",
+      "name": "Bob Cole",
+      "enwiki": "Bob Cole (composer)",
+      "description": "American composer, actor, playwright (1868–1911)",
+      "image": {
+        "commons_file": "Bob Cole.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Bob_Cole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photographer uncredited. Music published by Jos. W. Stern & Co.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bob_Cole.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4932103",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Cole_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-trip-to-coontown",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5667534": {
+      "qid": "Q5667534",
+      "name": "Harry Brooks",
+      "enwiki": "Harry Brooks (composer)",
+      "description": "American musician (1895–1970)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5667534",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Brooks_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hot-chocolates",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6833408": {
+      "qid": "Q6833408",
+      "name": "Michael Patrick Walker",
+      "enwiki": "Michael Patrick Walker",
+      "description": "American musical theater composer and lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6833408",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Patrick_Walker",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "altar-boyz",
+          "role": "composer"
+        },
+        {
+          "slug": "altar-boyz",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q761466": {
+      "qid": "Q761466",
+      "name": "Willy Russell",
+      "enwiki": "Willy Russell",
+      "description": "British dramatist, lyricist and composer",
+      "image": {
+        "commons_file": "One of a series of test shots for Willy Russell's debut album \"Hoovering The Moon\". This was taken in Kate Rusby's recording studio at her home near Barnsley, South Yorkshire. (82088943).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/One_of_a_series_of_test_shots_for_Willy_Russell%27s_debut_album_%22Hoovering_The_Moon%22._This_was_taken_in_Kate_Rusby%27s_recording_studio_at_her_home_near_Barnsley%2C_South_Yorkshire._%2882088943%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Bryan Ledgard",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:One_of_a_series_of_test_shots_for_Willy_Russell%27s_debut_album_%22Hoovering_The_Moon%22._This_was_taken_in_Kate_Rusby%27s_recording_studio_at_her_home_near_Barnsley,_South_Yorkshire._(82088943).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q761466",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Willy_Russell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "blood-brothers",
+          "role": "composer"
+        },
+        {
+          "slug": "blood-brothers",
+          "role": "librettist"
+        },
+        {
+          "slug": "blood-brothers",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q926850": {
+      "qid": "Q926850",
+      "name": "Sidney Jones",
+      "enwiki": "Sidney Jones (composer)",
+      "description": "British composer (1861-1946)",
+      "image": {
+        "commons_file": "English composer Sidney Jones.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/English_composer_Sidney_Jones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:English_composer_Sidney_Jones.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q926850",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sidney_Jones_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-gaiety-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "a-greek-slave",
+          "role": "composer"
+        },
+        {
+          "slug": "an-artist-s-model",
+          "role": "composer"
+        },
+        {
+          "slug": "king-of-cadonia",
+          "role": "composer"
+        },
+        {
+          "slug": "san-toy",
+          "role": "composer"
+        },
+        {
+          "slug": "the-geisha",
+          "role": "composer"
+        },
+        {
+          "slug": "the-girl-from-utah",
+          "role": "composer"
+        },
+        {
+          "slug": "the-happy-day",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

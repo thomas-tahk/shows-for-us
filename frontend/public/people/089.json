@@ -1,0 +1,233 @@
+{
+  "live": true,
+  "people": {
+    "Q1545": {
+      "qid": "Q1545",
+      "name": "Cyndi Lauper",
+      "enwiki": "Cyndi Lauper",
+      "description": "American singer",
+      "image": {
+        "commons_file": "CyndiLauper2022.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/CyndiLauper2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Philip Romano",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:CyndiLauper2022.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1545",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cyndi_Lauper",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kinky-boots",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q294974": {
+      "qid": "Q294974",
+      "name": "Scott Brown",
+      "enwiki": "Scott Brown",
+      "description": "Wikimedia disambiguation page",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q294974",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Scott_Brown",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gutenberg-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q29545039": {
+      "qid": "Q29545039",
+      "name": "Michael J. Lewis",
+      "enwiki": "Michael J. Lewis (composer)",
+      "description": "British composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q29545039",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_J._Lewis_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cyrano",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3643256": {
+      "qid": "Q3643256",
+      "name": "Taliep Petersen",
+      "enwiki": "Taliep Petersen",
+      "description": "South African actor, singer and theatre director (1950–2006)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3643256",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Taliep_Petersen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "district-six-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "kat-and-the-kings",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5232265": {
+      "qid": "Q5232265",
+      "name": "David Cerda",
+      "enwiki": "David Cerda",
+      "description": "American playwright",
+      "image": {
+        "commons_file": "Cerdaheadshot2019.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Cerdaheadshot2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Det442",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cerdaheadshot2019.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5232265",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Cerda",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "scarrie-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "scarrie-the-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5273341": {
+      "qid": "Q5273341",
+      "name": "Dick Scanlan",
+      "enwiki": "Dick Scanlan",
+      "description": "American writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5273341",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dick_Scanlan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "everyday-rapture",
+          "role": "librettist"
+        },
+        {
+          "slug": "thoroughly-modern-millie",
+          "role": "librettist"
+        },
+        {
+          "slug": "thoroughly-modern-millie",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6074648": {
+      "qid": "Q6074648",
+      "name": "Irving Kahal",
+      "enwiki": "Irving Kahal",
+      "description": "American lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6074648",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Irving_Kahal",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "everybody-s-welcome",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6266357": {
+      "qid": "Q6266357",
+      "name": "Johnny Brandon",
+      "enwiki": "Johnny Brandon",
+      "description": "British singer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6266357",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Johnny_Brandon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "billy-noname",
+          "role": "composer"
+        },
+        {
+          "slug": "cindy",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q739583": {
+      "qid": "Q739583",
+      "name": "Will Marion Cook",
+      "enwiki": "Will Marion Cook",
+      "description": "African American composer and violinist (1869–1944)",
+      "image": {
+        "commons_file": "Will-Marion-Cook-NYPL-1910.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Will-Marion-Cook-NYPL-1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Will-Marion-Cook-NYPL-1910.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q739583",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Will_Marion_Cook",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bandanna-land",
+          "role": "composer"
+        },
+        {
+          "slug": "clorindy-or-the-origin-of-the-cake-walk",
+          "role": "composer"
+        },
+        {
+          "slug": "in-dahomey",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7916040": {
+      "qid": "Q7916040",
+      "name": "Varney Monk",
+      "enwiki": "Varney Monk",
+      "description": "Australian composer and musician (1892–1967)",
+      "image": {
+        "commons_file": "Varney Monk 1933.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Varney_Monk_1933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Varney_Monk_1933.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7916040",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Varney_Monk",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "collits-inn",
+          "role": "composer"
+        },
+        {
+          "slug": "collits-inn",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-cedar-tree",
+          "role": "composer"
+        },
+        {
+          "slug": "the-cedar-tree",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

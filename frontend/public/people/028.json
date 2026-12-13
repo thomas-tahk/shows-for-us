@@ -1,0 +1,346 @@
+{
+  "live": true,
+  "people": {
+    "Q1151": {
+      "qid": "Q1151",
+      "name": "Hector Berlioz",
+      "enwiki": "Hector Berlioz",
+      "description": "French composer and conductor (1803–1869)",
+      "image": {
+        "commons_file": "Berlioz Petit BNF Gallica-crop.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Berlioz_Petit_BNF_Gallica-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Pierre Petit",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Berlioz_Petit_BNF_Gallica-crop.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1151",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hector_Berlioz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "la-damnation-de-faust",
+          "role": "composer"
+        },
+        {
+          "slug": "la-damnation-de-faust",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1289541": {
+      "qid": "Q1289541",
+      "name": "Michael Bennett",
+      "enwiki": "Michael Bennett (theater)",
+      "description": "American choreographer (1943-1987)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1289541",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Bennett_(theater)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "seesaw",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q152505": {
+      "qid": "Q152505",
+      "name": "Leonard Bernstein",
+      "enwiki": "Leonard Bernstein",
+      "description": "American conductor and composer (1918–1990)",
+      "image": {
+        "commons_file": "Leonard Bernstein by Jack Mitchell (high quality).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Leonard_Bernstein_by_Jack_Mitchell_%28high_quality%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Jack Mitchell",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_by_Jack_Mitchell_(high_quality).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q152505",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leonard_Bernstein",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "1600-pennsylvania-avenue",
+          "role": "composer"
+        },
+        {
+          "slug": "a-party-with-betty-comden-and-adolph-green",
+          "role": "composer"
+        },
+        {
+          "slug": "on-the-town",
+          "role": "composer"
+        },
+        {
+          "slug": "peter-pan-1950-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "the-race-to-urga",
+          "role": "composer"
+        },
+        {
+          "slug": "west-side-story",
+          "role": "composer"
+        },
+        {
+          "slug": "wonderful-town",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q281908": {
+      "qid": "Q281908",
+      "name": "Jim Steinman",
+      "enwiki": "Jim Steinman",
+      "description": "American composer, lyricist and record producer (1947–2021)",
+      "image": {
+        "commons_file": "JimSecondNight.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/JimSecondNight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Justin (aka Jsteinfan)",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JimSecondNight.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q281908",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jim_Steinman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bat-out-of-hell-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "dance-of-the-vampires",
+          "role": "composer"
+        },
+        {
+          "slug": "more-than-you-deserve",
+          "role": "composer"
+        },
+        {
+          "slug": "more-than-you-deserve",
+          "role": "lyricist"
+        },
+        {
+          "slug": "whistle-down-the-wind-1996-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3019012": {
+      "qid": "Q3019012",
+      "name": "David Wood",
+      "enwiki": "David Wood (actor)",
+      "description": "English actor and playwright, born 1944",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3019012",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Wood_(actor)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-gingerbread-man-wood-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3038273": {
+      "qid": "Q3038273",
+      "name": "Dove Attia",
+      "enwiki": "Dove Attia",
+      "description": "French-Tunisian producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3038273",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dove_Attia",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "la-legende-du-roi-arthur",
+          "role": "librettist"
+        },
+        {
+          "slug": "mozart-l-opera-rock",
+          "role": "composer"
+        },
+        {
+          "slug": "mozart-l-opera-rock",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q520751": {
+      "qid": "Q520751",
+      "name": "Gus Kahn",
+      "enwiki": "Gus Kahn",
+      "description": "German-American lyricist (1886-1941)",
+      "image": {
+        "commons_file": "Gus Kahn circa 1927.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Gus_Kahn_circa_1927.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "The Tampa Times",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gus_Kahn_circa_1927.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q520751",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gus_Kahn",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "show-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "whoopee",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q52155365": {
+      "qid": "Q52155365",
+      "name": "Joseph Williams",
+      "enwiki": null,
+      "description": "British music composer and publisher (1847/1850-1923)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q52155365",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "eyes-and-no-eyes",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q55679394": {
+      "qid": "Q55679394",
+      "name": "Rachel Sheinkin",
+      "enwiki": null,
+      "description": "musical book writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q55679394",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sleeping-beauty-wakes",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-25th-annual-putnam-county-spelling-bee",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q641975": {
+      "qid": "Q641975",
+      "name": "Jeff Richmond",
+      "enwiki": "Jeff Richmond",
+      "description": "American composer, television actor and producer",
+      "image": {
+        "commons_file": "Jeff Richmond 2010.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Jeff_Richmond_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Nick Stepowyj at https://www.flickr.com/photos/22601582@N08/",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jeff_Richmond_2010.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q641975",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jeff_Richmond",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "mean-girls",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q698511": {
+      "qid": "Q698511",
+      "name": "Lin Xi",
+      "enwiki": "Lin Xi",
+      "description": "A renowned lyricist who immigrated to Taiwan and obtained Taiwanese citizenship.",
+      "image": {
+        "commons_file": "AlbertLeung2007 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/AlbertLeung2007_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Verity",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AlbertLeung2007_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q698511",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lin_Xi",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "snow-wolf-lake",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7324501": {
+      "qid": "Q7324501",
+      "name": "Richard Butler",
+      "enwiki": "Richard Butler (author)",
+      "description": "British author (1844–1928)",
+      "image": {
+        "commons_file": "Richard William Butler (1844–1928).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Richard_William_Butler_%281844%E2%80%931928%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Richard_William_Butler_(1844%E2%80%931928).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7324501",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Butler_(author)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "frankenstein-or-the-vampire-s-victim",
+          "role": "librettist"
+        },
+        {
+          "slug": "frankenstein-or-the-vampire-s-victim",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7599745": {
+      "qid": "Q7599745",
+      "name": "Stanley Lebowsky",
+      "enwiki": "Stanley Lebowsky",
+      "description": "American conductor (1926–1986)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7599745",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stanley_Lebowsky",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gantry",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q944159": {
+      "qid": "Q944159",
+      "name": "Brian Holland",
+      "enwiki": "Brian Holland",
+      "description": "American songwriter and record producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q944159",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brian_Holland",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "first-wives-club",
+          "role": "composer"
+        },
+        {
+          "slug": "first-wives-club",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

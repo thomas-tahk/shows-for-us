@@ -1,0 +1,329 @@
+{
+  "live": true,
+  "people": {
+    "Q113876": {
+      "qid": "Q113876",
+      "name": "Gustave Kerker",
+      "enwiki": "Gustave Kerker",
+      "description": "German composer and conductor (1857–1923)",
+      "image": {
+        "commons_file": "Gustave Kerker.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Gustave_Kerker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Kerker.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q113876",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gustave_Kerker",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "in-gay-new-york",
+          "role": "composer"
+        },
+        {
+          "slug": "the-belle-of-new-york",
+          "role": "composer"
+        },
+        {
+          "slug": "the-billionaire",
+          "role": "composer"
+        },
+        {
+          "slug": "the-man-in-the-moon",
+          "role": "composer"
+        },
+        {
+          "slug": "the-telephone-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "the-white-hen",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1189081": {
+      "qid": "Q1189081",
+      "name": "Dennis DeYoung",
+      "enwiki": "Dennis DeYoung",
+      "description": "American musician",
+      "image": {
+        "commons_file": "Dennis-DeYoung.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Dennis-DeYoung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Rickmunroe01",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dennis-DeYoung.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1189081",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dennis_DeYoung",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-101-dalmatians-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "the-101-dalmatians-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q121703143": {
+      "qid": "Q121703143",
+      "name": "Mark Sonnenblick",
+      "enwiki": "Mark Sonnenblick",
+      "description": "American songwriter and composer",
+      "image": {
+        "commons_file": "MarkSonnenblick-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/MarkSonnenblick-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MarkSonnenblick-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q121703143",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mark_Sonnenblick",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-devil-wears-prada",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1273621": {
+      "qid": "Q1273621",
+      "name": "Yip Harburg",
+      "enwiki": "Yip Harburg",
+      "description": "American lyricist (1896–1981)",
+      "image": {
+        "commons_file": "Yip Harburg passport photo (1920) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Yip_Harburg_passport_photo_%281920%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yip_Harburg_passport_photo_(1920)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1273621",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Yip_Harburg",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bloomer-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "darling-of-the-day",
+          "role": "lyricist"
+        },
+        {
+          "slug": "finian-s-rainbow",
+          "role": "librettist"
+        },
+        {
+          "slug": "finian-s-rainbow",
+          "role": "lyricist"
+        },
+        {
+          "slug": "flahooley",
+          "role": "librettist"
+        },
+        {
+          "slug": "flahooley",
+          "role": "lyricist"
+        },
+        {
+          "slug": "hooray-for-what",
+          "role": "lyricist"
+        },
+        {
+          "slug": "jamaica",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-happiest-girl-in-the-world",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-wizard-of-oz-1942-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-wizard-of-oz-1987-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-wizard-of-oz-2011-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "walk-a-little-faster",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q133405": {
+      "qid": "Q133405",
+      "name": "Bee Gees",
+      "enwiki": "Bee Gees",
+      "description": "British-Australian pop group; sibling trio (years active: 1958–2003, 2006, 2009–2012)",
+      "image": {
+        "commons_file": "Bee Gees 1977.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Bee_Gees_1977.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "NBC Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bee_Gees_1977.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q133405",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bee_Gees",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "saturday-night-fever",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q15485881": {
+      "qid": "Q15485881",
+      "name": "Megan Terry",
+      "enwiki": "Megan Terry",
+      "description": "American playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15485881",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Megan_Terry",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "viet-rock",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q252126": {
+      "qid": "Q252126",
+      "name": "Louie Bellson",
+      "enwiki": "Louie Bellson",
+      "description": "American jazz drummer (1924–2009)",
+      "image": {
+        "commons_file": "LouieBellson 1980.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/LouieBellson_1980.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "Wojciech Soporek",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LouieBellson_1980.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q252126",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Louie_Bellson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "portofino",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4963952": {
+      "qid": "Q4963952",
+      "name": "Brian Hargrove",
+      "enwiki": "Brian Hargrove",
+      "description": "Television writer and producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4963952",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brian_Hargrove",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "it-shoulda-been-you",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q517270": {
+      "qid": "Q517270",
+      "name": "Ted Allen",
+      "enwiki": "Ted Allen",
+      "description": "American television personality",
+      "image": {
+        "commons_file": "TedAllen2012.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/TedAllen2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Tom Britt",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TedAllen2012.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q517270",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ted_Allen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "chu-chem",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6387792": {
+      "qid": "Q6387792",
+      "name": "Ken Hirsch",
+      "enwiki": "Ken Hirsch",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6387792",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ken_Hirsch",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "an-officer-and-a-gentleman",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6490649": {
+      "qid": "Q6490649",
+      "name": "Larry L. King",
+      "enwiki": "Larry L. King",
+      "description": "playwright (1929–2012)",
+      "image": {
+        "commons_file": "LLK..JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/LLK..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Bill Wittliff",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LLK..JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6490649",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Larry_L._King",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-best-little-whorehouse-goes-public",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-best-little-whorehouse-in-texas",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q960768": {
+      "qid": "Q960768",
+      "name": "John Du Prez",
+      "enwiki": "John Du Prez",
+      "description": "British composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q960768",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Du_Prez",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "spamalot",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

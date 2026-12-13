@@ -1,0 +1,377 @@
+{
+  "live": true,
+  "people": {
+    "Q1066329": {
+      "qid": "Q1066329",
+      "name": "Charles W. Bell",
+      "enwiki": "Charles W. Bell",
+      "description": "American politician (1857-1927)",
+      "image": {
+        "commons_file": "CharlesWBell.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/CharlesWBell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Harris & Ewing",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:CharlesWBell.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1066329",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_W._Bell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-dangerous-maid",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1351469": {
+      "qid": "Q1351469",
+      "name": "Eric Maschwitz",
+      "enwiki": "Eric Maschwitz",
+      "description": "English entertainer, writer, editor, broadcaster and broadcasting executive (1901-1969)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1351469",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eric_Maschwitz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "love-from-judy",
+          "role": "librettist"
+        },
+        {
+          "slug": "zip-goes-a-million",
+          "role": "librettist"
+        },
+        {
+          "slug": "zip-goes-a-million",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q140078739": {
+      "qid": "Q140078739",
+      "name": "Preston Max Allen",
+      "enwiki": null,
+      "description": "American playwright, composer, and lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q140078739",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "we-are-the-tigers",
+          "role": "composer"
+        },
+        {
+          "slug": "we-are-the-tigers",
+          "role": "librettist"
+        },
+        {
+          "slug": "we-are-the-tigers",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1635015": {
+      "qid": "Q1635015",
+      "name": "Hugo Felix",
+      "enwiki": "Hugo Felix",
+      "description": "Austrian composer (1866–1934)",
+      "image": {
+        "commons_file": "Hugo Felix 1900.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Hugo_Felix_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "AnonymousUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hugo_Felix_1900.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1635015",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hugo_Felix",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-merveilleuses",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2549663": {
+      "qid": "Q2549663",
+      "name": "Warren Casey",
+      "enwiki": "Warren Casey",
+      "description": "American composer, lyricist and actor (1935-1988)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2549663",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Warren_Casey",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "grease",
+          "role": "composer"
+        },
+        {
+          "slug": "grease",
+          "role": "librettist"
+        },
+        {
+          "slug": "grease",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3036029": {
+      "qid": "Q3036029",
+      "name": "Don Harron",
+      "enwiki": "Don Harron",
+      "description": "Canadian actor and comedian",
+      "image": {
+        "commons_file": "Don Harron.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Don_Harron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Toronto Star",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Don_Harron.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3036029",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Don_Harron",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "anne-of-green-gables-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "anne-of-green-gables-the-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4030": {
+      "qid": "Q4030",
+      "name": "Duke Ellington",
+      "enwiki": "Duke Ellington",
+      "description": "American jazz pianist and composer (1899–1974)",
+      "image": {
+        "commons_file": "Duke Ellington - publicity.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Duke_Ellington_-_publicity.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Duke_Ellington_-_publicity.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4030",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Duke_Ellington",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "after-midnight",
+          "role": "composer"
+        },
+        {
+          "slug": "beggar-s-holiday",
+          "role": "composer"
+        },
+        {
+          "slug": "jump-for-joy",
+          "role": "composer"
+        },
+        {
+          "slug": "play-on",
+          "role": "composer"
+        },
+        {
+          "slug": "sophisticated-ladies",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q449235": {
+      "qid": "Q449235",
+      "name": "James Fenton",
+      "enwiki": "James Fenton",
+      "description": "British poet; (born 1949)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q449235",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/James_Fenton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "les-miserables",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q45095": {
+      "qid": "Q45095",
+      "name": "Robert Stolz",
+      "enwiki": "Robert Stolz",
+      "description": "Austrian conductor and composer (1880–1975)",
+      "image": {
+        "commons_file": "Robert Stolz um 1915.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Robert_Stolz_um_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Stolz_um_1915.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q45095",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Stolz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rainbow-square",
+          "role": "composer"
+        },
+        {
+          "slug": "whirled-into-happiness",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q454336": {
+      "qid": "Q454336",
+      "name": "Twyla Tharp",
+      "enwiki": "Twyla Tharp",
+      "description": "American dancer and choreographer",
+      "image": {
+        "commons_file": "Twyla Tharp.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Twyla_Tharp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Susan Sterner.〔The original uploader was Emerson7 at English Wikipedia.〕",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Twyla_Tharp.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q454336",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Twyla_Tharp",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "come-fly-away",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q531150": {
+      "qid": "Q531150",
+      "name": "George Robert Sims",
+      "enwiki": "George Robert Sims",
+      "description": "English journalist, poet, dramatist, novelist (1847-1922)",
+      "image": {
+        "commons_file": "George Robert Sims c1890cr.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/George_Robert_Sims_c1890cr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Walery studio, published by Sampson Low & Co in August 1890",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Robert_Sims_c1890cr.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q531150",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Robert_Sims",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carmen-up-to-data",
+          "role": "lyricist"
+        },
+        {
+          "slug": "faust-up-to-date",
+          "role": "librettist"
+        },
+        {
+          "slug": "faust-up-to-date",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5497008": {
+      "qid": "Q5497008",
+      "name": "Frederic Clay",
+      "enwiki": "Frederic Clay",
+      "description": "English composer",
+      "image": {
+        "commons_file": "Frederic clay.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Frederic_clay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_clay.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5497008",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frederic_Clay",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ages-ago",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6523692": {
+      "qid": "Q6523692",
+      "name": "Leo Edwards",
+      "enwiki": "Leo Edwards (composer)",
+      "description": "American composer (1886-1978)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6523692",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leo_Edwards_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-blue-paradise",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6795336": {
+      "qid": "Q6795336",
+      "name": "Max Vernon",
+      "enwiki": "Max Vernon",
+      "description": "American musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6795336",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Vernon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-view-upstairs",
+          "role": "composer"
+        },
+        {
+          "slug": "the-view-upstairs",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7344249": {
+      "qid": "Q7344249",
+      "name": "Robert Falls",
+      "enwiki": "Robert Falls",
+      "description": "American theatre director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7344249",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Falls",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "aida",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q78895367": {
+      "qid": "Q78895367",
+      "name": "William H. Batchelor",
+      "enwiki": null,
+      "description": "composer and musical director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q78895367",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sinbad-1891-musical",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

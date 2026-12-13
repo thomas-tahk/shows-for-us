@@ -1,0 +1,171 @@
+{
+  "live": true,
+  "people": {
+    "Q130742": {
+      "qid": "Q130742",
+      "name": "Alanis Morissette",
+      "enwiki": "Alanis Morissette",
+      "description": "Canadian-American singer (born 1974)",
+      "image": {
+        "commons_file": "Alanis Morissette 10 20 2013 -4 (10395333704) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Alanis_Morissette_10_20_2013_-4_%2810395333704%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Justin Higuchi from Los Angeles, CA, USA",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alanis_Morissette_10_20_2013_-4_(10395333704)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q130742",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alanis_Morissette",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jagged-little-pill",
+          "role": "composer"
+        },
+        {
+          "slug": "jagged-little-pill",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1857066": {
+      "qid": "Q1857066",
+      "name": "Alan Bergman",
+      "enwiki": "Alan Bergman",
+      "description": "American lyricist, composer, and singer (born 1925)",
+      "image": {
+        "commons_file": "Alan Bergman (32841814308).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Alan_Bergman_%2832841814308%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alan_Bergman_(32841814308).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1857066",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_Bergman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ballroom",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2524132": {
+      "qid": "Q2524132",
+      "name": "Gyles Brandreth",
+      "enwiki": "Gyles Brandreth",
+      "description": "British writer and broadcaster (born 1948)",
+      "image": {
+        "commons_file": "Gyles Brandreth 20221130.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Gyles_Brandreth_20221130.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Edwardx",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gyles_Brandreth_20221130.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2524132",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gyles_Brandreth",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "zipp",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q27663526": {
+      "qid": "Q27663526",
+      "name": "Shaina Taub",
+      "enwiki": "Shaina Taub",
+      "description": "American singer and composer",
+      "image": {
+        "commons_file": "ShainaTaub-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/ShainaTaub-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ShainaTaub-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q27663526",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Shaina_Taub",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-devil-wears-prada",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5076618": {
+      "qid": "Q5076618",
+      "name": "Charles Cuvillier",
+      "enwiki": "Charles Cuvillier",
+      "description": "French composer",
+      "image": {
+        "commons_file": "Charles Cuvillier.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Charles_Cuvillier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Cuvillier.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5076618",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Cuvillier",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "afgar",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5718303": {
+      "qid": "Q5718303",
+      "name": "Henry Blossom",
+      "enwiki": "Henry Blossom",
+      "description": "American writer and lyricist (1866–1919)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5718303",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Henry_Blossom",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "all-for-the-ladies",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-slim-princess",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7351575": {
+      "qid": "Q7351575",
+      "name": "Roberto Aguirre-Sacasa",
+      "enwiki": "Roberto Aguirre-Sacasa",
+      "description": "Nicaraguan-American playwright, screenwriter, comic book writer and showrunner",
+      "image": {
+        "commons_file": "Roberto Aguirre-Sacasa by Gage Skidmore.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Roberto_Aguirre-Sacasa_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Gage Skidmore",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roberto_Aguirre-Sacasa_by_Gage_Skidmore.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7351575",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roberto_Aguirre-Sacasa",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "american-psycho",
+          "role": "librettist"
+        },
+        {
+          "slug": "spider-man-turn-off-the-dark",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

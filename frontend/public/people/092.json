@@ -1,0 +1,215 @@
+{
+  "live": true,
+  "people": {
+    "Q1055591": {
+      "qid": "Q1055591",
+      "name": "Péter Horváth",
+      "enwiki": null,
+      "description": "Hungarian writer, director, screenwriter and actor",
+      "image": {
+        "commons_file": "Horvath Peter.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Horvath_Peter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Vadas Róbert (Vadaro)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Horvath_Peter.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1055591",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-padlas",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q176064": {
+      "qid": "Q176064",
+      "name": "Leonard Spigelgass",
+      "enwiki": "Leonard Spigelgass",
+      "description": "American screenwriter, producer and playwright (1908-1985)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q176064",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leonard_Spigelgass",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "look-to-the-lilies",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q237354": {
+      "qid": "Q237354",
+      "name": "Diane Warren",
+      "enwiki": "Diane Warren",
+      "description": "American songwriter (born 1956)",
+      "image": {
+        "commons_file": "Diane Warren (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Diane_Warren_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Coscoscos4",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Diane_Warren_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q237354",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Diane_Warren",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "burlesque",
+          "role": "composer"
+        },
+        {
+          "slug": "burlesque",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q238140": {
+      "qid": "Q238140",
+      "name": "Jean Webster",
+      "enwiki": "Jean Webster",
+      "description": "American novelist (1876-1916)",
+      "image": {
+        "commons_file": "Jean Webster LCCN2014697273 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Jean_Webster_LCCN2014697273_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Bain News Service, publisher",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Webster_LCCN2014697273_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q238140",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jean_Webster",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "love-from-judy",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q25089": {
+      "qid": "Q25089",
+      "name": "Woody Allen",
+      "enwiki": "Woody Allen",
+      "description": "American filmmaker, actor and comedian (born 1935)",
+      "image": {
+        "commons_file": "Woody Allen Cannes 2011.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Woody_Allen_Cannes_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Georges Biard",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Woody_Allen_Cannes_2011.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q25089",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Woody_Allen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bullets-over-broadway",
+          "role": "librettist"
+        },
+        {
+          "slug": "from-a-to-z",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q315087": {
+      "qid": "Q315087",
+      "name": "Garry Marshall",
+      "enwiki": "Garry Marshall",
+      "description": "American actor and filmmaker (1934–2016)",
+      "image": {
+        "commons_file": "Garry Marshall 2013 cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Garry_Marshall_2013_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Louise Palanker",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Garry_Marshall_2013_cropped.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q315087",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Garry_Marshall",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "happy-days",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5241354": {
+      "qid": "Q5241354",
+      "name": "David Yazbek",
+      "enwiki": "David Yazbek",
+      "description": "American composer",
+      "image": {
+        "commons_file": "DavidYazbek-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/DavidYazbek-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DavidYazbek-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5241354",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Yazbek",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dirty-rotten-scoundrels",
+          "role": "composer"
+        },
+        {
+          "slug": "dirty-rotten-scoundrels",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-band-s-visit",
+          "role": "composer"
+        },
+        {
+          "slug": "the-full-monty",
+          "role": "composer"
+        },
+        {
+          "slug": "the-full-monty",
+          "role": "lyricist"
+        },
+        {
+          "slug": "tootsie",
+          "role": "composer"
+        },
+        {
+          "slug": "tootsie",
+          "role": "lyricist"
+        },
+        {
+          "slug": "women-on-the-verge-of-a-nervous-breakdown",
+          "role": "composer"
+        },
+        {
+          "slug": "women-on-the-verge-of-a-nervous-breakdown",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7103140": {
+      "qid": "Q7103140",
+      "name": "Orlando Morgan",
+      "enwiki": "Orlando Morgan",
+      "description": "English music teacher, composer and musicologist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7103140",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Orlando_Morgan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "two-merry-monarchs",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

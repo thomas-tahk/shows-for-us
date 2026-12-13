@@ -1,0 +1,152 @@
+{
+  "live": true,
+  "people": {
+    "Q110409116": {
+      "qid": "Q110409116",
+      "name": "Keith Herrmann",
+      "enwiki": null,
+      "description": null,
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q110409116",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "romance-romance",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q134112988": {
+      "qid": "Q134112988",
+      "name": "Hal Hester",
+      "enwiki": null,
+      "description": null,
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q134112988",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "your-own-thing",
+          "role": "composer"
+        },
+        {
+          "slug": "your-own-thing",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4772423": {
+      "qid": "Q4772423",
+      "name": "Anthony Drewe",
+      "enwiki": "Anthony Drewe",
+      "description": "British lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4772423",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Anthony_Drewe",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "betty-blue-eyes",
+          "role": "lyricist"
+        },
+        {
+          "slug": "half-a-sixpence-2016-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "honk",
+          "role": "librettist"
+        },
+        {
+          "slug": "honk",
+          "role": "lyricist"
+        },
+        {
+          "slug": "just-so",
+          "role": "librettist"
+        },
+        {
+          "slug": "just-so",
+          "role": "lyricist"
+        },
+        {
+          "slug": "peter-pan-a-musical-adventure",
+          "role": "lyricist"
+        },
+        {
+          "slug": "soho-cinders",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-wind-in-the-willows",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6758410": {
+      "qid": "Q6758410",
+      "name": "Marcus Reeves",
+      "enwiki": "Marcus Reeves",
+      "description": "British musician",
+      "image": {
+        "commons_file": "Marcus Reeves headshot.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Marcus_Reeves_headshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Photo by Nathan Amzi",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Marcus_Reeves_headshot.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6758410",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marcus_Reeves",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "postcards-from-god",
+          "role": "composer"
+        },
+        {
+          "slug": "postcards-from-god",
+          "role": "librettist"
+        },
+        {
+          "slug": "postcards-from-god",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q710580": {
+      "qid": "Q710580",
+      "name": "Arthur Marx",
+      "enwiki": "Arthur Marx",
+      "description": "American writer (1921–2011)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q710580",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Marx",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "minnie-s-boys",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q94509716": {
+      "qid": "Q94509716",
+      "name": "Harold Purcell",
+      "enwiki": "Harold Purcell",
+      "description": "British writer and lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q94509716",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harold_Purcell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rainbow-square",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

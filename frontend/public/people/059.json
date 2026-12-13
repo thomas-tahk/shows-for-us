@@ -1,0 +1,228 @@
+{
+  "live": true,
+  "people": {
+    "Q1740104": {
+      "qid": "Q1740104",
+      "name": "Kevin Chamberlin",
+      "enwiki": "Kevin Chamberlin",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Kevin Chamberlin (46047741285).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Kevin_Chamberlin_%2846047741285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "https://www.flickr.com/photos/greg2600/",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kevin_Chamberlin_(46047741285).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1740104",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kevin_Chamberlin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ratatouille-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1919768": {
+      "qid": "Q1919768",
+      "name": "Melville Gideon",
+      "enwiki": "Melville Gideon",
+      "description": "American composer (1884–1933)",
+      "image": {
+        "commons_file": "Melville Gideon-Edwin Marcus (cropped).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Melville_Gideon-Edwin_Marcus_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Edwin Marcus",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Melville_Gideon-Edwin_Marcus_(cropped).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1919768",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Melville_Gideon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-co-optimists",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q19965153": {
+      "qid": "Q19965153",
+      "name": "Kati Naumann",
+      "enwiki": null,
+      "description": "German writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q19965153",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "elixier",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q249718": {
+      "qid": "Q249718",
+      "name": "Samuel A. Taylor",
+      "enwiki": "Samuel A. Taylor",
+      "description": "American screenwriter (1912–2000)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q249718",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Samuel_A._Taylor",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "no-strings",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q313013": {
+      "qid": "Q313013",
+      "name": "Brian Wilson",
+      "enwiki": "Brian Wilson",
+      "description": "American musician, singer, songwriter and record producer (1942–2025)",
+      "image": {
+        "commons_file": "Brian Wilson of the Beach Boys in West Los Angeles 1990 photographed by Ithaka Darin Pappas.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Brian_Wilson_of_the_Beach_Boys_in_West_Los_Angeles_1990_photographed_by_Ithaka_Darin_Pappas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "IthakaDarinPappas",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brian_Wilson_of_the_Beach_Boys_in_West_Los_Angeles_1990_photographed_by_Ithaka_Darin_Pappas.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q313013",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brian_Wilson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "good-vibrations",
+          "role": "composer"
+        },
+        {
+          "slug": "good-vibrations",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5085524": {
+      "qid": "Q5085524",
+      "name": "Charlie Smalls",
+      "enwiki": "Charlie Smalls",
+      "description": "American composer (1943-1987)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5085524",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charlie_Smalls",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-wiz",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5214270": {
+      "qid": "Q5214270",
+      "name": "Dan Remmes",
+      "enwiki": "Dan Remmes",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Dan Remmes Wiki.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dan_Remmes_Wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Actingman",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dan_Remmes_Wiki.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5214270",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dan_Remmes",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "grumpy-old-men",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6307573": {
+      "qid": "Q6307573",
+      "name": "Julian Slade",
+      "enwiki": "Julian Slade",
+      "description": "British musician 1930-2006",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6307573",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Julian_Slade",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "follow-that-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "follow-that-girl",
+          "role": "librettist"
+        },
+        {
+          "slug": "follow-that-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "free-as-air",
+          "role": "composer"
+        },
+        {
+          "slug": "salad-days",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7597643": {
+      "qid": "Q7597643",
+      "name": "Stan Freeman",
+      "enwiki": "Stan Freeman",
+      "description": "American conductor (1920-2001)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7597643",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stan_Freeman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lovely-ladies-kind-gentlemen",
+          "role": "composer"
+        },
+        {
+          "slug": "lovely-ladies-kind-gentlemen",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q918502": {
+      "qid": "Q918502",
+      "name": "Bruce Hornsby",
+      "enwiki": "Bruce Hornsby",
+      "description": "American musician",
+      "image": {
+        "commons_file": "Bruce Hornsby (32703421057) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Bruce_Hornsby_%2832703421057%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Greg2600",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bruce_Hornsby_(32703421057)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q918502",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bruce_Hornsby",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sckbstd",
+          "role": "composer"
+        },
+        {
+          "slug": "sckbstd",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

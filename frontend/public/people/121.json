@@ -1,0 +1,173 @@
+{
+  "live": true,
+  "people": {
+    "Q184178": {
+      "qid": "Q184178",
+      "name": "Johann Strauss I",
+      "enwiki": "Johann Strauss I",
+      "description": "Austrian Romantic composer",
+      "image": {
+        "commons_file": "Johan Strauss padre.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Johan_Strauss_padre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "E. Linde & Co.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Johan_Strauss_padre.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q184178",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Johann_Strauss_I",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-great-waltz",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q44410": {
+      "qid": "Q44410",
+      "name": "Matt Stone",
+      "enwiki": "Matt Stone",
+      "description": "American actor, animator and filmmaker (born 1971)",
+      "image": {
+        "commons_file": "Matt Stone at the 2024 Telluride Film Festival (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Matt_Stone_at_the_2024_Telluride_Film_Festival_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Kevin Payravi",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Matt_Stone_at_the_2024_Telluride_Film_Festival_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q44410",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Matt_Stone",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-book-of-mormon",
+          "role": "composer"
+        },
+        {
+          "slug": "the-book-of-mormon",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-book-of-mormon",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4647725": {
+      "qid": "Q4647725",
+      "name": "A. E. Hotchner",
+      "enwiki": "A. E. Hotchner",
+      "description": "American writer (1920–2020)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4647725",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/A._E._Hotchner",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "welcome-to-the-club",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4739639": {
+      "qid": "Q4739639",
+      "name": "Amanda Green",
+      "enwiki": "Amanda Green",
+      "description": "American actress, singer and songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4739639",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Amanda_Green",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bring-it-on-the-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "hands-on-a-hardbody",
+          "role": "composer"
+        },
+        {
+          "slug": "high-fidelity",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5219114": {
+      "qid": "Q5219114",
+      "name": "Daniel Wise",
+      "enwiki": "Daniel Wise (playwright)",
+      "description": "American playwright, director, producer and author",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5219114",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Daniel_Wise_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "soul-doctor",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6383799": {
+      "qid": "Q6383799",
+      "name": "Keir Nuttall",
+      "enwiki": "Keir Nuttall",
+      "description": "Australian musician",
+      "image": {
+        "commons_file": "Miller-Heidke Nuttall 2018 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Miller-Heidke_Nuttall_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Bruce",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Miller-Heidke_Nuttall_2018_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6383799",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Keir_Nuttall",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bananaland",
+          "role": "composer"
+        },
+        {
+          "slug": "muriel-s-wedding",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q704433": {
+      "qid": "Q704433",
+      "name": "Tony Kushner",
+      "enwiki": "Tony Kushner",
+      "description": "American playwright and screenwriter (born 1956)",
+      "image": {
+        "commons_file": "Tony Kushner and Angels in America's 20th Anniversary.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tony_Kushner_and_Angels_in_America%27s_20th_Anniversary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Commonwealth Club from San Francisco, San Jose, United States (photo by Ed Ritger)",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tony_Kushner_and_Angels_in_America%27s_20th_Anniversary.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q704433",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tony_Kushner",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "caroline-or-change",
+          "role": "librettist"
+        },
+        {
+          "slug": "caroline-or-change",
+          "role": "lyricist"
+        },
+        {
+          "slug": "hurt-locker",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

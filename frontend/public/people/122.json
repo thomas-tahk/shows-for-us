@@ -1,0 +1,267 @@
+{
+  "live": true,
+  "people": {
+    "Q105118": {
+      "qid": "Q105118",
+      "name": "Sidney Sheldon",
+      "enwiki": "Sidney Sheldon",
+      "description": "American writer (1917–2007)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q105118",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sidney_Sheldon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jackpot",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1340213": {
+      "qid": "Q1340213",
+      "name": "Garry Trudeau",
+      "enwiki": "Garry Trudeau",
+      "description": "American cartoonist (born 1948)",
+      "image": {
+        "commons_file": "Garry Trudeau 2012 Shankbone.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Garry_Trudeau_2012_Shankbone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "David Shankbone",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Garry_Trudeau_2012_Shankbone.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1340213",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Garry_Trudeau",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "doonesbury",
+          "role": "librettist"
+        },
+        {
+          "slug": "doonesbury",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2117821": {
+      "qid": "Q2117821",
+      "name": "Sherman Brothers",
+      "enwiki": "Sherman Brothers",
+      "description": "American songwriting duo",
+      "image": {
+        "commons_file": "The Sherman Brothers, 2002.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/The_Sherman_Brothers%2C_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Howard352 at English Wikipedia",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Sherman_Brothers,_2002.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2117821",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sherman_Brothers",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "on-the-record",
+          "role": "composer"
+        },
+        {
+          "slug": "on-the-record",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3101618": {
+      "qid": "Q3101618",
+      "name": "George Grossmith Jr.",
+      "enwiki": "George Grossmith Jr.",
+      "description": "Theatrical producer, actor, singer, manager, and author (1874-1935)",
+      "image": {
+        "commons_file": "Grossmith 4627031650 9b0bf3b1da o.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Grossmith_4627031650_9b0bf3b1da_o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unknown",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Grossmith_4627031650_9b0bf3b1da_o.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3101618",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Grossmith_Jr.",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-night-out",
+          "role": "librettist"
+        },
+        {
+          "slug": "havana",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-beauty-prize",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-bing-boys-are-here",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-cabaret-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-girls-of-gottenberg",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-spring-chicken",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q347958": {
+      "qid": "Q347958",
+      "name": "David Stern",
+      "enwiki": "David Stern",
+      "description": "Commissioner of the National Basketball Association (1942–2020)",
+      "image": {
+        "commons_file": "David Stern.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/David_Stern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Cody Mulcahy (Flickr profile and personal homepage)",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Stern.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q347958",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Stern",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "disney-s-my-son-pinocchio-geppetto-s-musical-tale",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q392": {
+      "qid": "Q392",
+      "name": "Bob Dylan",
+      "enwiki": "Bob Dylan",
+      "description": "American singer-songwriter (born 1941)",
+      "image": {
+        "commons_file": "DylanYoungKilkenny140719v2 (50 of 52) (52246124397) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Raph_PH",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DylanYoungKilkenny140719v2_(50_of_52)_(52246124397)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q392",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Dylan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "girl-from-the-north-country",
+          "role": "composer"
+        },
+        {
+          "slug": "girl-from-the-north-country",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-times-they-are-a-changin",
+          "role": "composer"
+        },
+        {
+          "slug": "the-times-they-are-a-changin",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q438254": {
+      "qid": "Q438254",
+      "name": "Carrie Rodriguez",
+      "enwiki": "Carrie Rodriguez",
+      "description": "American singer",
+      "image": {
+        "commons_file": "Carrie Rodriguez - Ron Baker 2013.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Carrie_Rodriguez_-_Ron_Baker_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Ron Baker https://www.flickr.com/photos/kingsnake",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Carrie_Rodriguez_-_Ron_Baker_2013.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q438254",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Carrie_Rodriguez",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "americano",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5545696": {
+      "qid": "Q5545696",
+      "name": "George W. Meyer",
+      "enwiki": "George W. Meyer",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5545696",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_W._Meyer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "blackbirds-of-1926",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5931668": {
+      "qid": "Q5931668",
+      "name": "Hugh Martin",
+      "enwiki": "Hugh Martin",
+      "description": "American musical theater and film composer (1914-2011)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5931668",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hugh_Martin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "best-foot-forward",
+          "role": "composer"
+        },
+        {
+          "slug": "best-foot-forward",
+          "role": "lyricist"
+        },
+        {
+          "slug": "high-spirits",
+          "role": "composer"
+        },
+        {
+          "slug": "high-spirits",
+          "role": "librettist"
+        },
+        {
+          "slug": "high-spirits",
+          "role": "lyricist"
+        },
+        {
+          "slug": "love-from-judy",
+          "role": "composer"
+        },
+        {
+          "slug": "make-a-wish",
+          "role": "composer"
+        },
+        {
+          "slug": "make-a-wish",
+          "role": "lyricist"
+        },
+        {
+          "slug": "meet-me-in-st-louis",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

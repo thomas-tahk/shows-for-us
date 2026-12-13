@@ -1,0 +1,324 @@
+{
+  "live": true,
+  "people": {
+    "Q131718245": {
+      "qid": "Q131718245",
+      "name": "Danny Apolinar",
+      "enwiki": null,
+      "description": "American composer, author, and singer (1934-1995)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q131718245",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "your-own-thing",
+          "role": "composer"
+        },
+        {
+          "slug": "your-own-thing",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q217787": {
+      "qid": "Q217787",
+      "name": "Carole King",
+      "enwiki": "Carole King",
+      "description": "American singer-songwriter and musician (born 1942)",
+      "image": {
+        "commons_file": "CaroleKingHWOFDec2012.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/CaroleKingHWOFDec2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Angela George",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:CaroleKingHWOFDec2012.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q217787",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Carole_King",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "really-rosie",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3041705": {
+      "qid": "Q3041705",
+      "name": "Dusty Hughes",
+      "enwiki": "Dusty Hughes (playwright)",
+      "description": "British theatre director and director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3041705",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dusty_Hughes_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "metropolis",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q317397": {
+      "qid": "Q317397",
+      "name": "Uzeyir Hajibeyov",
+      "enwiki": "Uzeyir Hajibeyov",
+      "description": "Azerbaijani composer (1885–1948)",
+      "image": {
+        "commons_file": "Üzeyir Hacıbəyov (1946).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%C3%9Czeyir_Hac%C4%B1b%C9%99yov_%281946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Naum Granovsky",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:%C3%9Czeyir_Hac%C4%B1b%C9%99yov_(1946).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q317397",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Uzeyir_Hajibeyov",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "husband-and-wife",
+          "role": "composer"
+        },
+        {
+          "slug": "husband-and-wife",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q323516": {
+      "qid": "Q323516",
+      "name": "Morrie Ryskind",
+      "enwiki": "Morrie Ryskind",
+      "description": "American screenwriter and lyricist (1895-1985)",
+      "image": {
+        "commons_file": "Morrie Ryskind.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Morrie_Ryskind.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Morrie_Ryskind.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q323516",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Morrie_Ryskind",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "let-em-eat-cake",
+          "role": "librettist"
+        },
+        {
+          "slug": "louisiana-purchase",
+          "role": "librettist"
+        },
+        {
+          "slug": "strike-up-the-band",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3483497": {
+      "qid": "Q3483497",
+      "name": "Sig Herzig",
+      "enwiki": "Sig Herzig",
+      "description": "American writer (1897–1985)",
+      "image": {
+        "commons_file": "Sig Herzig - Sep 1921 EH.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Sig_Herzig_-_Sep_1921_EH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Arrow Film Corporation",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sig_Herzig_-_Sep_1921_EH.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3483497",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sig_Herzig",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bloomer-girl",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3973444": {
+      "qid": "Q3973444",
+      "name": "Steven Sater",
+      "enwiki": "Steven Sater",
+      "description": "American poet and playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3973444",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Steven_Sater",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "spring-awakening",
+          "role": "librettist"
+        },
+        {
+          "slug": "spring-awakening",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q448644": {
+      "qid": "Q448644",
+      "name": "Harold Arlen",
+      "enwiki": "Harold Arlen",
+      "description": "American composer of popular music (1905-1986)",
+      "image": {
+        "commons_file": "Portrait of Harold Arlen (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Portrait_of_Harold_Arlen_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Carl Van Vechten",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Harold_Arlen_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q448644",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harold_Arlen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bloomer-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "hooray-for-what",
+          "role": "composer"
+        },
+        {
+          "slug": "house-of-flowers",
+          "role": "composer"
+        },
+        {
+          "slug": "house-of-flowers",
+          "role": "lyricist"
+        },
+        {
+          "slug": "jamaica",
+          "role": "composer"
+        },
+        {
+          "slug": "life-begins-at-8-40",
+          "role": "composer"
+        },
+        {
+          "slug": "saratoga",
+          "role": "composer"
+        },
+        {
+          "slug": "st-louis-woman",
+          "role": "composer"
+        },
+        {
+          "slug": "the-wizard-of-oz-1942-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "the-wizard-of-oz-1987-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "the-wizard-of-oz-2011-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6210465": {
+      "qid": "Q6210465",
+      "name": "Joe Iconis",
+      "enwiki": "Joe Iconis",
+      "description": "American musical theatre writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6210465",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joe_Iconis",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "be-more-chill",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q725792": {
+      "qid": "Q725792",
+      "name": "Albert Szirmai",
+      "enwiki": "Albert Szirmai",
+      "description": "Hungarian composer (1880-1967)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q725792",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Albert_Szirmai",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ripples",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7363663": {
+      "qid": "Q7363663",
+      "name": "Ron Cowen",
+      "enwiki": "Ron Cowen",
+      "description": "American screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7363663",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ron_Cowen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "betty-blue-eyes",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q912572": {
+      "qid": "Q912572",
+      "name": "Frank Churchill",
+      "enwiki": "Frank Churchill",
+      "description": "American composer (1901-1942)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q912572",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frank_Churchill",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "on-the-record",
+          "role": "composer"
+        },
+        {
+          "slug": "snow-white-and-the-seven-dwarfs",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q947044": {
+      "qid": "Q947044",
+      "name": "Jay Livingston",
+      "enwiki": "Jay Livingston",
+      "description": "American composer and singer (1915-2001)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q947044",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jay_Livingston",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "let-it-ride",
+          "role": "composer"
+        },
+        {
+          "slug": "let-it-ride",
+          "role": "lyricist"
+        },
+        {
+          "slug": "oh-captain",
+          "role": "composer"
+        },
+        {
+          "slug": "oh-captain",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

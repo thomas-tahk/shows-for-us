@@ -1,0 +1,339 @@
+{
+  "live": true,
+  "people": {
+    "Q107267794": {
+      "qid": "Q107267794",
+      "name": "Alberto Visentin",
+      "enwiki": null,
+      "description": "Italian musician, composer and orchestra conductor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q107267794",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "notre-dame-de-paris",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q15489785": {
+      "qid": "Q15489785",
+      "name": "Jeffrey Lane",
+      "enwiki": "Jeffrey Lane",
+      "description": "American screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15489785",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jeffrey_Lane",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dirty-rotten-scoundrels",
+          "role": "librettist"
+        },
+        {
+          "slug": "women-on-the-verge-of-a-nervous-breakdown",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q363698": {
+      "qid": "Q363698",
+      "name": "Johnny Mercer",
+      "enwiki": "Johnny Mercer",
+      "description": "American lyricist, songwriter, singer and record executive (1909–1976)",
+      "image": {
+        "commons_file": "Johnny Mercer, New York, N.Y., between 1946 and 1948 (William P. Gottlieb 06121).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Johnny_Mercer%2C_New_York%2C_N.Y.%2C_between_1946_and_1948_%28William_P._Gottlieb_06121%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "William P. Gottlieb",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Johnny_Mercer,_New_York,_N.Y.,_between_1946_and_1948_(William_P._Gottlieb_06121).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q363698",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Johnny_Mercer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "foxy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "li-l-abner",
+          "role": "lyricist"
+        },
+        {
+          "slug": "saratoga",
+          "role": "lyricist"
+        },
+        {
+          "slug": "st-louis-woman",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-good-companions",
+          "role": "lyricist"
+        },
+        {
+          "slug": "top-banana",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3934794": {
+      "qid": "Q3934794",
+      "name": "Richard Dresser",
+      "enwiki": "Richard Dresser",
+      "description": "American playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3934794",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Dresser",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "good-vibrations",
+          "role": "librettist"
+        },
+        {
+          "slug": "johnny-baseball",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q470040": {
+      "qid": "Q470040",
+      "name": "Sammy Cahn",
+      "enwiki": "Sammy Cahn",
+      "description": "American lyricist, songwriter, musician (1913-1993)",
+      "image": {
+        "commons_file": "Sammy Cahn 1950s.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Sammy_Cahn_1950s.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "NBC Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sammy_Cahn_1950s.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q470040",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sammy_Cahn",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "glad-to-see-you",
+          "role": "lyricist"
+        },
+        {
+          "slug": "high-button-shoes",
+          "role": "lyricist"
+        },
+        {
+          "slug": "les-poupees-de-paris",
+          "role": "lyricist"
+        },
+        {
+          "slug": "look-to-the-lilies",
+          "role": "lyricist"
+        },
+        {
+          "slug": "skyscraper",
+          "role": "lyricist"
+        },
+        {
+          "slug": "two-s-company",
+          "role": "lyricist"
+        },
+        {
+          "slug": "walking-happy",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q529603": {
+      "qid": "Q529603",
+      "name": "Patrick Leonard",
+      "enwiki": "Patrick Leonard",
+      "description": "American musician, producer (born 1956)",
+      "image": {
+        "commons_file": "MadonnaVirginTour (Patrick Leonard).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/MadonnaVirginTour_%28Patrick_Leonard%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Photo courtesy of Bill Lanphier, www.lanphier.net",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MadonnaVirginTour_(Patrick_Leonard).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q529603",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Patrick_Leonard",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-ten-commandments-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5549903": {
+      "qid": "Q5549903",
+      "name": "Gerard Alessandrini",
+      "enwiki": "Gerard Alessandrini",
+      "description": "American playwright, parodist, actor and theatre director",
+      "image": {
+        "commons_file": "Gerard Alessandrini.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Gerard_Alessandrini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Stagophile",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_Alessandrini.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5549903",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gerard_Alessandrini",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "diamonds",
+          "role": "composer"
+        },
+        {
+          "slug": "forbidden-broadway",
+          "role": "librettist"
+        },
+        {
+          "slug": "forbidden-broadway",
+          "role": "lyricist"
+        },
+        {
+          "slug": "forbidden-broadway-cleans-up-its-act",
+          "role": "librettist"
+        },
+        {
+          "slug": "forbidden-broadway-cleans-up-its-act",
+          "role": "lyricist"
+        },
+        {
+          "slug": "forbidden-broadway-goes-to-rehab",
+          "role": "librettist"
+        },
+        {
+          "slug": "forbidden-broadway-goes-to-rehab",
+          "role": "lyricist"
+        },
+        {
+          "slug": "forbidden-broadway-rude-awakening",
+          "role": "librettist"
+        },
+        {
+          "slug": "forbidden-broadway-rude-awakening",
+          "role": "lyricist"
+        },
+        {
+          "slug": "forbidden-broadway-special-victims-unit",
+          "role": "librettist"
+        },
+        {
+          "slug": "forbidden-broadway-special-victims-unit",
+          "role": "lyricist"
+        },
+        {
+          "slug": "forbidden-broadway-strikes-back",
+          "role": "librettist"
+        },
+        {
+          "slug": "forbidden-broadway-strikes-back",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6199004": {
+      "qid": "Q6199004",
+      "name": "Jim Wise",
+      "enwiki": "Jim Wise (composer)",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6199004",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jim_Wise_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dames-at-sea",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6261042": {
+      "qid": "Q6261042",
+      "name": "John Torres",
+      "enwiki": "John Torres",
+      "description": "American musician",
+      "image": {
+        "commons_file": "Jt hshot 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Jt_hshot_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Johntorresmusic",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jt_hshot_2.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6261042",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Torres",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bronco-billy-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q728310": {
+      "qid": "Q728310",
+      "name": "Joseph Brooks",
+      "enwiki": "Joseph Brooks (songwriter)",
+      "description": "American director and composer (1938-2011)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q728310",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_Brooks_(songwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "in-my-life",
+          "role": "composer"
+        },
+        {
+          "slug": "in-my-life",
+          "role": "librettist"
+        },
+        {
+          "slug": "metropolis",
+          "role": "composer"
+        },
+        {
+          "slug": "metropolis",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7410287": {
+      "qid": "Q7410287",
+      "name": "Samrat Chakrabarti",
+      "enwiki": "Samrat Chakrabarti",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Samrat Chakrabarti at the 2025 Sundance Film Festival (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Samrat_Chakrabarti_at_the_2025_Sundance_Film_Festival_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Bryan Berlin",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Samrat_Chakrabarti_at_the_2025_Sundance_Film_Festival_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7410287",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Samrat_Chakrabarti",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bumbug-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "bumbug-the-musical",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

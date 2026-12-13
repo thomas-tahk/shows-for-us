@@ -1,0 +1,390 @@
+{
+  "live": true,
+  "people": {
+    "Q118878999": {
+      "qid": "Q118878999",
+      "name": "Alfred G. Robyn",
+      "enwiki": "Alfred G. Robyn",
+      "description": null,
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q118878999",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alfred_G._Robyn",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "all-for-the-ladies",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q127125": {
+      "qid": "Q127125",
+      "name": "Mark Price",
+      "enwiki": "Mark Price",
+      "description": "American basketball player-coach",
+      "image": {
+        "commons_file": "Mark Price (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Mark_Price_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Ubcwwong",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mark_Price_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q127125",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mark_Price",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-wicklow-postman",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q131553044": {
+      "qid": "Q131553044",
+      "name": "Jakob Norrgård",
+      "enwiki": null,
+      "description": "Finland-Swedish performing artist and comedian; the \"J\" in the group KAJ",
+      "image": {
+        "commons_file": "Jakob Norrgård Melodifestivalen 2025 deltävling 4 Malmö artistpresentation KAJ 2 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Jakob_Norrg%C3%A5rd_Melodifestivalen_2025_delt%C3%A4vling_4_Malm%C3%B6_artistpresentation_KAJ_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Arkland",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jakob_Norrg%C3%A5rd_Melodifestivalen_2025_delt%C3%A4vling_4_Malm%C3%B6_artistpresentation_KAJ_2_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q131553044",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gambamark",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1383270": {
+      "qid": "Q1383270",
+      "name": "Rupert Holmes",
+      "enwiki": "Rupert Holmes",
+      "description": "British-American composer and singer-songwriter and playwright",
+      "image": {
+        "commons_file": "Rupert Holmes.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Rupert_Holmes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Infinity Records",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rupert_Holmes.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1383270",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rupert_Holmes",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "curtains",
+          "role": "librettist"
+        },
+        {
+          "slug": "secondhand-lions-a-new-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-mystery-of-edwin-drood",
+          "role": "composer"
+        },
+        {
+          "slug": "the-mystery-of-edwin-drood",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-mystery-of-edwin-drood",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1389283": {
+      "qid": "Q1389283",
+      "name": "Jon Conway",
+      "enwiki": "Jon Conway",
+      "description": "American soccer player",
+      "image": {
+        "commons_file": "Jon Conway Fire.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Jon_Conway_Fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Ryan Byrne",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jon_Conway_Fire.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1389283",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jon_Conway",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "all-the-fun-of-the-fair",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1564785": {
+      "qid": "Q1564785",
+      "name": "Yossi Mar-Chaim",
+      "enwiki": null,
+      "description": "composer",
+      "image": {
+        "commons_file": "יוסי מר חיים.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%D7%99%D7%95%D7%A1%D7%99_%D7%9E%D7%A8_%D7%97%D7%99%D7%99%D7%9D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "גידו מר חיים",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%D7%99%D7%95%D7%A1%D7%99_%D7%9E%D7%A8_%D7%97%D7%99%D7%99%D7%9D.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1564785",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "mami",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1955143": {
+      "qid": "Q1955143",
+      "name": "Tim Finn",
+      "enwiki": "Tim Finn",
+      "description": "New Zealand musician",
+      "image": {
+        "commons_file": "Tim Finn 070317 Dublin.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Tim_Finn_070317_Dublin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "User:Deadstar",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tim_Finn_070317_Dublin.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1955143",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tim_Finn",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ladies-in-black",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q212692": {
+      "qid": "Q212692",
+      "name": "Arthur Sullivan",
+      "enwiki": "Arthur Sullivan",
+      "description": "English composer of the Gilbert & Sullivan duo (1842-1900)",
+      "image": {
+        "commons_file": "Arthur Sullivan 1898cr.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Arthur_Sullivan_1898cr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown (Elliott & Fry)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_Sullivan_1898cr.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q212692",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Sullivan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hollywood-pinafore",
+          "role": "composer"
+        },
+        {
+          "slug": "memphis-bound",
+          "role": "composer"
+        },
+        {
+          "slug": "the-black-mikado",
+          "role": "composer"
+        },
+        {
+          "slug": "thespis",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q28731193": {
+      "qid": "Q28731193",
+      "name": "Vy Higginsen",
+      "enwiki": "Vy Higginsen",
+      "description": "American theater producer, playwright, disc jockey, radio/television personality",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q28731193",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Vy_Higginsen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "mama-i-want-to-sing",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3108914": {
+      "qid": "Q3108914",
+      "name": "various artists",
+      "enwiki": "Various Artists",
+      "description": "special purpose performer (P175) credit used for compilations, tribute albums, soundtracks, etc.",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3108914",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Various_Artists",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "forbidden-broadway-rude-awakening",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3192377": {
+      "qid": "Q3192377",
+      "name": "Kamel Ouali",
+      "enwiki": "Kamel Ouali",
+      "description": "French choreographer (born 1971)",
+      "image": {
+        "commons_file": "Kamel Ouali donnant des cours de danse, Neuchâtel, 2016.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Kamel_Ouali_donnant_des_cours_de_danse%2C_Neuch%C3%A2tel%2C_2016.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Stars News",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kamel_Ouali_donnant_des_cours_de_danse,_Neuch%C3%A2tel,_2016.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3192377",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kamel_Ouali",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "le-roi-soleil",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q515274": {
+      "qid": "Q515274",
+      "name": "Christopher Hampton",
+      "enwiki": "Christopher Hampton",
+      "description": "British playwright, screenwriter and translator (born 1946)",
+      "image": {
+        "commons_file": "Hampton3.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Hampton3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Григорий Ганзбург",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hampton3.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q515274",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Christopher_Hampton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "stephen-ward",
+          "role": "librettist"
+        },
+        {
+          "slug": "stephen-ward",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sunset-boulevard",
+          "role": "librettist"
+        },
+        {
+          "slug": "sunset-boulevard",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q541868": {
+      "qid": "Q541868",
+      "name": "James Goldman",
+      "enwiki": "James Goldman",
+      "description": "American screenwriter, playwright, novelist (1927-1998)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q541868",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/James_Goldman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-family-affair",
+          "role": "librettist"
+        },
+        {
+          "slug": "a-family-affair",
+          "role": "lyricist"
+        },
+        {
+          "slug": "follies",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6120944": {
+      "qid": "Q6120944",
+      "name": "Jacques Wolfe",
+      "enwiki": "Jacques Wolfe",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6120944",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jacques_Wolfe",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "john-henry",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q709413": {
+      "qid": "Q709413",
+      "name": "Arthur Freed",
+      "enwiki": "Arthur Freed",
+      "description": "American lyricist and Hollywood film producer (1894-1973)",
+      "image": {
+        "commons_file": "Arthur Freed receiving the Screen Producers Guild's Milestone Award (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Arthur_Freed_receiving_the_Screen_Producers_Guild%27s_Milestone_Award_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Los Angeles Times",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_Freed_receiving_the_Screen_Producers_Guild%27s_Milestone_Award_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q709413",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Freed",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "singin-in-the-rain",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q982182": {
+      "qid": "Q982182",
+      "name": "Richard O'Brien",
+      "enwiki": "Richard O'Brien",
+      "description": "English actor, writer, musician, and television presenter",
+      "image": {
+        "commons_file": "Richard O Brien by Stuart Mentiply.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Richard_O_Brien_by_Stuart_Mentiply.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "GFDL 1.2",
+        "author": "Stuart Mentiply",
+        "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Richard_O_Brien_by_Stuart_Mentiply.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q982182",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_O'Brien",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-rocky-horror-show",
+          "role": "composer"
+        },
+        {
+          "slug": "the-rocky-horror-show",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

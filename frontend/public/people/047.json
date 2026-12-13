@@ -1,0 +1,151 @@
+{
+  "live": true,
+  "people": {
+    "Q106879158": {
+      "qid": "Q106879158",
+      "name": "Greg Cooper",
+      "enwiki": null,
+      "description": "actor, writer, director in New Zealand",
+      "image": {
+        "commons_file": "Greg Cooper 002 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Greg_Cooper_002_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Schwede66",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Greg_Cooper_002_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q106879158",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "that-bloody-woman",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q124848994": {
+      "qid": "Q124848994",
+      "name": "J. A. Raynes",
+      "enwiki": "J. A. Raynes",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q124848994",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/J._A._Raynes",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lonesome-town",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q180899": {
+      "qid": "Q180899",
+      "name": "Al Dubin",
+      "enwiki": "Al Dubin",
+      "description": "Swiss-American lyricist (1891–1945)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q180899",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Al_Dubin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "42nd-street",
+          "role": "lyricist"
+        },
+        {
+          "slug": "keep-off-the-grass",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5214803": {
+      "qid": "Q5214803",
+      "name": "Dana P. Rowe",
+      "enwiki": "Dana P. Rowe",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5214803",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dana_P._Rowe",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-fix",
+          "role": "composer"
+        },
+        {
+          "slug": "the-witches-of-eastwick",
+          "role": "composer"
+        },
+        {
+          "slug": "zombie-prom",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q58193113": {
+      "qid": "Q58193113",
+      "name": "Craig Bohmler",
+      "enwiki": "Craig Bohmler",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q58193113",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Craig_Bohmler",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "enter-the-guardsman",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6182811": {
+      "qid": "Q6182811",
+      "name": "Jerome Lawrence",
+      "enwiki": "Jerome Lawrence",
+      "description": "American playwright (1915-2004)",
+      "image": {
+        "commons_file": "Jerome Lawrence.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Jerome_Lawrence.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Inge Foundation",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jerome_Lawrence.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6182811",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jerome_Lawrence",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-world",
+          "role": "librettist"
+        },
+        {
+          "slug": "mame",
+          "role": "librettist"
+        },
+        {
+          "slug": "shangri-la",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6848256": {
+      "qid": "Q6848256",
+      "name": "Mike Ockrent",
+      "enwiki": "Mike Ockrent",
+      "description": "British artist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6848256",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mike_Ockrent",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-christmas-carol-musical",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

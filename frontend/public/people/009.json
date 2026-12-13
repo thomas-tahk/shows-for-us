@@ -1,0 +1,289 @@
+{
+  "live": true,
+  "people": {
+    "Q1295091": {
+      "qid": "Q1295091",
+      "name": "Edwin de Vries",
+      "enwiki": null,
+      "description": "Dutch actor (born 1950)",
+      "image": {
+        "commons_file": "Edwin de Vries.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Edwin_de_Vries.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Pvt pauline",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Edwin_de_Vries.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1295091",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "soldier-of-orange",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q13648900": {
+      "qid": "Q13648900",
+      "name": "Gustav Luders",
+      "enwiki": "Gustav Luders",
+      "description": "German-American composer (1865-1913)",
+      "image": {
+        "commons_file": "Gustav Luders, composer.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Gustav_Luders%2C_composer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gustav_Luders,_composer.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q13648900",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gustav_Luders",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "somewhere-else",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2317765": {
+      "qid": "Q2317765",
+      "name": "Johan van den Eeden",
+      "enwiki": null,
+      "description": "Belgian record producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2317765",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "de-3-biggetjes",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q240566": {
+      "qid": "Q240566",
+      "name": "Mike Todd",
+      "enwiki": "Mike Todd",
+      "description": "American theatre and film producer",
+      "image": {
+        "commons_file": "Miketodd.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Miketodd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Toni Frissell",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Miketodd.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q240566",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mike_Todd",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-hot-mikado",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3308276": {
+      "qid": "Q3308276",
+      "name": "Michael John LaChiusa",
+      "enwiki": "Michael John LaChiusa",
+      "description": "American musical theatre and opera composer (born 1962)",
+      "image": {
+        "commons_file": "Michael John LaChiusa Headshot.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Michael_John_LaChiusa_Headshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "AbramsArtistsAgency",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michael_John_LaChiusa_Headshot.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3308276",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_John_LaChiusa",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bernarda-alba",
+          "role": "librettist"
+        },
+        {
+          "slug": "first-daughter-suite",
+          "role": "composer"
+        },
+        {
+          "slug": "first-daughter-suite",
+          "role": "lyricist"
+        },
+        {
+          "slug": "first-lady-suite",
+          "role": "composer"
+        },
+        {
+          "slug": "first-lady-suite",
+          "role": "lyricist"
+        },
+        {
+          "slug": "giant",
+          "role": "composer"
+        },
+        {
+          "slug": "hello-again",
+          "role": "composer"
+        },
+        {
+          "slug": "hello-again",
+          "role": "librettist"
+        },
+        {
+          "slug": "hello-again",
+          "role": "lyricist"
+        },
+        {
+          "slug": "little-fish",
+          "role": "composer"
+        },
+        {
+          "slug": "little-fish",
+          "role": "librettist"
+        },
+        {
+          "slug": "marie-christine",
+          "role": "composer"
+        },
+        {
+          "slug": "marie-christine",
+          "role": "librettist"
+        },
+        {
+          "slug": "marie-christine",
+          "role": "lyricist"
+        },
+        {
+          "slug": "queen-of-the-mist",
+          "role": "composer"
+        },
+        {
+          "slug": "queen-of-the-mist",
+          "role": "librettist"
+        },
+        {
+          "slug": "see-what-i-wanna-see",
+          "role": "composer"
+        },
+        {
+          "slug": "see-what-i-wanna-see",
+          "role": "librettist"
+        },
+        {
+          "slug": "see-what-i-wanna-see",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-wild-party-lachiusa-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "the-wild-party-lachiusa-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4889592": {
+      "qid": "Q4889592",
+      "name": "Benn Levy",
+      "enwiki": "Benn Levy",
+      "description": "British politician (1900-1973)",
+      "image": {
+        "commons_file": "Benn W. Levy-Constance Cummings still 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Benn_W._Levy-Constance_Cummings_still_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unknown (Culver Pictures Inc. N.Y.)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Benn_W._Levy-Constance_Cummings_still_1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4889592",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Benn_Levy",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ever-green",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q714317": {
+      "qid": "Q714317",
+      "name": "Gábor Presser",
+      "enwiki": "Gábor Presser",
+      "description": "Hungarian musician, composer, singer (1948–)",
+      "image": {
+        "commons_file": "Presser Gábor 2022.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Presser_G%C3%A1bor_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Stekovics Gáspár",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Presser_G%C3%A1bor_2022.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q714317",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/G%C3%A1bor_Presser",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-padlas",
+          "role": "composer"
+        },
+        {
+          "slug": "an-imaginary-report-on-an-american-rock-festival",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7613055": {
+      "qid": "Q7613055",
+      "name": "Steve Kluger",
+      "enwiki": "Steve Kluger",
+      "description": "American writer",
+      "image": {
+        "commons_file": "Steve3.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Steve3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Stevekluger",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Steve3.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7613055",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Steve_Kluger",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "last-days-of-summer",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7787332": {
+      "qid": "Q7787332",
+      "name": "Thomas Baker",
+      "enwiki": "Thomas Baker (musician)",
+      "description": "American composer and music director",
+      "image": {
+        "commons_file": "History of the American Stage - Baker, Thomas.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/History_of_the_American_Stage_-_Baker%2C_Thomas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown artistUnknown artist; Dick & Fitzgerald, publishers",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:History_of_the_American_Stage_-_Baker,_Thomas.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7787332",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Thomas_Baker_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-black-crook",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

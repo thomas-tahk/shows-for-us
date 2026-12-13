@@ -1,0 +1,298 @@
+{
+  "live": true,
+  "people": {
+    "Q1189253": {
+      "qid": "Q1189253",
+      "name": "Dennis Kelly",
+      "enwiki": "Dennis Kelly",
+      "description": "British screenwriter (born 1970)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1189253",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dennis_Kelly",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "matilda-the-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1689335": {
+      "qid": "Q1689335",
+      "name": "Jimmy Chi",
+      "enwiki": "Jimmy Chi",
+      "description": "Australian composer, musician and playwright (1948–2017)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1689335",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jimmy_Chi",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bran-nue-dae",
+          "role": "composer"
+        },
+        {
+          "slug": "bran-nue-dae",
+          "role": "librettist"
+        },
+        {
+          "slug": "corrugation-road",
+          "role": "composer"
+        },
+        {
+          "slug": "corrugation-road",
+          "role": "librettist"
+        },
+        {
+          "slug": "corrugation-road",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q23619514": {
+      "qid": "Q23619514",
+      "name": "Raymond Wilson Peck",
+      "enwiki": "Raymond Wilson Peck",
+      "description": "lyricist and composer",
+      "image": {
+        "commons_file": "Raymond Wilson Peck.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Raymond_Wilson_Peck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Harris & Ewing",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Raymond_Wilson_Peck.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q23619514",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Raymond_Wilson_Peck",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "castles-in-the-air",
+          "role": "librettist"
+        },
+        {
+          "slug": "castles-in-the-air",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q28853755": {
+      "qid": "Q28853755",
+      "name": "José Luis Narom",
+      "enwiki": "José Luis Narom",
+      "description": "Spanish composer",
+      "image": {
+        "commons_file": "Jose Luis Narom 17m2005.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Jose_Luis_Narom_17m2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Larry Coryell",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jose_Luis_Narom_17m2005.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q28853755",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Narom",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sancho-panza-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2898783": {
+      "qid": "Q2898783",
+      "name": "Daniel B. Shapiro",
+      "enwiki": "Daniel B. Shapiro",
+      "description": "American diplomat",
+      "image": {
+        "commons_file": "Dan-Shapiro 2023.jpeg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Dan-Shapiro_2023.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "US State Department",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dan-Shapiro_2023.jpeg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2898783",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Daniel_B._Shapiro",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ankles-aweigh",
+          "role": "lyricist"
+        },
+        {
+          "slug": "follow-the-girls",
+          "role": "composer"
+        },
+        {
+          "slug": "follow-the-girls",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3288763": {
+      "qid": "Q3288763",
+      "name": "Eliot Kennedy",
+      "enwiki": "Eliot Kennedy",
+      "description": "British songwriter and record producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3288763",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eliot_Kennedy",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "finding-neverland",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q356687": {
+      "qid": "Q356687",
+      "name": "Karel Svoboda",
+      "enwiki": "Karel Svoboda (composer)",
+      "description": "Czech composer (1938—2007)",
+      "image": {
+        "commons_file": "Karel Svoboda (composer, 1969).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Karel_Svoboda_%28composer%2C_1969%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Josefoes",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Karel_Svoboda_(composer,_1969).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q356687",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Karel_Svoboda_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dracula",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4912155": {
+      "qid": "Q4912155",
+      "name": "Billy Barnes",
+      "enwiki": "Billy Barnes (composer)",
+      "description": "American composer and writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4912155",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Billy_Barnes_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-billy-barnes-revue",
+          "role": "composer"
+        },
+        {
+          "slug": "the-billy-barnes-revue",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5301318": {
+      "qid": "Q5301318",
+      "name": "Douglas Carter Beane",
+      "enwiki": "Douglas Carter Beane",
+      "description": "American playwright and screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5301318",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Douglas_Carter_Beane",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lysistrata-jones",
+          "role": "librettist"
+        },
+        {
+          "slug": "xanadu",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5322119": {
+      "qid": "Q5322119",
+      "name": "Edward Ray Goetz",
+      "enwiki": "E. Ray Goetz",
+      "description": "(1886-1954) American composer, writer and producer",
+      "image": {
+        "commons_file": "E. Ray Goetz LCCN2014719202.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/E._Ray_Goetz_LCCN2014719202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Bain News Service, publisher",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:E._Ray_Goetz_LCCN2014719202.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5322119",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/E._Ray_Goetz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "all-aboard",
+          "role": "composer"
+        },
+        {
+          "slug": "all-aboard",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q719035": {
+      "qid": "Q719035",
+      "name": "David Shire",
+      "enwiki": "David Shire",
+      "description": "American songwriter",
+      "image": {
+        "commons_file": "David Shire05.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/David_Shire05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Wes Washington",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Shire05.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q719035",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Shire",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "baby",
+          "role": "composer"
+        },
+        {
+          "slug": "big",
+          "role": "composer"
+        },
+        {
+          "slug": "closer-than-ever",
+          "role": "composer"
+        },
+        {
+          "slug": "take-flight",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7615585": {
+      "qid": "Q7615585",
+      "name": "Stevie Holland",
+      "enwiki": "Stevie Holland",
+      "description": "American jazz singer, cabaret performer and actress, lyricist",
+      "image": {
+        "commons_file": "Stevie Holland.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Stevie_Holland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "Tom LeGoff",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stevie_Holland.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7615585",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stevie_Holland",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "love-linda-the-life-of-mrs-cole-porter",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

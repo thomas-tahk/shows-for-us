@@ -1,0 +1,362 @@
+{
+  "live": true,
+  "people": {
+    "Q1231720": {
+      "qid": "Q1231720",
+      "name": "Otto Harbach",
+      "enwiki": "Otto Harbach",
+      "description": "American songwriter (1873–1963)",
+      "image": {
+        "commons_file": "Otto Harbach.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Otto_Harbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Otto_Harbach.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1231720",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Otto_Harbach",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "going-up",
+          "role": "librettist"
+        },
+        {
+          "slug": "going-up",
+          "role": "lyricist"
+        },
+        {
+          "slug": "kid-boots",
+          "role": "librettist"
+        },
+        {
+          "slug": "no-no-nanette",
+          "role": "librettist"
+        },
+        {
+          "slug": "no-no-nanette",
+          "role": "lyricist"
+        },
+        {
+          "slug": "roberta",
+          "role": "librettist"
+        },
+        {
+          "slug": "roberta",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-blue-kitten",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-cat-and-the-fiddle",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-cat-and-the-fiddle",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-crinoline-girl",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-fascinating-widow",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-fascinating-widow",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-girl-of-my-dreams",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q15513007": {
+      "qid": "Q15513007",
+      "name": "Joel Higgins",
+      "enwiki": "Joel Higgins",
+      "description": "American actor and singer",
+      "image": {
+        "commons_file": "Joel Higgins 1976.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Joel_Higgins_1976.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Bob Waters Agency-New York (management)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Joel_Higgins_1976.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15513007",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joel_Higgins",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "johnny-guitar",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-fields-of-ambrosia",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-fields-of-ambrosia",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1811812": {
+      "qid": "Q1811812",
+      "name": "Lee Hall",
+      "enwiki": "Lee Hall (playwright)",
+      "description": "British writer",
+      "image": {
+        "commons_file": "LeeHall 2 LR (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/LeeHall_2_LR_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Cicidimps89",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LeeHall_2_LR_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1811812",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lee_Hall_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "billy-elliot-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "billy-elliot-the-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q230601": {
+      "qid": "Q230601",
+      "name": "KT Tunstall",
+      "enwiki": "KT Tunstall",
+      "description": "Scottish singer-songwriter and guitarist (born 1975)",
+      "image": {
+        "commons_file": "KT Tunstall @ Troubadour 06 10 2023 (53048182878) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/KT_Tunstall_%40_Troubadour_06_10_2023_%2853048182878%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Justin Higuchi",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:KT_Tunstall_@_Troubadour_06_10_2023_(53048182878)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q230601",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/KT_Tunstall",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "clueless",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2745262": {
+      "qid": "Q2745262",
+      "name": "Don Scardino",
+      "enwiki": "Don Scardino",
+      "description": "American producer, director and actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2745262",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Don_Scardino",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lennon",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3241321": {
+      "qid": "Q3241321",
+      "name": "Linda Bloodworth-Thomason",
+      "enwiki": "Linda Bloodworth-Thomason",
+      "description": "American writer and television producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3241321",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Linda_Bloodworth-Thomason",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "first-wives-club",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3299812": {
+      "qid": "Q3299812",
+      "name": "Matthew Warchus",
+      "enwiki": "Matthew Warchus",
+      "description": "British director and dramatist",
+      "image": {
+        "commons_file": "Pride 02 (15085757719).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Pride_02_%2815085757719%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "GabboT",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pride_02_(15085757719).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3299812",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Matthew_Warchus",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lord-of-the-rings",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q352967": {
+      "qid": "Q352967",
+      "name": "W. C. Handy",
+      "enwiki": "W. C. Handy",
+      "description": "American blues composer and musician (1873–1958)",
+      "image": {
+        "commons_file": "W. C. Handy (1941 Van Vechten portrait).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/W._C._Handy_%281941_Van_Vechten_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Carl Van Vechten",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:W._C._Handy_(1941_Van_Vechten_portrait).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q352967",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/W._C._Handy",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "black-and-blue",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4706975": {
+      "qid": "Q4706975",
+      "name": "Alan John",
+      "enwiki": "Alan John",
+      "description": "Australian composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4706975",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_John",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jonah",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4730754": {
+      "qid": "Q4730754",
+      "name": "Allan Knee",
+      "enwiki": "Allan Knee",
+      "description": "American writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4730754",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Allan_Knee",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "finding-neverland",
+          "role": "librettist"
+        },
+        {
+          "slug": "late-nite-comic",
+          "role": "librettist"
+        },
+        {
+          "slug": "little-women",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q55004": {
+      "qid": "Q55004",
+      "name": "Kurt Weill",
+      "enwiki": "Kurt Weill",
+      "description": "German composer (1900–1950)",
+      "image": {
+        "commons_file": "Bundesarchiv Bild 146-2005-0119, Kurt Weill.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Bundesarchiv_Bild_146-2005-0119%2C_Kurt_Weill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0 de",
+        "author": "UnknownUnknown",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2005-0119,_Kurt_Weill.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q55004",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kurt_Weill",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-kurt-weill-cabaret",
+          "role": "composer"
+        },
+        {
+          "slug": "halbwelt-kultur",
+          "role": "composer"
+        },
+        {
+          "slug": "happy-end",
+          "role": "composer"
+        },
+        {
+          "slug": "johnny-johnson",
+          "role": "composer"
+        },
+        {
+          "slug": "knickerbocker-holiday",
+          "role": "composer"
+        },
+        {
+          "slug": "lady-in-the-dark",
+          "role": "composer"
+        },
+        {
+          "slug": "lost-in-the-stars",
+          "role": "composer"
+        },
+        {
+          "slug": "love-life",
+          "role": "composer"
+        },
+        {
+          "slug": "lovemusik",
+          "role": "composer"
+        },
+        {
+          "slug": "one-touch-of-venus",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6387787": {
+      "qid": "Q6387787",
+      "name": "Ken Hill",
+      "enwiki": "Ken Hill (playwright)",
+      "description": "British playwright and director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6387787",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ken_Hill_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "phantom-of-the-opera",
+          "role": "composer"
+        },
+        {
+          "slug": "phantom-of-the-opera",
+          "role": "librettist"
+        },
+        {
+          "slug": "phantom-of-the-opera",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

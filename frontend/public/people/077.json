@@ -1,0 +1,360 @@
+{
+  "live": true,
+  "people": {
+    "Q10307839": {
+      "qid": "Q10307839",
+      "name": "John Lionel Golden",
+      "enwiki": "John Golden",
+      "description": "American playwright (1874-1955)",
+      "image": {
+        "commons_file": "Eleanor Roosevelt and John Golden in New York City - NARA - 196793.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Eleanor_Roosevelt_and_John_Golden_in_New_York_City_-_NARA_-_196793.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author or not provided",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_and_John_Golden_in_New_York_City_-_NARA_-_196793.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q10307839",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Golden",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-candy-shop",
+          "role": "composer"
+        },
+        {
+          "slug": "the-candy-shop",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q15454318": {
+      "qid": "Q15454318",
+      "name": "Lisa Kron",
+      "enwiki": "Lisa Kron",
+      "description": "American actress and playwright",
+      "image": {
+        "commons_file": "Lisa Kron hosting Sixth Annual Lilly Awards.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Lisa_Kron_hosting_Sixth_Annual_Lilly_Awards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "HowlRound",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lisa_Kron_hosting_Sixth_Annual_Lilly_Awards.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15454318",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lisa_Kron",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "fun-home",
+          "role": "librettist"
+        },
+        {
+          "slug": "fun-home",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q215753": {
+      "qid": "Q215753",
+      "name": "Ernest Gold",
+      "enwiki": "Ernest Gold",
+      "description": "Austrian American composer (1921-1999)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q215753",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ernest_Gold",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-m-solomon",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q320556": {
+      "qid": "Q320556",
+      "name": "John Guare",
+      "enwiki": "John Guare",
+      "description": "American playwright and screenwriter (born 1938)",
+      "image": {
+        "commons_file": "John Guare at the 2009 Tribeca Film Festival.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/John_Guare_at_the_2009_Tribeca_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "David Shankbone",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Guare_at_the_2009_Tribeca_Film_Festival.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q320556",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Guare",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sweet-smell-of-success",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-race-to-urga",
+          "role": "librettist"
+        },
+        {
+          "slug": "two-gentlemen-of-verona",
+          "role": "librettist"
+        },
+        {
+          "slug": "two-gentlemen-of-verona",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q336018": {
+      "qid": "Q336018",
+      "name": "Julian Fellowes",
+      "enwiki": "Julian Fellowes",
+      "description": "English actor, dramatist, director, novelist, producer and screenwriter",
+      "image": {
+        "commons_file": "Julian Fellowes May 2014 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Julian_Fellowes_May_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Mingle MediaTV",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Julian_Fellowes_May_2014_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q336018",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Julian_Fellowes",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "half-a-sixpence-2016-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "mary-poppins",
+          "role": "librettist"
+        },
+        {
+          "slug": "school-of-rock",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-wind-in-the-willows",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q368307": {
+      "qid": "Q368307",
+      "name": "Anna Adamis",
+      "enwiki": null,
+      "description": "songwriter",
+      "image": {
+        "commons_file": "Adamis Ann fortepan 89290.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Adamis_Ann_fortepan_89290.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Tamás Urbán",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adamis_Ann_fortepan_89290.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q368307",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "an-imaginary-report-on-an-american-rock-festival",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5271541": {
+      "qid": "Q5271541",
+      "name": "Diane Paulus",
+      "enwiki": "Diane Paulus",
+      "description": "American theatre director",
+      "image": {
+        "commons_file": "DianePaulus-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/DianePaulus-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DianePaulus-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5271541",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Diane_Paulus",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-donkey-show",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5981428": {
+      "qid": "Q5981428",
+      "name": "Ian Dorricott",
+      "enwiki": "Ian Dorricott",
+      "description": "Australian composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5981428",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ian_Dorricott",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bats",
+          "role": "composer"
+        },
+        {
+          "slug": "man-of-steel",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6124589": {
+      "qid": "Q6124589",
+      "name": "Jake Brunger and Pippa Cleary",
+      "enwiki": "Jake Brunger and Pippa Cleary",
+      "description": "duo of authors",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6124589",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jake_Brunger_and_Pippa_Cleary",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-secret-diary-of-adrian-mole-aged-133-4",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6225604": {
+      "qid": "Q6225604",
+      "name": "John Cecil Holm",
+      "enwiki": "John Cecil Holm",
+      "description": "American actor and dramatist (1904-1981)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6225604",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Cecil_Holm",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "best-foot-forward",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6282805": {
+      "qid": "Q6282805",
+      "name": "Joseph E. Howard",
+      "enwiki": "Joseph E. Howard",
+      "description": "American composer",
+      "image": {
+        "commons_file": "Joseph E. Howard.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Joseph_E._Howard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_E._Howard.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6282805",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_E._Howard",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-stubborn-cinderella",
+          "role": "composer"
+        },
+        {
+          "slug": "the-district-leader",
+          "role": "composer"
+        },
+        {
+          "slug": "the-district-leader",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6795239": {
+      "qid": "Q6795239",
+      "name": "Max Showalter",
+      "enwiki": "Max Showalter",
+      "description": "American actor (1917-2000)",
+      "image": {
+        "commons_file": "Max Showalter (Casey Adams) in Indestructible Man.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Max_Showalter_%28Casey_Adams%29_in_Indestructible_Man.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Film screenshot (C.G.K. Productions)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Max_Showalter_(Casey_Adams)_in_Indestructible_Man.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6795239",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Showalter",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "harrigan-n-hart",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q710609": {
+      "qid": "Q710609",
+      "name": "Dick Lee",
+      "enwiki": "Dick Lee",
+      "description": "Singaporean musician",
+      "image": {
+        "commons_file": "DICK LEE 2023.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/DICK_LEE_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Friedriceparadise",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DICK_LEE_2023.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q710609",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dick_Lee",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "beauty-world",
+          "role": "composer"
+        },
+        {
+          "slug": "puteri-gunung-ledang",
+          "role": "composer"
+        },
+        {
+          "slug": "snow-wolf-lake",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7803492": {
+      "qid": "Q7803492",
+      "name": "Tim Firth",
+      "enwiki": "Tim Firth",
+      "description": "English dramatist, screenwriter and songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7803492",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tim_Firth",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "our-house",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q91663303": {
+      "qid": "Q91663303",
+      "name": "Willy Redstone",
+      "enwiki": "Willy Redstone",
+      "description": "French composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q91663303",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Willy_Redstone",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-night-out",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "live": true,
+  "people": {
+    "Q124622992": {
+      "qid": "Q124622992",
+      "name": "PigPen Theatre Co.",
+      "enwiki": "PigPen Theatre Co.",
+      "description": "American indie folk band and theater company",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q124622992",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/PigPen_Theatre_Co.",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "water-for-elephants",
+          "role": "composer"
+        },
+        {
+          "slug": "water-for-elephants",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1360278": {
+      "qid": "Q1360278",
+      "name": "Ernst Steffan",
+      "enwiki": null,
+      "description": "Austrian conductor and musician (1896–1967)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1360278",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "betty",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2094420": {
+      "qid": "Q2094420",
+      "name": "Stephan Elliott",
+      "enwiki": "Stephan Elliott",
+      "description": "Australian film director",
+      "image": {
+        "commons_file": "Stephan Elliott.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Stephan_Elliott.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Eva Rinaldi",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stephan_Elliott.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2094420",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stephan_Elliott",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "priscilla-queen-of-the-desert",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5334741": {
+      "qid": "Q5334741",
+      "name": "Ed Dixon",
+      "enwiki": "Ed Dixon",
+      "description": "American actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5334741",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ed_Dixon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shylock",
+          "role": "composer"
+        },
+        {
+          "slug": "shylock",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5496209": {
+      "qid": "Q5496209",
+      "name": "Fred Saidy",
+      "enwiki": "Fred Saidy",
+      "description": "American screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5496209",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fred_Saidy",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "finian-s-rainbow",
+          "role": "librettist"
+        },
+        {
+          "slug": "flahooley",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-happiest-girl-in-the-world",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6118405": {
+      "qid": "Q6118405",
+      "name": "Jacob Brackman",
+      "enwiki": "Jacob Brackman",
+      "description": "American journalist, writer, and musical lyricist (born 1943)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6118405",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jacob_Brackman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "king-of-hearts",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6182543": {
+      "qid": "Q6182543",
+      "name": "Jerome Alden",
+      "enwiki": "Jerome Alden",
+      "description": "American playwright and screenwriter for television and documentary films (1921–1997)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6182543",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jerome_Alden",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "teddy-alice",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6451207": {
+      "qid": "Q6451207",
+      "name": "Kyle Jarrow",
+      "enwiki": "Kyle Jarrow",
+      "description": "writer and musician",
+      "image": {
+        "commons_file": "Kyle Jarrow by Esty Stein CC-BY-SA3.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kyle_Jarrow_by_Esty_Stein_CC-BY-SA3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Esther Stein",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kyle_Jarrow_by_Esty_Stein_CC-BY-SA3.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6451207",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kyle_Jarrow",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-very-merry-unauthorized-children-s-scientology-pageant",
+          "role": "composer"
+        },
+        {
+          "slug": "a-very-merry-unauthorized-children-s-scientology-pageant",
+          "role": "librettist"
+        },
+        {
+          "slug": "spongebob-squarepants",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q678840": {
+      "qid": "Q678840",
+      "name": "Armando Trovajoli",
+      "enwiki": "Armando Trovajoli",
+      "description": "Italian film composer and pianist (1917-2013)",
+      "image": {
+        "commons_file": "Armando Trovajoli 1960.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Armando_Trovajoli_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown (Mondadori Publishers)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Armando_Trovajoli_1960.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q678840",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Armando_Trovajoli",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rugantino",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q712928": {
+      "qid": "Q712928",
+      "name": "Cameron Mackintosh",
+      "enwiki": "Cameron Mackintosh",
+      "description": "British theatre and musical producer",
+      "image": {
+        "commons_file": "Cameron Mackintosh.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cameron_Mackintosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Ignasi masip",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cameron_Mackintosh.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q712928",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cameron_Mackintosh",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "tomfoolery",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7807915": {
+      "qid": "Q7807915",
+      "name": "Tina Landau",
+      "enwiki": "Tina Landau",
+      "description": "American theatre director and playwright",
+      "image": {
+        "commons_file": "Tina Landau, May 2018.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Tina_Landau%2C_May_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "The Tony Awards",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tina_Landau,_May_2018.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7807915",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tina_Landau",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "floyd-collins",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}
