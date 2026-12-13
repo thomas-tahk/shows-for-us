@@ -1,9 +1,7 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: the-outsiders
 title: "The Outsiders"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Adam Rapp"
     role: "book"
@@ -19,13 +17,15 @@ creators:
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
 history:
   - chapter: "The story"
-    text: "The musical is based on S. E. Hinton's 1967 novel about two rival groups of teenagers in 1960s Oklahoma, the working-class Greasers and the wealthy Socs."
+    text: "S. E. Hinton's novel, first published in 1967, and the 1983 Francis Ford Coppola film are the sources. Set in 1960s Tulsa, Oklahoma, it follows a gang of poor teenagers and a rival, richer one. Adam Rapp and Justin Levine wrote the book, and Levine joined the folk duo Jamestown Revival (Jonathan Clay and Zach Chance) on the songs."
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
   - chapter: "Premiere and transfers"
-    text: "It premiered at La Jolla Playhouse in California in 2023 and opened on Broadway at the Bernard B. Jacobs Theatre in April 2024. A national tour followed."
+    dates: "2023"
+    text: "La Jolla Playhouse in San Diego staged the first production, beginning 19 February 2023 and closing on 9 April after one extension. Danya Taymor directed the Broadway version, with previews from 16 March 2024 and an opening on 11 April at the Bernard B. Jacobs Theatre. A North American tour began in Tulsa on 17 September 2025."
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
   - chapter: "Awards"
-    text: "It won the Tony Award for Best Musical in 2024."
+    dates: "2024"
+    text: "The 77th Tony Awards in 2024 gave the show Best Musical among 12 nominations and four wins. The others were Best Direction of a Musical for Taymor, lighting design and sound design."
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
 original_cast:
   - person: "Brody Grant"
@@ -45,7 +45,8 @@ productions:
     chapter: "Premiere and transfers"
     venue: "La Jolla Playhouse"
     city: "San Diego"
-    opened: "2023"
+    opened: "2023-02-19"
+    closed: "2023-04-09"
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
   - name: "Broadway"
     chapter: "Premiere and transfers"
@@ -57,6 +58,241 @@ awards:
   - name: "Tony Award for Best Musical"
     year: 2024
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
-# Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
-# Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
-runs: []
+  - name: "Tony Award for Best Direction of a Musical"
+    year: 2024
+    source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
+# Checked 2026-12-13: outsidersmusical.com (Broadway, Telecharge link, no dates) and tour.outsidersmusical.com (28 dated stops with links). The Milwaukee link on the tour page is a urldefense wrapper; its destination is entered.
+runs:
+  - name: "Broadway"
+    venue: "Bernard B. Jacobs Theatre"
+    city: "New York"
+    ticket_url: https://www.telecharge.com/Broadway/The-Outsiders/Ticket?AID=BWY001421600
+    source: https://outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Orpheum Theatre"
+    city: "San Francisco, CA"
+    start: "2026-12-09"
+    end: "2026-12-27"
+    ticket_url: https://us.atgtickets.com/events/the-outsiders/orpheum-theatre/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Safe Credit Union"
+    city: "Sacramento, CA"
+    start: "2026-12-29"
+    end: "2027-01-10"
+    ticket_url: https://www.broadwaysacramento.com/production/the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Pioneer Center"
+    city: "Reno, NV"
+    start: "2027-01-12"
+    end: "2027-01-17"
+    ticket_url: https://pioneercenter.com/Online/default.asp?BOparam::WScontent::loadArticle::permalink=TheOutsiders&BOparam::WScontent::loadArticle::context_id=
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Smith Center"
+    city: "Las Vegas, NV"
+    start: "2027-01-19"
+    end: "2027-01-24"
+    ticket_url: https://thesmithcenter.com/tickets/2627/the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "ASU Gammage"
+    city: "Tempe, AZ"
+    start: "2027-01-26"
+    end: "2027-01-31"
+    ticket_url: https://asugammage.com/theoutsiders
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Centennial Hall"
+    city: "Tucson, AZ"
+    start: "2027-02-02"
+    end: "2027-02-07"
+    ticket_url: https://broadwayintucson.com/secretannouncement/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Popejoy Hall"
+    city: "Albuquerque, NM"
+    start: "2027-02-09"
+    end: "2027-02-14"
+    ticket_url: https://www.popejoypresents.com/events/detail/the-outsiders
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Music Hall"
+    city: "Kansas City, MO"
+    start: "2027-02-16"
+    end: "2027-02-21"
+    ticket_url: https://www.americantheatreguild.com/kansas-city/shows/the-outsiders-broadway-tickets-kansas-city-music-hall
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Marcus Center"
+    city: "Milwaukee, WI"
+    start: "2027-02-23"
+    end: "2027-02-28"
+    ticket_url: https://milwaukee.broadway.com/shows/the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Fox Cities PAC"
+    city: "Appleton, WI"
+    start: "2027-03-02"
+    end: "2027-03-07"
+    ticket_url: https://foxcitiespac.com/event/the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Orpheum Theatre"
+    city: "Minneapolis, MN"
+    start: "2027-03-09"
+    end: "2027-03-14"
+    ticket_url: https://hennepinarts.org/events/the-outsiders-2027
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Proctor and Gamble Hall"
+    city: "Cincinnati, OH"
+    start: "2027-03-16"
+    end: "2027-03-28"
+    ticket_url: https://cincinnati.broadway.com/shows/the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Saenger Theatre"
+    city: "New Orleans, LA"
+    start: "2027-03-30"
+    end: "2027-04-04"
+    ticket_url: https://us.atgtickets.com/events/the-outsiders/saenger-theatre/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Tivoli Theatre"
+    city: "Chattanooga, TN"
+    start: "2027-04-06"
+    end: "2027-04-11"
+    ticket_url: https://tivolichattanooga.com/broadway
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Murat Theatre"
+    city: "Indianapolis, IN"
+    start: "2027-04-13"
+    end: "2027-04-18"
+    ticket_url: https://indianapolis.broadway.com/shows/the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Hippodrome Theatre"
+    city: "Baltimore, MD"
+    start: "2027-04-20"
+    end: "2027-04-25"
+    ticket_url: https://baltimore.broadway.com/shows/the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Benedum Center"
+    city: "Pittsburgh, PA"
+    start: "2027-04-27"
+    end: "2027-05-02"
+    ticket_url: https://trustarts.org/production/105578/the-outsiders
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Broward Center"
+    city: "Fort Lauderdale, FL"
+    start: "2027-05-05"
+    end: "2027-05-16"
+    ticket_url: https://www.browardcenter.org/events/detail/the-outsiders-2027
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Moran Theater"
+    city: "Jacksonville, FL"
+    start: "2027-05-18"
+    end: "2027-05-23"
+    ticket_url: https://jacksonville.broadway.com/shows/the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "BJCC Concert Hall"
+    city: "Birmingham, AL"
+    start: "2027-05-25"
+    end: "2027-05-30"
+    ticket_url: https://www.bjcc.org/upcoming-events/the-outsiders-a-new-musical-presented-by-broadway-in-birmingham/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "The Bushnell"
+    city: "Hartford, CT"
+    start: "2027-06-01"
+    end: "2027-06-06"
+    ticket_url: https://www.bushnell.org/events/detail/the-outsiders
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Landmark Theatre"
+    city: "Syracuse, NY"
+    start: "2027-06-08"
+    end: "2027-06-13"
+    ticket_url: https://nacentertainment.com/broadway-in-syracuse-the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "West Herr Auditorium"
+    city: "Rochester, NY"
+    start: "2027-06-15"
+    end: "2027-06-20"
+    ticket_url: https://rbtl.org/season-tickets/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Wharton Center"
+    city: "East Lansing, MI"
+    start: "2027-06-22"
+    end: "2027-06-27"
+    ticket_url: https://www.whartoncenter.com/events/detail/the-outsiders
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Overture Center"
+    city: "Madison, WI"
+    start: "2027-07-06"
+    end: "2027-07-11"
+    ticket_url: https://www.overture.org/tickets-events/2026-27-season/the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Stranahan Theater"
+    city: "Toledo, OH"
+    start: "2027-07-13"
+    end: "2027-07-18"
+    ticket_url: https://www.americantheatreguild.com/toledo/shows/the-outsiders-toledo-broadway
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "National Arts Centre"
+    city: "Ottawa, ON"
+    start: "2027-07-20"
+    end: "2027-07-25"
+    ticket_url: https://ottawa.broadway.com/shows/the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Bass Performance Hall"
+    city: "Fort Worth, TX"
+    start: "2027-09-21"
+    end: "2027-09-26"
+    ticket_url: https://www.basshall.com/tickets-events/2026-2027-pafw-season/26-27-broadway-at-the-bass/the-outsiders/
+    source: https://tour.outsidersmusical.com/
+    checked: "2026-12-13"
+tickets:
+  official_url: https://outsidersmusical.com/
+  source: https://outsidersmusical.com/
