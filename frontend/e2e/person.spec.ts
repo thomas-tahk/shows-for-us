@@ -36,6 +36,25 @@ test('cast row on Hamilton links to the person page', async ({ page }) => {
   await expect(page).toHaveURL(/\/person\/Q1646482\//)
 })
 
+test.describe('a slow real tap', () => {
+  test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true })
+
+  test('a 120ms touch on a creator name near the bottom of the screen still navigates', async ({ page }) => {
+    await page.goto('/show/hamilton')
+    const name = page.locator('#creators-h').locator('xpath=..').getByRole('link', { name: 'Lin-Manuel Miranda', exact: true }).first()
+    await name.scrollIntoViewIfNeeded()
+    const top = (await name.boundingBox())!.y
+    await page.evaluate(`window.scrollBy(0, ${top - 760})`)
+    const box = (await name.boundingBox())!
+    const point = { x: box.x + box.width / 2, y: box.y + box.height / 2 }
+    const cdp = await page.context().newCDPSession(page)
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [point] })
+    await page.waitForTimeout(120)
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+    await expect(page).toHaveURL(/\/person\/Q1646482\/lin-manuel-miranda$/)
+  })
+})
+
 test('unknown person shows not found', async ({ page }) => {
   await page.goto('/person/Q999999999/nobody')
   await expect(page.getByRole('heading', { name: 'No page for this person yet' })).toBeVisible()

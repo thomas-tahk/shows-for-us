@@ -13,7 +13,7 @@ Paths are under `frontend/`. Update this file when a feature is added, renamed o
 | Draft notice ("these facts haven't been checked") | `ShowPage.tsx` (`isDraft`) | open Hamilton (screenshot only) |
 | Show page (catalogue): Wikipedia summary, creators, premiere, IBDB link | `src/pages/CatalogShowPage.tsx`, `src/components/show/CatalogShowBody.tsx` | not yet |
 | Playing next (live dates, official link) | `src/components/show/PlayingNext.tsx`, `src/data/useShowEvents.ts`, `api/events.ts` (Ticketmaster; needs key) | not yet (mocked in `e2e/playing-next.spec.ts`) |
-| Person page (`/person/<qid>/<slug>`): stage header, credits, curated About | `src/pages/PersonPage.tsx`, `src/components/PersonLink.tsx`, `src/data/person.ts`, `public/people/` | open a person |
+| Person page (`/person/<qid>/<slug>`): stage header, credits, curated About | `src/pages/PersonPage.tsx`, `src/components/PersonLink.tsx`, `src/data/person.ts`, `src/data/usePerson.ts`, `src/data/personPath.ts`, `src/data/personRoles.ts`, `public/people/` | open a person |
 | Person hover card (creator/cast popup) | `src/components/PersonHoverCard.tsx`, `src/data/personSummary.ts` | not yet |
 | Wikipedia attribution (CC BY-SA) | `src/components/show/WikipediaAttribution.tsx`, `Footer.tsx` | open Hamilton (asserted in `e2e/show.spec.ts`) |
 | Light / dark theme toggle | `src/components/ThemeToggle.tsx` | theme toggle |

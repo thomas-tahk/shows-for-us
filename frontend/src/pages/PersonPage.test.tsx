@@ -3,7 +3,6 @@ import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { cleanup, render, screen, within } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { getCuratedSentences } from '../data/loadPeopleSummaries'
-import { rolesLine } from '../data/personRoles'
 import { PersonBody, Summary } from './PersonPage'
 
 vi.mock('../data/loadPeopleSummaries', () => ({ getCuratedSentences: vi.fn() }))
@@ -36,14 +35,6 @@ describe('About section', () => {
     mocked.mockReturnValue([])
     render(<Summary qid="Q1" />)
     expect(screen.queryByRole('region', { name: 'About' })).toBeNull()
-  })
-})
-
-describe('rolesLine', () => {
-  it('lists distinct roles in a fixed order', () => {
-    const c = (role: 'cast' | 'composer' | 'lyricist') => ({ slug: 'x', role })
-    expect(rolesLine([c('cast'), c('lyricist'), c('composer'), c('cast')])).toBe('Composer · Lyricist · Performer')
-    expect(rolesLine([])).toBeUndefined()
   })
 })
 

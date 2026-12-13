@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { afterEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { resetCatalogIndexCache } from '../data/catalogIndexCache'
@@ -30,22 +30,30 @@ function stub(failing: boolean) {
   })
 }
 
-const renderCard = (href?: string) =>
-  render(<MemoryRouter><PersonHoverCard name="Jerome Kern" qid="Q1" href={href} /></MemoryRouter>)
+const renderCard = (to = "/person/Q1/jerome-kern") =>
+  render(<MemoryRouter><PersonHoverCard name="Jerome Kern" qid="Q1" to={to} /></MemoryRouter>)
+
+// jsdom answers :focus-visible with false for every focus; these tests drive keyboard focus.
+const realMatches = Element.prototype.matches
+beforeEach(() => {
+  vi.spyOn(Element.prototype, 'matches').mockImplementation(function (this: Element, sel: string) {
+    return sel === ':focus-visible' ? this === document.activeElement : realMatches.call(this, sel)
+  })
+})
 
 describe('PersonHoverCard', () => {
   it('opens on keyboard focus with description, known-for and attribution; Escape closes', async () => {
     stub(false)
-    renderCard('https://www.ibdb.com/broadway-cast-staff/kern-1')
+    renderCard()
     const link = screen.getByRole('link', { name: 'Jerome Kern' })
     expect(screen.queryByRole('group')).toBeNull()
-    fireEvent.focus(link)
+    act(() => link.focus())
     expect(await screen.findByText('American composer')).toBeTruthy()
     expect(screen.getByText('Kern was a composer. He wrote Show Boat.')).toBeTruthy()
     expect(await screen.findByRole('link', { name: 'Show Boat' })).toBeTruthy()
     expect(screen.getByRole('img', { name: 'Photo of Jerome Kern' })).toBeTruthy()
     expect(screen.getByRole('link', { name: 'CC BY-SA 4.0' })).toBeTruthy()
-    expect(link.getAttribute('href')).toBe('https://www.ibdb.com/broadway-cast-staff/kern-1')
+    expect(link.getAttribute('href')).toBe('/person/Q1/jerome-kern')
     fireEvent.keyDown(link, { key: 'Escape' })
     expect(screen.queryByRole('group')).toBeNull()
   })
@@ -54,7 +62,7 @@ describe('PersonHoverCard', () => {
     vi.useFakeTimers()
     try {
       stub(false)
-      renderCard('https://example.com/p')
+      renderCard()
       const trigger = screen.getByRole('link', { name: 'Jerome Kern' })
       const wrapper = trigger.parentElement as HTMLElement
       // jsdom has no PointerEvent: React derives pointerenter/leave from pointerover/out and reads pointerType.
@@ -80,9 +88,9 @@ describe('PersonHoverCard', () => {
 
   it('Escape closes and returns focus to the name without reopening', async () => {
     stub(false)
-    renderCard('https://example.com/p')
+    renderCard()
     const link = screen.getByRole('link', { name: 'Jerome Kern' })
-    fireEvent.focus(link)
+    act(() => link.focus())
     const close = await screen.findByRole('button', { name: 'Close' })
     close.focus()
     fireEvent.keyDown(close, { key: 'Escape' })
@@ -93,7 +101,7 @@ describe('PersonHoverCard', () => {
   it('opens on hover and closes on blur', async () => {
     stub(false)
     renderCard()
-    const trigger = screen.getByRole('button', { name: 'Jerome Kern' })
+    const trigger = screen.getByRole('button', { name: 'About Jerome Kern' })
     fireEvent.click(trigger)
     expect(await screen.findByRole('group', { name: 'About Jerome Kern' })).toBeTruthy()
     fireEvent.blur(trigger, { relatedTarget: document.body })
@@ -102,8 +110,8 @@ describe('PersonHoverCard', () => {
 
   it('degrades to the name only when fetches fail, with no attribution', async () => {
     stub(true)
-    renderCard('https://example.com/p')
-    fireEvent.focus(screen.getByRole('link', { name: 'Jerome Kern' }))
+    renderCard()
+    act(() => screen.getByRole('link', { name: 'Jerome Kern' }).focus())
     const card = await screen.findByRole('group', { name: 'About Jerome Kern' })
     await vi.waitFor(() => expect(screen.queryByText('Loading…')).toBeNull())
     expect(card.textContent).toContain('Jerome Kern')

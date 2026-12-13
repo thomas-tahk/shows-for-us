@@ -69,6 +69,16 @@ for (const [width, height] of [[390, 844], [640, 800], [768, 800], [1280, 800]])
       })
     }
 
+    test('person page: eyebrow, name, photo credit and Wikidata link in the hero', async ({ page }) => {
+      await page.goto('/person/Q1646482/lin-manuel-miranda')
+      const hero = page.locator('header[data-hero]')
+      await expect(hero.getByText('Composer · Lyricist · Librettist · Performer')).toBeVisible()
+      await expect(hero.getByRole('heading', { level: 1, name: 'Lin-Manuel Miranda' })).toBeVisible()
+      await expect(hero.getByText(/Photo by .*Gage Skidmore/)).toBeVisible()
+      await expect(hero.getByRole('link', { name: 'Wikidata' })).toBeVisible()
+      expect(await page.evaluate(`document.scrollingElement.scrollWidth <= window.innerWidth`)).toBe(true)
+    })
+
     test('a photo that fails to load hides the photo and its credit', async ({ page }) => {
       await page.route('https://upload.wikimedia.org/**', route => route.abort())
       await page.goto('/show/hamilton')
