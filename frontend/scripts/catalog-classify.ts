@@ -39,6 +39,20 @@ export function classifyShow(summary: string | undefined, excludedByClass: boole
   return excludedByClass ? 'class-drop' : 'class-keep'
 }
 
+/** One line saying which signal decided, for the candidates file. Mirrors classifyShow; a test checks the two agree. */
+export function explainDecision(summary: string | undefined, excludedByClass: boolean, title?: string): { decision: Decision; reason: string } {
+  const decision = classifyShow(summary, excludedByClass, title)
+  const window = (summary ?? '').slice(0, TEXT_WINDOW)
+  if (decision.startsWith('text')) {
+    const stripped = withoutTitle(window, title)
+    const text = (textDecision(stripped) ? stripped : window).replace(SOFT_OPERA, 'musical')
+    const found = text.match(new RegExp((decision === 'text-keep' ? MUSICAL_WORDS : FORM_WORDS).source, 'gi')) ?? []
+    return { decision, reason: `intro names ${[...new Set(found.map((w) => w.toLowerCase()))].join(', ')}` }
+  }
+  const mixed = MUSICAL_WORDS.test(window) || FORM_WORDS.test(window)
+  return { decision, reason: `${mixed ? 'intro mixed' : 'intro silent'}; class flag ${excludedByClass ? 'set' : 'not set'}` }
+}
+
 interface Candidate {
   enwiki: string
   excludedByClass?: boolean

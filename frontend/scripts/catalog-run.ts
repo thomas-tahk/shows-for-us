@@ -1,8 +1,8 @@
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
-import { join } from 'node:path'
+import { dirname, join } from 'node:path'
 import type { CatalogIndex, CatalogShow } from '../src/data/catalogShow.ts'
 import type { Flagship } from '../src/data/show.ts'
-import { buildIndex, groupShards, pullCatalog } from './catalog-lib.ts'
+import { buildIndex, groupShards, pullCatalog, type CandidateRecord } from './catalog-lib.ts'
 import type { Fetcher } from './pull-lib.ts'
 
 export const SHRINK_FLOOR = 0.9
@@ -18,6 +18,8 @@ export interface RunOptions {
   log: (msg: string) => void
   /** Skip the 90% shrink guard (one-off, e.g. after narrowing the listing query). */
   allowShrink?: boolean
+  /** Where to write every candidate, kept and dropped. Never written by offline runs. */
+  candidatesPath?: string
 }
 
 async function committedMeta(outDir: string): Promise<Partial<CatalogIndex['meta']> | null> {
@@ -62,6 +64,11 @@ async function writeCatalog(o: RunOptions, shows: CatalogShow[]): Promise<void> 
   await writeFile(join(o.outDir, 'index.json'), json({ meta, shows: buildIndex(shows) }))
 }
 
+async function writeCandidates(path: string, generatedAt: string, candidates: CandidateRecord[]): Promise<void> {
+  await mkdir(dirname(path), { recursive: true })
+  await writeFile(path, json({ meta: { generated_at: generatedAt, count: candidates.length }, candidates }))
+}
+
 /** Pull, check, then write. Returns the process exit code; writes nothing unless every request succeeded. */
 export async function runCatalog(o: RunOptions): Promise<number> {
   const refused = await offlineProblem(o)
@@ -70,8 +77,9 @@ export async function runCatalog(o: RunOptions): Promise<number> {
     return 1
   }
   let shows: CatalogShow[]
+  let candidates: CandidateRecord[] = []
   try {
-    shows = await pullCatalog(o.flagships, o.fetcher, { log: o.log, diagnosticFetcher: o.diagnosticFetcher })
+    shows = await pullCatalog(o.flagships, o.fetcher, { log: o.log, diagnosticFetcher: o.diagnosticFetcher, onCandidates: (c) => (candidates = c) })
   } catch (e) {
     o.log(`FAILED: ${(e as Error).message}; nothing written`)
     return 1
@@ -82,6 +90,7 @@ export async function runCatalog(o: RunOptions): Promise<number> {
     return 1
   }
   await writeCatalog(o, shows)
+  if (o.candidatesPath && o.mode !== 'offline-fixtures') await writeCandidates(o.candidatesPath, o.now(), candidates)
   o.log(`wrote ${o.outDir}: ${shows.length} shows, mode ${o.mode}`)
   return 0
 }
