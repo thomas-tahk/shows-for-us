@@ -52,22 +52,6 @@
         }
       ]
     },
-    "Q20707413": {
-      "qid": "Q20707413",
-      "name": "Charles Gaynor",
-      "enwiki": "Charles Gaynor",
-      "description": "Music composer (1909-1975)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q20707413",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Gaynor",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "lend-an-ear",
-          "role": "composer"
-        }
-      ]
-    },
     "Q3299805": {
       "qid": "Q3299805",
       "name": "Matthew Strachan",

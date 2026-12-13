@@ -240,10 +240,6 @@
           "role": "composer"
         },
         {
-          "slug": "oh-coward",
-          "role": "composer"
-        },
-        {
           "slug": "pacific-1860",
           "role": "composer"
         },
@@ -260,51 +256,11 @@
           "role": "lyricist"
         },
         {
-          "slug": "set-to-music",
-          "role": "composer"
-        },
-        {
-          "slug": "set-to-music",
-          "role": "lyricist"
-        },
-        {
-          "slug": "sigh-no-more",
-          "role": "composer"
-        },
-        {
-          "slug": "sigh-no-more",
-          "role": "lyricist"
-        },
-        {
           "slug": "the-girl-who-came-to-supper",
           "role": "composer"
         },
         {
           "slug": "the-girl-who-came-to-supper",
-          "role": "lyricist"
-        },
-        {
-          "slug": "this-year-of-grace",
-          "role": "composer"
-        },
-        {
-          "slug": "this-year-of-grace",
-          "role": "librettist"
-        },
-        {
-          "slug": "this-year-of-grace",
-          "role": "lyricist"
-        },
-        {
-          "slug": "words-and-music",
-          "role": "composer"
-        },
-        {
-          "slug": "words-and-music",
-          "role": "librettist"
-        },
-        {
-          "slug": "words-and-music",
           "role": "lyricist"
         }
       ]
@@ -327,11 +283,15 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "a-kurt-weill-cabaret",
+          "slug": "happy-end",
           "role": "lyricist"
         },
         {
-          "slug": "happy-end",
+          "slug": "the-threepenny-opera",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-threepenny-opera",
           "role": "lyricist"
         }
       ]
@@ -372,6 +332,29 @@
       "credits": [
         {
           "slug": "legally-blonde",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q60477": {
+      "qid": "Q60477",
+      "name": "Georg Kaiser",
+      "enwiki": "Georg Kaiser",
+      "description": "German dramatist (1878-1945)",
+      "image": {
+        "commons_file": "Georg Kaiser.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Georg_Kaiser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "N. und C. Heß, Frankfurt am Main",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Georg_Kaiser.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q60477",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Georg_Kaiser",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "der-silbersee",
           "role": "librettist"
         }
       ]

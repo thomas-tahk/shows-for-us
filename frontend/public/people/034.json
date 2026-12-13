@@ -1,60 +1,6 @@
 {
   "live": true,
   "people": {
-    "Q1273339": {
-      "qid": "Q1273339",
-      "name": "Alfred Bryan",
-      "enwiki": "Alfred Bryan (lyricist)",
-      "description": "Canadian songwriter (1871–1958)",
-      "image": {
-        "commons_file": "Alfred bryan newspaper.png",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Alfred_bryan_newspaper.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Unknown authorUnknown author",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Alfred_bryan_newspaper.png"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1273339",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Alfred_Bryan_(lyricist)",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "a-night-in-spain",
-          "role": "lyricist"
-        },
-        {
-          "slug": "make-it-snappy",
-          "role": "lyricist"
-        },
-        {
-          "slug": "the-century-revue",
-          "role": "lyricist"
-        }
-      ]
-    },
-    "Q165534": {
-      "qid": "Q165534",
-      "name": "Carlo Goldoni",
-      "enwiki": "Carlo Goldoni",
-      "description": "Italian playwright (1707-1793)",
-      "image": {
-        "commons_file": "Alessandro Longhi - Ritratto di Carlo Goldoni (c 1757) Ca Goldoni Venezia.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Alessandro_Longhi_-_Ritratto_di_Carlo_Goldoni_%28c_1757%29_Ca_Goldoni_Venezia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 4.0",
-        "author": "Didier Descouens",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Alessandro_Longhi_-_Ritratto_di_Carlo_Goldoni_(c_1757)_Ca_Goldoni_Venezia.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q165534",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Carlo_Goldoni",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "le-donne-vendicate",
-          "role": "librettist"
-        }
-      ]
-    },
     "Q212762": {
       "qid": "Q212762",
       "name": "Burt Bacharach",
@@ -78,10 +24,6 @@
         },
         {
           "slug": "promises-promises",
-          "role": "composer"
-        },
-        {
-          "slug": "the-look-of-love",
           "role": "composer"
         }
       ]
@@ -180,10 +122,6 @@
       "credits": [
         {
           "slug": "big-boy",
-          "role": "composer"
-        },
-        {
-          "slug": "thumbs-up",
           "role": "composer"
         }
       ]

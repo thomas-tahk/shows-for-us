@@ -118,6 +118,22 @@
         }
       ]
     },
+    "Q514210": {
+      "qid": "Q514210",
+      "name": "Eleanor Bergstein",
+      "enwiki": "Eleanor Bergstein",
+      "description": "American screenwriter (born 1938)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q514210",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eleanor_Bergstein",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dirty-dancing",
+          "role": "librettist"
+        }
+      ]
+    },
     "Q6186084": {
       "qid": "Q6186084",
       "name": "Jesse A. Shipp",

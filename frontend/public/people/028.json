@@ -25,33 +25,6 @@
         }
       ]
     },
-    "Q1151": {
-      "qid": "Q1151",
-      "name": "Hector Berlioz",
-      "enwiki": "Hector Berlioz",
-      "description": "French composer and conductor (1803–1869)",
-      "image": {
-        "commons_file": "Berlioz Petit BNF Gallica-crop.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Berlioz_Petit_BNF_Gallica-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Pierre Petit",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Berlioz_Petit_BNF_Gallica-crop.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1151",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Hector_Berlioz",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "la-damnation-de-faust",
-          "role": "composer"
-        },
-        {
-          "slug": "la-damnation-de-faust",
-          "role": "librettist"
-        }
-      ]
-    },
     "Q1289541": {
       "qid": "Q1289541",
       "name": "Michael Bennett",
@@ -87,10 +60,6 @@
       "credits": [
         {
           "slug": "1600-pennsylvania-avenue",
-          "role": "composer"
-        },
-        {
-          "slug": "a-party-with-betty-comden-and-adolph-green",
           "role": "composer"
         },
         {
@@ -235,22 +204,6 @@
         {
           "slug": "whoopee",
           "role": "lyricist"
-        }
-      ]
-    },
-    "Q52155365": {
-      "qid": "Q52155365",
-      "name": "Joseph Williams",
-      "enwiki": null,
-      "description": "British music composer and publisher (1847/1850-1923)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q52155365",
-      "wikipedia_url": null,
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "eyes-and-no-eyes",
-          "role": "composer"
         }
       ]
     },

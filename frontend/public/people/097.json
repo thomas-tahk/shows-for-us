@@ -152,29 +152,6 @@
         }
       ]
     },
-    "Q350472": {
-      "qid": "Q350472",
-      "name": "Eddie Cantor",
-      "enwiki": "Eddie Cantor",
-      "description": "American comedian and actor (1892–1964)",
-      "image": {
-        "commons_file": "Eddie Cantor 1945.JPG",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Eddie_Cantor_1945.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "NBC Radio",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Eddie_Cantor_1945.JPG"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q350472",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Eddie_Cantor",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "make-it-snappy",
-          "role": "librettist"
-        }
-      ]
-    },
     "Q4795246": {
       "qid": "Q4795246",
       "name": "Arnold Schulman",

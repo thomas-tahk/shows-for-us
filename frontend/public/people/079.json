@@ -37,6 +37,22 @@
         }
       ]
     },
+    "Q4662098": {
+      "qid": "Q4662098",
+      "name": "Aaron Hoffman",
+      "enwiki": "Aaron Hoffman",
+      "description": "American writer and lyricist (1880–1924)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4662098",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Aaron_Hoffman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "tom-dick-and-harry",
+          "role": "librettist"
+        }
+      ]
+    },
     "Q4772423": {
       "qid": "Q4772423",
       "name": "Anthony Drewe",

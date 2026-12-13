@@ -214,29 +214,6 @@
         }
       ]
     },
-    "Q712928": {
-      "qid": "Q712928",
-      "name": "Cameron Mackintosh",
-      "enwiki": "Cameron Mackintosh",
-      "description": "British theatre and musical producer",
-      "image": {
-        "commons_file": "Cameron Mackintosh.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cameron_Mackintosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 3.0",
-        "author": "Ignasi masip",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Cameron_Mackintosh.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q712928",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Cameron_Mackintosh",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "tomfoolery",
-          "role": "librettist"
-        }
-      ]
-    },
     "Q7807915": {
       "qid": "Q7807915",
       "name": "Tina Landau",

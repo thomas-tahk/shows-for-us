@@ -91,29 +91,6 @@
         }
       ]
     },
-    "Q24731": {
-      "qid": "Q24731",
-      "name": "Harry Arnold",
-      "enwiki": "Harry Arnold (musician)",
-      "description": "Swedish jazz saxophonist and bandleader (1920–1971)",
-      "image": {
-        "commons_file": "Harry-arnold.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Harry-arnold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Photographer: Bengt H. Malmqvist",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Harry-arnold.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q24731",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Arnold_(musician)",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "the-staffan-stolle-story",
-          "role": "composer"
-        }
-      ]
-    },
     "Q2833504": {
       "qid": "Q2833504",
       "name": "Alexandre Breffort",
@@ -245,33 +222,6 @@
         }
       ]
     },
-    "Q316685": {
-      "qid": "Q316685",
-      "name": "Michael Flatley",
-      "enwiki": "Michael Flatley",
-      "description": "American step dancer",
-      "image": {
-        "commons_file": "Flatley alone cropped.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Flatley_alone_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 2.0",
-        "author": "Flatley_alone.jpg: https://www.flickr.com/photos/maxguy derivative work: Beaumain (talk)",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Flatley_alone_cropped.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q316685",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Flatley",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "lord-of-the-dance",
-          "role": "librettist"
-        },
-        {
-          "slug": "lord-of-the-dance",
-          "role": "lyricist"
-        }
-      ]
-    },
     "Q322866": {
       "qid": "Q322866",
       "name": "Dirk Brossé",
@@ -335,22 +285,6 @@
         {
           "slug": "pride-and-prejudice",
           "role": "lyricist"
-        }
-      ]
-    },
-    "Q4933804": {
-      "qid": "Q4933804",
-      "name": "Bob Rodgers",
-      "enwiki": "Bob Rodgers",
-      "description": "American baseball player",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q4933804",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Rodgers",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "the-billy-barnes-revue",
-          "role": "librettist"
         }
       ]
     },

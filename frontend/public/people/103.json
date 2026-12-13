@@ -91,10 +91,6 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "a-grand-night-for-singing",
-          "role": "lyricist"
-        },
-        {
           "slug": "allegro",
           "role": "librettist"
         },
@@ -268,29 +264,6 @@
         {
           "slug": "motown-the-musical",
           "role": "librettist"
-        }
-      ]
-    },
-    "Q6106688": {
-      "qid": "Q6106688",
-      "name": "J. P. McEvoy",
-      "enwiki": "J. P. McEvoy",
-      "description": "American writer (1897–1958)",
-      "image": {
-        "commons_file": "Joseph Patrick McEvoy 1928.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Joseph_Patrick_McEvoy_1928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Kenneth Alexander",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Patrick_McEvoy_1928.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q6106688",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/J._P._McEvoy",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "americana",
-          "role": "lyricist"
         }
       ]
     },

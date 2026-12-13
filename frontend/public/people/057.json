@@ -186,10 +186,6 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "miss-1917",
-          "role": "lyricist"
-        },
-        {
           "slug": "miss-dolly-dollars",
           "role": "librettist"
         },
@@ -230,10 +226,6 @@
           "role": "lyricist"
         },
         {
-          "slug": "town-topics",
-          "role": "librettist"
-        },
-        {
           "slug": "watch-your-step",
           "role": "librettist"
         }
@@ -259,10 +251,6 @@
         {
           "slug": "one-touch-of-venus",
           "role": "lyricist"
-        },
-        {
-          "slug": "two-s-company",
-          "role": "lyricist"
         }
       ]
     },
@@ -279,33 +267,6 @@
         {
           "slug": "girl-from-the-north-country",
           "role": "librettist"
-        }
-      ]
-    },
-    "Q8002687": {
-      "qid": "Q8002687",
-      "name": "Will B. Johnstone",
-      "enwiki": "Will B. Johnstone",
-      "description": "American writer, cartoonist (1883–1944)",
-      "image": {
-        "commons_file": "Will B. Johnstone.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Will_B._Johnstone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Unknown authorUnknown author",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Will_B._Johnstone.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q8002687",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Will_B._Johnstone",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "i-ll-say-she-is",
-          "role": "librettist"
-        },
-        {
-          "slug": "i-ll-say-she-is",
-          "role": "lyricist"
         }
       ]
     },

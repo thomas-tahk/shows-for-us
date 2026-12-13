@@ -65,29 +65,6 @@
         }
       ]
     },
-    "Q1666": {
-      "qid": "Q1666",
-      "name": "Jacques Brel",
-      "enwiki": "Jacques Brel",
-      "description": "Belgian singer (1929–1978)",
-      "image": {
-        "commons_file": "Jacques Brel (1962).jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Jacques_Brel_%281962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 3.0",
-        "author": "Jack de Nijs for Anefo",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Jacques_Brel_(1962).jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1666",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Jacques_Brel",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "jacques-brel-is-alive-and-well-and-living-in-paris",
-          "role": "composer"
-        }
-      ]
-    },
     "Q327032": {
       "qid": "Q327032",
       "name": "Alan Beverley Cross",
@@ -186,33 +163,6 @@
         {
           "slug": "blue-beard-jr",
           "role": "librettist"
-        }
-      ]
-    },
-    "Q52084170": {
-      "qid": "Q52084170",
-      "name": "Thomas J. Gray",
-      "enwiki": null,
-      "description": "American writer and lyricist (1888-1924)",
-      "image": {
-        "commons_file": "Thomas J Gray 001.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Thomas_J_Gray_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "White NY",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_J_Gray_001.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q52084170",
-      "wikipedia_url": null,
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "town-topics",
-          "role": "librettist"
-        },
-        {
-          "slug": "town-topics",
-          "role": "lyricist"
         }
       ]
     },

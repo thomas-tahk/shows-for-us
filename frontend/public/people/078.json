@@ -41,6 +41,29 @@
         }
       ]
     },
+    "Q1741508": {
+      "qid": "Q1741508",
+      "name": "Roger McGough",
+      "enwiki": "Roger McGough",
+      "description": "British writer and poet",
+      "image": {
+        "commons_file": "Roger McGough.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Roger_McGough.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Serine Ben Brahim",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roger_McGough.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1741508",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roger_McGough",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "wind-in-the-willows",
+          "role": "lyricist"
+        }
+      ]
+    },
     "Q21192283": {
       "qid": "Q21192283",
       "name": "Jerome Kass",

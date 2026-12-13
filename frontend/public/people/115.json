@@ -306,29 +306,6 @@
           "character": "Hades"
         }
       ]
-    },
-    "Q726556": {
-      "qid": "Q726556",
-      "name": "Bengt Hallberg",
-      "enwiki": "Bengt Hallberg",
-      "description": "Swedish musician (1932–2013)",
-      "image": {
-        "commons_file": "Bengt hallberg 2011.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bengt_hallberg_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY 3.0",
-        "author": "Sune Andersson",
-        "license_url": "https://creativecommons.org/licenses/by/3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bengt_hallberg_2011.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q726556",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Bengt_Hallberg",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "the-great-amateur",
-          "role": "composer"
-        }
-      ]
     }
   }
 }

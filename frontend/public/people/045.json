@@ -1,53 +1,6 @@
 {
   "live": true,
   "people": {
-    "Q10748975": {
-      "qid": "Q10748975",
-      "name": "Michael Flanders",
-      "enwiki": "Michael Flanders",
-      "description": "English writer and performer (1922-1975)",
-      "image": {
-        "commons_file": "Michael Flanders (1966 publicity photo).jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Michael_Flanders_%281966_publicity_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Photograph by Bill Doll and Company, a New York-based publicity agency",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Flanders_(1966_publicity_photo).jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q10748975",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Flanders",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "at-the-drop-of-a-hat",
-          "role": "lyricist"
-        },
-        {
-          "slug": "at-the-drop-of-another-hat",
-          "role": "librettist"
-        },
-        {
-          "slug": "at-the-drop-of-another-hat",
-          "role": "lyricist"
-        }
-      ]
-    },
-    "Q1253673": {
-      "qid": "Q1253673",
-      "name": "Edward Eliscu",
-      "enwiki": "Edward Eliscu",
-      "description": "American actor (1902-1998)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1253673",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Edward_Eliscu",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "carioca",
-          "role": "lyricist"
-        }
-      ]
-    },
     "Q1261089": {
       "qid": "Q1261089",
       "name": "Benny Davis",
@@ -392,10 +345,6 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "bright-lights-of-1944",
-          "role": "lyricist"
-        },
-        {
           "slug": "molly",
           "role": "lyricist"
         },
@@ -486,10 +435,6 @@
           "role": "lyricist"
         },
         {
-          "slug": "life-begins-at-8-40",
-          "role": "lyricist"
-        },
-        {
           "slug": "my-one-and-only",
           "role": "lyricist"
         },
@@ -522,6 +467,10 @@
           "role": "lyricist"
         },
         {
+          "slug": "strike-up-the-band",
+          "role": "lyricist"
+        },
+        {
           "slug": "tell-me-more",
           "role": "lyricist"
         },
@@ -535,10 +484,6 @@
         },
         {
           "slug": "two-little-girls-in-blue",
-          "role": "lyricist"
-        },
-        {
-          "slug": "ziegfeld-follies-of-1936",
           "role": "lyricist"
         }
       ]
@@ -626,26 +571,6 @@
         {
           "slug": "golden-boy",
           "role": "librettist"
-        }
-      ]
-    },
-    "Q7383255": {
-      "qid": "Q7383255",
-      "name": "Ruth Wallis",
-      "enwiki": "Ruth Wallis",
-      "description": "American singer",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q7383255",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Ruth_Wallis",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "boobs-the-musical",
-          "role": "composer"
-        },
-        {
-          "slug": "boobs-the-musical",
-          "role": "lyricist"
         }
       ]
     },

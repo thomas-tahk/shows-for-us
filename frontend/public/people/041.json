@@ -138,10 +138,6 @@
           "role": "lyricist"
         },
         {
-          "slug": "two-s-company",
-          "role": "lyricist"
-        },
-        {
           "slug": "walking-happy",
           "role": "lyricist"
         }
@@ -188,47 +184,11 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "diamonds",
-          "role": "composer"
-        },
-        {
           "slug": "forbidden-broadway",
           "role": "librettist"
         },
         {
           "slug": "forbidden-broadway",
-          "role": "lyricist"
-        },
-        {
-          "slug": "forbidden-broadway-cleans-up-its-act",
-          "role": "librettist"
-        },
-        {
-          "slug": "forbidden-broadway-cleans-up-its-act",
-          "role": "lyricist"
-        },
-        {
-          "slug": "forbidden-broadway-goes-to-rehab",
-          "role": "librettist"
-        },
-        {
-          "slug": "forbidden-broadway-goes-to-rehab",
-          "role": "lyricist"
-        },
-        {
-          "slug": "forbidden-broadway-rude-awakening",
-          "role": "librettist"
-        },
-        {
-          "slug": "forbidden-broadway-rude-awakening",
-          "role": "lyricist"
-        },
-        {
-          "slug": "forbidden-broadway-special-victims-unit",
-          "role": "librettist"
-        },
-        {
-          "slug": "forbidden-broadway-special-victims-unit",
           "role": "lyricist"
         },
         {

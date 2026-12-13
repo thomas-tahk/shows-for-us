@@ -65,29 +65,6 @@
         }
       ]
     },
-    "Q214959": {
-      "qid": "Q214959",
-      "name": "Harry Belafonte",
-      "enwiki": "Harry Belafonte",
-      "description": "American singer, actor and civil rights activist (1927–2023)",
-      "image": {
-        "commons_file": "Harry Belafonte 2011 Shankbone.JPG",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Harry_Belafonte_2011_Shankbone.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY 3.0",
-        "author": "David Shankbone",
-        "license_url": "https://creativecommons.org/licenses/by/3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Harry_Belafonte_2011_Shankbone.JPG"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q214959",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Belafonte",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "john-murray-anderson-s-almanac",
-          "role": "lyricist"
-        }
-      ]
-    },
     "Q348513": {
       "qid": "Q348513",
       "name": "W. S. Gilbert",
@@ -107,14 +84,6 @@
       "credits": [
         {
           "slug": "a-sensation-novel",
-          "role": "librettist"
-        },
-        {
-          "slug": "ages-ago",
-          "role": "librettist"
-        },
-        {
-          "slug": "eyes-and-no-eyes",
           "role": "librettist"
         },
         {
@@ -157,10 +126,6 @@
           "role": "librettist"
         },
         {
-          "slug": "hitchy-koo",
-          "role": "librettist"
-        },
-        {
           "slug": "the-candy-shop",
           "role": "librettist"
         },
@@ -171,29 +136,6 @@
         {
           "slug": "the-wild-rose-1902-musical",
           "role": "lyricist"
-        }
-      ]
-    },
-    "Q5294846": {
-      "qid": "Q5294846",
-      "name": "Donald McKayle",
-      "enwiki": "Donald McKayle",
-      "description": "American dancer (1930–2018)",
-      "image": {
-        "commons_file": "Donald mckayle portland oregon crop.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Donald_mckayle_portland_oregon_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Andrew Parodi at English Wikipedia",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Donald_mckayle_portland_oregon_crop.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q5294846",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Donald_McKayle",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "sophisticated-ladies",
-          "role": "librettist"
         }
       ]
     },

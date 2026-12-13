@@ -192,33 +192,6 @@
         }
       ]
     },
-    "Q44086": {
-      "qid": "Q44086",
-      "name": "Carl Orff",
-      "enwiki": "Carl Orff",
-      "description": "German composer (1895–1982)",
-      "image": {
-        "commons_file": "Carl Orff um 1970.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Carl_Orff_um_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 4.0",
-        "author": "Orff-Zentrum München",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Orff_um_1970.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q44086",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Carl_Orff",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "antigonae",
-          "role": "composer"
-        },
-        {
-          "slug": "oedipus-der-tyrann",
-          "role": "composer"
-        }
-      ]
-    },
     "Q4757771": {
       "qid": "Q4757771",
       "name": "Andrew Lippa",
@@ -423,23 +396,11 @@
           "role": "composer"
         },
         {
-          "slug": "hellzapoppin",
-          "role": "composer"
-        },
-        {
           "slug": "on-the-record",
           "role": "composer"
         },
         {
           "slug": "on-the-record",
-          "role": "lyricist"
-        },
-        {
-          "slug": "sons-o-fun",
-          "role": "composer"
-        },
-        {
-          "slug": "sons-o-fun",
           "role": "lyricist"
         }
       ]

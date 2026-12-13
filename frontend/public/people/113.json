@@ -51,29 +51,6 @@
         }
       ]
     },
-    "Q23888": {
-      "qid": "Q23888",
-      "name": "Bud Abbott",
-      "enwiki": "Bud Abbott",
-      "description": "American actor, producer and comedian (1897–1974)",
-      "image": {
-        "commons_file": "Bud Abbott in a crop from a promotional photograph for Abbott and Costello Meet Frankenstein in 1948.png",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Bud_Abbott_in_a_crop_from_a_promotional_photograph_for_Abbott_and_Costello_Meet_Frankenstein_in_1948.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Universal-International",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bud_Abbott_in_a_crop_from_a_promotional_photograph_for_Abbott_and_Costello_Meet_Frankenstein_in_1948.png"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q23888",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Bud_Abbott",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "diamonds",
-          "role": "librettist"
-        }
-      ]
-    },
     "Q293092": {
       "qid": "Q293092",
       "name": "Marguerite Monnot",
@@ -180,14 +157,6 @@
         },
         {
           "slug": "dreamgirls",
-          "role": "lyricist"
-        },
-        {
-          "slug": "the-dirtiest-show-in-town",
-          "role": "librettist"
-        },
-        {
-          "slug": "the-dirtiest-show-in-town",
           "role": "lyricist"
         }
       ]

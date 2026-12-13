@@ -114,10 +114,6 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "bright-lights-of-1944",
-          "role": "composer"
-        },
-        {
           "slug": "molly",
           "role": "composer"
         },
@@ -146,10 +142,6 @@
       "credits": [
         {
           "slug": "promises-promises",
-          "role": "lyricist"
-        },
-        {
-          "slug": "the-look-of-love",
           "role": "lyricist"
         }
       ]
@@ -196,10 +188,6 @@
       "credits": [
         {
           "slug": "a-sensation-novel",
-          "role": "composer"
-        },
-        {
-          "slug": "eyes-and-no-eyes",
           "role": "composer"
         }
       ]

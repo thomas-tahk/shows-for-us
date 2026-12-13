@@ -119,19 +119,19 @@
         }
       ]
     },
-    "Q7150899": {
-      "qid": "Q7150899",
-      "name": "Paul Gilger",
-      "enwiki": "Paul Gilger",
-      "description": "American architect",
+    "Q7407557": {
+      "qid": "Q7407557",
+      "name": "Sam H. Stept",
+      "enwiki": "Sam H. Stept",
+      "description": "American songwriter",
       "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q7150899",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Gilger",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7407557",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sam_H._Stept",
       "has_entity": true,
       "credits": [
         {
-          "slug": "showtune",
-          "role": "librettist"
+          "slug": "shady-lady",
+          "role": "composer"
         }
       ]
     },

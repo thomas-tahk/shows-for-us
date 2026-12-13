@@ -158,22 +158,6 @@
         }
       ]
     },
-    "Q5136992": {
-      "qid": "Q5136992",
-      "name": "Clyde Otis",
-      "enwiki": "Clyde Otis",
-      "description": "American songwriter, record producer, music executive (1924-2008)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q5136992",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Clyde_Otis",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "five-movements-three-repeats",
-          "role": "composer"
-        }
-      ]
-    },
     "Q545362": {
       "qid": "Q545362",
       "name": "Marsha Norman",
@@ -257,22 +241,6 @@
         {
           "slug": "saturday-night",
           "role": "librettist"
-        }
-      ]
-    },
-    "Q809196": {
-      "qid": "Q809196",
-      "name": "Bart Howard",
-      "enwiki": "Bart Howard",
-      "description": "American composer and musician (1915–2004)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q809196",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Bart_Howard",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "john-murray-anderson-s-almanac",
-          "role": "lyricist"
         }
       ]
     },

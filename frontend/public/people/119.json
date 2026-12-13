@@ -81,6 +81,14 @@
         {
           "slug": "the-phantom-of-the-opera",
           "role": "lyricist"
+        },
+        {
+          "slug": "the-phantom-of-the-opera-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-phantom-of-the-opera-musical",
+          "role": "lyricist"
         }
       ]
     },
@@ -188,10 +196,6 @@
         {
           "slug": "blue-mountain-melody",
           "role": "composer"
-        },
-        {
-          "slug": "john-murray-anderson-s-almanac",
-          "role": "lyricist"
         }
       ]
     },

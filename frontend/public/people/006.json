@@ -105,6 +105,10 @@
       "has_entity": true,
       "credits": [
         {
+          "slug": "animal-crackers",
+          "role": "librettist"
+        },
+        {
           "slug": "let-em-eat-cake",
           "role": "librettist"
         },
@@ -196,10 +200,6 @@
         },
         {
           "slug": "jamaica",
-          "role": "composer"
-        },
-        {
-          "slug": "life-begins-at-8-40",
           "role": "composer"
         },
         {

@@ -1,29 +1,6 @@
 {
   "live": true,
   "people": {
-    "Q139223": {
-      "qid": "Q139223",
-      "name": "Peter Maxwell Davies",
-      "enwiki": "Peter Maxwell Davies",
-      "description": "English composer and conductor (1934-2016)",
-      "image": {
-        "commons_file": "Peter Maxwell Davies.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Peter_Maxwell_Davies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY 2.0",
-        "author": "University of Salford Press Office",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Maxwell_Davies.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q139223",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Maxwell_Davies",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "the-yellow-cake-revue",
-          "role": "composer"
-        }
-      ]
-    },
     "Q1399392": {
       "qid": "Q1399392",
       "name": "Richard Adler",
@@ -44,14 +21,6 @@
         {
           "slug": "damn-yankees",
           "role": "composer"
-        },
-        {
-          "slug": "john-murray-anderson-s-almanac",
-          "role": "composer"
-        },
-        {
-          "slug": "john-murray-anderson-s-almanac",
-          "role": "lyricist"
         },
         {
           "slug": "kwamina",

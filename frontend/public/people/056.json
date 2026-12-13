@@ -14,14 +14,6 @@
         {
           "slug": "damn-yankees",
           "role": "lyricist"
-        },
-        {
-          "slug": "john-murray-anderson-s-almanac",
-          "role": "composer"
-        },
-        {
-          "slug": "john-murray-anderson-s-almanac",
-          "role": "lyricist"
         }
       ]
     },
@@ -308,6 +300,10 @@
           "role": "composer"
         },
         {
+          "slug": "oh-please",
+          "role": "composer"
+        },
+        {
           "slug": "rainbow",
           "role": "composer"
         },
@@ -384,10 +380,6 @@
       "wikipedia_url": "https://en.wikipedia.org/wiki/Eubie_Blake",
       "has_entity": true,
       "credits": [
-        {
-          "slug": "eubie",
-          "role": "composer"
-        },
         {
           "slug": "shuffle-along",
           "role": "composer"

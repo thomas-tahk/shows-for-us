@@ -225,29 +225,6 @@
         }
       ]
     },
-    "Q310687": {
-      "qid": "Q310687",
-      "name": "Niccolò Piccinni",
-      "enwiki": "Niccolò Piccinni",
-      "description": "Italian composer",
-      "image": {
-        "commons_file": "Piccinni, Niccolò 1.JPG",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Piccinni%2C_Niccol%C3%B2_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Hippolyte Pauquet (1797–1871)",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Piccinni,_Niccol%C3%B2_1.JPG"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q310687",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Piccinni",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "le-donne-vendicate",
-          "role": "composer"
-        }
-      ]
-    },
     "Q5298609": {
       "qid": "Q5298609",
       "name": "Dorothy Reynolds",

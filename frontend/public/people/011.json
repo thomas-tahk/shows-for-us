@@ -28,68 +28,6 @@
         }
       ]
     },
-    "Q1354646": {
-      "qid": "Q1354646",
-      "name": "Peter Schickele",
-      "enwiki": "Peter Schickele",
-      "description": "American composer, musical educator, and parodist (1935-2024)",
-      "image": {
-        "commons_file": "Peter Schickele.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Peter_Schickele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 2.0",
-        "author": "Peter Hummers",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Schickele.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1354646",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Schickele",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "oh-calcutta",
-          "role": "composer"
-        }
-      ]
-    },
-    "Q369724": {
-      "qid": "Q369724",
-      "name": "Tom Lehrer",
-      "enwiki": "Tom Lehrer",
-      "description": "American musician (1928–2025)",
-      "image": {
-        "commons_file": "Portrait of Tom Lehrer in c. 1957.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Portrait_of_Tom_Lehrer_in_c._1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Paul Winik of Boston",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Tom_Lehrer_in_c._1957.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q369724",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_Lehrer",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "tomfoolery",
-          "role": "composer"
-        }
-      ]
-    },
-    "Q4795158": {
-      "qid": "Q4795158",
-      "name": "Arnold M. Auerbach",
-      "enwiki": "Arnold M. Auerbach",
-      "description": "American screenwriter (1912–1998)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q4795158",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Arnold_M._Auerbach",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "inside-u-s-a",
-          "role": "librettist"
-        }
-      ]
-    },
     "Q5724487": {
       "qid": "Q5724487",
       "name": "Henry Krieger",
@@ -172,10 +110,6 @@
         },
         {
           "slug": "passion",
-          "role": "librettist"
-        },
-        {
-          "slug": "sondheim-on-sondheim",
           "role": "librettist"
         },
         {

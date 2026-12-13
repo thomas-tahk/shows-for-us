@@ -70,29 +70,6 @@
         }
       ]
     },
-    "Q24005048": {
-      "qid": "Q24005048",
-      "name": "Tom Johnstone",
-      "enwiki": "Tom Johnstone",
-      "description": "English rugby league footballer (born 1995)",
-      "image": {
-        "commons_file": "Tom Johnstone.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Tom_Johnstone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 3.0",
-        "author": "http://picasaweb.google.com/barrau.gerard",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Johnstone.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q24005048",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_Johnstone",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "i-ll-say-she-is",
-          "role": "composer"
-        }
-      ]
-    },
     "Q2479506": {
       "qid": "Q2479506",
       "name": "Avery Hopwood",
@@ -147,10 +124,6 @@
           "role": "composer"
         },
         {
-          "slug": "the-bing-boys-are-here",
-          "role": "composer"
-        },
-        {
           "slug": "yes-uncle",
           "role": "composer"
         }
@@ -196,10 +169,6 @@
       "wikipedia_url": "https://en.wikipedia.org/wiki/Albert_de_Courville",
       "has_entity": true,
       "credits": [
-        {
-          "slug": "joy-bells",
-          "role": "librettist"
-        },
         {
           "slug": "zig-zag",
           "role": "librettist"

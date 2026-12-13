@@ -196,15 +196,7 @@
           "role": "composer"
         },
         {
-          "slug": "jump-for-joy",
-          "role": "composer"
-        },
-        {
           "slug": "play-on",
-          "role": "composer"
-        },
-        {
-          "slug": "sophisticated-ladies",
           "role": "composer"
         }
       ]
@@ -303,29 +295,6 @@
         {
           "slug": "faust-up-to-date",
           "role": "lyricist"
-        }
-      ]
-    },
-    "Q5497008": {
-      "qid": "Q5497008",
-      "name": "Frederic Clay",
-      "enwiki": "Frederic Clay",
-      "description": "English composer",
-      "image": {
-        "commons_file": "Frederic clay.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Frederic_clay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Unknown authorUnknown author",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_clay.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q5497008",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Frederic_Clay",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "ages-ago",
-          "role": "composer"
         }
       ]
     },

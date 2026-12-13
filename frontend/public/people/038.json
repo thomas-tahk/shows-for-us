@@ -18,22 +18,6 @@
         }
       ]
     },
-    "Q1259115": {
-      "qid": "Q1259115",
-      "name": "Leiber-Stoller",
-      "enwiki": "Jerry Leiber and Mike Stoller",
-      "description": "American songwriting and record producing duo",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1259115",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Jerry_Leiber_and_Mike_Stoller",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "smokey-joe-s-cafe",
-          "role": "composer"
-        }
-      ]
-    },
     "Q2531955": {
       "qid": "Q2531955",
       "name": "Melvin Van Peebles",
@@ -130,10 +114,6 @@
       "wikipedia_url": "https://en.wikipedia.org/wiki/Noble_Sissle",
       "has_entity": true,
       "credits": [
-        {
-          "slug": "eubie",
-          "role": "lyricist"
-        },
         {
           "slug": "shuffle-along",
           "role": "lyricist"

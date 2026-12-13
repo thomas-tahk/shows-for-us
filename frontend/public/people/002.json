@@ -163,30 +163,19 @@
         }
       ]
     },
-    "Q82116": {
-      "qid": "Q82116",
-      "name": "Chic Johnson",
-      "enwiki": "Chic Johnson",
-      "description": "American comedian (1891–1962)",
-      "image": {
-        "commons_file": "Chic Johnson 1954.JPG",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Chic_Johnson_1954.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "William Morris Agency (management)",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Chic_Johnson_1954.JPG"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q82116",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Chic_Johnson",
+    "Q8016489": {
+      "qid": "Q8016489",
+      "name": "William P. Perry",
+      "enwiki": "William P. Perry",
+      "description": "American composer and television producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8016489",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_P._Perry",
       "has_entity": true,
       "credits": [
         {
-          "slug": "hellzapoppin",
-          "role": "librettist"
-        },
-        {
-          "slug": "sons-o-fun",
-          "role": "librettist"
+          "slug": "wind-in-the-willows",
+          "role": "composer"
         }
       ]
     },
