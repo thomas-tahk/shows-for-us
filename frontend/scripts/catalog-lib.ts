@@ -11,7 +11,7 @@
 import type { CatalogIndexEntry, CatalogShard, CatalogShow } from '../src/data/catalogShow.ts'
 import { shardOf } from '../src/data/catalogShow.ts'
 import type { Decision } from './catalog-classify.ts'
-import { classifyEntries, explainDecision, FORM_WORDS, logDecisions, MUSICAL_WORDS } from './catalog-classify.ts'
+import { classifyEntries, explainDecision, FORM_WORDS, logDecisions, MUSICAL_WORDS, TEXT_WINDOW } from './catalog-classify.ts'
 import type { Flagship, ShowAward, ShowSummary } from '../src/data/show.ts'
 import {
   MUSICAL_CLASS,
@@ -57,13 +57,15 @@ export interface CandidateRecord {
   decision: Decision
   kept: boolean
   reason: string
+  /** The part of the Wikipedia intro the classifier reads (CC BY-SA 4.0, see enwiki), so a run can be re-scored offline. */
+  extract: string
 }
 
 export function candidateRecords(entries: ListEntry[], extracts: Map<string, string>): CandidateRecord[] {
   return entries.map((e) => {
     const excludedByClass = e.excludedByClass ?? false
     const { decision, reason } = explainDecision(extracts.get(e.enwiki), excludedByClass, e.enwiki)
-    return { qid: e.qid, title: displayTitle(e.enwiki), enwiki: e.enwiki, excludedByClass, decision, kept: decision.endsWith('keep'), reason }
+    return { qid: e.qid, title: displayTitle(e.enwiki), enwiki: e.enwiki, excludedByClass, decision, kept: decision.endsWith('keep'), reason, extract: (extracts.get(e.enwiki) ?? '').slice(0, TEXT_WINDOW) }
   })
 }
 

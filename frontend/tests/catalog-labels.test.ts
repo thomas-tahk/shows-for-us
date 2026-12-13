@@ -1,11 +1,10 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { formatScore, labelProblems, scoreSplit, type LabelEntry } from '../scripts/catalog-labels.ts'
-import { classifyShow, explainDecision } from '../scripts/catalog-classify.ts'
-import type { CandidateRecord } from '../scripts/catalog-lib.ts'
+import { explainDecision } from '../scripts/catalog-classify.ts'
+import { formatScore, keptByFilter, labelProblems, scoreSplit, type FixtureRecord, type LabelEntry } from '../scripts/catalog-labels.ts'
 
 const read = <T>(path: string) => JSON.parse(readFileSync(path, 'utf8')) as T
-const candidates = read<{ candidates: CandidateRecord[] }>('fixtures/catalog-labels/candidates.json').candidates
+const fixture = read<{ meta: { count: number }; candidates: FixtureRecord[] }>('fixtures/catalog-labels/candidates.json')
 const labels = read<LabelEntry[]>('data/catalog-labels.json')
 
 const entry = (over: Partial<LabelEntry> = {}): LabelEntry => ({ qid: 'Q1', title: 'A', label: 'musical', source: 'https://example.org/a', split: 'tune', ...over })
@@ -46,37 +45,46 @@ describe('scoreSplit (unit)', () => {
   })
 })
 
+describe('keptByFilter runs the classifier on the stored inputs', () => {
+  const rec = (extract: string, excludedByClass: boolean): FixtureRecord => ({ qid: 'Q1', title: 'Foo', enwiki: 'Foo', excludedByClass, extract })
+  it('keeps a musical and drops an opera, whatever the class flag says', () => {
+    expect(keptByFilter([rec('Foo is a musical.', true)])[0].kept).toBe(true)
+    expect(keptByFilter([rec('Foo is an opera in three acts.', false)])[0].kept).toBe(false)
+  })
+})
+
+describe('explainDecision reasons', () => {
+  it.each([
+    ['Foo is a musical.', false, 'text-keep', 'intro names musical'],
+    ['Foo is an opera in three acts.', false, 'text-drop', 'intro names opera'],
+    ['Foo is a work.', true, 'class-drop', 'intro silent; class flag set'],
+    ['Foo is a work.', false, 'class-keep', 'intro silent; class flag not set'],
+    ['It is an opera and also a musical.', true, 'class-drop', 'intro mixed; class flag set'],
+  ])('%s', (text, excluded, decision, reason) => {
+    expect(explainDecision(text, excluded, 'Bar')).toEqual({ decision, reason })
+  })
+})
+
 describe('hand labels vs the current filter', () => {
-  it('every label has an http(s) source and a qid in the candidates file', () => {
-    expect(labelProblems(labels, candidates)).toEqual([])
+  it('every label has an http(s) source and a qid in the candidates fixture', () => {
+    expect(labelProblems(labels, fixture.candidates)).toEqual([])
+  })
+  it('fixture holds exactly the labelled qids and meta.count matches', () => {
+    expect(fixture.meta.count).toBe(fixture.candidates.length)
+    expect(fixture.candidates.map((c) => c.qid).sort()).toEqual(labels.map((l) => l.qid).sort())
   })
   it('has both splits, roughly balanced', () => {
     const holdout = labels.filter((l) => l.split === 'holdout').length
     expect(holdout).toBeGreaterThan(labels.length * 0.4)
     expect(holdout).toBeLessThan(labels.length * 0.6)
   })
-  it('reports precision and recall on each split', () => {
-    for (const split of ['tune', 'holdout'] as const) {
-      const s = scoreSplit(labels, candidates, split)
+  it('reports precision and recall (tune; holdout only with LABELS_HOLDOUT=1)', () => {
+    const kept = keptByFilter(fixture.candidates)
+    const splits = process.env.LABELS_HOLDOUT === '1' ? (['tune', 'holdout'] as const) : (['tune'] as const)
+    for (const split of splits) {
+      const s = scoreSplit(labels, kept, split)
       process.stdout.write(`${formatScore(split, s)}\n`)
       expect(s.n).toBeGreaterThan(0)
     }
-  })
-})
-
-describe('explainDecision', () => {
-  it.each([
-    ['Foo is a musical.', false],
-    ['Foo is an opera in three acts.', true],
-    ['Foo is a work.', false],
-    ['It is an opera and also a musical.', true],
-    [undefined, true],
-  ])('agrees with classifyShow for %s', (text, excluded) => {
-    const r = explainDecision(text, excluded, 'Bar')
-    expect(r.decision).toBe(classifyShow(text, excluded, 'Bar'))
-    expect(r.reason).not.toBe('')
-  })
-  it('every candidate record agrees with the classifier decision it recorded', () => {
-    for (const c of candidates) expect(c.kept).toBe(c.decision.endsWith('keep'))
   })
 })

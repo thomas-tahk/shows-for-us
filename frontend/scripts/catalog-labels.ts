@@ -1,6 +1,16 @@
-// Hand labels for measuring the musical filter. Labels live in data/catalog-labels.json; candidates
-// (every title the classifier saw, kept or dropped) in data/catalog-candidates.json.
+// Hand labels for measuring the musical filter. Labels live in data/catalog-labels.json; the inputs the
+// classifier needs for each labelled title live in fixtures/catalog-labels/candidates.json (built by
+// `npm run labels:fixture` from the gitignored data/catalog-candidates.json).
+import { classifyShow } from './catalog-classify.ts'
 import type { CandidateRecord } from './catalog-lib.ts'
+
+/** What the fixture stores per labelled title: exactly the inputs classifyShow reads. */
+export type FixtureRecord = Pick<CandidateRecord, 'qid' | 'title' | 'enwiki' | 'excludedByClass' | 'extract'>
+
+/** Runs the current classifier on the stored inputs, so the score always reflects classify code as it is now. */
+export function keptByFilter(records: FixtureRecord[]): { qid: string; kept: boolean }[] {
+  return records.map((r) => ({ qid: r.qid, kept: classifyShow(r.extract, r.excludedByClass, r.enwiki).endsWith('keep') }))
+}
 
 // Convention: musical = stage musical (incl. musical comedy, Victorian burlesque, jukebox); opera = opera,
 // operetta, zarzuela, singspiel, oratorio and similar sung-through classical forms; other = ballet, revue,

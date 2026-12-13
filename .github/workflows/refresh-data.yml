@@ -6,6 +6,8 @@ name: Refresh data
 #      one index plus one file per show). It takes ~30 minutes and fails the run if
 #      anything fails or the catalogue shrank by more than 10% (unless the manual
 #      run ticked allow_shrink).
+#      Step 2 also writes frontend/data/catalog-candidates.json (every candidate, kept and
+#      dropped). It is gitignored, so it never appears in the PR.
 #   3. Files whose only change is the generated_at timestamp are put back, so a
 #      week with no real change opens no PR.
 #   4. The same checks as CI run (PRs made with GITHUB_TOKEN trigger no CI).

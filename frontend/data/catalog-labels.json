@@ -37,14 +37,14 @@
   {
     "qid": "Q5449187",
     "title": "Filmzauber",
-    "label": "opera",
+    "label": "musical",
     "source": "https://en.wikipedia.org/wiki/Filmzauber",
     "split": "holdout"
   },
   {
     "qid": "Q4692141",
     "title": "Ages Ago",
-    "label": "opera",
+    "label": "other",
     "source": "https://en.wikipedia.org/wiki/Ages_Ago",
     "split": "tune"
   },
@@ -58,7 +58,7 @@
   {
     "qid": "Q7044018",
     "title": "No Cards",
-    "label": "opera",
+    "label": "other",
     "source": "https://en.wikipedia.org/wiki/No_Cards",
     "split": "tune"
   },
@@ -93,14 +93,14 @@
   {
     "qid": "Q4659401",
     "title": "A Sensation Novel",
-    "label": "opera",
+    "label": "other",
     "source": "https://en.wikipedia.org/wiki/A_Sensation_Novel",
     "split": "holdout"
   },
   {
     "qid": "Q4305798",
     "title": "Husband and Wife",
-    "label": "opera",
+    "label": "musical",
     "source": "https://en.wikipedia.org/wiki/Husband_and_Wife_(operetta)",
     "split": "tune"
   },
@@ -149,35 +149,35 @@
   {
     "qid": "Q17018614",
     "title": "Our Island Home",
-    "label": "opera",
+    "label": "other",
     "source": "https://en.wikipedia.org/wiki/Our_Island_Home",
     "split": "holdout"
   },
   {
     "qid": "Q5194586",
     "title": "Cups and Saucers",
-    "label": "opera",
+    "label": "other",
     "source": "https://en.wikipedia.org/wiki/Cups_and_Saucers",
     "split": "tune"
   },
   {
     "qid": "Q7859090",
     "title": "Two Merry Monarchs",
-    "label": "opera",
+    "label": "musical",
     "source": "https://en.wikipedia.org/wiki/Two_Merry_Monarchs",
     "split": "holdout"
   },
   {
     "qid": "Q277018",
     "title": "Das Feuerwerk",
-    "label": "opera",
+    "label": "musical",
     "source": "https://en.wikipedia.org/wiki/Das_Feuerwerk",
     "split": "tune"
   },
   {
     "qid": "Q180452",
     "title": "Meine Schwester und ich",
-    "label": "opera",
+    "label": "musical",
     "source": "https://en.wikipedia.org/wiki/Meine_Schwester_und_ich",
     "split": "holdout"
   },
@@ -527,7 +527,7 @@
   {
     "qid": "Q21767564",
     "title": "Call Me Mister",
-    "label": "musical",
+    "label": "other",
     "source": "https://en.wikipedia.org/wiki/Call_Me_Mister",
     "split": "holdout"
   },
@@ -891,7 +891,7 @@
   {
     "qid": "Q125202865",
     "title": "Marcelle",
-    "label": "opera",
+    "label": "musical",
     "source": "https://en.wikipedia.org/wiki/Marcelle_(musical)",
     "split": "holdout"
   },

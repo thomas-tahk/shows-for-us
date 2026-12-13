@@ -3,7 +3,7 @@
 // first and the Wikidata class check (excludedByClass) is the fallback.
 export type Decision = 'text-keep' | 'text-drop' | 'class-keep' | 'class-drop'
 
-const TEXT_WINDOW = 250
+export const TEXT_WINDOW = 250
 const SOFT_OPERA = /\b(rock|folk|pop)[ -]operas?\b/gi
 /** Non-musical stage forms, optional plural. Shared with the summary-sanity metric in catalog-lib.ts. */
 export const FORM_WORDS = /\b(opera|opéra|operetta|opérette|ballet|oratorio|cantata|masque|zarzuela|singspiel)s?\b/i

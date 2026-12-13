@@ -511,3 +511,49 @@ describe('committed output', () => {
     }
   })
 })
+
+describe('runCatalog candidates dump', () => {
+  const dump = (dir: string) => join(dir, 'candidates.json')
+  const withDump = (dir: string, over: Partial<Parameters<typeof runCatalog>[0]> = {}) => opts(join(dir, 'out'), { candidatesPath: dump(dir), ...over })
+
+  it('a live run writes every candidate (the fixtures list has no dropped ones)', async () => {
+    const dir = tmp()
+    expect(await runCatalog(withDump(dir, { mode: 'live' }))).toBe(0)
+    const file = read<{ meta: { count: number }; candidates: { qid: string; kept: boolean; reason: string; extract: string }[] }>(dump(dir))
+    expect(file.meta.count).toBe(file.candidates.length)
+    expect(file.candidates.some((c) => c.kept)).toBe(true)
+    expect(file.candidates.filter((c) => c.kept)).toHaveLength(shows.length)
+    expect(file.candidates.every((c) => c.reason && typeof c.extract === 'string')).toBe(true)
+  })
+
+  it('records a dropped candidate with its reason and classifier inputs', async () => {
+    const bind = (q: string, t: string) => ({ item: { type: 'uri', value: `http://www.wikidata.org/entity/${q}` }, enwiki: { type: 'literal', value: t }, excludedByClass: { type: 'literal', value: 'false' } })
+    const text: Record<string, string> = { Kept: 'Kept is a musical.', Dropped: 'Dropped is an opera in two acts.' }
+    const fetcher: Fetcher = async (req) => {
+      if (req.path.startsWith('catalog/list')) return { results: { bindings: [bind('Q1', 'Kept'), bind('Q2', 'Dropped')] } }
+      if (req.path.startsWith('catalog/items')) return { results: { bindings: [] } }
+      const titles = (new URL(req.url).searchParams.get('titles') ?? '').split('|')
+      return { batchcomplete: true, query: { pages: titles.map((t) => ({ title: t, extract: text[t] })) } }
+    }
+    const dir = tmp()
+    expect(await runCatalog(withDump(dir, { mode: 'live', fetcher, flagships: [] }))).toBe(0)
+    const { candidates } = read<{ candidates: Record<string, unknown>[] }>(dump(dir))
+    expect(candidates.map((c) => [c.qid, c.kept, c.reason])).toEqual([['Q1', true, 'intro names musical'], ['Q2', false, 'intro names opera']])
+    expect(candidates[1]).toMatchObject({ enwiki: 'Dropped', excludedByClass: false, extract: text.Dropped })
+  })
+
+  it('an offline run does not write it', async () => {
+    const dir = tmp()
+    expect(await runCatalog(withDump(dir))).toBe(0)
+    expect(existsSync(dump(dir))).toBe(false)
+  })
+
+  it('a failed pull writes nothing', async () => {
+    const dir = tmp()
+    const broken: Fetcher = async () => {
+      throw new Error('boom')
+    }
+    expect(await runCatalog(withDump(dir, { mode: 'live', fetcher: broken }))).toBe(1)
+    expect(existsSync(dump(dir))).toBe(false)
+  })
+})
