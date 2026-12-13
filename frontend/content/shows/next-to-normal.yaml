@@ -59,7 +59,7 @@ productions:
     chapter: "Premiere and transfers"
     venue: "Wyndham's Theatre"
     city: "London"
-    opened: "2024-06-18"
+    opened: "2024-06-26"
     closed: "2024-09-21"
     source: https://en.wikipedia.org/wiki/Next_to_Normal
 awards:
@@ -67,6 +67,9 @@ awards:
     year: 2010
     source: https://en.wikipedia.org/wiki/Next_to_Normal
   - name: "Tony Award for Best Original Score"
+    year: 2009
+    source: https://en.wikipedia.org/wiki/Next_to_Normal
+  - name: "Tony Award for Best Orchestrations"
     year: 2009
     source: https://en.wikipedia.org/wiki/Next_to_Normal
   - name: "Tony Award for Best Actress in a Musical"
