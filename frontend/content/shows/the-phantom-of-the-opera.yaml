@@ -59,13 +59,157 @@ awards:
   - name: "Tony Award for Best Musical"
     year: 1988
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
-# Checked 2026-12-13: phantomoftheopera.com lists London, a North American tour, a Shanghai tour, Seoul and Nagoya; only London gives a ticket link and no dates.
+# Checked 2026-12-13: phantomoftheopera.com lists London (ticket link, no dates) and 18 dated North American tour stops with links on its tour-dates page. Shanghai, Seoul and Nagoya give no dates there, so they are not entered.
 runs:
   - name: "West End"
     venue: "His Majesty's Theatre"
     city: "London"
     ticket_url: https://ticketing.lwtheatres.co.uk/event/121/
     source: https://www.phantomoftheopera.com/
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Music Hall"
+    city: "Kansas City, MO"
+    start: "2026-12-02"
+    end: "2026-12-13"
+    ticket_url: https://www.americantheatreguild.com/kansas-city/shows/phantom-of-the-opera-broadway-tickets-kansas-city-music-hall
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Music Hall at Fair Park"
+    city: "Dallas, TX"
+    start: "2026-12-16"
+    end: "2027-01-03"
+    ticket_url: https://broadwaydallas.org/
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "The Majestic Theatre"
+    city: "San Antonio, TX"
+    start: "2027-01-06"
+    end: "2027-01-17"
+    ticket_url: https://sanantonio.broadway.com/shows/the-phantom-of-the-opera/
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Bass Concert Hall"
+    city: "Austin, TX"
+    start: "2027-01-20"
+    end: "2027-01-31"
+    ticket_url: https://austin.broadway.com/shows/the-phantom-of-the-opera/
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Tennessee Performing Arts Center"
+    city: "Nashville, TN"
+    start: "2027-02-03"
+    end: "2027-02-14"
+    ticket_url: https://www.tpac.org/events/detail/the-phantom-of-the-opera-15161
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Orpheum Theater"
+    city: "Omaha, NE"
+    start: "2027-02-17"
+    end: "2027-02-28"
+    ticket_url: https://omaha.broadway.com/shows/the-phantom-of-the-opera/
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Des Moines Civic Center"
+    city: "Des Moines, IA"
+    start: "2027-03-03"
+    end: "2027-03-14"
+    ticket_url: https://www.desmoinesperformingarts.org/whats-on/events/2026-27/broadway/phantom-of-the-opera
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Benedum Center for the Performing Arts"
+    city: "Pittsburgh, PA"
+    start: "2027-03-17"
+    end: "2027-03-28"
+    ticket_url: https://pittsburgh.broadway.com/shows/the-phantom-of-the-opera/
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Fox Cities Performing Arts Center"
+    city: "Appleton, WI"
+    start: "2027-03-31"
+    end: "2027-04-11"
+    ticket_url: https://foxcities.broadway.com/shows/the-phantom-of-the-opera-2/
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Playhouse Square – KeyBank State Theatre"
+    city: "Cleveland, OH"
+    start: "2027-04-14"
+    end: "2027-05-09"
+    ticket_url: https://www.playhousesquare.org/events/detail/the-phantom-of-the-opera-2
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Ohio Theatre"
+    city: "Columbus, OH"
+    start: "2027-05-12"
+    end: "2027-05-23"
+    ticket_url: https://columbus.broadway.com/shows/the-phantom-of-the-opera/
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "DPAC"
+    city: "Durham, NC"
+    start: "2027-05-26"
+    end: "2027-06-06"
+    ticket_url: https://www.dpacnc.com/events/detail/the-phantom-of-the-opera-2027
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Academy of Music"
+    city: "Philadelphia, PA"
+    start: "2027-06-09"
+    end: "2027-06-20"
+    ticket_url: https://www.ensembleartsphilly.org/series-and-subscriptions/broadway-series/the-phantom-of-the-opera
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Proctors Theatre"
+    city: "Schenectady, NY"
+    start: "2027-06-23"
+    end: "2027-07-04"
+    ticket_url: https://secure.proctorscollaborative.org/overview/phantom-of-the-opera-2027
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Belk Theater"
+    city: "Charlotte, NC"
+    start: "2027-07-07"
+    end: "2027-07-18"
+    ticket_url: https://www.blumenthalarts.org/events/detail/phantom-of-the-opera
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Citizens Opera House"
+    city: "Boston, MA"
+    start: "2027-07-21"
+    end: "2027-08-08"
+    ticket_url: https://boston.broadway.com/shows/the-phantom-of-the-opera/
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "DeVos Performance Hall"
+    city: "Grand Rapids, MI"
+    start: "2027-08-11"
+    end: "2027-08-22"
+    ticket_url: https://grandrapids.broadway.com/shows/the-phantom-of-the-opera/
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
+    checked: "2026-12-13"
+  - name: "North American tour"
+    venue: "Wharton Center for the Performing Arts"
+    city: "East Lansing, MI"
+    start: "2027-08-25"
+    end: "2027-09-05"
+    ticket_url: https://www.whartoncenter.com/events/detail/the-phantom-of-the-opera-2027
+    source: https://www.phantomoftheopera.com/us-tour/tour-dates
     checked: "2026-12-13"
 tickets:
   official_url: https://www.phantomoftheopera.com/
