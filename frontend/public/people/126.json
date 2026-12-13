@@ -1,0 +1,341 @@
+{
+  "live": true,
+  "people": {
+    "Q4068927": {
+      "qid": "Q4068927",
+      "name": "Michael Arden",
+      "enwiki": "Michael Arden",
+      "description": "American actor",
+      "image": {
+        "commons_file": "MichaelArden-byPhilipRomano2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/MichaelArden-byPhilipRomano2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MichaelArden-byPhilipRomano2.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4068927",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Arden",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "easter-rising",
+          "role": "composer"
+        },
+        {
+          "slug": "easter-rising",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q538824": {
+      "qid": "Q538824",
+      "name": "Michael Gore",
+      "enwiki": "Michael Gore",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q538824",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Gore",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carrie",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q61968664": {
+      "qid": "Q61968664",
+      "name": "Bekah Brunstetter",
+      "enwiki": "Bekah Brunstetter",
+      "description": "American screenwriter and playwright",
+      "image": {
+        "commons_file": "Bekah Brunstetter at 18th Annual Pacific Playwrights Festival in 2015.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Bekah_Brunstetter_at_18th_Annual_Pacific_Playwrights_Festival_in_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "HowlRound Theatre Commons",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bekah_Brunstetter_at_18th_Annual_Pacific_Playwrights_Festival_in_2015.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q61968664",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bekah_Brunstetter",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-notebook",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q63184848": {
+      "qid": "Q63184848",
+      "name": "Horace Mills",
+      "enwiki": "Horace Mills",
+      "description": "British actor, singer and dramatist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q63184848",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Horace_Mills",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "miss-esmeralda",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6911746": {
+      "qid": "Q6911746",
+      "name": "Morgan Lewis",
+      "enwiki": "Morgan Lewis (songwriter)",
+      "description": "American musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6911746",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Morgan_Lewis_(songwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "three-to-make-ready",
+          "role": "composer"
+        },
+        {
+          "slug": "two-for-the-show",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6969389": {
+      "qid": "Q6969389",
+      "name": "Nathan Tysen",
+      "enwiki": "Nathan Tysen",
+      "description": "songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6969389",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nathan_Tysen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "amelie",
+          "role": "lyricist"
+        },
+        {
+          "slug": "paradise-square",
+          "role": "lyricist"
+        },
+        {
+          "slug": "tuck-everlasting",
+          "role": "librettist"
+        },
+        {
+          "slug": "tuck-everlasting",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q710334": {
+      "qid": "Q710334",
+      "name": "Arthur Laurents",
+      "enwiki": "Arthur Laurents",
+      "description": "American playwright, theatre director and screenwriter (1917–2011)",
+      "image": {
+        "commons_file": "Arthur laurents.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Arthur_laurents.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "kassyny",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_laurents.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q710334",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Laurents",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "anyone-can-whistle",
+          "role": "librettist"
+        },
+        {
+          "slug": "do-i-hear-a-waltz",
+          "role": "librettist"
+        },
+        {
+          "slug": "gypsy",
+          "role": "librettist"
+        },
+        {
+          "slug": "hallelujah-baby",
+          "role": "librettist"
+        },
+        {
+          "slug": "nick-nora",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-madwoman-of-central-park-west",
+          "role": "librettist"
+        },
+        {
+          "slug": "west-side-story",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q725042": {
+      "qid": "Q725042",
+      "name": "Jerry Bock",
+      "enwiki": "Jerry Bock",
+      "description": "American theatre composer (1928-2010)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q725042",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jerry_Bock",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "fiddler-on-the-roof",
+          "role": "composer"
+        },
+        {
+          "slug": "fiorello",
+          "role": "composer"
+        },
+        {
+          "slug": "mr-wonderful",
+          "role": "composer"
+        },
+        {
+          "slug": "mr-wonderful",
+          "role": "lyricist"
+        },
+        {
+          "slug": "she-loves-me",
+          "role": "composer"
+        },
+        {
+          "slug": "tenderloin",
+          "role": "composer"
+        },
+        {
+          "slug": "the-apple-tree",
+          "role": "composer"
+        },
+        {
+          "slug": "the-apple-tree",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-body-beautiful",
+          "role": "composer"
+        },
+        {
+          "slug": "the-rothschilds",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q725828": {
+      "qid": "Q725828",
+      "name": "Lorenz Hart",
+      "enwiki": "Lorenz Hart",
+      "description": "American lyricist (1895–1943)",
+      "image": {
+        "commons_file": "Rodgers and Hart NYWTS.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Rodgers_and_Hart_NYWTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "World Telegram staff photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rodgers_and_Hart_NYWTS.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q725828",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lorenz_Hart",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-connecticut-yankee",
+          "role": "lyricist"
+        },
+        {
+          "slug": "america-s-sweetheart",
+          "role": "lyricist"
+        },
+        {
+          "slug": "babes-in-arms",
+          "role": "lyricist"
+        },
+        {
+          "slug": "by-jupiter",
+          "role": "librettist"
+        },
+        {
+          "slug": "by-jupiter",
+          "role": "lyricist"
+        },
+        {
+          "slug": "dearest-enemy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "ever-green",
+          "role": "lyricist"
+        },
+        {
+          "slug": "higher-and-higher",
+          "role": "lyricist"
+        },
+        {
+          "slug": "i-d-rather-be-right",
+          "role": "lyricist"
+        },
+        {
+          "slug": "i-married-an-angel",
+          "role": "lyricist"
+        },
+        {
+          "slug": "jumbo",
+          "role": "lyricist"
+        },
+        {
+          "slug": "on-your-toes",
+          "role": "librettist"
+        },
+        {
+          "slug": "on-your-toes",
+          "role": "lyricist"
+        },
+        {
+          "slug": "pal-joey",
+          "role": "lyricist"
+        },
+        {
+          "slug": "peggy-ann",
+          "role": "lyricist"
+        },
+        {
+          "slug": "poor-little-ritz-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "present-arms",
+          "role": "lyricist"
+        },
+        {
+          "slug": "simple-simon",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-boys-from-syracuse",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-garrick-gaieties",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-girl-friend",
+          "role": "lyricist"
+        },
+        {
+          "slug": "too-many-girls",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

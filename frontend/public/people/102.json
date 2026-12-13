@@ -1,0 +1,501 @@
+{
+  "live": true,
+  "people": {
+    "Q111551699": {
+      "qid": "Q111551699",
+      "name": "Jeff Daniels",
+      "enwiki": null,
+      "description": "British composer, known for Time musical",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q111551699",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "time",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1239500": {
+      "qid": "Q1239500",
+      "name": "Don Sebesky",
+      "enwiki": "Don Sebesky",
+      "description": "American jazz musician (1937–2023)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1239500",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Don_Sebesky",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "prince-of-central-park",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1252187": {
+      "qid": "Q1252187",
+      "name": "Douglas Day Stewart",
+      "enwiki": "Douglas Day Stewart",
+      "description": "American director",
+      "image": {
+        "commons_file": "Shady Day Stewart, Douglas Day Stewart and Judy (7220977864).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Shady_Day_Stewart%2C_Douglas_Day_Stewart_and_Judy_%287220977864%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Eva Rinaldi",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shady_Day_Stewart,_Douglas_Day_Stewart_and_Judy_(7220977864).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1252187",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Douglas_Day_Stewart",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "an-officer-and-a-gentleman",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q153579": {
+      "qid": "Q153579",
+      "name": "Stephen Sondheim",
+      "enwiki": "Stephen Sondheim",
+      "description": "American composer and lyricist (1930–2021)",
+      "image": {
+        "commons_file": "Stephen Sondheim - smoking.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Stephen_Sondheim_-_smoking.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stephen_Sondheim_-_smoking.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q153579",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stephen_Sondheim",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-funny-thing-happened-on-the-way-to-the-forum",
+          "role": "composer"
+        },
+        {
+          "slug": "a-funny-thing-happened-on-the-way-to-the-forum",
+          "role": "lyricist"
+        },
+        {
+          "slug": "a-little-night-music",
+          "role": "composer"
+        },
+        {
+          "slug": "a-little-night-music",
+          "role": "lyricist"
+        },
+        {
+          "slug": "anyone-can-whistle",
+          "role": "composer"
+        },
+        {
+          "slug": "anyone-can-whistle",
+          "role": "lyricist"
+        },
+        {
+          "slug": "assassins",
+          "role": "composer"
+        },
+        {
+          "slug": "assassins",
+          "role": "lyricist"
+        },
+        {
+          "slug": "company",
+          "role": "composer"
+        },
+        {
+          "slug": "company",
+          "role": "lyricist"
+        },
+        {
+          "slug": "do-i-hear-a-waltz",
+          "role": "lyricist"
+        },
+        {
+          "slug": "follies",
+          "role": "composer"
+        },
+        {
+          "slug": "follies",
+          "role": "lyricist"
+        },
+        {
+          "slug": "gypsy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "here-we-are",
+          "role": "composer"
+        },
+        {
+          "slug": "here-we-are",
+          "role": "lyricist"
+        },
+        {
+          "slug": "into-the-woods",
+          "role": "composer"
+        },
+        {
+          "slug": "into-the-woods",
+          "role": "lyricist"
+        },
+        {
+          "slug": "marry-me-a-little",
+          "role": "composer"
+        },
+        {
+          "slug": "marry-me-a-little",
+          "role": "lyricist"
+        },
+        {
+          "slug": "merrily-we-roll-along",
+          "role": "composer"
+        },
+        {
+          "slug": "merrily-we-roll-along",
+          "role": "lyricist"
+        },
+        {
+          "slug": "pacific-overtures",
+          "role": "composer"
+        },
+        {
+          "slug": "pacific-overtures",
+          "role": "lyricist"
+        },
+        {
+          "slug": "passion",
+          "role": "composer"
+        },
+        {
+          "slug": "passion",
+          "role": "lyricist"
+        },
+        {
+          "slug": "putting-it-together",
+          "role": "composer"
+        },
+        {
+          "slug": "putting-it-together",
+          "role": "librettist"
+        },
+        {
+          "slug": "putting-it-together",
+          "role": "lyricist"
+        },
+        {
+          "slug": "road-show",
+          "role": "composer"
+        },
+        {
+          "slug": "road-show",
+          "role": "lyricist"
+        },
+        {
+          "slug": "saturday-night",
+          "role": "composer"
+        },
+        {
+          "slug": "saturday-night",
+          "role": "lyricist"
+        },
+        {
+          "slug": "side-by-side-by-sondheim",
+          "role": "composer"
+        },
+        {
+          "slug": "sondheim-on-sondheim",
+          "role": "composer"
+        },
+        {
+          "slug": "stephen-sondheim-s-old-friends",
+          "role": "composer"
+        },
+        {
+          "slug": "stephen-sondheim-s-old-friends",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sunday-in-the-park-with-george",
+          "role": "composer"
+        },
+        {
+          "slug": "sunday-in-the-park-with-george",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sweeney-todd-the-demon-barber-of-fleet-street",
+          "role": "composer"
+        },
+        {
+          "slug": "sweeney-todd-the-demon-barber-of-fleet-street",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-frogs",
+          "role": "composer"
+        },
+        {
+          "slug": "the-frogs",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-race-to-urga",
+          "role": "lyricist"
+        },
+        {
+          "slug": "west-side-story",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1695443": {
+      "qid": "Q1695443",
+      "name": "Stephan Barbarino",
+      "enwiki": null,
+      "description": "German theatre director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1695443",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ludwig-ii",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q219420": {
+      "qid": "Q219420",
+      "name": "Edward Albee",
+      "enwiki": "Edward Albee",
+      "description": "American playwright (1928–2016)",
+      "image": {
+        "commons_file": "Edward Albee 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Edward_Albee_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Edward_Albee_1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q219420",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edward_Albee",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "breakfast-at-tiffany-s",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2395308": {
+      "qid": "Q2395308",
+      "name": "Stephin Merritt",
+      "enwiki": "Stephin Merritt",
+      "description": "American musician",
+      "image": {
+        "commons_file": "Stephin-merritt-at-cadogan-hall-crop.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Stephin-merritt-at-cadogan-hall-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Stephin-merritt-at-cadogan-hall.jpg: Mym-uk derivative work: Nesnad (talk)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stephin-merritt-at-cadogan-hall-crop.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2395308",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stephin_Merritt",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "coraline-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q442879": {
+      "qid": "Q442879",
+      "name": "Marilyn Bergman",
+      "enwiki": "Marilyn Bergman",
+      "description": "American composer, songwriter and author (1929–2022)",
+      "image": {
+        "commons_file": "Alan and Marilyn Bergman (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Alan_and_Marilyn_Bergman_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alan_and_Marilyn_Bergman_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q442879",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marilyn_Bergman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ballroom",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q508988": {
+      "qid": "Q508988",
+      "name": "Greg Antonacci",
+      "enwiki": "Greg Antonacci",
+      "description": "TV actor, writer and director (1947-2017)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q508988",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Greg_Antonacci",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dance-with-me",
+          "role": "composer"
+        },
+        {
+          "slug": "dance-with-me",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5591561": {
+      "qid": "Q5591561",
+      "name": "Graciela Daniele",
+      "enwiki": "Graciela Daniele",
+      "description": "American dancer and choreographer",
+      "image": {
+        "commons_file": "Graciela Daniele 2003.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Graciela_Daniele_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Women in Theater; CUNY TV",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Graciela_Daniele_2003.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5591561",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Graciela_Daniele",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "chronicle-of-a-death-foretold",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q712848": {
+      "qid": "Q712848",
+      "name": "Alan Ayckbourn",
+      "enwiki": "Alan Ayckbourn",
+      "description": "English playwright (born 1939)",
+      "image": {
+        "commons_file": "Sir Alan Ayckbourn P4220001.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Sir_Alan_Ayckbourn_P4220001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "John Thaxter",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Alan_Ayckbourn_P4220001.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q712848",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_Ayckbourn",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "by-jeeves",
+          "role": "librettist"
+        },
+        {
+          "slug": "by-jeeves",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7175132": {
+      "qid": "Q7175132",
+      "name": "Peter Kellogg",
+      "enwiki": "Peter Kellogg",
+      "description": "American businessman",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7175132",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Kellogg",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "anna-karenina",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7965546": {
+      "qid": "Q7965546",
+      "name": "Walter Marks",
+      "enwiki": "Walter Marks (composer)",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7965546",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Walter_Marks_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bajour",
+          "role": "composer"
+        },
+        {
+          "slug": "bajour",
+          "role": "lyricist"
+        },
+        {
+          "slug": "golden-rainbow",
+          "role": "composer"
+        },
+        {
+          "slug": "golden-rainbow",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q913276": {
+      "qid": "Q913276",
+      "name": "Brian Yorkey",
+      "enwiki": "Brian Yorkey",
+      "description": "American playwright",
+      "image": {
+        "commons_file": "Brian Yorkey crop.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Brian_Yorkey_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "MTV International",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brian_Yorkey_crop.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q913276",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brian_Yorkey",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "freaky-friday",
+          "role": "lyricist"
+        },
+        {
+          "slug": "if-then",
+          "role": "librettist"
+        },
+        {
+          "slug": "if-then",
+          "role": "lyricist"
+        },
+        {
+          "slug": "making-tracks",
+          "role": "lyricist"
+        },
+        {
+          "slug": "next-to-normal",
+          "role": "librettist"
+        },
+        {
+          "slug": "next-to-normal",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

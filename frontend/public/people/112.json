@@ -1,0 +1,111 @@
+{
+  "live": true,
+  "people": {
+    "Q15487119": {
+      "qid": "Q15487119",
+      "name": "Steven M. Alper",
+      "enwiki": "Steven M. Alper",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15487119",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Steven_M._Alper",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-immigrant",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3309588": {
+      "qid": "Q3309588",
+      "name": "Victoria Wood",
+      "enwiki": "Victoria Wood",
+      "description": "British comedian (1953–2016)",
+      "image": {
+        "commons_file": "Victoria Wood.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Victoria_Wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "MAG (Mines Advisory Group)",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Victoria_Wood.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3309588",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Victoria_Wood",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "acorn-antiques-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "acorn-antiques-the-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q483203": {
+      "qid": "Q483203",
+      "name": "Sting",
+      "enwiki": "Sting (musician)",
+      "description": "British musician (born 1951)",
+      "image": {
+        "commons_file": "Sting in April 2018.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Sting_in_April_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Raph_PH",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sting_in_April_2018.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q483203",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sting_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-last-ship",
+          "role": "composer"
+        },
+        {
+          "slug": "the-last-ship",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6070269": {
+      "qid": "Q6070269",
+      "name": "Iris Rainer Dart",
+      "enwiki": "Iris R. Dart",
+      "description": "American writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6070269",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Iris_R._Dart",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-people-in-the-picture",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-people-in-the-picture",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6896647": {
+      "qid": "Q6896647",
+      "name": "Molly Newman",
+      "enwiki": "Molly Newman",
+      "description": "American television writer and producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6896647",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Molly_Newman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "quilters",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

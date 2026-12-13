@@ -1,0 +1,283 @@
+{
+  "live": true,
+  "people": {
+    "Q132560167": {
+      "qid": "Q132560167",
+      "name": "David Fetherolf",
+      "enwiki": null,
+      "description": "American composer and cellist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q132560167",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "penelope",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1685876": {
+      "qid": "Q1685876",
+      "name": "John Kander",
+      "enwiki": "John Kander",
+      "description": "American musical theatre composer",
+      "image": {
+        "commons_file": "John Kandor 1998.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/John_Kandor_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Kandor_1998.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1685876",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Kander",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "70-girls-70",
+          "role": "composer"
+        },
+        {
+          "slug": "a-family-affair",
+          "role": "composer"
+        },
+        {
+          "slug": "all-about-us",
+          "role": "composer"
+        },
+        {
+          "slug": "and-the-world-goes-round",
+          "role": "composer"
+        },
+        {
+          "slug": "cabaret",
+          "role": "composer"
+        },
+        {
+          "slug": "chicago",
+          "role": "composer"
+        },
+        {
+          "slug": "curtains",
+          "role": "composer"
+        },
+        {
+          "slug": "flora-the-red-menace",
+          "role": "composer"
+        },
+        {
+          "slug": "kiss-of-the-spider-woman",
+          "role": "composer"
+        },
+        {
+          "slug": "steel-pier",
+          "role": "composer"
+        },
+        {
+          "slug": "the-act",
+          "role": "composer"
+        },
+        {
+          "slug": "the-happy-time",
+          "role": "composer"
+        },
+        {
+          "slug": "the-rink",
+          "role": "composer"
+        },
+        {
+          "slug": "the-scottsboro-boys",
+          "role": "composer"
+        },
+        {
+          "slug": "the-visit",
+          "role": "composer"
+        },
+        {
+          "slug": "woman-of-the-year",
+          "role": "composer"
+        },
+        {
+          "slug": "zorba",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5557328": {
+      "qid": "Q5557328",
+      "name": "Nils-Petter Ankarblom",
+      "enwiki": null,
+      "description": "Swedish composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5557328",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "krampus",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q64541751": {
+      "qid": "Q64541751",
+      "name": "Chris Harriott",
+      "enwiki": null,
+      "description": "Australian composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q64541751",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "burger-brain-the-fast-food-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6833111": {
+      "qid": "Q6833111",
+      "name": "Michael Nugent",
+      "enwiki": "Michael Nugent",
+      "description": "Irish writer and activist",
+      "image": {
+        "commons_file": "Michaelnugent.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Michaelnugent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "FAL",
+        "author": "michaelnugent.com",
+        "license_url": "http://artlibre.org/licence/lal/en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michaelnugent.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6833111",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Nugent",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-keano",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q712359": {
+      "qid": "Q712359",
+      "name": "Roger Miller",
+      "enwiki": "Roger Miller",
+      "description": "American country musician (1936–1992)",
+      "image": {
+        "commons_file": "Roger Miller 1975.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Roger_Miller_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "John Ascauaga's Nugget (Casino) Reno, Nevada.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Miller_1975.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q712359",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roger_Miller",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "big-river",
+          "role": "composer"
+        },
+        {
+          "slug": "big-river",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q83309": {
+      "qid": "Q83309",
+      "name": "Johann Strauss II",
+      "enwiki": "Johann Strauss II",
+      "description": "Austrian composer (1825-1899)",
+      "image": {
+        "commons_file": "Johann Strauss II (3).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Johann_Strauss_II_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Fritz Luckhardt",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_(3).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q83309",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Johann_Strauss_II",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "paradise-found",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q918359": {
+      "qid": "Q918359",
+      "name": "Marc Blitzstein",
+      "enwiki": "Marc Blitzstein",
+      "description": "American composer, lyricist, and librettist (1905–1964)",
+      "image": {
+        "commons_file": "Cradle Will Rock Marc Blitzstein 394-1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cradle_Will_Rock_Marc_Blitzstein_394-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Federal Theatre Project",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cradle_Will_Rock_Marc_Blitzstein_394-1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q918359",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marc_Blitzstein",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "juno",
+          "role": "composer"
+        },
+        {
+          "slug": "juno",
+          "role": "lyricist"
+        },
+        {
+          "slug": "no-for-an-answer",
+          "role": "composer"
+        },
+        {
+          "slug": "no-for-an-answer",
+          "role": "lyricist"
+        },
+        {
+          "slug": "reuben-reuben",
+          "role": "composer"
+        },
+        {
+          "slug": "the-cradle-will-rock",
+          "role": "composer"
+        },
+        {
+          "slug": "the-cradle-will-rock",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q980844": {
+      "qid": "Q980844",
+      "name": "William Gibson",
+      "enwiki": "William Gibson (playwright)",
+      "description": "American playwright and novelist (1914–2008)",
+      "image": {
+        "commons_file": "William Gibson (playwright).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/William_Gibson_%28playwright%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Ed Ford, World Telegram staff photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:William_Gibson_(playwright).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q980844",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Gibson_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "raggedy-ann",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "live": true,
+  "people": {
+    "Q303": {
+      "qid": "Q303",
+      "name": "Elvis Presley",
+      "enwiki": "Elvis Presley",
+      "description": "American singer and actor (1935–1977)",
+      "image": {
+        "commons_file": "Elvis Presley Publicity Photo for The Trouble with Girls 1968.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Elvis_Presley_Publicity_Photo_for_The_Trouble_with_Girls_1968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "MGM",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_Publicity_Photo_for_The_Trouble_with_Girls_1968.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q303",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Elvis_Presley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "all-shook-up",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4767600": {
+      "qid": "Q4767600",
+      "name": "Anna Waronker",
+      "enwiki": "Anna Waronker",
+      "description": "American musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4767600",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Anna_Waronker",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lovelace-a-rock-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4768205": {
+      "qid": "Q4768205",
+      "name": "Anne Caldwell",
+      "enwiki": "Anne Caldwell",
+      "description": "American lyricist, composer and playwright",
+      "image": {
+        "commons_file": "Anne Caldwell in 1911 (restored).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Anne_Caldwell_in_1911_%28restored%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "White Studio",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anne_Caldwell_in_1911_(restored).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4768205",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Anne_Caldwell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lady-in-red",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-night-boat",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-night-boat",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q557388": {
+      "qid": "Q557388",
+      "name": "Gérard Calvi",
+      "enwiki": "Gérard Calvi",
+      "description": "French composer (1922–2015)",
+      "image": {
+        "commons_file": "Identite-Gerard-Calvi-1970.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Identite-Gerard-Calvi-1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Identite-Gerard-Calvi-1970.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q557388",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/G%C3%A9rard_Calvi",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "la-plume-de-ma-tante",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5648568": {
+      "qid": "Q5648568",
+      "name": "Hankus Netsky",
+      "enwiki": "Hankus Netsky",
+      "description": "American composer, musician and ethnomusicologist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5648568",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hankus_Netsky",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shlemiel-the-first",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5669257": {
+      "qid": "Q5669257",
+      "name": "Harry Greenbank",
+      "enwiki": "Harry Greenbank",
+      "description": "British lyricist (1865–1899)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5669257",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Greenbank",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-chinese-honeymoon",
+          "role": "lyricist"
+        },
+        {
+          "slug": "a-gaiety-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "a-greek-slave",
+          "role": "lyricist"
+        },
+        {
+          "slug": "an-artist-s-model",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-circus-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-geisha",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-geisha",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7341777": {
+      "qid": "Q7341777",
+      "name": "Robert B. Smith",
+      "enwiki": "Robert Bache Smith",
+      "description": "American librettist and lyricist (1875–1951)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7341777",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Bache_Smith",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "town-topics",
+          "role": "librettist"
+        },
+        {
+          "slug": "town-topics",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q87034": {
+      "qid": "Q87034",
+      "name": "Karl Hoschna",
+      "enwiki": "Karl Hoschna",
+      "description": "songwriter (1877–1911)",
+      "image": {
+        "commons_file": "Karl Ludwig Hoschna (1877-1911).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Karl_Ludwig_Hoschna_%281877-1911%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "neznámí",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Karl_Ludwig_Hoschna_(1877-1911).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q87034",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Karl_Hoschna",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-girl-of-my-dreams",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q937232": {
+      "qid": "Q937232",
+      "name": "James Lipton",
+      "enwiki": "James Lipton",
+      "description": "poet, talk show host, writer, teacher (1926-2020)",
+      "image": {
+        "commons_file": "James Lipton by David Shankbone.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/James_Lipton_by_David_Shankbone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "David Shankbone",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:James_Lipton_by_David_Shankbone.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q937232",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/James_Lipton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sherry",
+          "role": "librettist"
+        },
+        {
+          "slug": "sherry",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "live": true,
+  "people": {
+    "Q2290123": {
+      "qid": "Q2290123",
+      "name": "Lionel Monckton",
+      "enwiki": "Lionel Monckton",
+      "description": "British composer (1861–1924)",
+      "image": {
+        "commons_file": "Monckton2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Monckton2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unknown",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Monckton2.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2290123",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lionel_Monckton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-country-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "the-boy",
+          "role": "composer"
+        },
+        {
+          "slug": "the-cingalee",
+          "role": "composer"
+        },
+        {
+          "slug": "the-mousme",
+          "role": "composer"
+        },
+        {
+          "slug": "the-orchid",
+          "role": "composer"
+        },
+        {
+          "slug": "the-spring-chicken",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2318968": {
+      "qid": "Q2318968",
+      "name": "Richard M. Sherman",
+      "enwiki": "Richard M. Sherman",
+      "description": "American composer (1928-2024)",
+      "image": {
+        "commons_file": "Richard M Sherman april 2014 retouched cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Richard_M_Sherman_april_2014_retouched_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Greg Hernandez",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Richard_M_Sherman_april_2014_retouched_cropped.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2318968",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_M._Sherman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "busker-alley",
+          "role": "composer"
+        },
+        {
+          "slug": "busker-alley",
+          "role": "lyricist"
+        },
+        {
+          "slug": "chitty-chitty-bang-bang",
+          "role": "composer"
+        },
+        {
+          "slug": "over-here",
+          "role": "composer"
+        },
+        {
+          "slug": "the-slipper-and-the-rose",
+          "role": "composer"
+        },
+        {
+          "slug": "victory-canteen",
+          "role": "composer"
+        },
+        {
+          "slug": "victory-canteen",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q24731": {
+      "qid": "Q24731",
+      "name": "Harry Arnold",
+      "enwiki": "Harry Arnold (musician)",
+      "description": "Swedish jazz saxophonist and bandleader (1920–1971)",
+      "image": {
+        "commons_file": "Harry-arnold.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Harry-arnold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photographer: Bengt H. Malmqvist",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harry-arnold.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q24731",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Arnold_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-staffan-stolle-story",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2833504": {
+      "qid": "Q2833504",
+      "name": "Alexandre Breffort",
+      "enwiki": "Alexandre Breffort",
+      "description": "French screenwriter (1901–1971)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2833504",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alexandre_Breffort",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "irma-la-douce",
+          "role": "librettist"
+        },
+        {
+          "slug": "irma-la-douce",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2960275": {
+      "qid": "Q2960275",
+      "name": "Charles Strouse",
+      "enwiki": "Charles Strouse",
+      "description": "American composer and lyricist (1928–2025)",
+      "image": {
+        "commons_file": "Charles Strouse photograph.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Charles_Strouse_photograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "GustavM",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Strouse_photograph.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2960275",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Strouse",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-broadway-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "all-american",
+          "role": "composer"
+        },
+        {
+          "slug": "an-american-tragedy",
+          "role": "composer"
+        },
+        {
+          "slug": "annie",
+          "role": "composer"
+        },
+        {
+          "slug": "annie-warbucks",
+          "role": "composer"
+        },
+        {
+          "slug": "applause",
+          "role": "composer"
+        },
+        {
+          "slug": "bring-back-birdie",
+          "role": "composer"
+        },
+        {
+          "slug": "bye-bye-birdie",
+          "role": "composer"
+        },
+        {
+          "slug": "charlie-and-algernon",
+          "role": "composer"
+        },
+        {
+          "slug": "charlotte-s-web",
+          "role": "composer"
+        },
+        {
+          "slug": "charlotte-s-web",
+          "role": "lyricist"
+        },
+        {
+          "slug": "dance-a-little-closer",
+          "role": "composer"
+        },
+        {
+          "slug": "golden-boy",
+          "role": "composer"
+        },
+        {
+          "slug": "i-and-albert",
+          "role": "composer"
+        },
+        {
+          "slug": "it-s-a-bird-it-s-a-plane-it-s-superman",
+          "role": "composer"
+        },
+        {
+          "slug": "marty",
+          "role": "composer"
+        },
+        {
+          "slug": "mayor",
+          "role": "composer"
+        },
+        {
+          "slug": "minsky-s",
+          "role": "composer"
+        },
+        {
+          "slug": "nick-nora",
+          "role": "composer"
+        },
+        {
+          "slug": "nightingale",
+          "role": "composer"
+        },
+        {
+          "slug": "nightingale",
+          "role": "librettist"
+        },
+        {
+          "slug": "nightingale",
+          "role": "lyricist"
+        },
+        {
+          "slug": "rags",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q316685": {
+      "qid": "Q316685",
+      "name": "Michael Flatley",
+      "enwiki": "Michael Flatley",
+      "description": "American step dancer",
+      "image": {
+        "commons_file": "Flatley alone cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Flatley_alone_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Flatley_alone.jpg: https://www.flickr.com/photos/maxguy derivative work: Beaumain (talk)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flatley_alone_cropped.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q316685",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Flatley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lord-of-the-dance",
+          "role": "librettist"
+        },
+        {
+          "slug": "lord-of-the-dance",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q322866": {
+      "qid": "Q322866",
+      "name": "Dirk Brossé",
+      "enwiki": "Dirk Brossé",
+      "description": "Belgian composer, conductor",
+      "image": {
+        "commons_file": "Dirk Brossé (2024).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Dirk_Bross%C3%A9_%282024%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "Joost Pauwels",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dirk_Bross%C3%A9_(2024).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q322866",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dirk_Bross%C3%A9",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "14-18-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "kuifje-de-zonnetempel",
+          "role": "composer"
+        },
+        {
+          "slug": "tintin-le-temple-du-soleil-le-spectacle-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4893276": {
+      "qid": "Q4893276",
+      "name": "Bernard J. Taylor",
+      "enwiki": "Bernard J. Taylor",
+      "description": "American composer",
+      "image": {
+        "commons_file": "Bernard Taylor.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Bernard_Taylor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Siebahn (talk) (Uploads)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bernard_Taylor.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4893276",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bernard_J._Taylor",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "nosferatu-the-vampire",
+          "role": "composer"
+        },
+        {
+          "slug": "nosferatu-the-vampire",
+          "role": "lyricist"
+        },
+        {
+          "slug": "pride-and-prejudice",
+          "role": "composer"
+        },
+        {
+          "slug": "pride-and-prejudice",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4933804": {
+      "qid": "Q4933804",
+      "name": "Bob Rodgers",
+      "enwiki": "Bob Rodgers",
+      "description": "American baseball player",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4933804",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Rodgers",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-billy-barnes-revue",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7332099": {
+      "qid": "Q7332099",
+      "name": "Ricky Ian Gordon",
+      "enwiki": "Ricky Ian Gordon",
+      "description": "American composer",
+      "image": {
+        "commons_file": "Ricky Ian Gordon publicity shot.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Ricky_Ian_Gordon_publicity_shot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Copyright owned by Ricky Ian Gordon, photo taken by his partner, Kevin Doyle",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ricky_Ian_Gordon_publicity_shot.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7332099",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ricky_Ian_Gordon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "my-life-with-albertine",
+          "role": "composer"
+        },
+        {
+          "slug": "my-life-with-albertine",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

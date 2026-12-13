@@ -1,0 +1,248 @@
+{
+  "live": true,
+  "people": {
+    "Q10306550": {
+      "qid": "Q10306550",
+      "name": "Jean Kerr",
+      "enwiki": "Jean Kerr",
+      "description": "Irish-American author and playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q10306550",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jean_Kerr",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "goldilocks",
+          "role": "librettist"
+        },
+        {
+          "slug": "goldilocks",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q16536179": {
+      "qid": "Q16536179",
+      "name": "Carolin Petit",
+      "enwiki": null,
+      "description": "French composer, film score composer and music arranger",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16536179",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "belles-belles-belles",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q313537": {
+      "qid": "Q313537",
+      "name": "Alan Silvestri",
+      "enwiki": "Alan Silvestri",
+      "description": "American composer, conductor, orchestrator and music producer",
+      "image": {
+        "commons_file": "Alan Silvestri 2009.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Alan_Silvestri_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Anthony Skelton at https://www.flickr.com/people/17955537@N00",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alan_Silvestri_2009.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q313537",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_Silvestri",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "back-to-the-future-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q333632": {
+      "qid": "Q333632",
+      "name": "Chico Buarque",
+      "enwiki": "Chico Buarque",
+      "description": "Brazilian singer-songwriter",
+      "image": {
+        "commons_file": "Chico Buarque in 2023.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Chico_Buarque_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Palácio do Planalto from Brasilia, Brasil",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chico_Buarque_in_2023.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q333632",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chico_Buarque",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "opera-do-malandro",
+          "role": "composer"
+        },
+        {
+          "slug": "opera-do-malandro",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q337276": {
+      "qid": "Q337276",
+      "name": "Sacha Guitry",
+      "enwiki": "Sacha Guitry",
+      "description": "French playwright and filmmaker (1885-1957)",
+      "image": {
+        "commons_file": "SachaGuitry-1938-Harcourt.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/SachaGuitry-1938-Harcourt.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Studio Harcourt",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:SachaGuitry-1938-Harcourt.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q337276",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sacha_Guitry",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "o-mon-bel-inconnu",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q39830474": {
+      "qid": "Q39830474",
+      "name": "Darko Hajsek",
+      "enwiki": "Darko Hajsek",
+      "description": "Croatian composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q39830474",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Darko_Hajsek",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ruza-na-asfaltu",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q58735": {
+      "qid": "Q58735",
+      "name": "Lily Allen",
+      "enwiki": "Lily Allen",
+      "description": "British singer and actress",
+      "image": {
+        "commons_file": "El Rey Theatre - Lily Allen 04 25 2018 -4 (28125957447) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/El_Rey_Theatre_-_Lily_Allen_04_25_2018_-4_%2828125957447%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Justin Higuchi from Los Angeles, CA, USA",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:El_Rey_Theatre_-_Lily_Allen_04_25_2018_-4_(28125957447)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q58735",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lily_Allen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bridget-jones-s-diary",
+          "role": "composer"
+        },
+        {
+          "slug": "bridget-jones-s-diary",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q8009056": {
+      "qid": "Q8009056",
+      "name": "William Finn",
+      "enwiki": "William Finn",
+      "description": "American composer",
+      "image": {
+        "commons_file": "William Finn.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/William_Finn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "ElfLady64",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:William_Finn.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8009056",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Finn",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-new-brain",
+          "role": "composer"
+        },
+        {
+          "slug": "a-new-brain",
+          "role": "librettist"
+        },
+        {
+          "slug": "a-new-brain",
+          "role": "lyricist"
+        },
+        {
+          "slug": "falsettoland",
+          "role": "composer"
+        },
+        {
+          "slug": "falsettoland",
+          "role": "lyricist"
+        },
+        {
+          "slug": "falsettos",
+          "role": "composer"
+        },
+        {
+          "slug": "falsettos",
+          "role": "lyricist"
+        },
+        {
+          "slug": "in-trousers",
+          "role": "composer"
+        },
+        {
+          "slug": "infinite-joy",
+          "role": "composer"
+        },
+        {
+          "slug": "little-miss-sunshine",
+          "role": "composer"
+        },
+        {
+          "slug": "little-miss-sunshine",
+          "role": "lyricist"
+        },
+        {
+          "slug": "march-of-the-falsettos",
+          "role": "composer"
+        },
+        {
+          "slug": "march-of-the-falsettos",
+          "role": "librettist"
+        },
+        {
+          "slug": "march-of-the-falsettos",
+          "role": "lyricist"
+        },
+        {
+          "slug": "romance-in-hard-times",
+          "role": "composer"
+        },
+        {
+          "slug": "romance-in-hard-times",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-25th-annual-putnam-county-spelling-bee",
+          "role": "composer"
+        },
+        {
+          "slug": "the-25th-annual-putnam-county-spelling-bee",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

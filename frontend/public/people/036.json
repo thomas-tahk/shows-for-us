@@ -1,0 +1,203 @@
+{
+  "live": true,
+  "people": {
+    "Q15458843": {
+      "qid": "Q15458843",
+      "name": "James Valcq",
+      "enwiki": "James Valcq",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15458843",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/James_Valcq",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-spitfire-grill",
+          "role": "composer"
+        },
+        {
+          "slug": "the-spitfire-grill",
+          "role": "librettist"
+        },
+        {
+          "slug": "zombies-from-the-beyond",
+          "role": "composer"
+        },
+        {
+          "slug": "zombies-from-the-beyond",
+          "role": "librettist"
+        },
+        {
+          "slug": "zombies-from-the-beyond",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q16935103": {
+      "qid": "Q16935103",
+      "name": "Dave Malloy",
+      "enwiki": "Dave Malloy",
+      "description": "American composer and actor",
+      "image": {
+        "commons_file": "Dave Malloy (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Dave_Malloy_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Michael de Angelis",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dave_Malloy_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16935103",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dave_Malloy",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ghost-quartet",
+          "role": "composer"
+        },
+        {
+          "slug": "ghost-quartet",
+          "role": "librettist"
+        },
+        {
+          "slug": "ghost-quartet",
+          "role": "lyricist"
+        },
+        {
+          "slug": "natasha-pierre-the-great-comet-of-1812",
+          "role": "composer"
+        },
+        {
+          "slug": "natasha-pierre-the-great-comet-of-1812",
+          "role": "librettist"
+        },
+        {
+          "slug": "natasha-pierre-the-great-comet-of-1812",
+          "role": "lyricist"
+        },
+        {
+          "slug": "preludes",
+          "role": "composer"
+        },
+        {
+          "slug": "preludes",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q22101589": {
+      "qid": "Q22101589",
+      "name": "Robert Horn",
+      "enwiki": "Robert Horn (writer)",
+      "description": "American playwright and screenwriter",
+      "image": {
+        "commons_file": "RobertHorn-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/RobertHorn-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:RobertHorn-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22101589",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Horn_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "13",
+          "role": "librettist"
+        },
+        {
+          "slug": "shucked",
+          "role": "librettist"
+        },
+        {
+          "slug": "tootsie",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5498109": {
+      "qid": "Q5498109",
+      "name": "Frederick J. Jackson",
+      "enwiki": "Frederick J. Jackson",
+      "description": "American screenwriter and playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5498109",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frederick_J._Jackson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "two-little-girls-in-blue",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q55680938": {
+      "qid": "Q55680938",
+      "name": "Gene Lewin",
+      "enwiki": null,
+      "description": "musicien",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q55680938",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sleeping-beauty-wakes",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5640788": {
+      "qid": "Q5640788",
+      "name": "Hal Hackady",
+      "enwiki": "Hal Hackady",
+      "description": "American lyricist, librettist and screenwriter (1922–2015)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5640788",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hal_Hackady",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ambassador",
+          "role": "lyricist"
+        },
+        {
+          "slug": "goodtime-charley",
+          "role": "lyricist"
+        },
+        {
+          "slug": "minnie-s-boys",
+          "role": "lyricist"
+        },
+        {
+          "slug": "snoopy-the-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "teddy-alice",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6348573": {
+      "qid": "Q6348573",
+      "name": "Kait Kerrigan",
+      "enwiki": "Kait Kerrigan",
+      "description": "American writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6348573",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kait_Kerrigan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-time-traveller-s-wife",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-woman-upstairs",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

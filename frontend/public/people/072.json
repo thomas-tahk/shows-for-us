@@ -1,0 +1,146 @@
+{
+  "live": true,
+  "people": {
+    "Q272069": {
+      "qid": "Q272069",
+      "name": "Damon Albarn",
+      "enwiki": "Damon Albarn",
+      "description": "British musician (born 1968)",
+      "image": {
+        "commons_file": "BlurWembley090723 (65 of 172) (cropped) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/BlurWembley090723_%2865_of_172%29_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Raph_PH",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BlurWembley090723_(65_of_172)_(cropped)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q272069",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Damon_Albarn",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "wonder-land",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3372421": {
+      "qid": "Q3372421",
+      "name": "Paul West",
+      "enwiki": "Paul West (playwright)",
+      "description": "American journalist, playwright, lyricist, screenwriter, and author (1871-1918)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3372421",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_West_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-white-hen",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5496402": {
+      "qid": "Q5496402",
+      "name": "Fred Thompson",
+      "enwiki": "Fred Thompson (writer)",
+      "description": "English writer, best known as a librettist (1884–1949)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5496402",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fred_Thompson_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "afgar",
+          "role": "librettist"
+        },
+        {
+          "slug": "funny-face",
+          "role": "librettist"
+        },
+        {
+          "slug": "houp-la",
+          "role": "librettist"
+        },
+        {
+          "slug": "to-night-s-the-night",
+          "role": "librettist"
+        },
+        {
+          "slug": "treasure-girl",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5498048": {
+      "qid": "Q5498048",
+      "name": "Frederick Hobson Leslie",
+      "enwiki": "Frederick Hobson Leslie",
+      "description": "British actor, singer and dramatist (1855–1892)",
+      "image": {
+        "commons_file": "Picture of Frederick Hobson Leslie.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Picture_of_Frederick_Hobson_Leslie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "W. & D. Downey",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Picture_of_Frederick_Hobson_Leslie.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5498048",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frederick_Hobson_Leslie",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "miss-esmeralda",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7331316": {
+      "qid": "Q7331316",
+      "name": "Rick Crom",
+      "enwiki": "Rick Crom",
+      "description": "American actor and musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7331316",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rick_Crom",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "newsical",
+          "role": "composer"
+        },
+        {
+          "slug": "newsical",
+          "role": "librettist"
+        },
+        {
+          "slug": "newsical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q911096": {
+      "qid": "Q911096",
+      "name": "S. N. Behrman",
+      "enwiki": "S. N. Behrman",
+      "description": "American writer (1893–1973)",
+      "image": {
+        "commons_file": "Behrman-1938.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Behrman-1938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Stage Publishing Company, Inc., photograph by Alfredo Valente",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Behrman-1938.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q911096",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/S._N._Behrman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "fanny",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

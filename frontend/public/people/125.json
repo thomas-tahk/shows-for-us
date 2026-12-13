@@ -1,0 +1,298 @@
+{
+  "live": true,
+  "people": {
+    "Q1146861": {
+      "qid": "Q1146861",
+      "name": "Cy Coleman",
+      "enwiki": "Cy Coleman",
+      "description": "American composer, songwriter, and jazz pianist (1929-2004)",
+      "image": {
+        "commons_file": "Cy1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Cy1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Ccnotable",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cy1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1146861",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cy_Coleman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "barnum",
+          "role": "composer"
+        },
+        {
+          "slug": "city-of-angels",
+          "role": "composer"
+        },
+        {
+          "slug": "exactly-like-you",
+          "role": "composer"
+        },
+        {
+          "slug": "i-love-my-wife",
+          "role": "composer"
+        },
+        {
+          "slug": "john-murray-anderson-s-almanac",
+          "role": "lyricist"
+        },
+        {
+          "slug": "little-me",
+          "role": "composer"
+        },
+        {
+          "slug": "on-the-twentieth-century",
+          "role": "composer"
+        },
+        {
+          "slug": "seesaw",
+          "role": "composer"
+        },
+        {
+          "slug": "sweet-charity",
+          "role": "composer"
+        },
+        {
+          "slug": "the-life",
+          "role": "composer"
+        },
+        {
+          "slug": "the-will-rogers-follies",
+          "role": "composer"
+        },
+        {
+          "slug": "welcome-to-the-club",
+          "role": "composer"
+        },
+        {
+          "slug": "welcome-to-the-club",
+          "role": "lyricist"
+        },
+        {
+          "slug": "wildcat",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q123857159": {
+      "qid": "Q123857159",
+      "name": "Willy Bredschneider",
+      "enwiki": null,
+      "description": null,
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q123857159",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "filmzauber",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1284219": {
+      "qid": "Q1284219",
+      "name": "Irving Caesar",
+      "enwiki": "Irving Caesar",
+      "description": "American composer and lyricist (1895–1996)",
+      "image": {
+        "commons_file": "Irving Caesar (1930).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Irving_Caesar_%281930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unknown",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Irving_Caesar_(1930).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1284219",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Irving_Caesar",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kissing-time",
+          "role": "lyricist"
+        },
+        {
+          "slug": "no-no-nanette",
+          "role": "lyricist"
+        },
+        {
+          "slug": "ripples",
+          "role": "lyricist"
+        },
+        {
+          "slug": "yes-yes-yvette",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q21598309": {
+      "qid": "Q21598309",
+      "name": "Ray Pohlman",
+      "enwiki": "Ray Pohlman",
+      "description": "American session musician and arranger who played both upright bass and bass guitar",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q21598309",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ray_Pohlman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "catch-my-soul",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q261981": {
+      "qid": "Q261981",
+      "name": "Meera Syal",
+      "enwiki": "Meera Syal",
+      "description": "English author and actress",
+      "image": {
+        "commons_file": "Meera Syal 2017.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Meera_Syal_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "The Asian Awards",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Meera_Syal_2017.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q261981",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Meera_Syal",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bombay-dreams",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q357455": {
+      "qid": "Q357455",
+      "name": "Ray Davies",
+      "enwiki": "Ray Davies",
+      "description": "British singer and musician",
+      "image": {
+        "commons_file": "Kinks.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Kinks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Jean-Luc",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kinks.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q357455",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ray_Davies",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sunny-afternoon",
+          "role": "composer"
+        },
+        {
+          "slug": "sunny-afternoon",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q368435": {
+      "qid": "Q368435",
+      "name": "Tony Hatch",
+      "enwiki": "Tony Hatch",
+      "description": "English composer for musical theatre and television; noted songwriter, pianist, arranger and producer",
+      "image": {
+        "commons_file": "TonyHatch2013.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/TonyHatch2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Londonclanger",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TonyHatch2013.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q368435",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tony_Hatch",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-card",
+          "role": "composer"
+        },
+        {
+          "slug": "the-card",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q41751801": {
+      "qid": "Q41751801",
+      "name": "Herbert De Pinna",
+      "enwiki": "Herbert De Pinna",
+      "description": "musical artist",
+      "image": {
+        "commons_file": "Herbert De Pinna.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Herbert_De_Pinna.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Herbert_De_Pinna.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q41751801",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Herbert_De_Pinna",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-bunyip",
+          "role": "composer"
+        },
+        {
+          "slug": "the-bunyip",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q447433": {
+      "qid": "Q447433",
+      "name": "Manos Hatzidakis",
+      "enwiki": "Manos Hatzidakis",
+      "description": "Greek composer, pianist and conductor (1925-1994)",
+      "image": {
+        "commons_file": "Hatzidakis Nicopolis 1987.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hatzidakis_Nicopolis_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Nikos D. Karabelas",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hatzidakis_Nicopolis_1987.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q447433",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Manos_Hatzidakis",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "illya-darling",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5240383": {
+      "qid": "Q5240383",
+      "name": "David Thompson",
+      "enwiki": "David Thompson (writer)",
+      "description": "American writer and playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5240383",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Thompson_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "steel-pier",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-scottsboro-boys",
+          "role": "librettist"
+        },
+        {
+          "slug": "thou-shalt-not",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

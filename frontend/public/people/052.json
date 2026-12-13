@@ -1,0 +1,241 @@
+{
+  "live": true,
+  "people": {
+    "Q124784648": {
+      "qid": "Q124784648",
+      "name": "Stanley Brightman",
+      "enwiki": null,
+      "description": "British lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q124784648",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "battling-buttler",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1265451": {
+      "qid": "Q1265451",
+      "name": "Duncan Sheik",
+      "enwiki": "Duncan Sheik",
+      "description": "American singer-songwriter and composer (1969–2026)",
+      "image": {
+        "commons_file": "Duncan Sheik.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Duncan_Sheik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "P.B. Rage",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Duncan_Sheik.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1265451",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Duncan_Sheik",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "alice-by-heart",
+          "role": "composer"
+        },
+        {
+          "slug": "american-psycho",
+          "role": "composer"
+        },
+        {
+          "slug": "american-psycho",
+          "role": "lyricist"
+        },
+        {
+          "slug": "spring-awakening",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2907714": {
+      "qid": "Q2907714",
+      "name": "Bob Hilliard",
+      "enwiki": "Bob Hilliard",
+      "description": "American lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2907714",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Hilliard",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hazel-flagg",
+          "role": "lyricist"
+        },
+        {
+          "slug": "on-the-record",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q313755": {
+      "qid": "Q313755",
+      "name": "Harry Connick Jr.",
+      "enwiki": "Harry Connick Jr.",
+      "description": "American musician and actor (born 1967)",
+      "image": {
+        "commons_file": "Harry Connick, Jr. 2014.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Harry_Connick%2C_Jr._2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "bg_nh2014",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harry_Connick,_Jr._2014.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q313755",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Connick_Jr.",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "thou-shalt-not",
+          "role": "composer"
+        },
+        {
+          "slug": "thou-shalt-not",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q314358": {
+      "qid": "Q314358",
+      "name": "Jeff Lynne",
+      "enwiki": "Jeff Lynne",
+      "description": "English musician (born 1947)",
+      "image": {
+        "commons_file": "Jeff Lynne April 2016.jpeg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Jeff_Lynne_April_2016.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Egghead06",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jeff_Lynne_April_2016.jpeg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q314358",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jeff_Lynne",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "xanadu",
+          "role": "composer"
+        },
+        {
+          "slug": "xanadu",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q318138": {
+      "qid": "Q318138",
+      "name": "Abe Burrows",
+      "enwiki": "Abe Burrows",
+      "description": "American dramatist and playwright (1910-1985)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q318138",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Abe_Burrows",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "can-can",
+          "role": "librettist"
+        },
+        {
+          "slug": "first-impressions",
+          "role": "librettist"
+        },
+        {
+          "slug": "guys-and-dolls",
+          "role": "librettist"
+        },
+        {
+          "slug": "how-to-succeed-in-business-without-really-trying",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5298385": {
+      "qid": "Q5298385",
+      "name": "Dorothy Donnelly",
+      "enwiki": "Dorothy Donnelly",
+      "description": "American actress (1880-1928)",
+      "image": {
+        "commons_file": "Dorothy Donnelly 005.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Dorothy_Donnelly_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "AnonymousUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dorothy_Donnelly_005.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5298385",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dorothy_Donnelly",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "my-maryland",
+          "role": "librettist"
+        },
+        {
+          "slug": "my-maryland",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5593406": {
+      "qid": "Q5593406",
+      "name": "Grahame Bond",
+      "enwiki": "Grahame Bond",
+      "description": "Australian actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5593406",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Grahame_Bond",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "captain-bloody",
+          "role": "composer"
+        },
+        {
+          "slug": "captain-bloody",
+          "role": "librettist"
+        },
+        {
+          "slug": "captain-bloody",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6962214": {
+      "qid": "Q6962214",
+      "name": "Nan Knighton",
+      "enwiki": "Nan Knighton",
+      "description": "American writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6962214",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nan_Knighton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "camille-claudel",
+          "role": "librettist"
+        },
+        {
+          "slug": "camille-claudel",
+          "role": "lyricist"
+        },
+        {
+          "slug": "saturday-night-fever",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-scarlet-pimpernel",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-scarlet-pimpernel",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "live": true,
+  "people": {
+    "Q1286691": {
+      "qid": "Q1286691",
+      "name": "Edmund Nick",
+      "enwiki": "Edmund Nick",
+      "description": "German composer (1891-1974)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1286691",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edmund_Nick",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "das-kleine-hofkonzert",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3808679": {
+      "qid": "Q3808679",
+      "name": "Joe Penhall",
+      "enwiki": "Joe Penhall",
+      "description": "British writer",
+      "image": {
+        "commons_file": "Joe Penhall.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Joe_Penhall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Viggo_Mortensen,_Kodi_Smit-McPhee,_Joe_Penhall,_John_Hillcoat,_Steve_Schwartz.jpg: nicolas genin derivative work: RanZag (talk)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Joe_Penhall.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3808679",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joe_Penhall",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sunny-afternoon",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q41594": {
+      "qid": "Q41594",
+      "name": "Christina Aguilera",
+      "enwiki": "Christina Aguilera",
+      "description": "American singer, songwriter and actress",
+      "image": {
+        "commons_file": "Christina Aguilera (2006).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Christina_Aguilera_%282006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Rafael Amado Deras",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christina_Aguilera_(2006).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q41594",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Christina_Aguilera",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "burlesque",
+          "role": "composer"
+        },
+        {
+          "slug": "burlesque",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5264682": {
+      "qid": "Q5264682",
+      "name": "Desmond Carter",
+      "enwiki": "Desmond Carter",
+      "description": "British lyricist (1895-1939)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5264682",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Desmond_Carter",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "primrose",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-great-waltz",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q542484": {
+      "qid": "Q542484",
+      "name": "Stephen Schwartz",
+      "enwiki": "Stephen Schwartz",
+      "description": "American musical theatre lyricist and composer",
+      "image": {
+        "commons_file": "StephenSchwartz-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/StephenSchwartz-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:StephenSchwartz-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q542484",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stephen_Schwartz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "children-of-eden",
+          "role": "composer"
+        },
+        {
+          "slug": "disney-s-my-son-pinocchio-geppetto-s-musical-tale",
+          "role": "composer"
+        },
+        {
+          "slug": "disney-s-my-son-pinocchio-geppetto-s-musical-tale",
+          "role": "lyricist"
+        },
+        {
+          "slug": "godspell",
+          "role": "composer"
+        },
+        {
+          "slug": "godspell",
+          "role": "lyricist"
+        },
+        {
+          "slug": "mulan-jr",
+          "role": "lyricist"
+        },
+        {
+          "slug": "pippin",
+          "role": "composer"
+        },
+        {
+          "slug": "rags",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-baker-s-wife",
+          "role": "composer"
+        },
+        {
+          "slug": "the-hunchback-of-notre-dame",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-magic-show",
+          "role": "composer"
+        },
+        {
+          "slug": "the-magic-show",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-prince-of-egypt",
+          "role": "composer"
+        },
+        {
+          "slug": "the-queen-of-versailles",
+          "role": "composer"
+        },
+        {
+          "slug": "wicked",
+          "role": "composer"
+        },
+        {
+          "slug": "wicked",
+          "role": "lyricist"
+        },
+        {
+          "slug": "working",
+          "role": "composer"
+        },
+        {
+          "slug": "working",
+          "role": "librettist"
+        },
+        {
+          "slug": "working",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6217351": {
+      "qid": "Q6217351",
+      "name": "John-Michael Howson",
+      "enwiki": "John-Michael Howson",
+      "description": "Australian journalist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6217351",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John-Michael_Howson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dusty-the-original-pop-diva",
+          "role": "librettist"
+        },
+        {
+          "slug": "shout-the-legend-of-the-wild-one",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6963397": {
+      "qid": "Q6963397",
+      "name": "William Roy",
+      "enwiki": "William Roy",
+      "description": "Scottish military engineer, surveyor and antiquarian (1726–1790)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6963397",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Roy",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-penny-friend",
+          "role": "composer"
+        },
+        {
+          "slug": "the-penny-friend",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-penny-friend",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q722453": {
+      "qid": "Q722453",
+      "name": "Didier Van Cauwelaert",
+      "enwiki": "Didier Van Cauwelaert",
+      "description": "French writer",
+      "image": {
+        "commons_file": "Paris - Salon du livre 2013 - Didier Van Cauwelaert 002.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Paris_-_Salon_du_livre_2013_-_Didier_Van_Cauwelaert_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Pierre-Yves Beaudouin",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_du_livre_2013_-_Didier_Van_Cauwelaert_002.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q722453",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Didier_Van_Cauwelaert",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "amour",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q80760": {
+      "qid": "Q80760",
+      "name": "Buddy DeSylva",
+      "enwiki": "Buddy DeSylva",
+      "description": "American songwriter, film producer and record executive (1895–1950)",
+      "image": {
+        "commons_file": "Buddy DeSylva (1895–1950), Lew Brown (1893–1958), and Ray Henderson (1895–1970).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Buddy_DeSylva_%281895%E2%80%931950%29%2C_Lew_Brown_%281893%E2%80%931958%29%2C_and_Ray_Henderson_%281895%E2%80%931970%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "The Ullman Mfg. Co. (no individual credited)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Buddy_DeSylva_(1895%E2%80%931950),_Lew_Brown_(1893%E2%80%931958),_and_Ray_Henderson_(1895%E2%80%931970).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q80760",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Buddy_DeSylva",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "big-boy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "flying-high",
+          "role": "librettist"
+        },
+        {
+          "slug": "flying-high",
+          "role": "lyricist"
+        },
+        {
+          "slug": "good-news",
+          "role": "lyricist"
+        },
+        {
+          "slug": "la-la-lucille",
+          "role": "lyricist"
+        },
+        {
+          "slug": "panama-hattie",
+          "role": "librettist"
+        },
+        {
+          "slug": "sally",
+          "role": "lyricist"
+        },
+        {
+          "slug": "take-a-chance",
+          "role": "lyricist"
+        },
+        {
+          "slug": "tell-me-more",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q954120": {
+      "qid": "Q954120",
+      "name": "Monty Norman",
+      "enwiki": "Monty Norman",
+      "description": "British composer (1928–2022)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q954120",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Monty_Norman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "expresso-bongo",
+          "role": "composer"
+        },
+        {
+          "slug": "expresso-bongo",
+          "role": "lyricist"
+        },
+        {
+          "slug": "poppy-1982-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "songbook",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q991682": {
+      "qid": "Q991682",
+      "name": "Bruce Joel Rubin",
+      "enwiki": "Bruce Joel Rubin",
+      "description": "American screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q991682",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bruce_Joel_Rubin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ghost",
+          "role": "librettist"
+        },
+        {
+          "slug": "ghost",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

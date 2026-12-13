@@ -1,0 +1,701 @@
+{
+  "live": true,
+  "people": {
+    "Q10748975": {
+      "qid": "Q10748975",
+      "name": "Michael Flanders",
+      "enwiki": "Michael Flanders",
+      "description": "English writer and performer (1922-1975)",
+      "image": {
+        "commons_file": "Michael Flanders (1966 publicity photo).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Michael_Flanders_%281966_publicity_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photograph by Bill Doll and Company, a New York-based publicity agency",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Flanders_(1966_publicity_photo).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q10748975",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Flanders",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "at-the-drop-of-a-hat",
+          "role": "lyricist"
+        },
+        {
+          "slug": "at-the-drop-of-another-hat",
+          "role": "librettist"
+        },
+        {
+          "slug": "at-the-drop-of-another-hat",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1253673": {
+      "qid": "Q1253673",
+      "name": "Edward Eliscu",
+      "enwiki": "Edward Eliscu",
+      "description": "American actor (1902-1998)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1253673",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edward_Eliscu",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carioca",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1261089": {
+      "qid": "Q1261089",
+      "name": "Benny Davis",
+      "enwiki": "Benny Davis",
+      "description": "American vaudeville performer and writer of popular songs (1895–1979)",
+      "image": {
+        "commons_file": "Singer Benny Davis (SAYRE 22157).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Singer_Benny_Davis_%28SAYRE_22157%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Mitchell",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Singer_Benny_Davis_(SAYRE_22157).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1261089",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Benny_Davis",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sons-o-guns",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q133819253": {
+      "qid": "Q133819253",
+      "name": "Kate Anderson",
+      "enwiki": null,
+      "description": "American songwriter and singer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q133819253",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "austenland",
+          "role": "composer"
+        },
+        {
+          "slug": "austenland",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1353559": {
+      "qid": "Q1353559",
+      "name": "Mort Shuman",
+      "enwiki": "Mort Shuman",
+      "description": "American songwriter (1938–1991)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1353559",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mort_Shuman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "save-the-last-dance-for-me",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q236619": {
+      "qid": "Q236619",
+      "name": "Andrei Voznesensky",
+      "enwiki": "Andrei Voznesensky",
+      "description": "Soviet poet (1933–2010)",
+      "image": {
+        "commons_file": "Andrey Voznesenskiy.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Andrey_Voznesenskiy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Russian Presidential Press and Information Office",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Andrey_Voznesenskiy.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q236619",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Andrei_Voznesensky",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "juno-and-avos",
+          "role": "librettist"
+        },
+        {
+          "slug": "juno-and-avos",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q26933": {
+      "qid": "Q26933",
+      "name": "Pete Townshend",
+      "enwiki": "Pete Townshend",
+      "description": "British musician",
+      "image": {
+        "commons_file": "Pete Townshend 3.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Pete_Townshend_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Attribution",
+        "author": "Roman Konertz",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pete_Townshend_3.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q26933",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pete_Townshend",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "quadrophenia",
+          "role": "composer"
+        },
+        {
+          "slug": "quadrophenia",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-who-s-tommy",
+          "role": "composer"
+        },
+        {
+          "slug": "the-who-s-tommy",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q310098": {
+      "qid": "Q310098",
+      "name": "David Bryan",
+      "enwiki": "David Bryan",
+      "description": "American keyboardist",
+      "image": {
+        "commons_file": "David Bryan of Bon Jovi at the 2009 Tribeca Film Festival.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/David_Bryan_of_Bon_Jovi_at_the_2009_Tribeca_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "David Shankbone",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Bryan_of_Bon_Jovi_at_the_2009_Tribeca_Film_Festival.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q310098",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Bryan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "diana",
+          "role": "composer"
+        },
+        {
+          "slug": "memphis",
+          "role": "composer"
+        },
+        {
+          "slug": "the-toxic-avenger",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3156080": {
+      "qid": "Q3156080",
+      "name": "Ivan Caryll",
+      "enwiki": "Ivan Caryll",
+      "description": "Belgian composer (1861-1921)",
+      "image": {
+        "commons_file": "Ivan Caryll.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ivan_Caryll.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Alfred Ellis",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Caryll.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3156080",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ivan_Caryll",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kissing-time",
+          "role": "composer"
+        },
+        {
+          "slug": "marriage-a-la-carte",
+          "role": "composer"
+        },
+        {
+          "slug": "the-circus-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "the-earl-and-the-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "the-gay-parisienne",
+          "role": "composer"
+        },
+        {
+          "slug": "the-girls-of-gottenberg",
+          "role": "composer"
+        },
+        {
+          "slug": "the-messenger-boy",
+          "role": "composer"
+        },
+        {
+          "slug": "the-new-aladdin",
+          "role": "composer"
+        },
+        {
+          "slug": "the-orchid",
+          "role": "composer"
+        },
+        {
+          "slug": "the-pink-lady",
+          "role": "composer"
+        },
+        {
+          "slug": "the-spring-chicken",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3439329": {
+      "qid": "Q3439329",
+      "name": "Roger O. Hirson",
+      "enwiki": "Roger O. Hirson",
+      "description": "American writer (1926–2019)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3439329",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roger_O._Hirson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "pippin",
+          "role": "librettist"
+        },
+        {
+          "slug": "walking-happy",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4177305": {
+      "qid": "Q4177305",
+      "name": "Jiří Suchý",
+      "enwiki": "Jiří Suchý",
+      "description": "Czech poet, theater manager, playwright, film director, actor, composer, comedian, writer, artist and singer",
+      "image": {
+        "commons_file": "Jiří Suchý.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ji%C5%99%C3%AD_Such%C3%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Angelo Purgert",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ji%C5%99%C3%AD_Such%C3%BD.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4177305",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ji%C5%99%C3%AD_Such%C3%BD",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dobre-placena-prochazka",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4867189": {
+      "qid": "Q4867189",
+      "name": "Basil Hood",
+      "enwiki": "Basil Hood",
+      "description": "British dramatist and army officer (1864–1917)",
+      "image": {
+        "commons_file": "Basil Hood (1864–1917) in civilian attire.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Basil_Hood_%281864%E2%80%931917%29_in_civilian_attire.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Alexander Bassano",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Basil_Hood_(1864%E2%80%931917)_in_civilian_attire.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4867189",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Basil_Hood",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gentleman-joe",
+          "role": "librettist"
+        },
+        {
+          "slug": "gentleman-joe",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-belle-of-mayfair",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-french-maid",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5066165": {
+      "qid": "Q5066165",
+      "name": "Chad Beguelin",
+      "enwiki": "Chad Beguelin",
+      "description": "American playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5066165",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chad_Beguelin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "aladdin-2011-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "aladdin-2011-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "disney-s-aladdin-a-musical-spectacular",
+          "role": "librettist"
+        },
+        {
+          "slug": "elf",
+          "role": "lyricist"
+        },
+        {
+          "slug": "on-the-record",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-prom",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-wedding-singer",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q506859": {
+      "qid": "Q506859",
+      "name": "Mack David",
+      "enwiki": "Mack David",
+      "description": "American lyricist and songwriter (1912-1993)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506859",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mack_David",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bright-lights-of-1944",
+          "role": "lyricist"
+        },
+        {
+          "slug": "molly",
+          "role": "lyricist"
+        },
+        {
+          "slug": "on-the-record",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5944261": {
+      "qid": "Q5944261",
+      "name": "Hunter Bell",
+      "enwiki": "Hunter Bell",
+      "description": "American author and actor",
+      "image": {
+        "commons_file": "HunterBell2023.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/HunterBell2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Philip Romano",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HunterBell2023.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5944261",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hunter_Bell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "silence-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "title-of-show",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q61059": {
+      "qid": "Q61059",
+      "name": "Ira Gershwin",
+      "enwiki": "Ira Gershwin",
+      "description": "American lyricist (1896–1983)",
+      "image": {
+        "commons_file": "Ira Gershwin 1925.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Ira_Gershwin_1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ira_Gershwin_1925.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q61059",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ira_Gershwin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-damsel-in-distress",
+          "role": "lyricist"
+        },
+        {
+          "slug": "a-dangerous-maid",
+          "role": "lyricist"
+        },
+        {
+          "slug": "an-american-in-paris",
+          "role": "lyricist"
+        },
+        {
+          "slug": "crazy-for-you",
+          "role": "lyricist"
+        },
+        {
+          "slug": "funny-face",
+          "role": "lyricist"
+        },
+        {
+          "slug": "girl-crazy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "lady-be-good",
+          "role": "lyricist"
+        },
+        {
+          "slug": "lady-in-the-dark",
+          "role": "lyricist"
+        },
+        {
+          "slug": "let-em-eat-cake",
+          "role": "lyricist"
+        },
+        {
+          "slug": "life-begins-at-8-40",
+          "role": "lyricist"
+        },
+        {
+          "slug": "my-one-and-only",
+          "role": "lyricist"
+        },
+        {
+          "slug": "nice-work-if-you-can-get-it",
+          "role": "lyricist"
+        },
+        {
+          "slug": "of-thee-i-sing",
+          "role": "lyricist"
+        },
+        {
+          "slug": "oh-kay",
+          "role": "lyricist"
+        },
+        {
+          "slug": "pardon-my-english",
+          "role": "lyricist"
+        },
+        {
+          "slug": "park-avenue",
+          "role": "lyricist"
+        },
+        {
+          "slug": "rosalie",
+          "role": "lyricist"
+        },
+        {
+          "slug": "show-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "tell-me-more",
+          "role": "lyricist"
+        },
+        {
+          "slug": "tip-toes",
+          "role": "lyricist"
+        },
+        {
+          "slug": "treasure-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "two-little-girls-in-blue",
+          "role": "lyricist"
+        },
+        {
+          "slug": "ziegfeld-follies-of-1936",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6272781": {
+      "qid": "Q6272781",
+      "name": "Jonathan Clay",
+      "enwiki": "Jonathan Clay (musician)",
+      "description": "American musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6272781",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jonathan_Clay_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-outsiders",
+          "role": "composer"
+        },
+        {
+          "slug": "the-outsiders",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6388044": {
+      "qid": "Q6388044",
+      "name": "Ken Ludwig",
+      "enwiki": "Ken Ludwig",
+      "description": "American theatre director and playwright",
+      "image": {
+        "commons_file": "Ken Ludwig Photo by Leslie Cashen.jpeg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ken_Ludwig_Photo_by_Leslie_Cashen.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 1.0",
+        "author": "Leslie Cashen",
+        "license_url": "https://creativecommons.org/licenses/by/1.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ken_Ludwig_Photo_by_Leslie_Cashen.jpeg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6388044",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ken_Ludwig",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "crazy-for-you",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-adventures-of-tom-sawyer",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q706668": {
+      "qid": "Q706668",
+      "name": "Ronald Harwood",
+      "enwiki": "Ronald Harwood",
+      "description": "South African dramatist and playwright (1934-2020)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q706668",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ronald_Harwood",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-good-companions",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q734944": {
+      "qid": "Q734944",
+      "name": "Clifford Odets",
+      "enwiki": "Clifford Odets",
+      "description": "American playwright, screenwriter, and actor (1906–1963)",
+      "image": {
+        "commons_file": "Clifford Odets-signed.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Clifford_Odets-signed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Clifford_Odets-signed.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q734944",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Clifford_Odets",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "golden-boy",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7383255": {
+      "qid": "Q7383255",
+      "name": "Ruth Wallis",
+      "enwiki": "Ruth Wallis",
+      "description": "American singer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7383255",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ruth_Wallis",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "boobs-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "boobs-the-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7976392": {
+      "qid": "Q7976392",
+      "name": "Wayne Kirkpatrick",
+      "enwiki": "Wayne Kirkpatrick",
+      "description": "American songwriter and musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7976392",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wayne_Kirkpatrick",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "mrs-doubtfire",
+          "role": "composer"
+        },
+        {
+          "slug": "something-rotten",
+          "role": "composer"
+        },
+        {
+          "slug": "something-rotten",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q8021778": {
+      "qid": "Q8021778",
+      "name": "Willie Reale",
+      "enwiki": "Willie Reale",
+      "description": "American playwright and screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8021778",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Willie_Reale",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-year-with-frog-and-toad",
+          "role": "librettist"
+        },
+        {
+          "slug": "a-year-with-frog-and-toad",
+          "role": "lyricist"
+        },
+        {
+          "slug": "johnny-baseball",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

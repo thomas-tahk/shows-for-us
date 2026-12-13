@@ -1,0 +1,337 @@
+{
+  "live": true,
+  "people": {
+    "Q1275145": {
+      "qid": "Q1275145",
+      "name": "Victor Herbert",
+      "enwiki": "Victor Herbert",
+      "description": "American composer (1859–1924)",
+      "image": {
+        "commons_file": "Victor Herbert.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Victor_Herbert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Bain News Service, publisher",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Victor_Herbert.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1275145",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Victor_Herbert",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "miss-1917",
+          "role": "composer"
+        },
+        {
+          "slug": "miss-dolly-dollars",
+          "role": "composer"
+        },
+        {
+          "slug": "sally",
+          "role": "composer"
+        },
+        {
+          "slug": "the-century-girl",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1691381": {
+      "qid": "Q1691381",
+      "name": "Joe DiPietro",
+      "enwiki": "Joe DiPietro",
+      "description": "American playwright and author",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1691381",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joe_DiPietro",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "all-shook-up",
+          "role": "librettist"
+        },
+        {
+          "slug": "i-love-you-you-re-perfect-now-change",
+          "role": "librettist"
+        },
+        {
+          "slug": "i-love-you-you-re-perfect-now-change",
+          "role": "lyricist"
+        },
+        {
+          "slug": "memphis",
+          "role": "librettist"
+        },
+        {
+          "slug": "nice-work-if-you-can-get-it",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-thing-about-men",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-thing-about-men",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-toxic-avenger",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-toxic-avenger",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3343754": {
+      "qid": "Q3343754",
+      "name": "Norman Campbell",
+      "enwiki": "Norman Campbell (director)",
+      "description": "Canadian composer and television director (1924–2004)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3343754",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Norman_Campbell_(director)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "anne-of-green-gables-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q44414": {
+      "qid": "Q44414",
+      "name": "Trey Parker",
+      "enwiki": "Trey Parker",
+      "description": "American actor, animator and filmmaker (born 1969)",
+      "image": {
+        "commons_file": "Trey Parker by Gage Skidmore.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Trey_Parker_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Gage Skidmore",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Trey_Parker_by_Gage_Skidmore.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q44414",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Trey_Parker",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-book-of-mormon",
+          "role": "composer"
+        },
+        {
+          "slug": "the-book-of-mormon",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-book-of-mormon",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5081315": {
+      "qid": "Q5081315",
+      "name": "Charles O'Neal",
+      "enwiki": "Charles O'Neal",
+      "description": "American writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5081315",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_O'Neal",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "three-wishes-for-jamie",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6403615": {
+      "qid": "Q6403615",
+      "name": "Ki Longfellow",
+      "enwiki": "Ki Longfellow",
+      "description": "American writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6403615",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ki_Longfellow",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "stinkfoot-a-comic-opera",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6416086": {
+      "qid": "Q6416086",
+      "name": "Kirsten Holly Smith",
+      "enwiki": "Kirsten Holly Smith",
+      "description": "American singer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6416086",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kirsten_Holly_Smith",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "forever-dusty",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6769812": {
+      "qid": "Q6769812",
+      "name": "Mark St. Germain",
+      "enwiki": "Mark St. Germain",
+      "description": "American playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6769812",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mark_St._Germain",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "johnny-pye-and-the-fool-killer",
+          "role": "librettist"
+        },
+        {
+          "slug": "johnny-pye-and-the-fool-killer",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6776658": {
+      "qid": "Q6776658",
+      "name": "Martin Starkie",
+      "enwiki": "Martin Starkie",
+      "description": "British theatre director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6776658",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Martin_Starkie",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "canterbury-tales",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6830428": {
+      "qid": "Q6830428",
+      "name": "Michael Friedman",
+      "enwiki": "Michael Friedman (composer)",
+      "description": "American composer and lyricist (1975–2017)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6830428",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Friedman_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bloody-bloody-andrew-jackson",
+          "role": "composer"
+        },
+        {
+          "slug": "bloody-bloody-andrew-jackson",
+          "role": "lyricist"
+        },
+        {
+          "slug": "gone-missing",
+          "role": "composer"
+        },
+        {
+          "slug": "gone-missing",
+          "role": "lyricist"
+        },
+        {
+          "slug": "saved",
+          "role": "composer"
+        },
+        {
+          "slug": "the-fortress-of-solitude",
+          "role": "composer"
+        },
+        {
+          "slug": "this-beautiful-city",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q711682": {
+      "qid": "Q711682",
+      "name": "Dick Clement",
+      "enwiki": "Dick Clement",
+      "description": "British film director and writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q711682",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dick_Clement",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "billy",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7141888": {
+      "qid": "Q7141888",
+      "name": "Benj Pasek and Justin Paul",
+      "enwiki": "Pasek and Paul",
+      "description": "American songwriting duo",
+      "image": {
+        "commons_file": "Pasek and Paul - Benj Pasek and Justin Paul.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Pasek_and_Paul_-_Benj_Pasek_and_Justin_Paul.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Kerry Long",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pasek_and_Paul_-_Benj_Pasek_and_Justin_Paul.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7141888",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pasek_and_Paul",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-greatest-showman",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7182908": {
+      "qid": "Q7182908",
+      "name": "Philander Chase Johnson",
+      "enwiki": "Philander Chase Johnson",
+      "description": "American journalist, poet, and lyricist (1866–1939)",
+      "image": {
+        "commons_file": "Philander C. Johnson, 1866-1939.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Philander_C._Johnson%2C_1866-1939.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Philander_C._Johnson,_1866-1939.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7182908",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Philander_Chase_Johnson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kissing-time",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7701864": {
+      "qid": "Q7701864",
+      "name": "Terence Clarke",
+      "enwiki": "Terence Clarke (composer)",
+      "description": "Australian composer and theatre director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7701864",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Terence_Clarke_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "summer-rain",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "live": true,
+  "people": {
+    "Q1300225": {
+      "qid": "Q1300225",
+      "name": "Dusán Sztevanovity",
+      "enwiki": null,
+      "description": "Serbian musician, singer and lyricist",
+      "image": {
+        "commons_file": "Sztevanovity Dusán portré.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Sztevanovity_Dus%C3%A1n_portr%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Perger László",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sztevanovity_Dus%C3%A1n_portr%C3%A9.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1300225",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-padlas",
+          "role": "librettist"
+        },
+        {
+          "slug": "a-padlas",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q18387121": {
+      "qid": "Q18387121",
+      "name": "Paul Hodge",
+      "enwiki": "Paul Hodge",
+      "description": "American contract bridge player (1910-1976)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18387121",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Hodge",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "clinton-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2060650": {
+      "qid": "Q2060650",
+      "name": "Paul Knepler",
+      "enwiki": null,
+      "description": "Austrian author and publisher (1879-1967)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2060650",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "giuditta",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2150690": {
+      "qid": "Q2150690",
+      "name": "Richard Stilgoe",
+      "enwiki": "Richard Stilgoe",
+      "description": "British songwriter, lyricist and musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2150690",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Stilgoe",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "starlight-express",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-phantom-of-the-opera",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-phantom-of-the-opera",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3103875": {
+      "qid": "Q3103875",
+      "name": "Gerald Freedman",
+      "enwiki": "Gerald Freedman",
+      "description": "American theater director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3103875",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gerald_Freedman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-time-for-singing",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q449002": {
+      "qid": "Q449002",
+      "name": "Jonathan Larson",
+      "enwiki": "Jonathan Larson",
+      "description": "American composer and playwright (1960–1996)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q449002",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jonathan_Larson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "j-p-morgan-saves-the-nation",
+          "role": "composer"
+        },
+        {
+          "slug": "rent",
+          "role": "composer"
+        },
+        {
+          "slug": "rent",
+          "role": "librettist"
+        },
+        {
+          "slug": "rent",
+          "role": "lyricist"
+        },
+        {
+          "slug": "tick-tick-boom",
+          "role": "composer"
+        },
+        {
+          "slug": "tick-tick-boom",
+          "role": "librettist"
+        },
+        {
+          "slug": "tick-tick-boom",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5044354": {
+      "qid": "Q5044354",
+      "name": "Carol Hall",
+      "enwiki": "Carol Hall",
+      "description": "American composer and lyricist",
+      "image": {
+        "commons_file": "Carol Hall theatre composer.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Carol_Hall_theatre_composer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Hit Parader magazine This is a retouched picture, which means that it has been digitally altered from its original version. Modifications made by Dcameron814.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Carol_Hall_theatre_composer.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5044354",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Carol_Hall",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-christmas-memory",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-best-little-whorehouse-goes-public",
+          "role": "composer"
+        },
+        {
+          "slug": "the-best-little-whorehouse-goes-public",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-best-little-whorehouse-in-texas",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5083993": {
+      "qid": "Q5083993",
+      "name": "Charles Zwar",
+      "enwiki": "Charles Zwar",
+      "description": "Australian songwriter, composer, lyricist, pianist and music director (1911-1989)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5083993",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Zwar",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "blue-mountain-melody",
+          "role": "composer"
+        },
+        {
+          "slug": "john-murray-anderson-s-almanac",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q554674": {
+      "qid": "Q554674",
+      "name": "Mark O'Donnell",
+      "enwiki": "Mark O'Donnell",
+      "description": "American writer (1954–2012)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q554674",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mark_O'Donnell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cry-baby",
+          "role": "librettist"
+        },
+        {
+          "slug": "hairspray",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q690103": {
+      "qid": "Q690103",
+      "name": "Arna Bontemps",
+      "enwiki": "Arna Bontemps",
+      "description": "American poet, novelist (1902–1973)",
+      "image": {
+        "commons_file": "Arna Bontemps (1939).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Arna_Bontemps_%281939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Carl Van Vechten / Adam Cuerden",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arna_Bontemps_(1939).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q690103",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arna_Bontemps",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "st-louis-woman",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q76206437": {
+      "qid": "Q76206437",
+      "name": "Peter Walker",
+      "enwiki": null,
+      "description": "(1918-1994)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q76206437",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "harrigan-n-hart",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q85482": {
+      "qid": "Q85482",
+      "name": "Alfred Maria Willner",
+      "enwiki": "Alfred Maria Willner",
+      "description": "Austrian composer and librettist (1859-1929)",
+      "image": {
+        "commons_file": "Zygmunt Skwirczyński Alfred Maria Willner 1911.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Zygmunt_Skwirczy%C5%84ski_Alfred_Maria_Willner_1911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Zygmunt Skwirczyński",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zygmunt_Skwirczy%C5%84ski_Alfred_Maria_Willner_1911.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q85482",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alfred_Maria_Willner",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-dollar-princess",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q96242044": {
+      "qid": "Q96242044",
+      "name": "Axel Åhman",
+      "enwiki": null,
+      "description": "Finland-Swedish writer, musician, and comedian; the \"A\" in the group KAJ",
+      "image": {
+        "commons_file": "Axel Åhman at Göteborg Book Fair 2024 01.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Axel_%C3%85hman_at_G%C3%B6teborg_Book_Fair_2024_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Mattias Blomgren",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Axel_%C3%85hman_at_G%C3%B6teborg_Book_Fair_2024_01.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q96242044",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gambamark",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "live": true,
+  "people": {
+    "Q101664589": {
+      "qid": "Q101664589",
+      "name": "Louis Harrison",
+      "enwiki": "Louis Harrison",
+      "description": "American actor and playwright",
+      "image": {
+        "commons_file": "Louis Harrison, stage actor.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Louis_Harrison%2C_stage_actor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Louis_Harrison,_stage_actor.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q101664589",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Louis_Harrison",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "broadway-to-tokio",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1362097": {
+      "qid": "Q1362097",
+      "name": "Robert E. Sherwood",
+      "enwiki": "Robert E. Sherwood",
+      "description": "American writer (1896–1955)",
+      "image": {
+        "commons_file": "Robert-Sherwood-1928.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Robert-Sherwood-1928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Theatre Magazine Company; Vandamm Studio, photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert-Sherwood-1928.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1362097",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_E._Sherwood",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "miss-liberty",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q16733406": {
+      "qid": "Q16733406",
+      "name": "David Niles",
+      "enwiki": "David Niles (director)",
+      "description": "American television director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16733406",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Niles_(director)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dreamtime",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q302762": {
+      "qid": "Q302762",
+      "name": "Barry Manilow",
+      "enwiki": "Barry Manilow",
+      "description": "American singer",
+      "image": {
+        "commons_file": "BarryManilow.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/BarryManilow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "PHOTO BY MATTHEW BECKER - www.melodicrockconcerts.com - matt@melodicrockconcerts.com / Weatherman90 at en.wikipedia",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BarryManilow.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q302762",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Barry_Manilow",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "copacabana",
+          "role": "composer"
+        },
+        {
+          "slug": "copacabana",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5522961": {
+      "qid": "Q5522961",
+      "name": "Gareth Roberts",
+      "enwiki": "Gareth Roberts (writer)",
+      "description": "British writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5522961",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gareth_Roberts_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "doctor-who-live",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6223414": {
+      "qid": "Q6223414",
+      "name": "John Brougham",
+      "enwiki": "John Brougham",
+      "description": "Irish-American playwright, actor, and lyricist (1810-1880)",
+      "image": {
+        "commons_file": "John Brougham - Brady-Handy.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/John_Brougham_-_Brady-Handy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Mathew Benjamin Brady / Levin Corbin Handy",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Brougham_-_Brady-Handy.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6223414",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Brougham",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "po-ca-hon-tas-or-the-gentle-savage",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6292560": {
+      "qid": "Q6292560",
+      "name": "José Javier Reyes",
+      "enwiki": "Jose Javier Reyes",
+      "description": "Filipino writer and director for film and television",
+      "image": {
+        "commons_file": "Official Portrait of Jose Javier Reyes CEO and Chairman of the FDCP.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Official_Portrait_of_Jose_Javier_Reyes_CEO_and_Chairman_of_the_FDCP.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Film Development Council of the Philippines",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_Jose_Javier_Reyes_CEO_and_Chairman_of_the_FDCP.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6292560",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jose_Javier_Reyes",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "katy-the-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7619630": {
+      "qid": "Q7619630",
+      "name": "Stuart E. Hample",
+      "enwiki": "Stoo Hample",
+      "description": "author (1926-2010)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7619630",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stoo_Hample",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "children-s-letters-to-god",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "live": true,
+  "people": {
+    "Q129933408": {
+      "qid": "Q129933408",
+      "name": "David Zellnik",
+      "enwiki": null,
+      "description": "American playwright, lyricist, and librettist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q129933408",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "yank",
+          "role": "librettist"
+        },
+        {
+          "slug": "yank",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1687760": {
+      "qid": "Q1687760",
+      "name": "Jerome Weidman",
+      "enwiki": "Jerome Weidman",
+      "description": "American writer (1913-1998)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1687760",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jerome_Weidman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "fiorello",
+          "role": "librettist"
+        },
+        {
+          "slug": "i-can-get-it-for-you-wholesale",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q298295": {
+      "qid": "Q298295",
+      "name": "Tim Rice",
+      "enwiki": "Tim Rice",
+      "description": "British lyricist and author",
+      "image": {
+        "commons_file": "Tim Rice, 1 December 2020.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Tim_Rice%2C_1_December_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Thecharmschool",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tim_Rice,_1_December_2020.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q298295",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tim_Rice",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "aida",
+          "role": "lyricist"
+        },
+        {
+          "slug": "aladdin-2011-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "aladdin-jr",
+          "role": "lyricist"
+        },
+        {
+          "slug": "beauty-and-the-beast",
+          "role": "librettist"
+        },
+        {
+          "slug": "beauty-and-the-beast",
+          "role": "lyricist"
+        },
+        {
+          "slug": "blondel",
+          "role": "librettist"
+        },
+        {
+          "slug": "blondel",
+          "role": "lyricist"
+        },
+        {
+          "slug": "chess",
+          "role": "librettist"
+        },
+        {
+          "slug": "chess",
+          "role": "lyricist"
+        },
+        {
+          "slug": "cricket",
+          "role": "lyricist"
+        },
+        {
+          "slug": "evita",
+          "role": "librettist"
+        },
+        {
+          "slug": "evita",
+          "role": "lyricist"
+        },
+        {
+          "slug": "from-here-to-eternity",
+          "role": "lyricist"
+        },
+        {
+          "slug": "heathcliff",
+          "role": "lyricist"
+        },
+        {
+          "slug": "jesus-christ-superstar",
+          "role": "librettist"
+        },
+        {
+          "slug": "jesus-christ-superstar",
+          "role": "lyricist"
+        },
+        {
+          "slug": "joseph-and-the-amazing-technicolor-dreamcoat",
+          "role": "librettist"
+        },
+        {
+          "slug": "joseph-and-the-amazing-technicolor-dreamcoat",
+          "role": "lyricist"
+        },
+        {
+          "slug": "king-david",
+          "role": "librettist"
+        },
+        {
+          "slug": "king-david",
+          "role": "lyricist"
+        },
+        {
+          "slug": "on-the-record",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-likes-of-us",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-lion-king",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q350472": {
+      "qid": "Q350472",
+      "name": "Eddie Cantor",
+      "enwiki": "Eddie Cantor",
+      "description": "American comedian and actor (1892–1964)",
+      "image": {
+        "commons_file": "Eddie Cantor 1945.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Eddie_Cantor_1945.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "NBC Radio",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eddie_Cantor_1945.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q350472",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eddie_Cantor",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "make-it-snappy",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4795246": {
+      "qid": "Q4795246",
+      "name": "Arnold Schulman",
+      "enwiki": "Arnold Schulman",
+      "description": "American actor, writer and producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4795246",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arnold_Schulman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jennie",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5538363": {
+      "qid": "Q5538363",
+      "name": "George Dance",
+      "enwiki": "George Dance (dramatist)",
+      "description": "English librettist and songwriter (1857-1932)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5538363",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Dance_(dramatist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-chinese-honeymoon",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-gay-parisienne",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-gay-parisienne",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7307817": {
+      "qid": "Q7307817",
+      "name": "Reg Livermore",
+      "enwiki": "Reg Livermore",
+      "description": "Australian actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7307817",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Reg_Livermore",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lasseter",
+          "role": "librettist"
+        },
+        {
+          "slug": "lasseter",
+          "role": "lyricist"
+        },
+        {
+          "slug": "ned-kelly",
+          "role": "librettist"
+        },
+        {
+          "slug": "ned-kelly",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

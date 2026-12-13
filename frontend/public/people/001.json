@@ -1,0 +1,327 @@
+{
+  "live": true,
+  "people": {
+    "Q131178518": {
+      "qid": "Q131178518",
+      "name": "Matthew Floyd Jones",
+      "enwiki": "Matthew Floyd Jones",
+      "description": "British musician, writer and performer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q131178518",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Matthew_Floyd_Jones",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kathy-and-stella-solve-a-murder",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1572750": {
+      "qid": "Q1572750",
+      "name": "Samuel Adamson",
+      "enwiki": "Samuel Adamson",
+      "description": "Australian playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1572750",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Samuel_Adamson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-light-princess",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q16009997": {
+      "qid": "Q16009997",
+      "name": "Harold Orlob",
+      "enwiki": "Harold Orlob",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16009997",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harold_Orlob",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "town-topics",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q194333": {
+      "qid": "Q194333",
+      "name": "Billy Joel",
+      "enwiki": "Billy Joel",
+      "description": "American singer, songwriter, and pianist (born 1949)",
+      "image": {
+        "commons_file": "Billy Joel Shankbone NYC 2009.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Billy_Joel_Shankbone_NYC_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "David Shankbone",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Billy_Joel_Shankbone_NYC_2009.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q194333",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Billy_Joel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "movin-out",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q315808": {
+      "qid": "Q315808",
+      "name": "Neil Simon",
+      "enwiki": "Neil Simon",
+      "description": "American playwright, writer, and academic (1927–2018)",
+      "image": {
+        "commons_file": "Neil Simon NYWTS.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Neil_Simon_NYWTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "New York World-Telegram and the Sun staff photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Neil_Simon_NYWTS.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q315808",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Neil_Simon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "little-me",
+          "role": "librettist"
+        },
+        {
+          "slug": "promises-promises",
+          "role": "librettist"
+        },
+        {
+          "slug": "sweet-charity",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-goodbye-girl",
+          "role": "librettist"
+        },
+        {
+          "slug": "they-re-playing-our-song",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q321212": {
+      "qid": "Q321212",
+      "name": "Robert Dhéry",
+      "enwiki": "Robert Dhéry",
+      "description": "French actor and film director (1921-2004)",
+      "image": {
+        "commons_file": "RobertDhery-StudioHarcourt-1964.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/RobertDhery-StudioHarcourt-1964.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Studio Harcourt.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:RobertDhery-StudioHarcourt-1964.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q321212",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Dh%C3%A9ry",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "la-plume-de-ma-tante",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q337206": {
+      "qid": "Q337206",
+      "name": "Marvin Hamlisch",
+      "enwiki": "Marvin Hamlisch",
+      "description": "American composer and conductor (1944-2012)",
+      "image": {
+        "commons_file": "Official 2011 Marvin Hamlisch.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Official_2011_Marvin_Hamlisch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Shel Secunda",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Official_2011_Marvin_Hamlisch.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q337206",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marvin_Hamlisch",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-chorus-line",
+          "role": "composer"
+        },
+        {
+          "slug": "jean-seberg",
+          "role": "composer"
+        },
+        {
+          "slug": "smile",
+          "role": "composer"
+        },
+        {
+          "slug": "sweet-smell-of-success",
+          "role": "composer"
+        },
+        {
+          "slug": "the-goodbye-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "they-re-playing-our-song",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q41690337": {
+      "qid": "Q41690337",
+      "name": "David Nehls",
+      "enwiki": "David Nehls",
+      "description": "American actor, singer, composer and lyricist",
+      "image": {
+        "commons_file": "David Nehls & William E Lester Rocky Horror 1996.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/David_Nehls_%26_William_E_Lester_Rocky_Horror_1996.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "User:Jack1956",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Nehls_%26_William_E_Lester_Rocky_Horror_1996.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q41690337",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Nehls",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-great-american-trailer-park-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5106050": {
+      "qid": "Q5106050",
+      "name": "Chris Bush",
+      "enwiki": "Chris Bush (playwright)",
+      "description": "Playwright, artistic director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5106050",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chris_Bush_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "tony-the-blair-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5934334": {
+      "qid": "Q5934334",
+      "name": "Hugo Peretti",
+      "enwiki": "Hugo Peretti",
+      "description": "American songwriter and record producer (1916–1986)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5934334",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hugo_Peretti",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "maggie-flynn",
+          "role": "composer"
+        },
+        {
+          "slug": "maggie-flynn",
+          "role": "librettist"
+        },
+        {
+          "slug": "maggie-flynn",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6761889": {
+      "qid": "Q6761889",
+      "name": "Marian Grudeff",
+      "enwiki": "Marian Grudeff",
+      "description": "Canadian musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6761889",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marian_Grudeff",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "baker-street",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7346555": {
+      "qid": "Q7346555",
+      "name": "Robert L. Freedman",
+      "enwiki": "Robert L. Freedman",
+      "description": "American writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7346555",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_L._Freedman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-gentleman-s-guide-to-love-and-murder",
+          "role": "librettist"
+        },
+        {
+          "slug": "a-gentleman-s-guide-to-love-and-murder",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7609816": {
+      "qid": "Q7609816",
+      "name": "Stephen Longstreet",
+      "enwiki": "Stephen Longstreet",
+      "description": "American writer and artist (1907-2002)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7609816",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stephen_Longstreet",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "high-button-shoes",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q770566": {
+      "qid": "Q770566",
+      "name": "Arthur Kopit",
+      "enwiki": "Arthur Kopit",
+      "description": "American playwright (b.1937)",
+      "image": {
+        "commons_file": "Arthur Kopit.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Arthur_Kopit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "DodgingLions",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_Kopit.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q770566",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Kopit",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "high-society",
+          "role": "librettist"
+        },
+        {
+          "slug": "nine",
+          "role": "librettist"
+        },
+        {
+          "slug": "phantom",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

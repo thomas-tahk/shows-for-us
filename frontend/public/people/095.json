@@ -1,0 +1,345 @@
+{
+  "live": true,
+  "people": {
+    "Q1070832": {
+      "qid": "Q1070832",
+      "name": "George Forrest",
+      "enwiki": "George Forrest (author)",
+      "description": "American writer of music and lyrics for musical theatre (1915-1999)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1070832",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Forrest_(author)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kismet",
+          "role": "lyricist"
+        },
+        {
+          "slug": "timbuktu",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2599": {
+      "qid": "Q2599",
+      "name": "Paul McCartney",
+      "enwiki": "Paul McCartney",
+      "description": "English musician and member of the Beatles (born 1942)",
+      "image": {
+        "commons_file": "Paul McCartney in October 2018.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Paul_McCartney_in_October_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Raph_PH",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paul_McCartney_in_October_2018.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2599",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_McCartney",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sgt-pepper-s-lonely-hearts-club-band-on-the-road",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q27660156": {
+      "qid": "Q27660156",
+      "name": "Benj Pasek",
+      "enwiki": "Benj Pasek",
+      "description": "American theatre composer, songwriter",
+      "image": {
+        "commons_file": "Pasek and Paul - Benj Pasek (cropped).JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Pasek_and_Paul_-_Benj_Pasek_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Kerry Long",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pasek_and_Paul_-_Benj_Pasek_(cropped).JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q27660156",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Benj_Pasek",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-evan-hansen",
+          "role": "composer"
+        },
+        {
+          "slug": "dear-evan-hansen",
+          "role": "lyricist"
+        },
+        {
+          "slug": "edges",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3180838": {
+      "qid": "Q3180838",
+      "name": "John Palmer",
+      "enwiki": "John Palmer (musician)",
+      "description": "British rock musician",
+      "image": {
+        "commons_file": "Roger Chapman and Band - Werner Rennen 2018 01 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Roger_Chapman_and_Band_-_Werner_Rennen_2018_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Frank Schwichtenberg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Chapman_and_Band_-_Werner_Rennen_2018_01_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3180838",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Palmer_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hero",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4350526": {
+      "qid": "Q4350526",
+      "name": "Reginald De Koven",
+      "enwiki": "Reginald De Koven",
+      "description": "American music critic and composer (1859–1920)",
+      "image": {
+        "commons_file": "Reginald de Koven 1904.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Reginald_de_Koven_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unrecorded (Clinedinst.)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Reginald_de_Koven_1904.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4350526",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Reginald_De_Koven",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-man-in-the-moon",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q541526": {
+      "qid": "Q541526",
+      "name": "Robert Wilson",
+      "enwiki": "Robert Wilson (director)",
+      "description": "American stage director and playwright (1941–2025)",
+      "image": {
+        "commons_file": "Robert Wilson 2023.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Robert_Wilson_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "The White House",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Wilson_2023.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q541526",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Wilson_(director)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "woyzeck",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q60821103": {
+      "qid": "Q60821103",
+      "name": "Rudolf Schanzer",
+      "enwiki": "Rudolf Schanzer",
+      "description": "Austrian playwright and journalist",
+      "image": {
+        "commons_file": "Ernst Welisch and Rudolf Schanzer, 1925.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ernst_Welisch_and_Rudolf_Schanzer%2C_1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Wilhelm Willinger",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ernst_Welisch_and_Rudolf_Schanzer,_1925.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q60821103",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rudolf_Schanzer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "filmzauber",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6229985": {
+      "qid": "Q6229985",
+      "name": "John Dowie",
+      "enwiki": "John Dowie (humourist)",
+      "description": "British comedian, musician and writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6229985",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Dowie_(humourist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dogman",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6490433": {
+      "qid": "Q6490433",
+      "name": "Larry Grossman",
+      "enwiki": "Larry Grossman (composer)",
+      "description": "American composer for theatre, television, film, concerts, and cabaret",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6490433",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Larry_Grossman_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-christmas-memory",
+          "role": "composer"
+        },
+        {
+          "slug": "a-doll-s-life",
+          "role": "composer"
+        },
+        {
+          "slug": "goodtime-charley",
+          "role": "composer"
+        },
+        {
+          "slug": "grind",
+          "role": "composer"
+        },
+        {
+          "slug": "minnie-s-boys",
+          "role": "composer"
+        },
+        {
+          "slug": "snoopy-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q66622353": {
+      "qid": "Q66622353",
+      "name": "Michael R. Jackson",
+      "enwiki": "Michael R. Jackson",
+      "description": "American playwright, lyricist and composer",
+      "image": {
+        "commons_file": "Michael r jackson 2022 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Michael_r_jackson_2022_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "The Tony Awards",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michael_r_jackson_2022_1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q66622353",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_R._Jackson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-strange-loop",
+          "role": "composer"
+        },
+        {
+          "slug": "a-strange-loop",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7175474": {
+      "qid": "Q7175474",
+      "name": "Peter Link",
+      "enwiki": "Peter Link",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7175474",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Link",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "king-of-hearts",
+          "role": "composer"
+        },
+        {
+          "slug": "salvation",
+          "role": "composer"
+        },
+        {
+          "slug": "salvation",
+          "role": "librettist"
+        },
+        {
+          "slug": "salvation",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7343994": {
+      "qid": "Q7343994",
+      "name": "Robert Edwin Lee",
+      "enwiki": "Robert E. Lee (playwright)",
+      "description": "American playwright and lyricist (1918–1994)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7343994",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_E._Lee_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-world",
+          "role": "librettist"
+        },
+        {
+          "slug": "shangri-la",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7345664": {
+      "qid": "Q7345664",
+      "name": "Robert Hudson",
+      "enwiki": "Robert Hudson (novelist)",
+      "description": "British novelist and comedy writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7345664",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Hudson_(novelist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-damsel-in-distress",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q8002681": {
+      "qid": "Q8002681",
+      "name": "Will Aronson",
+      "enwiki": "Will Aronson",
+      "description": "American composer",
+      "image": {
+        "commons_file": "Will Aronson on the red carpet of The Musical Awards, 3 June 2013.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Will_Aronson_on_the_red_carpet_of_The_Musical_Awards%2C_3_June_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Fanculture",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Will_Aronson_on_the_red_carpet_of_The_Musical_Awards,_3_June_2013.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8002681",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Will_Aronson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "maybe-happy-ending",
+          "role": "composer"
+        },
+        {
+          "slug": "maybe-happy-ending",
+          "role": "librettist"
+        },
+        {
+          "slug": "maybe-happy-ending",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

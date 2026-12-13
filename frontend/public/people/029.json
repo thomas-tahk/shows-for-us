@@ -1,0 +1,261 @@
+{
+  "live": true,
+  "people": {
+    "Q113570": {
+      "qid": "Q113570",
+      "name": "Herb Gardner",
+      "enwiki": "Herb Gardner",
+      "description": "American commercial artist, cartoonist, playwright and screenwriter (1934–2003)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q113570",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Herb_Gardner",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "one-night-stand",
+          "role": "librettist"
+        },
+        {
+          "slug": "one-night-stand",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1370974": {
+      "qid": "Q1370974",
+      "name": "Peter Allen",
+      "enwiki": "Peter Allen (musician)",
+      "description": "Australian singer and songwriter (1944–1992)",
+      "image": {
+        "commons_file": "Peter Allen The Allen Brothers 1967.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Peter_Allen_The_Allen_Brothers_1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Premier Talent Associates (management)/photographer:Paul Jonali, New York (entire mark can be see on uncropped photo)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Allen_The_Allen_Brothers_1967.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1370974",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Allen_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "legs-diamond",
+          "role": "composer"
+        },
+        {
+          "slug": "the-boy-from-oz",
+          "role": "composer"
+        },
+        {
+          "slug": "the-boy-from-oz",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1519933": {
+      "qid": "Q1519933",
+      "name": "Robert Alan Aurthur",
+      "enwiki": "Robert Alan Aurthur",
+      "description": "American screenwriter (1922–1978)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1519933",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Alan_Aurthur",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kwamina",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2149632": {
+      "qid": "Q2149632",
+      "name": "Richard Greenberg",
+      "enwiki": "Richard Greenberg",
+      "description": "American playwright and television writer (1958–2025)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2149632",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Greenberg",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "far-from-heaven",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4121122": {
+      "qid": "Q4121122",
+      "name": "David Pomeranz",
+      "enwiki": "David Pomeranz",
+      "description": "American musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4121122",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Pomeranz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "little-tramp",
+          "role": "composer"
+        },
+        {
+          "slug": "little-tramp",
+          "role": "librettist"
+        },
+        {
+          "slug": "little-tramp",
+          "role": "lyricist"
+        },
+        {
+          "slug": "scandalous-the-life-and-trials-of-aimee-semple-mcpherson",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5388757": {
+      "qid": "Q5388757",
+      "name": "Erik Orton",
+      "enwiki": "Erik Orton",
+      "description": "American writer and theatre produce",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5388757",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Erik_Orton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "berlin",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5654009": {
+      "qid": "Q5654009",
+      "name": "Harald Tusberg",
+      "enwiki": "Harald Tusberg",
+      "description": "Norwegian television personality, singer and writer (1935–2023)",
+      "image": {
+        "commons_file": "62321 Harald Tusberg.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/62321_Harald_Tusberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Rigmor Dahl Delphin",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:62321_Harald_Tusberg.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5654009",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harald_Tusberg",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "b-r-b-rson-jr",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6224764": {
+      "qid": "Q6224764",
+      "name": "John Caird",
+      "enwiki": "John Caird (director)",
+      "description": "English theatre director and writer",
+      "image": {
+        "commons_file": "John Caird in January 2011.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/John_Caird_in_January_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Saoko Blendis",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Caird_in_January_2011.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6224764",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Caird_(director)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "children-of-eden",
+          "role": "librettist"
+        },
+        {
+          "slug": "jane-eyre",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6282683": {
+      "qid": "Q6282683",
+      "name": "Joseph Dougherty",
+      "enwiki": "Joseph Dougherty",
+      "description": "American television producer, writer and director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6282683",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_Dougherty",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "my-favorite-year",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6503968": {
+      "qid": "Q6503968",
+      "name": "Lawrence D. Cohen",
+      "enwiki": "Lawrence D. Cohen",
+      "description": "American screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6503968",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lawrence_D._Cohen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carrie",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6758575": {
+      "qid": "Q6758575",
+      "name": "Marcy Heisler",
+      "enwiki": "Marcy Heisler",
+      "description": "American musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6758575",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marcy_Heisler",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-edwina",
+          "role": "librettist"
+        },
+        {
+          "slug": "dear-edwina",
+          "role": "lyricist"
+        },
+        {
+          "slug": "junie-b-jones-the-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q847468": {
+      "qid": "Q847468",
+      "name": "Roger Allers",
+      "enwiki": "Roger Allers",
+      "description": "American animator and filmmaker (1949–2026)",
+      "image": {
+        "commons_file": "Roger Allers, 34th Annie Awards, 2007.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Roger_Allers%2C_34th_Annie_Awards%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.5",
+        "author": "John Mueller",
+        "license_url": "https://creativecommons.org/licenses/by/2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Allers,_34th_Annie_Awards,_2007.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q847468",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roger_Allers",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lion-king",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

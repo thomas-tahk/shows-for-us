@@ -1,0 +1,357 @@
+{
+  "live": true,
+  "people": {
+    "Q12049366": {
+      "qid": "Q12049366",
+      "name": "Richard Hes",
+      "enwiki": null,
+      "description": "Czech choreographer, actor and dancer (1963–2014)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q12049366",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dracula",
+          "role": "composer"
+        },
+        {
+          "slug": "dracula",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1706986": {
+      "qid": "Q1706986",
+      "name": "Joseph Fields",
+      "enwiki": "Joseph Fields",
+      "description": "American playwright, theatre director, screenwriter, and film producer (1895–1966)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1706986",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_Fields",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gentlemen-prefer-blondes",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-girl-in-pink-tights",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3051039": {
+      "qid": "Q3051039",
+      "name": "Eliot Daniel",
+      "enwiki": "Eliot Daniel",
+      "description": "American composer (1908-1997)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3051039",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eliot_Daniel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "on-the-record",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3155483": {
+      "qid": "Q3155483",
+      "name": "Isobel Lennart",
+      "enwiki": "Isobel Lennart",
+      "description": "American screenwriter and playwright (1915-1971)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3155483",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Isobel_Lennart",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "funny-girl",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q319693": {
+      "qid": "Q319693",
+      "name": "Oscar Hammerstein II",
+      "enwiki": "Oscar Hammerstein II",
+      "description": "American librettist, lyricist, theatrical producer, and director of musicals (1895–1960)",
+      "image": {
+        "commons_file": "Oscar Hammerstein - portrait.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Oscar_Hammerstein_-_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Z Arthur printed on photo",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oscar_Hammerstein_-_portrait.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q319693",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Oscar_Hammerstein_II",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-grand-night-for-singing",
+          "role": "lyricist"
+        },
+        {
+          "slug": "allegro",
+          "role": "librettist"
+        },
+        {
+          "slug": "allegro",
+          "role": "lyricist"
+        },
+        {
+          "slug": "carmen-jones",
+          "role": "librettist"
+        },
+        {
+          "slug": "carmen-jones",
+          "role": "lyricist"
+        },
+        {
+          "slug": "carousel",
+          "role": "librettist"
+        },
+        {
+          "slug": "carousel",
+          "role": "lyricist"
+        },
+        {
+          "slug": "flower-drum-song",
+          "role": "lyricist"
+        },
+        {
+          "slug": "may-wine",
+          "role": "lyricist"
+        },
+        {
+          "slug": "me-and-juliet",
+          "role": "librettist"
+        },
+        {
+          "slug": "me-and-juliet",
+          "role": "lyricist"
+        },
+        {
+          "slug": "music-in-the-air",
+          "role": "librettist"
+        },
+        {
+          "slug": "music-in-the-air",
+          "role": "lyricist"
+        },
+        {
+          "slug": "never-gonna-dance",
+          "role": "lyricist"
+        },
+        {
+          "slug": "oklahoma",
+          "role": "librettist"
+        },
+        {
+          "slug": "oklahoma",
+          "role": "lyricist"
+        },
+        {
+          "slug": "pipe-dream",
+          "role": "librettist"
+        },
+        {
+          "slug": "pipe-dream",
+          "role": "lyricist"
+        },
+        {
+          "slug": "rainbow",
+          "role": "librettist"
+        },
+        {
+          "slug": "rainbow",
+          "role": "lyricist"
+        },
+        {
+          "slug": "rodgers-hammerstein-s-cinderella",
+          "role": "librettist"
+        },
+        {
+          "slug": "rodgers-hammerstein-s-cinderella",
+          "role": "lyricist"
+        },
+        {
+          "slug": "show-boat",
+          "role": "librettist"
+        },
+        {
+          "slug": "show-boat",
+          "role": "lyricist"
+        },
+        {
+          "slug": "song-of-the-flame",
+          "role": "composer"
+        },
+        {
+          "slug": "south-pacific",
+          "role": "librettist"
+        },
+        {
+          "slug": "south-pacific",
+          "role": "lyricist"
+        },
+        {
+          "slug": "state-fair",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sunny",
+          "role": "librettist"
+        },
+        {
+          "slug": "sunny",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sweet-adeline",
+          "role": "librettist"
+        },
+        {
+          "slug": "sweet-adeline",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-king-and-i",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-king-and-i",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-sound-of-music",
+          "role": "lyricist"
+        },
+        {
+          "slug": "three-sisters",
+          "role": "librettist"
+        },
+        {
+          "slug": "three-sisters",
+          "role": "lyricist"
+        },
+        {
+          "slug": "very-warm-for-may",
+          "role": "librettist"
+        },
+        {
+          "slug": "very-warm-for-may",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q355288": {
+      "qid": "Q355288",
+      "name": "Berry Gordy",
+      "enwiki": "Berry Gordy",
+      "description": "American record producer, founder of Motown Records",
+      "image": {
+        "commons_file": "BerryGordyDec10.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/BerryGordyDec10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Angela George at https://www.flickr.com/photos/sharongraphics/",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BerryGordyDec10.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q355288",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Berry_Gordy",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "motown-the-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6106688": {
+      "qid": "Q6106688",
+      "name": "J. P. McEvoy",
+      "enwiki": "J. P. McEvoy",
+      "description": "American writer (1897–1958)",
+      "image": {
+        "commons_file": "Joseph Patrick McEvoy 1928.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Joseph_Patrick_McEvoy_1928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Kenneth Alexander",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Patrick_McEvoy_1928.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6106688",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/J._P._McEvoy",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "americana",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6500750": {
+      "qid": "Q6500750",
+      "name": "Laurence O'Keefe",
+      "enwiki": "Laurence O'Keefe (composer)",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6500750",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Laurence_O'Keefe_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bat-boy-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "bat-boy-the-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "heathers-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "heathers-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "legally-blonde",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q714845": {
+      "qid": "Q714845",
+      "name": "The Edge",
+      "enwiki": "The Edge",
+      "description": "Irish rock musician, guitar player of U2",
+      "image": {
+        "commons_file": "MKr381361 The Edge (Cannes 2025).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/MKr381361_The_Edge_%28Cannes_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Martin Kraft",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MKr381361_The_Edge_(Cannes_2025).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q714845",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Edge",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "spider-man-turn-off-the-dark",
+          "role": "composer"
+        },
+        {
+          "slug": "spider-man-turn-off-the-dark",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "live": false,
+  "people": {
+    "Q1646482": {
+      "qid": "Q1646482",
+      "name": "Lin-Manuel Miranda",
+      "enwiki": "Lin-Manuel Miranda",
+      "description": "American songwriter and composer (born 1980)",
+      "image": {
+        "commons_file": "Lin-Manuel Miranda & James McAvoy (48383681926) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Lin-Manuel_Miranda_%26_James_McAvoy_%2848383681926%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Gage Skidmore from Peoria, AZ, United States of America",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lin-Manuel_Miranda_%26_James_McAvoy_(48383681926)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1646482",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lin-Manuel_Miranda",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "in-the-heights",
+          "role": "composer"
+        },
+        {
+          "slug": "in-the-heights",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

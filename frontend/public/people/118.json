@@ -1,0 +1,271 @@
+{
+  "live": true,
+  "people": {
+    "Q1302178": {
+      "qid": "Q1302178",
+      "name": "Henry Pettitt",
+      "enwiki": "Henry Pettitt",
+      "description": "British actor and dramatist (1848-1893)",
+      "image": {
+        "commons_file": "Brompton Cemetery monument 19.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Brompton_Cemetery_monument_19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Edwardx",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brompton_Cemetery_monument_19.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1302178",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Henry_Pettitt",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "faust-up-to-date",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1346651": {
+      "qid": "Q1346651",
+      "name": "Stuart Gordon",
+      "enwiki": "Stuart Gordon",
+      "description": "American filmmaker (1947-2020)",
+      "image": {
+        "commons_file": "Stuart Gordon 2008 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Stuart_Gordon_2008_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Sebb",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stuart_Gordon_2008_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1346651",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stuart_Gordon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "re-animator-the-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q162092": {
+      "qid": "Q162092",
+      "name": "Jack Good",
+      "enwiki": "Jack Good (producer)",
+      "description": "British producer (1931-2017)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q162092",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jack_Good_(producer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "catch-my-soul",
+          "role": "lyricist"
+        },
+        {
+          "slug": "elvis",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3180042": {
+      "qid": "Q3180042",
+      "name": "Joe Darion",
+      "enwiki": "Joe Darion",
+      "description": "American lyricist (1917–2001)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3180042",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joe_Darion",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "illya-darling",
+          "role": "lyricist"
+        },
+        {
+          "slug": "man-of-la-mancha",
+          "role": "lyricist"
+        },
+        {
+          "slug": "shinbone-alley",
+          "role": "librettist"
+        },
+        {
+          "slug": "shinbone-alley",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q443995": {
+      "qid": "Q443995",
+      "name": "John Cameron Mitchell",
+      "enwiki": "John Cameron Mitchell",
+      "description": "American actor, playwright, screenwriter, and director",
+      "image": {
+        "commons_file": "John Cameron Mitchell.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/John_Cameron_Mitchell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "dj_emprical at Flickr",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Cameron_Mitchell.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q443995",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Cameron_Mitchell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hedwig-and-the-angry-inch",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5531105": {
+      "qid": "Q5531105",
+      "name": "Gene Buck",
+      "enwiki": "Gene Buck",
+      "description": "American music lyricist",
+      "image": {
+        "commons_file": "Gene Buck 1938.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Gene_Buck_1938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Library of Congress, Prints and Photographs Division; Harris and Ewing Collection",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gene_Buck_1938.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5531105",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gene_Buck",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "zig-zag",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q612869": {
+      "qid": "Q612869",
+      "name": "Diedre Murray",
+      "enwiki": "Diedre Murray",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q612869",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Diedre_Murray",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-best-of-both-worlds",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6514734": {
+      "qid": "Q6514734",
+      "name": "Lee Pockriss",
+      "enwiki": "Lee Pockriss",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6514734",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lee_Pockriss",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ernest-in-love",
+          "role": "composer"
+        },
+        {
+          "slug": "tovarich",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q712004": {
+      "qid": "Q712004",
+      "name": "Claude-Michel Schönberg",
+      "enwiki": "Claude-Michel Schönberg",
+      "description": "French composer of musical theater",
+      "image": {
+        "commons_file": "Claude-Michel Schönberg on Gadi Elkon.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Claude-Michel_Sch%C3%B6nberg_on_Gadi_Elkon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Gadi Elkon",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Claude-Michel_Sch%C3%B6nberg_on_Gadi_Elkon.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q712004",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Claude-Michel_Sch%C3%B6nberg",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "les-miserables",
+          "role": "composer"
+        },
+        {
+          "slug": "les-miserables",
+          "role": "librettist"
+        },
+        {
+          "slug": "martin-guerre",
+          "role": "composer"
+        },
+        {
+          "slug": "martin-guerre",
+          "role": "librettist"
+        },
+        {
+          "slug": "miss-saigon",
+          "role": "composer"
+        },
+        {
+          "slug": "miss-saigon",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-pirate-queen",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q731432": {
+      "qid": "Q731432",
+      "name": "Shaun Davey",
+      "enwiki": "Shaun Davey",
+      "description": "Irish composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q731432",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Shaun_Davey",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "james-joyce-s-the-dead",
+          "role": "composer"
+        },
+        {
+          "slug": "james-joyce-s-the-dead",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7815955": {
+      "qid": "Q7815955",
+      "name": "Tom Gleisner",
+      "enwiki": "Tom Gleisner",
+      "description": "Australian actor and director",
+      "image": {
+        "commons_file": "Tom Gleisner 2012.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Tom_Gleisner_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Eva Rinaldi",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Gleisner_2012.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7815955",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_Gleisner",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bloom",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

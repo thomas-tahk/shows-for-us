@@ -1,0 +1,408 @@
+{
+  "live": true,
+  "people": {
+    "Q107208": {
+      "qid": "Q107208",
+      "name": "Peter Lund",
+      "enwiki": "Peter Lund (theatre director)",
+      "description": "German theatre director and author",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q107208",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Lund_(theatre_director)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "grimm",
+          "role": "librettist"
+        },
+        {
+          "slug": "grimm",
+          "role": "lyricist"
+        },
+        {
+          "slug": "leben-ohne-chris",
+          "role": "lyricist"
+        },
+        {
+          "slug": "schwestern-im-geiste",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q109858135": {
+      "qid": "Q109858135",
+      "name": "Otto Motzan",
+      "enwiki": "Otto Motzan",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109858135",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Otto_Motzan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-passing-show-of-1916",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q110146704": {
+      "qid": "Q110146704",
+      "name": "Robert Winterberg",
+      "enwiki": "Robert Winterberg",
+      "description": "composer (1884-1930)",
+      "image": {
+        "commons_file": "Robert Winterberg.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Robert_Winterberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Jan Vilímek",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Winterberg.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q110146704",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Winterberg",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lady-in-red",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q11770905": {
+      "qid": "Q11770905",
+      "name": "Maryna Miklaszewska",
+      "enwiki": null,
+      "description": "Polish writer, democratic activist (1947–2022)",
+      "image": {
+        "commons_file": "Maryna Miklaszewska, 2012 (cropped).JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Maryna_Miklaszewska%2C_2012_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Daniel Kruczynski",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Maryna_Miklaszewska,_2012_(cropped).JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11770905",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "metro",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q150767": {
+      "qid": "Q150767",
+      "name": "Benjamin Britten",
+      "enwiki": "Benjamin Britten",
+      "description": "English composer, conductor, and pianist (1913-1976)",
+      "image": {
+        "commons_file": "Fortepan 137711 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Fortepan_137711_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Szalay Zoltán",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fortepan_137711_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q150767",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Benjamin_Britten",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-golden-vanity",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1626388": {
+      "qid": "Q1626388",
+      "name": "Karey Kirkpatrick",
+      "enwiki": "Karey Kirkpatrick",
+      "description": "American screenwriter, film director, and producer",
+      "image": {
+        "commons_file": "Karey Kirkpatrick in 2018.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Karey_Kirkpatrick_in_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "ColliderVideo",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Karey_Kirkpatrick_in_2018.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1626388",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Karey_Kirkpatrick",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "something-rotten",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q181484": {
+      "qid": "Q181484",
+      "name": "Sia",
+      "enwiki": "Sia",
+      "description": "Australian singer and songwriter (born 1975)",
+      "image": {
+        "commons_file": "Sia Seattle (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sia_Seattle_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "(Kirk Stauffer)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sia_Seattle_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q181484",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sia",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "burlesque",
+          "role": "composer"
+        },
+        {
+          "slug": "burlesque",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q185343": {
+      "qid": "Q185343",
+      "name": "Mark Knopfler",
+      "enwiki": "Mark Knopfler",
+      "description": "British musician (born 1949)",
+      "image": {
+        "commons_file": "Mar-Knopfler-Pensa-Blue.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Mar-Knopfler-Pensa-Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Sebastien.gross",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mar-Knopfler-Pensa-Blue.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q185343",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mark_Knopfler",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "local-hero",
+          "role": "composer"
+        },
+        {
+          "slug": "local-hero",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q191917": {
+      "qid": "Q191917",
+      "name": "Franz Lehár",
+      "enwiki": "Franz Lehár",
+      "description": "Komárom-born Austrian music composer (1870–1948)",
+      "image": {
+        "commons_file": "Bain News Service - Franz Lehár.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Bain_News_Service_-_Franz_Leh%C3%A1r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown (Bain News Service, publisher). Restoration by Adam Cuerden",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bain_News_Service_-_Franz_Leh%C3%A1r.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q191917",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Franz_Leh%C3%A1r",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "giuditta",
+          "role": "composer"
+        },
+        {
+          "slug": "giuditta",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q304588": {
+      "qid": "Q304588",
+      "name": "Fay Kanin",
+      "enwiki": "Fay Kanin",
+      "description": "American screenwriter, playwright and producer (1917–2013)",
+      "image": {
+        "commons_file": "Fay Kanin.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Fay_Kanin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fay_Kanin.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q304588",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fay_Kanin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "grind",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-gay-life",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4718080": {
+      "qid": "Q4718080",
+      "name": "Alexa Junge",
+      "enwiki": "Alexa Junge",
+      "description": "American television producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4718080",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alexa_Junge",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "mulan-jr",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q509206": {
+      "qid": "Q509206",
+      "name": "Harold Adamson",
+      "enwiki": "Harold Adamson",
+      "description": "American lyricist (1906–1980)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q509206",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harold_Adamson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "as-the-girls-go",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q632678": {
+      "qid": "Q632678",
+      "name": "Nacho Cano",
+      "enwiki": "Nacho Cano",
+      "description": "Spanish arranger, composer and producer",
+      "image": {
+        "commons_file": "Nacho Cano en el South Summit 2017.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nacho_Cano_en_el_South_Summit_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Diario de Madrid",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nacho_Cano_en_el_South_Summit_2017.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q632678",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nacho_Cano",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hoy-no-me-puedo-levantar",
+          "role": "composer"
+        },
+        {
+          "slug": "hoy-no-me-puedo-levantar",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q710220": {
+      "qid": "Q710220",
+      "name": "Donald Swann",
+      "enwiki": "Donald Swann",
+      "description": "British composer (1923-1994)",
+      "image": {
+        "commons_file": "Donald Swann (1966 publicity photo).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Donald_Swann_%281966_publicity_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photograph by Bill Doll and Company, a New York-based publicity agency",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Donald_Swann_(1966_publicity_photo).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q710220",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Donald_Swann",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "at-the-drop-of-a-hat",
+          "role": "composer"
+        },
+        {
+          "slug": "at-the-drop-of-another-hat",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7339899": {
+      "qid": "Q7339899",
+      "name": "Roark Bradford",
+      "enwiki": "Roark Bradford",
+      "description": "American writer known for stories based on American folklore (1896–1948)",
+      "image": {
+        "commons_file": "Roark Bradford.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Roark_Bradford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Times Wide World Photos",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roark_Bradford.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7339899",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roark_Bradford",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "john-henry",
+          "role": "librettist"
+        },
+        {
+          "slug": "john-henry",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7383955": {
+      "qid": "Q7383955",
+      "name": "Ryan Cayabyab",
+      "enwiki": "Ryan Cayabyab",
+      "description": "Filipino musician",
+      "image": {
+        "commons_file": "Ryan Cayabyab 2021 - 90th Metropolitan Theater Anniversary (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Ryan_Cayabyab_2021_-_90th_Metropolitan_Theater_Anniversary_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "NCCA Public Affairs and Information Section",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ryan_Cayabyab_2021_-_90th_Metropolitan_Theater_Anniversary_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7383955",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ryan_Cayabyab",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "katy-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q82125": {
+      "qid": "Q82125",
+      "name": "Ole Olsen",
+      "enwiki": "Ole Olsen (comedian)",
+      "description": "American vaudevillian and comedian (1892-1963)",
+      "image": {
+        "commons_file": "Ole Olsen 1952.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ole_Olsen_1952.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "William Morris Agency (management)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ole_Olsen_1952.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q82125",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ole_Olsen_(comedian)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sons-o-fun",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

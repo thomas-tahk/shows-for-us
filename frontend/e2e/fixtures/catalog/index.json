@@ -3,7 +3,7 @@
     "generated_at": "2026-11-04T12:21:33.555Z",
     "mode": "offline-fixtures",
     "live": false,
-    "count": 9
+    "count": 10
   },
   "shows": [
     {
@@ -47,6 +47,15 @@
       "title": "Hair",
       "year": null,
       "creators": []
+    },
+    {
+      "slug": "in-the-heights",
+      "title": "In the Heights",
+      "year": "2005",
+      "creators": [
+        "Lin-Manuel Miranda",
+        "Quiara Alegría Hudes"
+      ]
     },
     {
       "slug": "old-title",

@@ -1,0 +1,294 @@
+{
+  "live": true,
+  "people": {
+    "Q1587936": {
+      "qid": "Q1587936",
+      "name": "Harvey Schmidt",
+      "enwiki": "Harvey Schmidt",
+      "description": "American composer for musical theatre and illustrator (1929–2018)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1587936",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harvey_Schmidt",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "110-in-the-shade",
+          "role": "composer"
+        },
+        {
+          "slug": "celebration",
+          "role": "composer"
+        },
+        {
+          "slug": "i-do-i-do",
+          "role": "composer"
+        },
+        {
+          "slug": "roadside",
+          "role": "composer"
+        },
+        {
+          "slug": "the-fantasticks",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q16781": {
+      "qid": "Q16781",
+      "name": "Jacky Cheung",
+      "enwiki": "Jacky Cheung",
+      "description": "Hong Kong singer and actor (born 1961)",
+      "image": {
+        "commons_file": "張學友 Jacky Cheung 2024.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%E5%BC%B5%E5%AD%B8%E5%8F%8B_Jacky_Cheung_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "am730",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E5%AD%B8%E5%8F%8B_Jacky_Cheung_2024.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16781",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jacky_Cheung",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "snow-wolf-lake",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q38082": {
+      "qid": "Q38082",
+      "name": "Lewis Carroll",
+      "enwiki": "Lewis Carroll",
+      "description": "British author and scholar (1832–1898)",
+      "image": {
+        "commons_file": "LewisCarrollSelfPhoto.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/LewisCarrollSelfPhoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Lewis Carroll",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:LewisCarrollSelfPhoto.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q38082",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lewis_Carroll",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "alice-in-wonderland",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q384004": {
+      "qid": "Q384004",
+      "name": "John Logan",
+      "enwiki": "John Logan (writer)",
+      "description": "American playwright and screenwriter (born 1961)",
+      "image": {
+        "commons_file": "John Logan headshot color 2009.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/John_Logan_headshot_color_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "John Logan",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Logan_headshot_color_2009.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q384004",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Logan_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-last-ship",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4722282": {
+      "qid": "Q4722282",
+      "name": "Alfred Baldwin Sloane",
+      "enwiki": "Alfred Baldwin Sloane",
+      "description": "American Broadway composer (1872-1925)",
+      "image": {
+        "commons_file": "A. Baldwin Sloane.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/A._Baldwin_Sloane.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:A._Baldwin_Sloane.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4722282",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alfred_Baldwin_Sloane",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "aunt-hannah",
+          "role": "composer"
+        },
+        {
+          "slug": "broadway-to-tokio",
+          "role": "composer"
+        },
+        {
+          "slug": "ladies-first",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q56158": {
+      "qid": "Q56158",
+      "name": "Georges Bizet",
+      "enwiki": "Georges Bizet",
+      "description": "French composer (1838–1875)",
+      "image": {
+        "commons_file": "Georges bizet.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Georges_bizet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Étienne Carjat",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Georges_bizet.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q56158",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Georges_Bizet",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carmen-jones",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5662077": {
+      "qid": "Q5662077",
+      "name": "Harold R. Atteridge",
+      "enwiki": "Harold Atteridge",
+      "description": "American composer, librettist and lyricist (1886–1938)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5662077",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harold_Atteridge",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-night-in-spain",
+          "role": "librettist"
+        },
+        {
+          "slug": "big-boy",
+          "role": "librettist"
+        },
+        {
+          "slug": "bombo",
+          "role": "librettist"
+        },
+        {
+          "slug": "bombo",
+          "role": "lyricist"
+        },
+        {
+          "slug": "make-it-snappy",
+          "role": "librettist"
+        },
+        {
+          "slug": "make-it-snappy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "robinson-crusoe-jr",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sinbad-1918-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "sinbad-1918-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-passing-show-of-1916",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-passing-show-of-1916",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-whirl-of-the-world",
+          "role": "lyricist"
+        },
+        {
+          "slug": "thumbs-up",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6162736": {
+      "qid": "Q6162736",
+      "name": "Jason Howland",
+      "enwiki": "Jason Howland",
+      "description": "Theatre playwright and composer",
+      "image": {
+        "commons_file": "Jason Howland 2024.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Jason_Howland_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "MTscholar",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jason_Howland_2024.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6162736",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jason_Howland",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "last-days-of-summer",
+          "role": "composer"
+        },
+        {
+          "slug": "little-women",
+          "role": "composer"
+        },
+        {
+          "slug": "paradise-square",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q73506": {
+      "qid": "Q73506",
+      "name": "Roddy Doyle",
+      "enwiki": "Roddy Doyle",
+      "description": "Irish author",
+      "image": {
+        "commons_file": "Roddy Doyle in the festival garden at Haus der Berliner Festspiele on September 14th 2015 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Roddy_Doyle_in_the_festival_garden_at_Haus_der_Berliner_Festspiele_on_September_14th_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Christoph Rieger",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roddy_Doyle_in_the_festival_garden_at_Haus_der_Berliner_Festspiele_on_September_14th_2015_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q73506",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roddy_Doyle",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-commitments",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7901284": {
+      "qid": "Q7901284",
+      "name": "Ursula Yovich",
+      "enwiki": "Ursula Yovich",
+      "description": "Australian actor-singer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7901284",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ursula_Yovich",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "barbara-and-the-camp-dogs",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

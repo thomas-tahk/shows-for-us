@@ -1,0 +1,273 @@
+{
+  "live": true,
+  "people": {
+    "Q1499487": {
+      "qid": "Q1499487",
+      "name": "Robert Blum",
+      "enwiki": null,
+      "description": "Swiss composer (1900-1994)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1499487",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "meine-schwester-und-ich",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q22328461": {
+      "qid": "Q22328461",
+      "name": "Wolfgang Böhmer",
+      "enwiki": null,
+      "description": "German composer",
+      "image": {
+        "commons_file": "Wolfgang boehmer copyright 2013 jordana schramm.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Wolfgang_boehmer_copyright_2013_jordana_schramm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Beethoven1959",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wolfgang_boehmer_copyright_2013_jordana_schramm.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22328461",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "leben-ohne-chris",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2903321": {
+      "qid": "Q2903321",
+      "name": "Bill Owen",
+      "enwiki": "Bill Owen (actor)",
+      "description": "British actor and songwriter (1914–1999)",
+      "image": {
+        "commons_file": "Holmfirth Sid's Cafe.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Holmfirth_Sid%27s_Cafe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Nigel Homer derivative work: Bob Castle (talk)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Holmfirth_Sid%27s_Cafe.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2903321",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bill_Owen_(actor)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-matchgirls",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-matchgirls",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q329897": {
+      "qid": "Q329897",
+      "name": "David Henry Hwang",
+      "enwiki": "David Henry Hwang",
+      "description": "American playwright",
+      "image": {
+        "commons_file": "David Henry Hwang.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/David_Henry_Hwang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "glenda liza reginaldo",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Henry_Hwang.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q329897",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Henry_Hwang",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "aida",
+          "role": "librettist"
+        },
+        {
+          "slug": "soft-power",
+          "role": "librettist"
+        },
+        {
+          "slug": "soft-power",
+          "role": "lyricist"
+        },
+        {
+          "slug": "tarzan",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q41555": {
+      "qid": "Q41555",
+      "name": "Jacques Offenbach",
+      "enwiki": "Jacques Offenbach",
+      "description": "German-born French composer (1819–1880)",
+      "image": {
+        "commons_file": "Jacques Offenbach by Félix Nadar (restored).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jacques_Offenbach_by_F%C3%A9lix_Nadar_%28restored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Nadar",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jacques_Offenbach_by_F%C3%A9lix_Nadar_(restored).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q41555",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jacques_Offenbach",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-game-of-love",
+          "role": "composer"
+        },
+        {
+          "slug": "the-happiest-girl-in-the-world",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5318139": {
+      "qid": "Q5318139",
+      "name": "Dwight Deere Wiman",
+      "enwiki": "Dwight Deere Wiman",
+      "description": "actor, playwright, director, Broadway producer (1895-1951)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5318139",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dwight_Deere_Wiman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-second-little-show",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6398536": {
+      "qid": "Q6398536",
+      "name": "Keythe Farley",
+      "enwiki": "Keythe Farley",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Keythe Farley 2018.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Keythe_Farley_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "VO Buzz Weekly",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Keythe_Farley_2018.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6398536",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Keythe_Farley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bat-boy-the-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6755342": {
+      "qid": "Q6755342",
+      "name": "Marc Acito",
+      "enwiki": "Marc Acito",
+      "description": "American novelist, humorist, screenwriter",
+      "image": {
+        "commons_file": "Marc Acito 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Marc_Acito_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Oregon Democrats",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Marc_Acito_2.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6755342",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marc_Acito",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "allegiance",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7167371": {
+      "qid": "Q7167371",
+      "name": "Percy Greenbank",
+      "enwiki": "Percy Greenbank",
+      "description": "British lyricist (1878-1968)",
+      "image": {
+        "commons_file": "Percy-Greenbank.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Percy-Greenbank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unknown",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Percy-Greenbank.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7167371",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Percy_Greenbank",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "houp-la",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-earl-and-the-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-orchid",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-spring-chicken",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q8017750": {
+      "qid": "Q8017750",
+      "name": "William Roos",
+      "enwiki": "William Roos (artist)",
+      "description": "British artist (1808-1878)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8017750",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Roos_(artist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "as-the-girls-go",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q8072229": {
+      "qid": "Q8072229",
+      "name": "Zina Goldrich",
+      "enwiki": "Zina Goldrich",
+      "description": "American composer",
+      "image": {
+        "commons_file": "4378 Zina Goldrich headshot (blue) Oct2020.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/4378_Zina_Goldrich_headshot_%28blue%29_Oct2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "EllieCal",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:4378_Zina_Goldrich_headshot_(blue)_Oct2020.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8072229",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Zina_Goldrich",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-edwina",
+          "role": "composer"
+        },
+        {
+          "slug": "junie-b-jones-the-musical",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

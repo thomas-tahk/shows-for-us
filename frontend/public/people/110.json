@@ -1,0 +1,176 @@
+{
+  "live": true,
+  "people": {
+    "Q131299520": {
+      "qid": "Q131299520",
+      "name": "Philippe Villar",
+      "enwiki": null,
+      "description": "French songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q131299520",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "magical-sentosa",
+          "role": "composer"
+        },
+        {
+          "slug": "magical-sentosa",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3038028": {
+      "qid": "Q3038028",
+      "name": "Douglas McGrath",
+      "enwiki": "Douglas McGrath",
+      "description": "American actor and director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3038028",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Douglas_McGrath",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "beautiful-the-carole-king-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3561551": {
+      "qid": "Q3561551",
+      "name": "Vivian Ellis",
+      "enwiki": "Vivian Ellis",
+      "description": "British musical composer (1903–1996)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3561551",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Vivian_Ellis",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bless-the-bride",
+          "role": "composer"
+        },
+        {
+          "slug": "the-co-optimists",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q443797": {
+      "qid": "Q443797",
+      "name": "Joan Littlewood",
+      "enwiki": "Joan Littlewood",
+      "description": "British theatre director and actress (1914-2002)",
+      "image": {
+        "commons_file": "Joan Littlewood and Theatre Royal.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Joan_Littlewood_and_Theatre_Royal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Stratfordeast",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Joan_Littlewood_and_Theatre_Royal.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q443797",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joan_Littlewood",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "oh-what-a-lovely-war",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q570352": {
+      "qid": "Q570352",
+      "name": "Al Kasha",
+      "enwiki": "Al Kasha",
+      "description": "American composer, songwriter, arranger and businessman (1937-2020)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q570352",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Al_Kasha",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "copperfield",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7150951": {
+      "qid": "Q7150951",
+      "name": "Paul Gordon",
+      "enwiki": "Paul Gordon (composer)",
+      "description": "American composer of popular songs and music for the theatre",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7150951",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Gordon_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jane-eyre",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7154472": {
+      "qid": "Q7154472",
+      "name": "Paul Woodfull",
+      "enwiki": "Paul Woodfull",
+      "description": "Irish entertainer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7154472",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Woodfull",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-keano",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7819959": {
+      "qid": "Q7819959",
+      "name": "Tommy Tycho",
+      "enwiki": "Tommy Tycho",
+      "description": "Australian musician (1928–2013)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7819959",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tommy_Tycho",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "when-we-are-married",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q862419": {
+      "qid": "Q862419",
+      "name": "Bill Russell",
+      "enwiki": "Bill Russell (lyricist)",
+      "description": "American Librettist and Lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q862419",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bill_Russell_(lyricist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "elegies-for-angels-punks-and-raging-queens",
+          "role": "librettist"
+        },
+        {
+          "slug": "elegies-for-angels-punks-and-raging-queens",
+          "role": "lyricist"
+        },
+        {
+          "slug": "side-show",
+          "role": "librettist"
+        },
+        {
+          "slug": "side-show",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

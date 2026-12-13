@@ -1,0 +1,250 @@
+{
+  "live": true,
+  "people": {
+    "Q210741": {
+      "qid": "Q210741",
+      "name": "Eric Idle",
+      "enwiki": "Eric Idle",
+      "description": "British comedian, actor and writer (born 1943)",
+      "image": {
+        "commons_file": "Eric Idle 2014.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Eric_Idle_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Eduardo Unda-Sanzana",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eric_Idle_2014.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q210741",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eric_Idle",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "spamalot",
+          "role": "librettist"
+        },
+        {
+          "slug": "spamalot",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3041892": {
+      "qid": "Q3041892",
+      "name": "Dwight Taylor",
+      "enwiki": "Dwight Taylor (writer)",
+      "description": "American author",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3041892",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dwight_Taylor_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gay-divorce",
+          "role": "librettist"
+        },
+        {
+          "slug": "out-of-this-world",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3339739": {
+      "qid": "Q3339739",
+      "name": "Nick Enright",
+      "enwiki": "Nick Enright",
+      "description": "writer (1950-2003)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3339739",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nick_Enright",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "summer-rain",
+          "role": "librettist"
+        },
+        {
+          "slug": "summer-rain",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-boy-from-oz",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q364143": {
+      "qid": "Q364143",
+      "name": "Burton Lane",
+      "enwiki": "Burton Lane",
+      "description": "American composer and lyricist (1912-1997)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q364143",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Burton_Lane",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carmelina",
+          "role": "composer"
+        },
+        {
+          "slug": "finian-s-rainbow",
+          "role": "composer"
+        },
+        {
+          "slug": "hold-on-to-your-hats",
+          "role": "composer"
+        },
+        {
+          "slug": "laffing-room-only",
+          "role": "composer"
+        },
+        {
+          "slug": "on-a-clear-day-you-can-see-forever",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q443509": {
+      "qid": "Q443509",
+      "name": "Les Reed",
+      "enwiki": "Les Reed (songwriter)",
+      "description": "British songwriter, arranger, musician and light-orchestra leader",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q443509",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Les_Reed_(songwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "beautiful-and-damned",
+          "role": "composer"
+        },
+        {
+          "slug": "beautiful-and-damned",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4679649": {
+      "qid": "Q4679649",
+      "name": "Adam Rapp",
+      "enwiki": "Adam Rapp",
+      "description": "American playwright, novelist and film director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4679649",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Adam_Rapp",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-outsiders",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q51078620": {
+      "qid": "Q51078620",
+      "name": "Margaret Martin",
+      "enwiki": "Margaret Martin (doctor of public health)",
+      "description": "writer and composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q51078620",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Margaret_Martin_(doctor_of_public_health)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gone-with-the-wind",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7287254": {
+      "qid": "Q7287254",
+      "name": "Ralph Blane",
+      "enwiki": "Ralph Blane",
+      "description": "American composer and lyricist (1914-1995)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7287254",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ralph_Blane",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "three-wishes-for-jamie",
+          "role": "composer"
+        },
+        {
+          "slug": "three-wishes-for-jamie",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q743229": {
+      "qid": "Q743229",
+      "name": "Johnny Burke",
+      "enwiki": "Johnny Burke (lyricist)",
+      "description": "American lyricist (1908-1964)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q743229",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Johnny_Burke_(lyricist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carnival-in-flanders",
+          "role": "lyricist"
+        },
+        {
+          "slug": "donnybrook",
+          "role": "composer"
+        },
+        {
+          "slug": "swinging-on-a-star",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q9141927": {
+      "qid": "Q9141927",
+      "name": "Agata Miklaszewska",
+      "enwiki": null,
+      "description": "Polish poet, librettist (b. 1950)",
+      "image": {
+        "commons_file": "Agata Miklaszewska, 2012 (cropped).JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Agata_Miklaszewska%2C_2012_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Daniel Kruczynski",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Agata_Miklaszewska,_2012_(cropped).JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q9141927",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "metro",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q920167": {
+      "qid": "Q920167",
+      "name": "George Fenton",
+      "enwiki": "George Fenton",
+      "description": "British film composer (1949–2026)",
+      "image": {
+        "commons_file": "George Fenton Allan Warren.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/George_Fenton_Allan_Warren.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Allan warren",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Fenton_Allan_Warren.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q920167",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Fenton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "mrs-henderson-presents",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "live": true,
+  "people": {
+    "Q1132960": {
+      "qid": "Q1132960",
+      "name": "Sidney Howard",
+      "enwiki": "Sidney Howard",
+      "description": "American playwright (1891–1939)",
+      "image": {
+        "commons_file": "Sidney Howard portrait.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sidney_Howard_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Muray",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sidney_Howard_portrait.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1132960",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sidney_Howard",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lute-song",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1256808": {
+      "qid": "Q1256808",
+      "name": "Edward Madden",
+      "enwiki": "Edward Madden (lyricist)",
+      "description": "American lyricist (1878–1952)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1256808",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edward_Madden_(lyricist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "la-belle-paree",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1806065": {
+      "qid": "Q1806065",
+      "name": "Larry Gelbart",
+      "enwiki": "Larry Gelbart",
+      "description": "American comedy writer and playwright (1928-2009)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1806065",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Larry_Gelbart",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-funny-thing-happened-on-the-way-to-the-forum",
+          "role": "librettist"
+        },
+        {
+          "slug": "city-of-angels",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-conquering-hero",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q180850": {
+      "qid": "Q180850",
+      "name": "Tom Jones",
+      "enwiki": "Tom Jones (singer)",
+      "description": "Welsh singer (born 1940)",
+      "image": {
+        "commons_file": "Sir Tom Jones at The Queen's Birthday Party (cropped-2).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Sir_Tom_Jones_at_The_Queen%27s_Birthday_Party_%28cropped-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Raph_PH",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Tom_Jones_at_The_Queen%27s_Birthday_Party_(cropped-2).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q180850",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_Jones_(singer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-game-of-love",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q195773": {
+      "qid": "Q195773",
+      "name": "Alexey Rybnikov",
+      "enwiki": "Alexey Rybnikov",
+      "description": "Soviet and Russian composer",
+      "image": {
+        "commons_file": "Mikhail Mishustin with Alexei Rybnikov (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Mikhail_Mishustin_with_Alexei_Rybnikov_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Правительство Российской Федерации",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mikhail_Mishustin_with_Alexei_Rybnikov_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q195773",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alexey_Rybnikov",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "juno-and-avos",
+          "role": "composer"
+        },
+        {
+          "slug": "the-star-and-death-of-joaquin-murieta",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q212719": {
+      "qid": "Q212719",
+      "name": "Wilfred Owen",
+      "enwiki": "Wilfred Owen",
+      "description": "English Skateboarder 1893-1918)",
+      "image": {
+        "commons_file": "Wilfred Owen plate from Poems (1920).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Wilfred_Owen_plate_from_Poems_%281920%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wilfred_Owen_plate_from_Poems_(1920).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q212719",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wilfred_Owen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bullets-and-daffodils",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q217280": {
+      "qid": "Q217280",
+      "name": "Joss Stone",
+      "enwiki": "Joss Stone",
+      "description": "English singer, songwriter, and actress (born 1987)",
+      "image": {
+        "commons_file": "Joss Stone (ZMF 2023) IMGP6369.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Joss_Stone_%28ZMF_2023%29_IMGP6369.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Ice Boy Tell",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Joss_Stone_(ZMF_2023)_IMGP6369.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q217280",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joss_Stone",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-time-traveller-s-wife",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q224941": {
+      "qid": "Q224941",
+      "name": "Edmund Eysler",
+      "enwiki": "Edmund Eysler",
+      "description": "Austrian composer (1874-1949)",
+      "image": {
+        "commons_file": "Edmund Eysler.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Edmund_Eysler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Edmund_Eysler.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q224941",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edmund_Eysler",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-blue-paradise",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q40026": {
+      "qid": "Q40026",
+      "name": "Sylvester Stallone",
+      "enwiki": "Sylvester Stallone",
+      "description": "American actor and filmmaker (born 1946)",
+      "image": {
+        "commons_file": "Sylvester Stallone Cannes 2019.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Sylvester_Stallone_Cannes_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Georges Biard",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sylvester_Stallone_Cannes_2019.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q40026",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sylvester_Stallone",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rocky-the-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6826428": {
+      "qid": "Q6826428",
+      "name": "Meyer Lutz",
+      "enwiki": "Meyer Lutz",
+      "description": "German-born English composer and conductor (1829–1903)",
+      "image": {
+        "commons_file": "MeyerLutzcrp.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/MeyerLutzcrp.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unknown",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:MeyerLutzcrp.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6826428",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Meyer_Lutz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carmen-up-to-data",
+          "role": "composer"
+        },
+        {
+          "slug": "cinder-ellen-up-too-late",
+          "role": "composer"
+        },
+        {
+          "slug": "faust-up-to-date",
+          "role": "composer"
+        },
+        {
+          "slug": "frankenstein-or-the-vampire-s-victim",
+          "role": "composer"
+        },
+        {
+          "slug": "galatea-or-pygmalion-reversed",
+          "role": "composer"
+        },
+        {
+          "slug": "little-jack-sheppard",
+          "role": "composer"
+        },
+        {
+          "slug": "miss-esmeralda",
+          "role": "composer"
+        },
+        {
+          "slug": "ruy-blas-and-the-blase-roue",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q70959": {
+      "qid": "Q70959",
+      "name": "Erik Charell",
+      "enwiki": "Erik Charell",
+      "description": "German actor (1894-1974)",
+      "image": {
+        "commons_file": "Bildnis eines jungen Mannes, Rudolf Levy, Thesing 276.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bildnis_eines_jungen_Mannes%2C_Rudolf_Levy%2C_Thesing_276.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Rudolf Levy",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bildnis_eines_jungen_Mannes,_Rudolf_Levy,_Thesing_276.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q70959",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Erik_Charell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "das-feuerwerk",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q710329": {
+      "qid": "Q710329",
+      "name": "Dale Wasserman",
+      "enwiki": "Dale Wasserman",
+      "description": "American playwright (1914–2008)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q710329",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dale_Wasserman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "man-of-la-mancha",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7327614": {
+      "qid": "Q7327614",
+      "name": "Richard Maltby, Jr.",
+      "enwiki": "Richard Maltby Jr.",
+      "description": "American theatre director and producer, lyricist, and screenwriter",
+      "image": {
+        "commons_file": "RichardMaltbyJr-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/RichardMaltbyJr-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:RichardMaltbyJr-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7327614",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Maltby_Jr.",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "baby",
+          "role": "lyricist"
+        },
+        {
+          "slug": "big",
+          "role": "lyricist"
+        },
+        {
+          "slug": "closer-than-ever",
+          "role": "lyricist"
+        },
+        {
+          "slug": "nick-nora",
+          "role": "lyricist"
+        },
+        {
+          "slug": "take-flight",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7495166": {
+      "qid": "Q7495166",
+      "name": "Sherman Edwards",
+      "enwiki": "Sherman Edwards",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7495166",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sherman_Edwards",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "1776",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7831748": {
+      "qid": "Q7831748",
+      "name": "Tracy Harvey",
+      "enwiki": "Tracy Harvey",
+      "description": "Australian comedian",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7831748",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tracy_Harvey",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "call-girl-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "call-girl-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "call-girl-the-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q9016424": {
+      "qid": "Q9016424",
+      "name": "Julian Bleach",
+      "enwiki": "Julian Bleach",
+      "description": "English actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q9016424",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Julian_Bleach",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shockheaded-peter",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q911566": {
+      "qid": "Q911566",
+      "name": "Harry Revel",
+      "enwiki": "Harry Revel",
+      "description": "British-American composer of musical theatre (1905-1958)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q911566",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Revel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "are-you-with-it",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

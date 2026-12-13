@@ -1,0 +1,309 @@
+{
+  "live": true,
+  "people": {
+    "Q1529199": {
+      "qid": "Q1529199",
+      "name": "Tad Mosel",
+      "enwiki": "Tad Mosel",
+      "description": "American playwright (1922–2008)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1529199",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tad_Mosel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "madame-aphrodite",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2065986": {
+      "qid": "Q2065986",
+      "name": "Leslie Stuart",
+      "enwiki": "Leslie Stuart",
+      "description": "British composer (1863–1928)",
+      "image": {
+        "commons_file": "Lesliestuart1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lesliestuart1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lesliestuart1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2065986",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leslie_Stuart",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "florodora",
+          "role": "composer"
+        },
+        {
+          "slug": "havana",
+          "role": "composer"
+        },
+        {
+          "slug": "the-belle-of-mayfair",
+          "role": "composer"
+        },
+        {
+          "slug": "the-slim-princess",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q317272": {
+      "qid": "Q317272",
+      "name": "Alan Menken",
+      "enwiki": "Alan Menken",
+      "description": "American composer (born 1949)",
+      "image": {
+        "commons_file": "Alan Menken 2013 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Alan_Menken_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Sarah Ackerman",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alan_Menken_2013_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q317272",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_Menken",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-bronx-tale",
+          "role": "composer"
+        },
+        {
+          "slug": "a-christmas-carol-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "aladdin-2011-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "aladdin-jr",
+          "role": "composer"
+        },
+        {
+          "slug": "beauty-and-the-beast",
+          "role": "composer"
+        },
+        {
+          "slug": "disney-s-aladdin-a-musical-spectacular",
+          "role": "composer"
+        },
+        {
+          "slug": "king-david",
+          "role": "composer"
+        },
+        {
+          "slug": "leap-of-faith",
+          "role": "composer"
+        },
+        {
+          "slug": "little-shop-of-horrors",
+          "role": "composer"
+        },
+        {
+          "slug": "newsies",
+          "role": "composer"
+        },
+        {
+          "slug": "on-the-record",
+          "role": "composer"
+        },
+        {
+          "slug": "sister-act",
+          "role": "composer"
+        },
+        {
+          "slug": "the-hunchback-of-notre-dame",
+          "role": "composer"
+        },
+        {
+          "slug": "the-little-mermaid",
+          "role": "composer"
+        },
+        {
+          "slug": "the-little-mermaid-jr",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4933272": {
+      "qid": "Q4933272",
+      "name": "Bob Martin",
+      "enwiki": "Bob Martin (comedian)",
+      "description": "comedian",
+      "image": {
+        "commons_file": "Martin, Bob (2006).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Martin%2C_Bob_%282006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Michael Schamis from New York, NY, USA",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Martin,_Bob_(2006).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4933272",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Martin_(comedian)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "elf",
+          "role": "librettist"
+        },
+        {
+          "slug": "minsky-s",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-drowsy-chaperone",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4964045": {
+      "qid": "Q4964045",
+      "name": "Brian Hill",
+      "enwiki": "Brian Hill (author)",
+      "description": "actor, director and writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4964045",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brian_Hill_(author)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-story-of-my-life",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6535975": {
+      "qid": "Q6535975",
+      "name": "Lew Fields",
+      "enwiki": "Lew Fields",
+      "description": "American actor, comedian, vaudeville star, theatre manager, and producer (1867-1941)",
+      "image": {
+        "commons_file": "Lew Fields 001.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lew_Fields_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "AnonymousUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lew_Fields_001.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6535975",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lew_Fields",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "poor-little-ritz-girl",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q712055": {
+      "qid": "Q712055",
+      "name": "Arthur Wimperis",
+      "enwiki": "Arthur Wimperis",
+      "description": "English dramatist and screenwriter (1874-1953)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q712055",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Wimperis",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-gay-gordons",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7146510": {
+      "qid": "Q7146510",
+      "name": "Patrick Flynn",
+      "enwiki": "Patrick Flynn (composer)",
+      "description": "American composer (1936-2008)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7146510",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Patrick_Flynn_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lasseter",
+          "role": "composer"
+        },
+        {
+          "slug": "ned-kelly",
+          "role": "composer"
+        },
+        {
+          "slug": "the-james-dossier",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7612051": {
+      "qid": "Q7612051",
+      "name": "Steve Brown",
+      "enwiki": "Steve Brown (composer)",
+      "description": "British composer (1954–2024)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7612051",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Steve_Brown_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-can-t-sing",
+          "role": "composer"
+        },
+        {
+          "slug": "tony-the-tony-blair-rock-opera",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q8002873": {
+      "qid": "Q8002873",
+      "name": "Will Holt",
+      "enwiki": "Will Holt",
+      "description": "American singer, songwriter, librettist and lyricist (1929-2015)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8002873",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Will_Holt",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "come-summer",
+          "role": "librettist"
+        },
+        {
+          "slug": "come-summer",
+          "role": "lyricist"
+        },
+        {
+          "slug": "me-and-bessie",
+          "role": "librettist"
+        },
+        {
+          "slug": "music-is",
+          "role": "lyricist"
+        },
+        {
+          "slug": "over-here",
+          "role": "librettist"
+        },
+        {
+          "slug": "platinum",
+          "role": "librettist"
+        },
+        {
+          "slug": "platinum",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-me-nobody-knows",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

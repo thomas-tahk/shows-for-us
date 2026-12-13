@@ -1,0 +1,202 @@
+{
+  "live": true,
+  "people": {
+    "Q1444457": {
+      "qid": "Q1444457",
+      "name": "Frank Wildhorn",
+      "enwiki": "Frank Wildhorn",
+      "description": "American composer (born 1958)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1444457",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frank_Wildhorn",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "artus-excalibur",
+          "role": "composer"
+        },
+        {
+          "slug": "bonnie-clyde",
+          "role": "composer"
+        },
+        {
+          "slug": "camille-claudel",
+          "role": "composer"
+        },
+        {
+          "slug": "carmen",
+          "role": "composer"
+        },
+        {
+          "slug": "cyrano-de-bergerac",
+          "role": "composer"
+        },
+        {
+          "slug": "death-note-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "dracula-the-musical-q1254418",
+          "role": "composer"
+        },
+        {
+          "slug": "jekyll-hyde",
+          "role": "composer"
+        },
+        {
+          "slug": "never-say-goodbye",
+          "role": "composer"
+        },
+        {
+          "slug": "rudolf",
+          "role": "composer"
+        },
+        {
+          "slug": "svengali",
+          "role": "composer"
+        },
+        {
+          "slug": "the-civil-war",
+          "role": "composer"
+        },
+        {
+          "slug": "the-count-of-monte-cristo-wildhorn-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "the-scarlet-pimpernel",
+          "role": "composer"
+        },
+        {
+          "slug": "waiting-for-the-moon",
+          "role": "composer"
+        },
+        {
+          "slug": "wonderland",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2452637": {
+      "qid": "Q2452637",
+      "name": "Jack Lawrence",
+      "enwiki": "Jack Lawrence (songwriter)",
+      "description": "American songwriter (1912-2009)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2452637",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jack_Lawrence_(songwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-had-a-ball",
+          "role": "composer"
+        },
+        {
+          "slug": "i-had-a-ball",
+          "role": "lyricist"
+        },
+        {
+          "slug": "on-the-record",
+          "role": "composer"
+        },
+        {
+          "slug": "on-the-record",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2756975": {
+      "qid": "Q2756975",
+      "name": "Harry Tierney",
+      "enwiki": "Harry Tierney",
+      "description": "American musical theatre composer (1890–1965)",
+      "image": {
+        "commons_file": "Harry Austin Tierney (1890–1965).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Harry_Austin_Tierney_%281890%E2%80%931965%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harry_Austin_Tierney_(1890%E2%80%931965).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2756975",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Tierney",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "irene",
+          "role": "composer"
+        },
+        {
+          "slug": "kid-boots",
+          "role": "composer"
+        },
+        {
+          "slug": "rio-rita",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4892819": {
+      "qid": "Q4892819",
+      "name": "Bernadette Strachan",
+      "enwiki": "Bernadette Strachan",
+      "description": "English writer",
+      "image": {
+        "commons_file": "Bernadette Strachan, Bexhill, England.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Bernadette_Strachan%2C_Bexhill%2C_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Misterrandaculous",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bernadette_Strachan,_Bexhill,_England.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4892819",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bernadette_Strachan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "next-door-s-baby",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6199569": {
+      "qid": "Q6199569",
+      "name": "Jimmy Bancks",
+      "enwiki": "Jimmy Bancks",
+      "description": "cartoonist",
+      "image": {
+        "commons_file": "Jimmy Bancks October 1942.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Jimmy_Bancks_October_1942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Ivan, Pix magazine photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jimmy_Bancks_October_1942.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6199569",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jimmy_Bancks",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "blue-mountain-melody",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6302321": {
+      "qid": "Q6302321",
+      "name": "Judd Woldin",
+      "enwiki": "Judd Woldin",
+      "description": "American composer (1925–2011)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6302321",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Judd_Woldin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "raisin",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

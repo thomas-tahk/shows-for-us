@@ -1,0 +1,314 @@
+{
+  "live": true,
+  "people": {
+    "Q16194364": {
+      "qid": "Q16194364",
+      "name": "Jeanine Tesori",
+      "enwiki": "Jeanine Tesori",
+      "description": "American composer and musical arranger (born 1961)",
+      "image": {
+        "commons_file": "Jeanine tesori 2023 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Jeanine_tesori_2023_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "The Tony Awards",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jeanine_tesori_2023_1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16194364",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jeanine_Tesori",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "caroline-or-change",
+          "role": "composer"
+        },
+        {
+          "slug": "fun-home",
+          "role": "composer"
+        },
+        {
+          "slug": "kimberly-akimbo",
+          "role": "composer"
+        },
+        {
+          "slug": "shrek-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "soft-power",
+          "role": "composer"
+        },
+        {
+          "slug": "soft-power",
+          "role": "lyricist"
+        },
+        {
+          "slug": "thoroughly-modern-millie",
+          "role": "composer"
+        },
+        {
+          "slug": "violet",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q17306162": {
+      "qid": "Q17306162",
+      "name": "Carson Kreitzer",
+      "enwiki": "Carson Kreitzer",
+      "description": "American playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17306162",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Carson_Kreitzer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lempicka",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q187192": {
+      "qid": "Q187192",
+      "name": "Erik Satie",
+      "enwiki": "Erik Satie",
+      "description": "French composer and pianist (1866-1925)",
+      "image": {
+        "commons_file": "Satie-erik-4ff9d0bde1749.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Satie-erik-4ff9d0bde1749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Sonia y natalia",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Satie-erik-4ff9d0bde1749.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q187192",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Erik_Satie",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "le-piege-de-meduse",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3012316": {
+      "qid": "Q3012316",
+      "name": "Chip Rosenbloom",
+      "enwiki": "Chip Rosenbloom",
+      "description": "American filmmaker",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3012316",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chip_Rosenbloom",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bronco-billy-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q370916": {
+      "qid": "Q370916",
+      "name": "Percy Wenrich",
+      "enwiki": "Percy Wenrich",
+      "description": "American composer of ragtime and popular music (1887–1952)",
+      "image": {
+        "commons_file": "Percy Wenrich.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Percy_Wenrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Percy_Wenrich.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q370916",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Percy_Wenrich",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "castles-in-the-air",
+          "role": "composer"
+        },
+        {
+          "slug": "the-crinoline-girl",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q387110": {
+      "qid": "Q387110",
+      "name": "Paul Girard Smith",
+      "enwiki": "Paul Gerard Smith",
+      "description": "American screenwriter (1894-1968)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q387110",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Gerard_Smith",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "funny-face",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4717890": {
+      "qid": "Q4717890",
+      "name": "Alex Timbers",
+      "enwiki": "Alex Timbers",
+      "description": "American theatre director",
+      "image": {
+        "commons_file": "AlexTimbers-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/AlexTimbers-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AlexTimbers-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4717890",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alex_Timbers",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bloody-bloody-andrew-jackson",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q48363": {
+      "qid": "Q48363",
+      "name": "Rudolf Friml",
+      "enwiki": "Rudolf Friml",
+      "description": "Czech composer (1879–1972)",
+      "image": {
+        "commons_file": "Rudolf Friml 1905 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Rudolf_Friml_1905_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "AnonymousUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rudolf_Friml_1905_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q48363",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rudolf_Friml",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sometime",
+          "role": "composer"
+        },
+        {
+          "slug": "the-blue-kitten",
+          "role": "composer"
+        },
+        {
+          "slug": "the-three-musketeers",
+          "role": "composer"
+        },
+        {
+          "slug": "the-wild-rose-1926-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5246414": {
+      "qid": "Q5246414",
+      "name": "Dean Pitchford",
+      "enwiki": "Dean Pitchford",
+      "description": "American songwriter, screenwriter, director, actor, and novelist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5246414",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dean_Pitchford",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carrie",
+          "role": "lyricist"
+        },
+        {
+          "slug": "footloose",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5524378": {
+      "qid": "Q5524378",
+      "name": "Garth Porter",
+      "enwiki": "Garth Porter",
+      "description": "New Zealand-born Australian musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5524378",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Garth_Porter",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-man-from-snowy-river-arena-spectacular",
+          "role": "composer"
+        },
+        {
+          "slug": "the-man-from-snowy-river-arena-spectacular",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6904678": {
+      "qid": "Q6904678",
+      "name": "Monte Carlo",
+      "enwiki": "Monte Carlo (composer)",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6904678",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Monte_Carlo_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "tangerine",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7342473": {
+      "qid": "Q7342473",
+      "name": "Robert Brustein",
+      "enwiki": "Robert Brustein",
+      "description": "American writer (1927–2023)",
+      "image": {
+        "commons_file": "Robert Brustein is the first of the honorees to enter the East Room. (5492100421) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Robert_Brustein_is_the_first_of_the_honorees_to_enter_the_East_Room._%285492100421%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Medill DC",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Brustein_is_the_first_of_the_honorees_to_enter_the_East_Room._(5492100421)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7342473",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Brustein",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shlemiel-the-first",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7347272": {
+      "qid": "Q7347272",
+      "name": "Robert Madge",
+      "enwiki": "Robert Madge (actor)",
+      "description": "British stage and television actor",
+      "image": {
+        "commons_file": "Rob Madge - April 2023 cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Rob_Madge_-_April_2023_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "HAMZJAHANZEB",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rob_Madge_-_April_2023_cropped.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7347272",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Madge_(actor)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bank-of-dave-the-musical",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

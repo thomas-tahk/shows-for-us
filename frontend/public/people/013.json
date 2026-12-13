@@ -1,0 +1,260 @@
+{
+  "live": true,
+  "people": {
+    "Q1260972": {
+      "qid": "Q1260972",
+      "name": "Al Sherman",
+      "enwiki": "Al Sherman",
+      "description": "Russian-American songwriter and composer (1897-1973)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1260972",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Al_Sherman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-spoonful-of-sherman",
+          "role": "composer"
+        },
+        {
+          "slug": "a-spoonful-of-sherman",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q160433": {
+      "qid": "Q160433",
+      "name": "Gilbert Bécaud",
+      "enwiki": "Gilbert Bécaud",
+      "description": "French singer, composer, pianist and actor (1927–2001)",
+      "image": {
+        "commons_file": "Becaud-Rome-1958.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Becaud-Rome-1958.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Licio D'Aloisio / Reporters Associati & Archivi / Mondadori",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Becaud-Rome-1958.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q160433",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gilbert_B%C3%A9caud",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "roza",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q23527": {
+      "qid": "Q23527",
+      "name": "Tim Minchin",
+      "enwiki": "Tim Minchin",
+      "description": "British-Australian comedian, actor and musician (born 1975)",
+      "image": {
+        "commons_file": "Reason Rally DC 2012 (6871712316) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Reason_Rally_DC_2012_%286871712316%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "S Pakhrin from DC, USA",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Reason_Rally_DC_2012_(6871712316)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q23527",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tim_Minchin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "groundhog-day",
+          "role": "composer"
+        },
+        {
+          "slug": "matilda-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2824007": {
+      "qid": "Q2824007",
+      "name": "Adam Schlesinger",
+      "enwiki": "Adam Schlesinger",
+      "description": "American musician (1967–2020)",
+      "image": {
+        "commons_file": "Adam-Schlesinger-(in-Tinted-Windows).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Adam-Schlesinger-%28in-Tinted-Windows%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Tinted-Windows-Black-Cat-(2nd).jpg: Claire Powers from Fairfax, VA, USA derivative work: Cousin Kevin (talk)",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adam-Schlesinger-(in-Tinted-Windows).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2824007",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Adam_Schlesinger",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cry-baby",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q328637": {
+      "qid": "Q328637",
+      "name": "Billy Goldenberg",
+      "enwiki": "Billy Goldenberg",
+      "description": "American composer and songwriter (1936-2020)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q328637",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Billy_Goldenberg",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ballroom",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q41408": {
+      "qid": "Q41408",
+      "name": "Federico García Lorca",
+      "enwiki": "Federico García Lorca",
+      "description": "Spanish poet, dramatist and prose writer (1898–1936)",
+      "image": {
+        "commons_file": "Federico García Lorca. Huerta de San Vicente, Granada.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Federico_Garc%C3%ADa_Lorca._Huerta_de_San_Vicente%2C_Granada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "AnonymousUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Federico_Garc%C3%ADa_Lorca._Huerta_de_San_Vicente,_Granada.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q41408",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Federico_Garc%C3%ADa_Lorca",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bernarda-alba",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6834631": {
+      "qid": "Q6834631",
+      "name": "Michael Stewart",
+      "enwiki": "Michael Stewart (playwright)",
+      "description": "American playwright (1924-1987)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6834631",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Stewart_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "42nd-street",
+          "role": "librettist"
+        },
+        {
+          "slug": "barnum",
+          "role": "lyricist"
+        },
+        {
+          "slug": "bring-back-birdie",
+          "role": "librettist"
+        },
+        {
+          "slug": "bye-bye-birdie",
+          "role": "librettist"
+        },
+        {
+          "slug": "carnival",
+          "role": "librettist"
+        },
+        {
+          "slug": "george-m",
+          "role": "librettist"
+        },
+        {
+          "slug": "harrigan-n-hart",
+          "role": "librettist"
+        },
+        {
+          "slug": "hello-dolly",
+          "role": "librettist"
+        },
+        {
+          "slug": "i-love-my-wife",
+          "role": "lyricist"
+        },
+        {
+          "slug": "mack-and-mabel",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-grand-tour",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7331368": {
+      "qid": "Q7331368",
+      "name": "Rick Elice",
+      "enwiki": "Rick Elice",
+      "description": "writer and stage actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7331368",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rick_Elice",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-cher-show",
+          "role": "librettist"
+        },
+        {
+          "slug": "water-for-elephants",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7615646": {
+      "qid": "Q7615646",
+      "name": "Stew",
+      "enwiki": "Stew (musician)",
+      "description": "American singer-songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7615646",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stew_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "passing-strange-disambiguation",
+          "role": "composer"
+        },
+        {
+          "slug": "passing-strange-disambiguation",
+          "role": "librettist"
+        },
+        {
+          "slug": "passing-strange-disambiguation",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7615848": {
+      "qid": "Q7615848",
+      "name": "Stewart Lee",
+      "enwiki": "Stewart Lee",
+      "description": "English stand-up comedian, writer, director and musician",
+      "image": {
+        "commons_file": "StewartLee.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/StewartLee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Paul Christopher",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:StewartLee.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7615848",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stewart_Lee",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jerry-springer-the-opera",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

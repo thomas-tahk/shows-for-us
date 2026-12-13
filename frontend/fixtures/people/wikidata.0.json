@@ -1,0 +1,90 @@
+{
+  "head": {
+    "vars": [
+      "item",
+      "itemLabel",
+      "itemDescription",
+      "img",
+      "enwiki"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7271638"
+        },
+        "enwiki": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Quiara Alegría Hudes"
+        },
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Meet%20Quiara%20Alegr%C3%ADa%20Hudes%20with%20her%20new%20book%2C%20My%20Broken%20Language%2015m.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Quiara Alegría Hudes"
+        },
+        "itemDescription": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "American playwright and composer"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q152505"
+        },
+        "enwiki": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Leonard Bernstein"
+        },
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%20by%20Jack%20Mitchell%20%28high%20quality%29.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Leonard Bernstein"
+        },
+        "itemDescription": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "American conductor and composer (1918–1990)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1646482"
+        },
+        "enwiki": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Lin-Manuel Miranda"
+        },
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Lin-Manuel%20Miranda%20%26%20James%20McAvoy%20%2848383681926%29%20%28cropped%29.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Lin-Manuel Miranda"
+        },
+        "itemDescription": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "American songwriter and composer (born 1980)"
+        }
+      }
+    ]
+  }
+}

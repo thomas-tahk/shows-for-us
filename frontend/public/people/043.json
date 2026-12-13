@@ -1,0 +1,280 @@
+{
+  "live": true,
+  "people": {
+    "Q106878719": {
+      "qid": "Q106878719",
+      "name": "Luke Di Somma",
+      "enwiki": "Luke Di Somma",
+      "description": "New Zealand musical theatre composer, lyricist, musical director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q106878719",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Luke_Di_Somma",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "that-bloody-woman",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q111844381": {
+      "qid": "Q111844381",
+      "name": "Michael Barnard",
+      "enwiki": null,
+      "description": "American theatre producer and director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q111844381",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "americano",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1282769": {
+      "qid": "Q1282769",
+      "name": "Jonathan Harvey",
+      "enwiki": "Jonathan Harvey (playwright)",
+      "description": "British playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1282769",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jonathan_Harvey_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "closer-to-heaven",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q129933806": {
+      "qid": "Q129933806",
+      "name": "Joseph Zellnik",
+      "enwiki": null,
+      "description": "American composer, lyricist, librettist, and graphic artist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q129933806",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "yank",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1666": {
+      "qid": "Q1666",
+      "name": "Jacques Brel",
+      "enwiki": "Jacques Brel",
+      "description": "Belgian singer (1929–1978)",
+      "image": {
+        "commons_file": "Jacques Brel (1962).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Jacques_Brel_%281962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Jack de Nijs for Anefo",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jacques_Brel_(1962).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1666",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jacques_Brel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jacques-brel-is-alive-and-well-and-living-in-paris",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q327032": {
+      "qid": "Q327032",
+      "name": "Alan Beverley Cross",
+      "enwiki": "Beverley Cross",
+      "description": "British screenwriter (1931-1998)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q327032",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Beverley_Cross",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "half-a-sixpence",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3403159": {
+      "qid": "Q3403159",
+      "name": "Leslie Thomas",
+      "enwiki": "Leslie Thomas",
+      "description": "Welsh writer who wrote in English",
+      "image": {
+        "commons_file": "Leslie Thomas, John Kirkham, Henry Buckton 50796451733) (Thomas cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Leslie_Thomas%2C_John_Kirkham%2C_Henry_Buckton_50796451733%29_%28Thomas_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Henry Buckton",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Leslie_Thomas,_John_Kirkham,_Henry_Buckton_50796451733)_(Thomas_cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3403159",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leslie_Thomas",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-likes-of-us",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q47871": {
+      "qid": "Q47871",
+      "name": "Green Day",
+      "enwiki": "Green Day",
+      "description": "American musical group; rock band",
+      "image": {
+        "commons_file": "Green Day - Hella Mega Tour - August 10, 2021.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Green_Day_-_Hella_Mega_Tour_-_August_10%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "ECarterSterling",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Green_Day_-_Hella_Mega_Tour_-_August_10,_2021.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47871",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Green_Day",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "american-idiot",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4795301": {
+      "qid": "Q4795301",
+      "name": "Arnold Weinstein",
+      "enwiki": "Arnold Weinstein",
+      "description": "American librettist (1927-2005)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4795301",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arnold_Weinstein",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shlemiel-the-first",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5129943": {
+      "qid": "Q5129943",
+      "name": "Clay Meredith Greene",
+      "enwiki": "Clay M. Greene",
+      "description": "American playwright (1850-1933)",
+      "image": {
+        "commons_file": "Clay M. Greene.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Clay_M._Greene.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "White (?)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Clay_M._Greene.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5129943",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Clay_M._Greene",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "blue-beard-jr",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q52084170": {
+      "qid": "Q52084170",
+      "name": "Thomas J. Gray",
+      "enwiki": null,
+      "description": "American writer and lyricist (1888-1924)",
+      "image": {
+        "commons_file": "Thomas J Gray 001.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Thomas_J_Gray_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "White NY",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_J_Gray_001.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q52084170",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "town-topics",
+          "role": "librettist"
+        },
+        {
+          "slug": "town-topics",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7324038": {
+      "qid": "Q7324038",
+      "name": "Richard Bean",
+      "enwiki": "Richard Bean",
+      "description": "English playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7324038",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Bean",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "made-in-dagenham",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7329446": {
+      "qid": "Q7329446",
+      "name": "Richard Thomas",
+      "enwiki": "Richard Thomas (musician)",
+      "description": "British musician, writer, and comedy actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7329446",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Thomas_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jerry-springer-the-opera",
+          "role": "composer"
+        },
+        {
+          "slug": "jerry-springer-the-opera",
+          "role": "librettist"
+        },
+        {
+          "slug": "jerry-springer-the-opera",
+          "role": "lyricist"
+        },
+        {
+          "slug": "made-in-dagenham",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7817640": {
+      "qid": "Q7817640",
+      "name": "Tom Snow",
+      "enwiki": "Tom Snow",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7817640",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_Snow",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "footloose",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}
