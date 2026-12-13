@@ -5,7 +5,7 @@ import { useCatalogIndex } from '../data/useCatalogIndex'
 
 const OPEN_DELAY_MS = 150
 const CLOSE_DELAY_MS = 200
-const linkClass = 'text-amber-400 underline hover:no-underline'
+const linkClass = 'text-amber-400 underline [@media(hover:hover)]:hover:no-underline'
 
 function useOpenState() {
   const [open, setOpen] = useState(false)

@@ -27,9 +27,9 @@ function PhotoCredits({ photos }: { photos: CastPhoto[] }) {
       {photos.map((p, i) => (
         <span key={p.sourceUrl}>
           {i > 0 && '; '}
-          <a href={p.sourceUrl} className="text-amber-400 underline hover:no-underline">{p.author}</a>
+          <a href={p.sourceUrl} className="text-amber-400 underline [@media(hover:hover)]:hover:no-underline">{p.author}</a>
           {', '}
-          {p.licenseUrl ? <a href={p.licenseUrl} className="text-amber-400 underline hover:no-underline">{p.license}</a> : p.license}
+          {p.licenseUrl ? <a href={p.licenseUrl} className="text-amber-400 underline [@media(hover:hover)]:hover:no-underline">{p.license}</a> : p.license}
           {', Wikimedia Commons'}
         </span>
       ))}

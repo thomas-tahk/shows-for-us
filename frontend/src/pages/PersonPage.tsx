@@ -13,7 +13,7 @@ import Section from '../components/show/Section'
 import NotFoundPage from './NotFoundPage'
 
 const QID_RE = /^Q[1-9]\d*$/
-const link = 'text-amber-400 underline hover:no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400'
+const link = 'text-amber-400 underline [@media(hover:hover)]:hover:no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400'
 const buttonClass =
   'mt-4 inline-flex min-h-11 items-center rounded-lg bg-amber-400 px-5 font-semibold text-neutral-950 hover:bg-amber-300'
 
@@ -40,7 +40,7 @@ function LoadedPerson({ qid }: { qid: string }) {
   return (
     <main className="mx-auto max-w-4xl px-4 py-12">
       <h1 className="text-3xl font-bold text-white">Couldn&apos;t load this page</h1>
-      <p role="alert" className="mt-2 text-neutral-300">This page didn&apos;t load. Check your connection.</p>
+      <p role="alert" className="mt-2 text-neutral-300">Check your connection and try again.</p>
       <button type="button" onClick={retry} className={buttonClass}>Try again</button>
     </main>
   )

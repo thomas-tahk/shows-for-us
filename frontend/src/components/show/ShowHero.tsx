@@ -138,7 +138,10 @@ export function HeroSkeleton({ compact }: { compact?: boolean }) {
   return (
     <header data-hero="skeleton" aria-busy="true" className={HEADER}>
       <div className={BAND(compact)}>
-        <div className="h-full w-full" style={{ backgroundImage: SPOTLIGHT, backgroundColor: 'var(--hero-deep)' }} />
+        <div aria-hidden="true" className="absolute inset-x-0 -top-1/3 bottom-0" data-parallax-skeleton>
+          <div className="h-full w-full" style={{ backgroundImage: SPOTLIGHT, backgroundColor: 'var(--hero-deep)' }} />
+        </div>
+        <div aria-hidden className="hero-scrim absolute inset-0" />
       </div>
       <div className={STACK(compact)}>
         {compact ? (

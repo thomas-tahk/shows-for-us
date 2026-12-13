@@ -68,7 +68,7 @@ for (const width of [390, 1280]) test(`a failed load shows an error and Try agai
   await page.route('**/people/109.json', route => (fail ? route.fulfill({ status: 500, body: 'x' }) : route.fallback()))
   await page.goto('/person/Q1646482/lin-manuel-miranda')
   await expect(page.getByRole('heading', { name: "Couldn't load this page" })).toBeVisible()
-  await expect(page.getByRole('alert')).toHaveText("This page didn't load. Check your connection.")
+  await expect(page.getByRole('alert')).toHaveText('Check your connection and try again.')
   await page.screenshot({ path: `verify-screenshots/person-error-${width}.png` })
   fail = false
   await page.getByRole('button', { name: 'Try again' }).click()
@@ -88,6 +88,23 @@ for (const width of [390, 1280]) test(`loading state shows while the shard is in
   await page.screenshot({ path: `verify-screenshots/person-loading-${width}.png` })
   release()
   await expect(page.getByRole('heading', { level: 1, name: 'Lin-Manuel Miranda' })).toBeVisible()
+})
+
+test('the loading skeleton and the loaded hero share one backdrop', async ({ page }) => {
+  let release = () => {}
+  const gate = new Promise<void>(r => (release = r))
+  await page.route('**/people/109.json', async route => {
+    await gate
+    await route.fallback()
+  })
+  await page.setViewportSize({ width: 1280, height: 800 })
+  await page.goto('/person/Q1646482/lin-manuel-miranda')
+  const backdrop = `(() => { const el = document.querySelector('header[data-hero] .hero-scrim').previousElementSibling.firstElementChild; return getComputedStyle(el).backgroundImage })()`
+  await expect(page.locator('header[data-hero="skeleton"]')).toBeVisible()
+  const loading = await page.evaluate(backdrop)
+  release()
+  await expect(page.getByRole('heading', { level: 1, name: 'Lin-Manuel Miranda' })).toBeVisible()
+  expect(await page.evaluate(backdrop)).toBe(loading)
 })
 
 test('a 404 thumbnail falls back to the original image', async ({ page }) => {
