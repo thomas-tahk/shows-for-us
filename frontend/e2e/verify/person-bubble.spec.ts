@@ -12,9 +12,9 @@ const touch = () => test.info().project.use.hasTouch
 test.beforeEach(async ({ page }) => {
   for (const host of ['upload', 'thumb']) await page.route(`https://${host}.wikimedia.org/**`, r => r.fulfill(IMAGE_STUB))
   await page.route('https://www.wikidata.org/**', r =>
-    r.fulfill({ json: { entities: { Q449002: { sitelinks: { enwiki: { title: 'Jonathan Larson' } }, descriptions: { en: { value: 'American composer' } } } } } }))
+    r.fulfill({ json: { entities: { Q943914: { sitelinks: { enwiki: { title: 'Howard Goodall' } }, descriptions: { en: { value: 'British composer' } } } } } }))
   await page.route('https://en.wikipedia.org/api/**', r =>
-    r.fulfill({ json: { title: 'Jonathan Larson', extract: 'Jonathan Larson was an American composer and playwright. He wrote Rent.', content_urls: { desktop: { page: 'https://en.wikipedia.org/wiki/Jonathan_Larson' } } } }))
+    r.fulfill({ json: { title: 'Howard Goodall', extract: 'Howard Goodall is a British composer. He wrote Love Story.', content_urls: { desktop: { page: 'https://en.wikipedia.org/wiki/Howard_Goodall' } } } }))
 })
 
 async function shoot(page: Page, name: string) {
@@ -52,9 +52,9 @@ test('bubble: tap/hover Miranda shows photo, curated sentence, its source link, 
 })
 
 test('bubble: person without a curated file shows "From Wikipedia"', async ({ page }) => {
-  const bubble = await openBubble(page, 'rent', 'Jonathan Larson')
+  const bubble = await openBubble(page, 'love-story', 'Howard Goodall')
   await expect(bubble.getByText('From Wikipedia')).toBeVisible()
-  await expect(bubble.getByText(/He wrote Rent\./)).toBeVisible()
+  await expect(bubble.getByText(/He wrote Love Story\./)).toBeVisible()
   await expect(bubble.getByRole('link', { name: 'Full page' })).toBeVisible()
   expect(await page.evaluate(`document.scrollingElement.scrollWidth <= window.innerWidth`)).toBe(true)
   await shoot(page, 'bubble-fallback')
