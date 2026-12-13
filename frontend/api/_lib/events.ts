@@ -114,8 +114,26 @@ export async function handleEvents(slug: string | null, deps: EventsDeps): Promi
   if (!deps.apiKey) {
     return json({ events: [], reason: 'Ticketmaster is not configured (no API key)' }, 200)
   }
+  try {
+    return json({ events: await fetchShowEvents(keyword, deps, deps.apiKey) }, 200, true)
+  } catch (e) {
+    if (e instanceof UpstreamError) return json(e.body, 502)
+    throw e
+  }
+}
+
+class UpstreamError extends Error {
+  body: Record<string, unknown>
+  constructor(body: Record<string, unknown>) {
+    super(String(body.error))
+    this.body = body
+  }
+}
+
+/** One Ticketmaster Discovery lookup for a show keyword. Throws UpstreamError on any upstream failure. */
+async function fetchShowEvents(keyword: string, deps: EventsDeps, apiKey: string): Promise<ShowEvent[]> {
   const params = new URLSearchParams({
-    apikey: deps.apiKey,
+    apikey: apiKey,
     keyword,
     classificationName: 'Theatre',
     countryCode: 'US',
@@ -127,16 +145,74 @@ export async function handleEvents(slug: string | null, deps: EventsDeps): Promi
   try {
     res = await deps.fetch(`${DISCOVERY_URL}?${params}`)
   } catch {
-    return json({ error: 'Ticketmaster request failed' }, 502)
+    throw new UpstreamError({ error: 'Ticketmaster request failed' })
   }
   if (!res.ok) {
-    return json({ error: 'Ticketmaster returned an error', upstreamStatus: res.status }, 502)
+    throw new UpstreamError({ error: 'Ticketmaster returned an error', upstreamStatus: res.status })
   }
   let body: unknown
   try {
     body = await res.json()
   } catch {
-    return json({ error: 'Ticketmaster returned an unreadable response' }, 502)
+    throw new UpstreamError({ error: 'Ticketmaster returned an unreadable response' })
   }
-  return json({ events: mapEvents(body, keyword) }, 200, true)
+  return mapEvents(body, keyword)
+}
+
+export interface BatchDeps extends EventsDeps {
+  sleep: (ms: number) => Promise<void>
+  /** slug -> events with expiry (ms epoch); defaults to a module-level cache. */
+  cache?: Map<string, { events: ShowEvent[]; expires: number }>
+}
+
+export interface BatchEvent extends ShowEvent {
+  slug: string
+}
+
+/** Ticketmaster allows 5 requests/second; start at most one lookup per 200 ms. */
+export const THROTTLE_MS = 200
+export const BATCH_CACHE_MS = 15 * 60 * 1000
+export const MAX_BATCH_SLUGS = 20
+const batchCache: NonNullable<BatchDeps['cache']> = new Map()
+
+function sortSoonest(a: BatchEvent, b: BatchEvent): number {
+  return a.date.localeCompare(b.date) || (a.time ?? '').localeCompare(b.time ?? '') || a.slug.localeCompare(b.slug)
+}
+
+/** Unknown slugs and failed lookups are dropped (failed ones listed in `failed`); the rest come back soonest-first. */
+export async function handleBatchEvents(slugsParam: string | null, deps: BatchDeps): Promise<Response> {
+  const slugs = [...new Set((slugsParam ?? '').split(',').map(s => s.trim()).filter(Boolean))]
+  if (slugs.length === 0 || slugs.length > MAX_BATCH_SLUGS || !slugs.every(isValidSlug)) {
+    return json({ error: `"slugs" must be 1-${MAX_BATCH_SLUGS} comma-separated valid slugs` }, 400)
+  }
+  const known = slugs.filter(s => keywordForSlug(s) !== undefined)
+  if (!deps.apiKey) {
+    return json({ events: [], failed: [], reason: 'Ticketmaster is not configured (no API key)' }, 200)
+  }
+  const cache = deps.cache ?? batchCache
+  const apiKey = deps.apiKey
+  const events: BatchEvent[] = []
+  const failed: string[] = []
+  const pending: Promise<void>[] = []
+  let launched = 0
+  for (const slug of known) {
+    const hit = cache.get(slug)
+    if (hit && hit.expires > deps.now().getTime()) {
+      events.push(...hit.events.map(e => ({ slug, ...e })))
+      continue
+    }
+    if (launched++ > 0) await deps.sleep(THROTTLE_MS)
+    pending.push(
+      fetchShowEvents(keywordForSlug(slug) as string, deps, apiKey).then(
+        found => {
+          cache.set(slug, { events: found, expires: deps.now().getTime() + BATCH_CACHE_MS })
+          events.push(...found.map(e => ({ slug, ...e })))
+        },
+        () => void failed.push(slug),
+      ),
+    )
+  }
+  await Promise.all(pending)
+  events.sort(sortSoonest)
+  return json({ events, failed: failed.sort() }, 200, true)
 }
