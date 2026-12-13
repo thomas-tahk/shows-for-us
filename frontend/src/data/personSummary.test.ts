@@ -48,7 +48,6 @@ describe('person summary parsing', () => {
   it('maps a summary and trims to two sentences', () => {
     const s = parseSummary(summary, null)
     expect(s?.extract).toBe('Jerome David Kern was an American composer of musical theatre. He wrote Show Boat.')
-    expect(s?.thumbnailUrl).toBe('https://upload.wikimedia.org/kern.jpg')
     expect(s?.pageUrl).toBe('https://en.wikipedia.org/wiki/Jerome_Kern')
   })
 

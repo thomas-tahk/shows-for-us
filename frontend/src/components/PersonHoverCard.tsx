@@ -2,6 +2,7 @@ import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from
 import { Link } from 'react-router-dom'
 import { getCuratedSentences } from '../data/loadPeopleSummaries'
 import type { CuratedSentence } from '../data/curatedPerson'
+import PhotoCredit from './PhotoCredit'
 import { initialsOf, thumbUrl } from '../data/castPhotos'
 import { fetchPerson, type Person } from '../data/person'
 import { rolesLine } from '../data/personRoles'
@@ -63,8 +64,7 @@ function usePersonRecord(qid: string): Person | null | undefined {
 const bar = 'rounded bg-[var(--hero-emerald)]'
 const photoBox = 'h-16 w-16 shrink-0 rounded-lg border-2 border-[var(--hero-brass)]'
 
-function BubblePhoto({ name, image, loading }: { name: string; image: ShowImage | null; loading: boolean }) {
-  const [failed, setFailed] = useState(false)
+function BubblePhoto({ name, image, loading, failed, onError }: { name: string; image: ShowImage | null; loading: boolean; failed: boolean; onError: () => void }) {
   if (loading) return <div aria-hidden="true" data-testid="bubble-photo-skeleton" className={`animate-pulse ${bar} ${photoBox}`} />
   if (!image || failed) {
     return (
@@ -73,7 +73,7 @@ function BubblePhoto({ name, image, loading }: { name: string; image: ShowImage 
       </div>
     )
   }
-  return <img src={thumbUrl(image.url, 160)} alt={`Photo of ${name}`} onError={() => setFailed(true)} className={`bg-[var(--hero-emerald)] object-cover ${photoBox}`} />
+  return <img src={thumbUrl(image.url, 160)} alt={`Photo of ${name}`} onError={onError} className={`bg-[var(--hero-emerald)] object-cover ${photoBox}`} />
 }
 
 /** Consecutive sentences that share a source are shown together, with the link once after the last. */
@@ -131,14 +131,6 @@ function WikipediaFallback({ info }: { info: PersonSummary }) {
   )
 }
 
-function PhotoCredit({ image }: { image: ShowImage }) {
-  return (
-    <p className="mt-3 text-xs text-[var(--hero-ink-soft)] break-words">
-      Photo by {image.author} (<a className={bubbleLink} href={image.source_url} rel="noopener noreferrer">source</a>), {image.license}
-    </p>
-  )
-}
-
 function Extract({ summary }: { summary: PersonSummary | null | undefined }) {
   if (summary === undefined) return <ExtractSkeleton />
   if (!summary?.extract) return <SummaryUnavailable />
@@ -165,27 +157,33 @@ function KnownFor({ name }: { name: string }) {
   )
 }
 
-function CardBody({ name, qid, to }: { name: string; qid: string; to: string }) {
-  const curated = getCuratedSentences(qid)
-  const hasCurated = curated.length > 0
-  const person = usePersonRecord(qid)
-  const summary = usePersonSummary(hasCurated ? null : qid)
-  const image = person?.image ?? null
+function CardHeader({ name, person, summary, photoFailed, onPhotoError }: { name: string; person: Person | null | undefined; summary: PersonSummary | null | undefined; photoFailed: boolean; onPhotoError: () => void }) {
   const subtitle = (person?.credits && rolesLine(person.credits)) ?? person?.description ?? summary?.description
+  return (
+    <div className="flex gap-3">
+      <BubblePhoto name={name} image={person?.image ?? null} loading={person === undefined} failed={photoFailed} onError={onPhotoError} />
+      <div className="min-w-0">
+        <p className="font-heading text-lg font-bold leading-tight break-words">{name}</p>
+        {subtitle && <p className="text-sm text-[var(--hero-ink-soft)] break-words">{subtitle}</p>}
+      </div>
+    </div>
+  )
+}
+
+function CardBody({ name, qid, to, textId }: { name: string; qid: string; to: string; textId: string }) {
+  const curated = getCuratedSentences(qid)
+  const person = usePersonRecord(qid)
+  const summary = usePersonSummary(curated.length > 0 ? null : qid)
+  const [photoFailed, setPhotoFailed] = useState(false)
+  const image = photoFailed ? null : person?.image
 
   return (
     <>
-      <div className="flex gap-3">
-        <BubblePhoto name={name} image={image} loading={person === undefined} />
-        <div className="min-w-0">
-          <p className="font-heading text-lg font-bold leading-tight break-words">{name}</p>
-          {subtitle && <p className="text-sm text-[var(--hero-ink-soft)] break-words">{subtitle}</p>}
-        </div>
-      </div>
-      {hasCurated ? <Sentences sentences={curated} /> : <Extract summary={summary} />}
-      {image && <PhotoCredit image={image} />}
+      <CardHeader name={name} person={person} summary={summary} photoFailed={photoFailed} onPhotoError={() => setPhotoFailed(true)} />
+      <div id={textId}>{curated.length > 0 ? <Sentences sentences={curated} /> : <Extract summary={summary} />}</div>
+      {image && <PhotoCredit image={image} linkClass={bubbleLink} className="mt-3" />}
       <KnownFor name={name} />
-      <Link to={to} className={`mt-3 flex min-h-11 items-center justify-center rounded-lg bg-[var(--hero-brass)] font-semibold text-[var(--hero-deep)] sm:inline-flex sm:justify-start sm:bg-transparent sm:text-[var(--hero-brass)] sm:underline`}>Full page</Link>
+      <Link to={to} className="mt-3 flex min-h-11 items-center justify-center rounded-lg bg-[var(--hero-brass)] font-semibold text-[var(--hero-deep)] sm:inline-flex sm:justify-start sm:bg-transparent sm:text-[var(--hero-brass)] sm:underline">Full page</Link>
     </>
   )
 }
@@ -232,6 +230,7 @@ export default function PersonHoverCard({ name, qid, to, className = '' }: Props
   const wrapper = useRef<HTMLSpanElement>(null)
   const cardRef = useClampToViewport(open)
   const cardId = useId()
+  const textId = `${cardId}-text`
   const triggerRef = useRef<HTMLAnchorElement | null>(null)
   const suppressFocus = useRef(false)
   const closeAndRefocus = useCallback(() => {
@@ -278,7 +277,7 @@ export default function PersonHoverCard({ name, qid, to, className = '' }: Props
             ref={triggerRef}
             className={`${triggerClass} ${linkClass}`}
             to={to}
-            aria-describedby={open ? cardId : undefined}
+            aria-describedby={open ? textId : undefined}
           >
             {name}
           </Link>
@@ -304,7 +303,7 @@ export default function PersonHoverCard({ name, qid, to, className = '' }: Props
           aria-label={`About ${name}`}
           className="fixed inset-x-3 bottom-3 z-30 max-h-[70vh] overflow-y-auto rounded-xl border-2 border-[var(--hero-brass)] bg-[var(--hero-deep)] p-4 text-left font-normal text-[var(--hero-ink)] shadow-2xl shadow-black sm:absolute sm:inset-x-auto sm:bottom-auto sm:left-0 sm:top-full sm:mt-1 sm:w-80"
         >
-          <CardBody name={name} qid={qid} to={to} />
+          <CardBody name={name} qid={qid} to={to} textId={textId} />
           <button
             type="button"
             onClick={closeAndRefocus}

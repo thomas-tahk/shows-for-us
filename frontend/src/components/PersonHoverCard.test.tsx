@@ -132,6 +132,17 @@ describe('PersonHoverCard', () => {
     expect(screen.queryByText('From Wikipedia')).toBeNull()
   })
 
+  it('hides the photo and its credit together when the image fails to load', async () => {
+    stub(false)
+    renderCard()
+    act(() => screen.getByRole('link', { name: 'Jerome Kern' }).focus())
+    const img = await screen.findByRole('img', { name: 'Photo of Jerome Kern' })
+    expect(screen.getByText(/Photo by A\. Photog/)).toBeTruthy()
+    fireEvent.error(img)
+    expect(screen.queryByRole('img')).toBeNull()
+    expect(screen.queryByText(/Photo by/)).toBeNull()
+  })
+
   it('degrades to the name only when fetches fail, with no attribution', async () => {
     stub(true)
     vi.mocked(fetchPerson).mockResolvedValue(null)

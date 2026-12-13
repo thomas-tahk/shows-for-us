@@ -40,6 +40,7 @@ async function openBubble(page: Page, slug: string, name: string) {
 test('bubble: tap/hover Miranda shows photo, curated sentence, its source link, Full page; link lands on person page', async ({ page }) => {
   const bubble = await openBubble(page, 'hamilton', 'Lin-Manuel Miranda')
   await expect(bubble.getByAltText('Photo of Lin-Manuel Miranda')).toBeVisible()
+  await expect(bubble.getByText(/Photo by Gage Skidmore/)).toBeVisible()
   await expect(bubble.getByText(/He wrote the book, music and lyrics of Hamilton/)).toBeVisible()
   await expect(bubble.getByRole('link', { name: 'Wikipedia: Lin-Manuel Miranda' }).first()).toHaveAttribute('href', 'https://en.wikipedia.org/wiki/Lin-Manuel_Miranda')
   await expect(bubble.getByText('From Wikipedia')).toHaveCount(0)
@@ -97,4 +98,14 @@ test('bubble: keyboard focus opens it', async ({ page }) => {
   await page.keyboard.press('Shift+Tab')
   await page.keyboard.press('Tab')
   await expect(page.getByRole('group', { name: 'About Lin-Manuel Miranda' })).toBeVisible()
+})
+
+test('bubble: a photo that fails to load hides the photo and its credit', async ({ page }) => {
+  await page.unroute('https://upload.wikimedia.org/**')
+  await page.unroute('https://thumb.wikimedia.org/**')
+  await page.route('https://upload.wikimedia.org/**', r => r.abort())
+  const bubble = await openBubble(page, 'hamilton', 'Lin-Manuel Miranda')
+  await expect(bubble.getByText(/He wrote the book/)).toBeVisible()
+  await expect(bubble.getByAltText('Photo of Lin-Manuel Miranda')).toHaveCount(0)
+  await expect(bubble.getByText(/Photo by/)).toHaveCount(0)
 })

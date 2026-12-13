@@ -10,7 +10,6 @@ export interface PersonSummary {
   description: string | null
   /** Wikipedia intro text (CC BY-SA 4.0), at most two sentences, or null. */
   extract: string | null
-  thumbnailUrl: string | null
   /** Wikipedia article URL. */
   pageUrl: string
 }
@@ -37,7 +36,6 @@ interface SummaryResponse {
   title?: string
   description?: string
   extract?: string
-  thumbnail?: { source?: string }
   content_urls?: { desktop?: { page?: string } }
 }
 
@@ -68,7 +66,6 @@ export function parseSummary(json: SummaryResponse, fallbackDescription: string 
     title: json.title,
     description: json.description ?? fallbackDescription,
     extract: json.extract ? firstSentences(json.extract) : null,
-    thumbnailUrl: json.thumbnail?.source ?? null,
     pageUrl,
   }
 }
