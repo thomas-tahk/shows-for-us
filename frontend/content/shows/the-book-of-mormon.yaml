@@ -1,9 +1,7 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: the-book-of-mormon
 title: "The Book of Mormon"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Trey Parker"
     role: "book, music and lyrics"
@@ -16,13 +14,13 @@ creators:
     source: https://en.wikipedia.org/wiki/The_Book_of_Mormon_(musical)
 history:
   - chapter: "The story"
-    text: "The satirical musical follows two young missionaries sent to Uganda. It was created by South Park co-creators Trey Parker and Matt Stone together with Robert Lopez, co-composer of Avenue Q, and directed by Parker and Casey Nicholaw."
+    text: "Two Latter-day Saints missionaries try to win converts in a remote Ugandan village, where the locals have problems of survival that make the missionaries' pitch seem beside the point. Trey Parker, Matt Stone and Robert Lopez share the book, music and lyrics. Parker and Casey Nicholaw directed the Broadway staging, with Nicholaw also choreographing."
     source: https://en.wikipedia.org/wiki/The_Book_of_Mormon_(musical)
   - chapter: "Premiere and transfers"
-    text: "It opened on Broadway at the Eugene O'Neill Theatre in March 2011. The first US national tour launched in 2012, and a West End production opened at the Prince of Wales Theatre in 2013."
+    text: "Broadway previews at the Eugene O'Neill Theatre began on 24 February 2011, with the official opening on 24 March. The first US tour started previews in Denver in August 2012 and officially opened in Los Angeles that September. The West End production, at the Prince of Wales Theatre, opened on 21 March 2013."
     source: https://en.wikipedia.org/wiki/The_Book_of_Mormon_(musical)
   - chapter: "Awards"
-    text: "The show won nine Tony Awards, including Best Musical, in 2011."
+    text: "The 2011 Tony Awards gave the show nine wins, among them Best Musical, Best Book, Best Score and Best Direction. Its cast recording won the Grammy for Best Musical Theater Album in 2012."
     source: https://en.wikipedia.org/wiki/The_Book_of_Mormon_(musical)
 original_cast:
   - person: "Andrew Rannells"
@@ -56,14 +54,18 @@ productions:
     chapter: "Premiere and transfers"
     venue: "Prince of Wales Theatre"
     city: "London"
-    opened: "2013-03"
+    opened: "2013-03-21"
     source: https://en.wikipedia.org/wiki/The_Book_of_Mormon_(musical)
 awards:
   - name: "Tony Award for Best Musical"
     year: 2011
     source: https://en.wikipedia.org/wiki/The_Book_of_Mormon_(musical)
+  - name: "Grammy Award for Best Musical Theater Album"
+    year: 2012
+    source: https://en.wikipedia.org/wiki/The_Book_of_Mormon_(musical)
 # Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
 # Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
+# Official site not opened in this pass, so no run is entered.
 runs: []
 tickets:
   official_url: https://bookofmormonbroadway.com

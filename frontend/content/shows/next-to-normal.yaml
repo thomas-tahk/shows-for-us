@@ -1,9 +1,7 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: next-to-normal
 title: "Next to Normal"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Tom Kitt"
     role: "music"
@@ -13,13 +11,13 @@ creators:
     source: https://en.wikipedia.org/wiki/Next_to_Normal
 history:
   - chapter: "The story"
-    text: "The rock musical centres on a suburban mother living with bipolar disorder and the effect of her illness and treatment on her family. Tom Kitt wrote the music and Brian Yorkey the book and lyrics."
+    text: "Diana Goodman is a suburban mother living with bipolar disorder, and the show tracks how her medication, hallucinations and eventual electroconvulsive therapy ripple through her husband and daughter. Tom Kitt composed the score; Brian Yorkey wrote the book and lyrics."
     source: https://en.wikipedia.org/wiki/Next_to_Normal
   - chapter: "Premiere and transfers"
-    text: "It played Off-Broadway at Second Stage Theatre in 2008 and opened on Broadway at the Booth Theatre in April 2009."
+    text: "Years of workshops, including stints at Second Stage, preceded an Off-Broadway run there from January to March 2008. It then played Arena Stage in Virginia over the winter before opening at Broadway's Booth Theatre on 15 April 2009, where it ran until January 2011. A US tour followed, and the London productions came much later, at the Donmar Warehouse in 2023 and the West End's Wyndham's Theatre in 2024."
     source: https://en.wikipedia.org/wiki/Next_to_Normal
   - chapter: "Awards"
-    text: "It won the Pulitzer Prize for Drama in 2010, one of few musicals to do so, as well as Tony Awards for its score and its lead actress."
+    text: "Next to Normal won three Tonys in 2009, for its score, its orchestrations and Alice Ripley's lead performance. In 2010 it took the Pulitzer Prize for Drama, the eighth musical to do so."
     source: https://en.wikipedia.org/wiki/Next_to_Normal
 original_cast:
   - person: "Alice Ripley"
@@ -47,19 +45,38 @@ productions:
     chapter: "Premiere and transfers"
     venue: "Second Stage Theatre"
     city: "New York"
-    opened: "2008"
+    opened: "2008-01"
+    closed: "2008-03"
     source: https://en.wikipedia.org/wiki/Next_to_Normal
   - name: "Broadway"
     chapter: "Premiere and transfers"
     venue: "Booth Theatre"
     city: "New York"
     opened: "2009-04-15"
+    closed: "2011-01-16"
+    source: https://en.wikipedia.org/wiki/Next_to_Normal
+  - name: "West End"
+    chapter: "Premiere and transfers"
+    venue: "Wyndham's Theatre"
+    city: "London"
+    opened: "2024-06-26"
+    closed: "2024-09-21"
     source: https://en.wikipedia.org/wiki/Next_to_Normal
 awards:
   - name: "Pulitzer Prize for Drama"
     year: 2010
     source: https://en.wikipedia.org/wiki/Next_to_Normal
+  - name: "Tony Award for Best Original Score"
+    year: 2009
+    source: https://en.wikipedia.org/wiki/Next_to_Normal
+  - name: "Tony Award for Best Orchestrations"
+    year: 2009
+    source: https://en.wikipedia.org/wiki/Next_to_Normal
+  - name: "Tony Award for Best Actress in a Musical"
+    year: 2009
+    source: https://en.wikipedia.org/wiki/Next_to_Normal
 # Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
 # Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
+# Official site not opened in this pass, so no run is entered.
 runs: []
 hero_file: "Next to Normal Habima five.jpg"
