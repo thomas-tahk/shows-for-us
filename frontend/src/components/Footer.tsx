@@ -1,11 +1,12 @@
 export default function Footer() {
-  const link = 'text-amber-400 underline hover:no-underline'
+  const link = 'text-amber-400 underline underline-offset-2 hover:no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400'
   return (
     <footer
       data-testid="site-footer"
-      className="border-t border-neutral-800 px-4 py-6 text-sm leading-relaxed text-neutral-400 break-words"
+      className="mt-10 border-t-2 border-amber-400 bg-neutral-900 px-4 py-8 text-sm leading-relaxed text-neutral-300 break-words"
     >
       <div className="mx-auto max-w-3xl space-y-3">
+        <p className="font-display text-lg tracking-wide text-amber-400">Shows For Us</p>
         <p>
           Show facts come from{' '}
           <a href="https://www.wikidata.org" className={link}>Wikidata</a> (CC0).

@@ -1,0 +1,102 @@
+/*
+ * Design tokens for the whole site, Emerald & Brass. This is the ONE place colours and fonts are set.
+ * Components keep using the Tailwind names (neutral-* = emerald-tinted ink and surfaces, amber-* = brass);
+ * each theme remaps those scales, so no component needs a second set of classes.
+ * Rule of thumb: neutral-950 page, 900 raised surface, 800/700 borders, 50-400 text, amber-400 brass accent.
+ */
+
+@font-face {
+  font-family: 'Limelight';
+  src: url('/fonts/limelight-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('/fonts/playfair-display-latin-wght-normal.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lora';
+  src: url('/fonts/lora-latin-wght-normal.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lora';
+  src: url('/fonts/lora-latin-wght-italic.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@theme {
+  --font-display: 'Limelight', 'Playfair Display', Georgia, serif;
+  --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Lora', Georgia, 'Times New Roman', serif;
+}
+
+/* Dark: the house lights down, deep emerald with cream text and brass. */
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-white: #fbf7ea;
+  --color-neutral-50: #f6f3e8;
+  --color-neutral-100: #ece8d8;
+  --color-neutral-200: #d9e3dc;
+  --color-neutral-300: #bfd0c6;
+  --color-neutral-400: #9fb8aa;
+  --color-neutral-500: #7f9c8d;
+  --color-neutral-600: #4f7565;
+  --color-neutral-700: #3f7d66;
+  --color-neutral-800: #2f6a55;
+  --color-neutral-900: #0e2f26;
+  --color-neutral-950: #071f19;
+  --color-amber-50: #fff6dc;
+  --color-amber-100: #fbe9b0;
+  --color-amber-200: #f5d98a;
+  --color-amber-300: #f0cd6e;
+  --color-amber-400: #e6b93f;
+  --color-amber-500: #d19a1c;
+  --color-amber-950: #4a3708;
+}
+
+/* Light: the lobby, warm cream paper with emerald ink and dark brass (accent text stays at 4.5:1 or better). */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --color-white: #06231b;
+  --color-neutral-50: #06231b;
+  --color-neutral-100: #0a2e25;
+  --color-neutral-200: #123d31;
+  --color-neutral-300: #1d4a3c;
+  --color-neutral-400: #2c5a49;
+  --color-neutral-500: #46705f;
+  --color-neutral-600: #7d9a8b;
+  --color-neutral-700: #6f9382;
+  --color-neutral-800: #4a7565;
+  --color-neutral-900: #fffdf6;
+  --color-neutral-950: #e6dcb8;
+  --color-amber-50: #2e2003;
+  --color-amber-100: #2e2003;
+  --color-amber-200: #4d3604;
+  --color-amber-300: #6b4c06;
+  --color-amber-400: #7a560a;
+  --color-amber-500: #8a6410;
+  --color-amber-950: #fffdf6;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-neutral-950);
+    color: var(--color-neutral-100);
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-heading);
+  }
+}
