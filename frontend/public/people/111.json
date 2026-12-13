@@ -76,6 +76,30 @@
         }
       ]
     },
+    "Q458000": {
+      "qid": "Q458000",
+      "name": "Heather Headley",
+      "enwiki": "Heather Headley",
+      "description": "Trinidadian-born singer",
+      "image": {
+        "commons_file": "HeatherHeadley-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/HeatherHeadley-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HeatherHeadley-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q458000",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Heather_Headley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lion-king",
+          "role": "cast",
+          "character": "Nala"
+        }
+      ]
+    },
     "Q5233862": {
       "qid": "Q5233862",
       "name": "David Friedman",

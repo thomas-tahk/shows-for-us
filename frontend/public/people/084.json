@@ -199,6 +199,30 @@
         }
       ]
     },
+    "Q2816311": {
+      "qid": "Q2816311",
+      "name": "Renée Elise Goldsberry",
+      "enwiki": "Renée Elise Goldsberry",
+      "description": "American actress and singer",
+      "image": {
+        "commons_file": "ReneeEliseGoldsberry-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/ReneeEliseGoldsberry-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ReneeEliseGoldsberry-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2816311",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ren%C3%A9e_Elise_Goldsberry",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hamilton",
+          "role": "cast",
+          "character": "Angelica Schuyler"
+        }
+      ]
+    },
     "Q2903747": {
       "qid": "Q2903747",
       "name": "José María Vitier",
@@ -287,6 +311,30 @@
         {
           "slug": "altar-boyz",
           "role": "lyricist"
+        }
+      ]
+    },
+    "Q7035245": {
+      "qid": "Q7035245",
+      "name": "Nikki M. James",
+      "enwiki": "Nikki M. James",
+      "description": "American actress",
+      "image": {
+        "commons_file": "Nikki M. James (5923037535).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nikki_M._James_%285923037535%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Nick Step",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nikki_M._James_(5923037535).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7035245",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nikki_M._James",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-book-of-mormon",
+          "role": "cast",
+          "character": "Nabulungi"
         }
       ]
     },

@@ -6,7 +6,7 @@ import { shardOf } from '../src/data/catalogShow.ts'
 import type { PeopleIndex, PeopleShard, Person } from '../src/data/person.ts'
 import { offlineFetcher } from '../scripts/fetchers.ts'
 import { collectCredits, commonsRequest, parseImages, parsePeople, peopleQuery, pullPeople, type CreditedShow } from '../scripts/people-lib.ts'
-import { loadCreditedShows, runPeople } from '../scripts/people-run.ts'
+import { loadCastEntries, loadCreditedShows, runPeople } from '../scripts/people-run.ts'
 
 const p = (name: string, qid: string) => ({ name, qid })
 // Q1646482 Lin-Manuel Miranda, Q7271638 Quiara Alegría Hudes, Q152505 Leonard Bernstein: each label checked in the recorded Wikidata response.
@@ -159,6 +159,10 @@ describe('runPeople (temp dir)', () => {
 })
 
 const credited = await loadCreditedShows({ dataFile: 'data/shows.json', catalogDir: 'public/catalog' })
+// Original casts as written in the write-ups, and what the cast pull resolved them to.
+const castEntries = await loadCastEntries('content/shows')
+const castQids = JSON.parse(readFileSync('data/cast-qids.json', 'utf8')) as Record<string, Record<string, string>>
+const castQidOf = (e: { slug: string; name: string }) => castQids[e.slug]?.[e.name]
 
 describe('committed data (public/people against public/catalog and data/shows.json)', () => {
   const slugs = new Set(credited.map((s) => s.slug))
@@ -174,7 +178,10 @@ describe('committed data (public/people against public/catalog and data/shows.js
   }
 
   it('covers every credited qid exactly, and the index matches the shards', () => {
-    const want = new Set(credited.flatMap((s) => [...s.composers, ...s.lyricists, ...s.librettists].map((c) => c.qid)))
+    const want = new Set([
+      ...credited.flatMap((s) => [...s.composers, ...s.lyricists, ...s.librettists].map((c) => c.qid)),
+      ...castEntries.flatMap((e) => castQidOf(e) ?? []),
+    ])
     expect([...people.keys()].sort()).toEqual([...want].sort())
     expect(Object.keys(index.people).sort()).toEqual([...want].sort())
     expect(index.meta.count).toBe(want.size)
@@ -187,13 +194,26 @@ describe('committed data (public/people against public/catalog and data/shows.js
     }
   })
 
-  it('has every reverse credit really present on that show', () => {
+  it('has every reverse credit really present on that show (cast: checked against the YAML)', () => {
     const bySlug = new Map(credited.map((s) => [s.slug, s]))
     const field = { composer: 'composers', lyricist: 'lyricists', librettist: 'librettists' } as const
     for (const person of people.values()) {
       for (const c of person.credits) {
-        expect(bySlug.get(c.slug)?.[field[c.role]].some((x) => x.qid === person.qid), `${person.qid} ${c.role} ${c.slug}`).toBe(true)
+        if (c.role === 'cast') {
+          const entry = castEntries.find((e) => e.slug === c.slug && e.character === c.character && castQidOf(e) === person.qid)
+          expect(entry, `${person.qid} cast ${c.slug} ${c.character}`).toBeDefined()
+        } else {
+          expect(bySlug.get(c.slug)?.[field[c.role]].some((x) => x.qid === person.qid), `${person.qid} ${c.role} ${c.slug}`).toBe(true)
+        }
       }
+    }
+  })
+
+  it('credits every resolved YAML cast member as cast, with the character as written', () => {
+    for (const e of castEntries) {
+      const qid = castQidOf(e)
+      if (!qid) continue
+      expect(people.get(qid)?.credits, `${e.name} in ${e.slug}`).toContainEqual({ slug: e.slug, role: 'cast', character: e.character })
     }
   })
 

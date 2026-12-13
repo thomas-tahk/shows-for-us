@@ -8,12 +8,14 @@
 import { shardOf } from './catalogShow'
 import type { ShowImage } from './show'
 
-export type CreditRole = 'composer' | 'lyricist' | 'librettist'
+export type CreditRole = 'composer' | 'lyricist' | 'librettist' | 'cast'
 
 export interface PersonCredit {
   /** Slug of a catalogue show or a flagship show. */
   slug: string
   role: CreditRole
+  /** Role `cast` only: the character(s) played, as written in the show's write-up. */
+  character?: string
 }
 
 export interface Person {

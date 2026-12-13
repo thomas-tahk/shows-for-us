@@ -106,6 +106,30 @@
         }
       ]
     },
+    "Q291029": {
+      "qid": "Q291029",
+      "name": "Stark Sands",
+      "enwiki": "Stark Sands",
+      "description": "American actor",
+      "image": {
+        "commons_file": "StarkSands.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/StarkSands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Philip Romano",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:StarkSands.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q291029",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stark_Sands",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kinky-boots",
+          "role": "cast",
+          "character": "Charlie Price"
+        }
+      ]
+    },
     "Q3176550": {
       "qid": "Q3176550",
       "name": "Jeff Marx",

@@ -85,6 +85,30 @@
         }
       ]
     },
+    "Q560516": {
+      "qid": "Q560516",
+      "name": "Andrew Rannells",
+      "enwiki": "Andrew Rannells",
+      "description": "American actor",
+      "image": {
+        "commons_file": "AndrewRannells-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/AndrewRannells-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AndrewRannells-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q560516",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Andrew_Rannells",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-book-of-mormon",
+          "role": "cast",
+          "character": "Elder Price"
+        }
+      ]
+    },
     "Q6758410": {
       "qid": "Q6758410",
       "name": "Marcus Reeves",

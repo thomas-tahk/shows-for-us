@@ -48,6 +48,47 @@
         }
       ]
     },
+    "Q136086808": {
+      "qid": "Q136086808",
+      "name": "Sky Lakota-Lynch",
+      "enwiki": null,
+      "description": "actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q136086808",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-outsiders",
+          "role": "cast",
+          "character": "Johnny Cade"
+        }
+      ]
+    },
+    "Q16236455": {
+      "qid": "Q16236455",
+      "name": "Ben Platt",
+      "enwiki": "Ben Platt",
+      "description": "American actor and singer (born 1993)",
+      "image": {
+        "commons_file": "BenPlatt-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/BenPlatt-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BenPlatt-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16236455",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ben_Platt",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-evan-hansen",
+          "role": "cast",
+          "character": "Evan Hansen"
+        }
+      ]
+    },
     "Q203977": {
       "qid": "Q203977",
       "name": "Maury Yeston",
@@ -101,6 +142,30 @@
         {
           "slug": "titanic",
           "role": "lyricist"
+        }
+      ]
+    },
+    "Q20974033": {
+      "qid": "Q20974033",
+      "name": "Phillipa Soo",
+      "enwiki": "Phillipa Soo",
+      "description": "American actress",
+      "image": {
+        "commons_file": "Phillipa Soo, White House, March 2016 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Phillipa_Soo%2C_White_House%2C_March_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Amanda Lucidon",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Phillipa_Soo,_White_House,_March_2016_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q20974033",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Phillipa_Soo",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hamilton",
+          "role": "cast",
+          "character": "Eliza Schuyler"
         }
       ]
     },
@@ -174,6 +239,30 @@
         {
           "slug": "nymph-errant",
           "role": "librettist"
+        }
+      ]
+    },
+    "Q4913177": {
+      "qid": "Q4913177",
+      "name": "Billy Porter",
+      "enwiki": "Billy Porter",
+      "description": "American singer and actor",
+      "image": {
+        "commons_file": "Billy Porter Gershwin Prize 2024 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Billy_Porter_Gershwin_Prize_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "UKinUSA",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Billy_Porter_Gershwin_Prize_2024_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4913177",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Billy_Porter",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kinky-boots",
+          "role": "cast",
+          "character": "Lola"
         }
       ]
     },

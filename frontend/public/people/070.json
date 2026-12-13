@@ -56,6 +56,30 @@
         }
       ]
     },
+    "Q18089198": {
+      "qid": "Q18089198",
+      "name": "Leslie Odom Jr.",
+      "enwiki": "Leslie Odom Jr.",
+      "description": "American actor and singer (born 1981)",
+      "image": {
+        "commons_file": "Leslie Odom Jr. 2024 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Leslie_Odom_Jr._2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "Library of Congress Life",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Leslie_Odom_Jr._2024_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18089198",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leslie_Odom_Jr.",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hamilton",
+          "role": "cast",
+          "character": "Aaron Burr"
+        }
+      ]
+    },
     "Q260969": {
       "qid": "Q260969",
       "name": "Jules Dassin",

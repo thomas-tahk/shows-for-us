@@ -1,6 +1,30 @@
 {
   "live": true,
   "people": {
+    "Q157400": {
+      "qid": "Q157400",
+      "name": "Idina Menzel",
+      "enwiki": "Idina Menzel",
+      "description": "American actress and singer",
+      "image": {
+        "commons_file": "IdinaMenzel-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/IdinaMenzel-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IdinaMenzel-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q157400",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Idina_Menzel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rent",
+          "role": "cast",
+          "character": "Maureen Johnson"
+        }
+      ]
+    },
     "Q16198093": {
       "qid": "Q16198093",
       "name": "Neil Bartram",

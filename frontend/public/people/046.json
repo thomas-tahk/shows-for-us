@@ -24,6 +24,30 @@
         }
       ]
     },
+    "Q1190319": {
+      "qid": "Q1190319",
+      "name": "Josh Gad",
+      "enwiki": "Josh Gad",
+      "description": "American actor (born 1981)",
+      "image": {
+        "commons_file": "Josh Gad at San Diego Comic Con 2026-2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Josh_Gad_at_San_Diego_Comic_Con_2026-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Kevin Paul",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Josh_Gad_at_San_Diego_Comic_Con_2026-2.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1190319",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Josh_Gad",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-book-of-mormon",
+          "role": "cast",
+          "character": "Elder Cunningham"
+        }
+      ]
+    },
     "Q1374517": {
       "qid": "Q1374517",
       "name": "Howard Lindsay",

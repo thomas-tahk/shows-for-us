@@ -21,6 +21,30 @@
         }
       ]
     },
+    "Q20685671": {
+      "qid": "Q20685671",
+      "name": "Steven Boyer",
+      "enwiki": "Steven Boyer",
+      "description": "American actor, comedian, and musician",
+      "image": {
+        "commons_file": "Steven Boyer.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Steven_Boyer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "BU Rob13 derivative work from original by \"Paul D Carey from New York Ciy, USA; Photo by Juan Carlos Fernandez\"",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Steven_Boyer.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q20685671",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Steven_Boyer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kimberly-akimbo",
+          "role": "cast",
+          "character": "Buddy Levaco"
+        }
+      ]
+    },
     "Q2599": {
       "qid": "Q2599",
       "name": "Paul McCartney",

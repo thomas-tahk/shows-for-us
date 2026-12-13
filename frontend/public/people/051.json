@@ -119,6 +119,30 @@
         }
       ]
     },
+    "Q2787296": {
+      "qid": "Q2787296",
+      "name": "Adam Pascal",
+      "enwiki": "Adam Pascal",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Adam Pascal.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Adam_Pascal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Ltpas2009 at English Wikipedia.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adam_Pascal.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2787296",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Adam_Pascal",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rent",
+          "role": "cast",
+          "character": "Roger Davis"
+        }
+      ]
+    },
     "Q3036029": {
       "qid": "Q3036029",
       "name": "Don Harron",

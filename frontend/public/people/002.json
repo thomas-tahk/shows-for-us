@@ -17,6 +17,30 @@
         }
       ]
     },
+    "Q27553642": {
+      "qid": "Q27553642",
+      "name": "Rachel Bay Jones",
+      "enwiki": "Rachel Bay Jones",
+      "description": "American actress",
+      "image": {
+        "commons_file": "Rachel Bay Jones - Los Angeles Comic Con 2025.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rachel_Bay_Jones_-_Los_Angeles_Comic_Con_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Kevin Paul",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rachel_Bay_Jones_-_Los_Angeles_Comic_Con_2025.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q27553642",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rachel_Bay_Jones",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-evan-hansen",
+          "role": "cast",
+          "character": "Heidi Hansen"
+        }
+      ]
+    },
     "Q2809986": {
       "qid": "Q2809986",
       "name": "Louis F. Gottschalk",

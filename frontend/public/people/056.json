@@ -48,6 +48,30 @@
         }
       ]
     },
+    "Q3423039": {
+      "qid": "Q3423039",
+      "name": "Reeve Carney",
+      "enwiki": "Reeve Carney",
+      "description": "American singer-songwriter and actor",
+      "image": {
+        "commons_file": "Reeve Carney.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Reeve_Carney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Nick Step",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Reeve_Carney.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3423039",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Reeve_Carney",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hadestown",
+          "role": "cast",
+          "character": "Orpheus"
+        }
+      ]
+    },
     "Q369404": {
       "qid": "Q369404",
       "name": "Jo Swerling",
@@ -146,6 +170,28 @@
         {
           "slug": "chu-chin-chow",
           "role": "composer"
+        }
+      ]
+    },
+    "Q6106960": {
+      "qid": "Q6106960",
+      "name": "J. Robert Spencer",
+      "enwiki": "J. Robert Spencer",
+      "description": "American actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6106960",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/J._Robert_Spencer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jersey-boys",
+          "role": "cast",
+          "character": "Nick Massi"
+        },
+        {
+          "slug": "next-to-normal",
+          "role": "cast",
+          "character": "Dan Goodman"
         }
       ]
     },

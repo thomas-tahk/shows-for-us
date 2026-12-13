@@ -1,6 +1,23 @@
 {
   "live": true,
   "people": {
+    "Q111952573": {
+      "qid": "Q111952573",
+      "name": "Larry Owens",
+      "enwiki": "Larry Owens (actor)",
+      "description": "American comedian, actor, writer, and singer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q111952573",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Larry_Owens_(actor)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-strange-loop",
+          "role": "cast",
+          "character": "Usher"
+        }
+      ]
+    },
     "Q122181904": {
       "qid": "Q122181904",
       "name": "Edmond Samuels",
@@ -213,6 +230,30 @@
         {
           "slug": "two-by-two",
           "role": "composer"
+        }
+      ]
+    },
+    "Q27553608": {
+      "qid": "Q27553608",
+      "name": "Eva Noblezada",
+      "enwiki": "Eva Noblezada",
+      "description": "American actress and singer",
+      "image": {
+        "commons_file": "Eva Noblezada Tribeca 2026 11.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Eva_Noblezada_Tribeca_2026_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Casey \"Poppins\" Nedelka",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eva_Noblezada_Tribeca_2026_11.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q27553608",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eva_Noblezada",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hadestown",
+          "role": "cast",
+          "character": "Eurydice"
         }
       ]
     },

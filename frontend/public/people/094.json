@@ -122,6 +122,30 @@
         }
       ]
     },
+    "Q4759878": {
+      "qid": "Q4759878",
+      "name": "André De Shields",
+      "enwiki": "André De Shields",
+      "description": "American entertainer",
+      "image": {
+        "commons_file": "Andre De Shields in NY2009 photo by Lia Chang.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Andre_De_Shields_in_NY2009_photo_by_Lia_Chang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Lia Chang",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Andre_De_Shields_in_NY2009_photo_by_Lia_Chang.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4759878",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Andr%C3%A9_De_Shields",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hadestown",
+          "role": "cast",
+          "character": "Hermes"
+        }
+      ]
+    },
     "Q5336403": {
       "qid": "Q5336403",
       "name": "Eddie Perfect",

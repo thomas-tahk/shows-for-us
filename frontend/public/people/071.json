@@ -158,6 +158,30 @@
         }
       ]
     },
+    "Q29650179": {
+      "qid": "Q29650179",
+      "name": "Mike Faist",
+      "enwiki": "Mike Faist",
+      "description": "American actor (born 1992)",
+      "image": {
+        "commons_file": "Mike Faist 2024 (cropped-J1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mike_Faist_2024_%28cropped-J1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Sam Rubin",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mike_Faist_2024_(cropped-J1).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q29650179",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mike_Faist",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-evan-hansen",
+          "role": "cast",
+          "character": "Connor Murphy"
+        }
+      ]
+    },
     "Q33124": {
       "qid": "Q33124",
       "name": "Jimmy Van Heusen",
