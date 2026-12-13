@@ -116,6 +116,12 @@ describe('copied runs', () => {
   it('lets a long title or name through', () => {
     expect(copiedRuns('It beat The Phantom of the Opera to the Tony Award for Best Original Score.', wiki)).toEqual([])
   })
+  it('collapses an award title with "in an" or "in a" to one word', () => {
+    const p = page('She earned the Drama Desk Award for Outstanding Performance in an Ensemble Cast.')
+    expect(copiedRuns('She earned the Drama Desk Award for Outstanding Performance in an Ensemble Cast.', p)).toEqual([])
+    const q = page('He won the Tony Award for Best Actor in a Musical Revival.')
+    expect(copiedRuns('He won the Tony Award for Best Actor in a Musical Revival.', q)).toEqual([])
+  })
   it('passes a sentence in fresh words', () => {
     expect(copiedRuns('Rafiki was first played on Broadway by Tsidii Le Loka, who also wrote the song.', wiki)).toEqual([])
   })

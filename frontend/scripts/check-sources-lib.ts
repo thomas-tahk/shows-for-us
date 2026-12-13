@@ -97,7 +97,7 @@ export function personSources(dir: string, names: Record<string, string>): Sourc
 /** Shared runs of this many normalised words or more count as copying. Chosen from the real data: see content/README.md. */
 export const COPY_RUN_WORDS = 7
 
-const CONNECTORS = new Set(['of', 'the', 'for', 'and', 'in', 'a', 'to', 'on', 'at', 'de', 'von', 'van'])
+const CONNECTORS = new Set(['of', 'the', 'for', 'and', 'in', 'a', 'an', 'to', 'on', 'at', 'de', 'von', 'van'])
 
 interface Word {
   w: string
