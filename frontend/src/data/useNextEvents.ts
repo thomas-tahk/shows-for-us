@@ -12,8 +12,9 @@ export function nextPerShow(events: NextEvent[]): NextEvent[] {
 }
 
 /** Next date for each of `slugs`. Any failure or an empty answer is an empty list: the marquee hides. */
-export function useNextEvents(slugs: string[]): NextEvent[] {
-  const [events, setEvents] = useState<NextEvent[]>([])
+/** Returns null while loading. */
+export function useNextEvents(slugs: string[]): NextEvent[] | null {
+  const [events, setEvents] = useState<NextEvent[] | null>(null)
   const key = slugs.join(',')
 
   useEffect(() => {
@@ -25,7 +26,9 @@ export function useNextEvents(slugs: string[]): NextEvent[] {
         if (!body || !Array.isArray(body.events)) throw new Error('bad body')
         setEvents(nextPerShow(body.events as NextEvent[]))
       })
-      .catch(() => {})
+      .catch(() => {
+        if (!ctrl.signal.aborted) setEvents([])
+      })
     return () => ctrl.abort()
   }, [key])
 

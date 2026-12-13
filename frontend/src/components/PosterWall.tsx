@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { flagships } from '../data/catalog'
 import type { Flagship } from '../data/show'
 
-const HUES = [150, 165, 35, 45, 140, 28, 160, 40]
+const HUES = [150, 165, 175, 185, 140, 158, 170, 145]
 const hueOf = (slug: string) => HUES[[...slug].reduce((n, c) => n + c.charCodeAt(0), 0) % HUES.length]
 
 function Poster({ show }: { show: Flagship }) {
@@ -17,7 +17,7 @@ function Poster({ show }: { show: Flagship }) {
       {show.hero_file && (
         <img src={`/heroes/${show.hero_file}`} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover" onError={e => e.currentTarget.remove()} />
       )}
-      <span className="relative w-full bg-gradient-to-t from-black/85 to-transparent p-3 pt-8 font-heading text-lg font-bold leading-tight text-white [text-wrap:balance]">
+      <span className="relative w-full bg-gradient-to-t from-black/85 to-transparent p-3 pt-8 font-heading text-lg font-bold leading-tight text-[#fbf7ea] [text-wrap:balance]">
         {show.title}
       </span>
     </Link>

@@ -9,6 +9,7 @@ const titleOf = (slug: string) => flagships.find(f => f.slug === slug)?.title ??
 /** "Playing next": a swipeable strip of each flagship's soonest date. Renders nothing when there is none. */
 export default function PlayingNextMarquee() {
   const events = useNextEvents(slugs)
+  if (events === null) return <div aria-hidden="true" className="mt-8 h-[8.5rem]" />
   if (events.length === 0) return null
 
   return (

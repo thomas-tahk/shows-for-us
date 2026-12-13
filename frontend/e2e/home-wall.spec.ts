@@ -67,3 +67,13 @@ for (const width of [390, 1280]) {
     })
   })
 }
+
+test('light theme: poster titles stay cream on the dark gradient', async ({ page }) => {
+  await page.addInitScript(`localStorage.setItem('theme', 'light')`)
+  await page.route('**/api/events?slugs=*', r => r.fulfill({ json: { events: [], failed: [] } }))
+  await page.goto('/')
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
+  const title = page.getByRole('region', { name: 'Featured shows' }).getByRole('link', { name: 'Hamilton' }).locator('span')
+  await expect(title).toHaveCSS('color', 'rgb(251, 247, 234)')
+  await page.screenshot({ path: test.info().outputPath('home-light.png'), fullPage: true })
+})
