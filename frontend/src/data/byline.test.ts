@@ -18,4 +18,8 @@ describe('creatorsByline', () => {
     expect(creatorsByline(three)).toBe('Book by A, B and C')
     expect(creatorsByline([])).toBeUndefined()
   })
+  it('drops a fourth role', () => {
+    const four = ['music', 'lyrics', 'book', 'additional material'].map((role, i) => ({ name: `P${i}`, role }))
+    expect(creatorsByline(four)).toBe('Music by P0 · Lyrics by P1 · Book by P2')
+  })
 })

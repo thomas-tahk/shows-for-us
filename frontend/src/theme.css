@@ -121,9 +121,12 @@
 }
 @media (min-width: 40rem) {
   .hero-scrim {
+    /* Text column: max-w-4xl container centred, 1rem padding, children max-w-lg (32rem). */
+    --text-left: max(1rem, calc(50% - 27rem));
+    --scrim: color-mix(in srgb, var(--hero-deep) 88%, transparent);
     background-image:
       linear-gradient(to bottom, color-mix(in srgb, var(--hero-deep) 45%, transparent), transparent 7rem),
       linear-gradient(to top, color-mix(in srgb, var(--hero-deep) 55%, transparent), transparent 35%),
-      linear-gradient(to right, color-mix(in srgb, var(--hero-deep) 88%, transparent) 0, color-mix(in srgb, var(--hero-deep) 88%, transparent) 50%, transparent 82%);
+      linear-gradient(to right, var(--scrim) 0, var(--scrim) calc(var(--text-left) + 33rem), transparent calc(var(--text-left) + 46rem));
   }
 }
