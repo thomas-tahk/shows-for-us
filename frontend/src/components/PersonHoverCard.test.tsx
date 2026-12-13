@@ -4,7 +4,17 @@ import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { resetCatalogIndexCache } from '../data/catalogIndexCache'
 import { resetPersonSummaryCache } from '../data/personSummary'
+import { getCuratedSentences } from '../data/loadPeopleSummaries'
+import { fetchPerson } from '../data/person'
 import PersonHoverCard from './PersonHoverCard'
+
+vi.mock('../data/loadPeopleSummaries', () => ({ getCuratedSentences: vi.fn(() => []) }))
+vi.mock('../data/person', () => ({ fetchPerson: vi.fn() }))
+const kernImage = { url: 'https://upload.wikimedia.org/wikipedia/commons/a/ab/K.jpg', author: 'A. Photog', license: 'CC BY 4.0', license_url: null, source_url: 'https://commons.wikimedia.org/wiki/File:K.jpg' }
+beforeEach(() => {
+  vi.mocked(getCuratedSentences).mockReturnValue([])
+  vi.mocked(fetchPerson).mockResolvedValue({ image: kernImage } as never)
+})
 
 afterEach(() => {
   cleanup()
@@ -53,6 +63,8 @@ describe('PersonHoverCard', () => {
     expect(await screen.findByRole('link', { name: 'Show Boat' })).toBeTruthy()
     expect(screen.getByRole('img', { name: 'Photo of Jerome Kern' })).toBeTruthy()
     expect(screen.getByRole('link', { name: 'CC BY-SA 4.0' })).toBeTruthy()
+    expect(screen.getByText('From Wikipedia')).toBeTruthy()
+    expect(screen.getByRole('link', { name: 'Full page' }).getAttribute('href')).toBe('/person/Q1/jerome-kern')
     expect(link.getAttribute('href')).toBe('/person/Q1/jerome-kern')
     fireEvent.keyDown(link, { key: 'Escape' })
     expect(screen.queryByRole('group')).toBeNull()
@@ -108,8 +120,21 @@ describe('PersonHoverCard', () => {
     expect(screen.queryByRole('group')).toBeNull()
   })
 
+  it('with a curated file shows its sentences with article-title source links, photo credit, and no Wikipedia extract', async () => {
+    stub(false)
+    vi.mocked(getCuratedSentences).mockReturnValue([{ text: 'Kern wrote Show Boat.', source: 'https://en.wikipedia.org/wiki/Jerome_Kern' }])
+    renderCard()
+    act(() => screen.getByRole('link', { name: 'Jerome Kern' }).focus())
+    expect(await screen.findByText(/Kern wrote Show Boat\./)).toBeTruthy()
+    expect(screen.getByRole('link', { name: 'Wikipedia: Jerome Kern' }).getAttribute('href')).toBe('https://en.wikipedia.org/wiki/Jerome_Kern')
+    expect(await screen.findByRole('img', { name: 'Photo of Jerome Kern' })).toBeTruthy()
+    expect(screen.getByText(/Photo by A\. Photog/)).toBeTruthy()
+    expect(screen.queryByText('From Wikipedia')).toBeNull()
+  })
+
   it('degrades to the name only when fetches fail, with no attribution', async () => {
     stub(true)
+    vi.mocked(fetchPerson).mockResolvedValue(null)
     renderCard()
     act(() => screen.getByRole('link', { name: 'Jerome Kern' }).focus())
     const card = await screen.findByRole('group', { name: 'About Jerome Kern' })
@@ -117,5 +142,6 @@ describe('PersonHoverCard', () => {
     expect(card.textContent).toContain('Jerome Kern')
     expect(screen.queryByRole('link', { name: 'CC BY-SA 4.0' })).toBeNull()
     expect(screen.queryByRole('img')).toBeNull()
+    expect(screen.getByRole('link', { name: 'Full page' })).toBeTruthy()
   })
 })

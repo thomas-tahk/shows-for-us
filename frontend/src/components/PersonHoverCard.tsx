@@ -1,5 +1,11 @@
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { getCuratedSentences } from '../data/loadPeopleSummaries'
+import type { CuratedSentence } from '../data/curatedPerson'
+import { initialsOf, thumbUrl } from '../data/castPhotos'
+import { fetchPerson } from '../data/person'
+import type { ShowImage } from '../data/show'
+import { sourceLabel } from '../data/sourceLabel'
 import { knownFor, loadPersonSummary, type PersonSummary } from '../data/personSummary'
 import { useCatalogIndex } from '../data/useCatalogIndex'
 
@@ -23,9 +29,10 @@ function useOpenState() {
 }
 
 /** undefined while loading; null when nothing could be fetched. */
-function usePersonSummary(qid: string): PersonSummary | null | undefined {
+function usePersonSummary(qid: string | null): PersonSummary | null | undefined {
   const [result, setResult] = useState<{ qid: string; summary: PersonSummary | null }>()
   useEffect(() => {
+    if (!qid) return
     let live = true
     loadPersonSummary(qid).then(summary => live && setResult({ qid, summary }))
     return () => {
@@ -35,47 +42,105 @@ function usePersonSummary(qid: string): PersonSummary | null | undefined {
   return result?.qid === qid ? result.summary : undefined
 }
 
-function CardBody({ name, qid }: { name: string; qid: string }) {
-  const summary = usePersonSummary(qid)
+const bubbleLink = 'text-[var(--hero-brass)] underline [@media(hover:hover)]:hover:no-underline'
+
+/** undefined while loading; null when the person has no shard entry or it failed. */
+function usePersonPhoto(qid: string): ShowImage | null | undefined {
+  const [result, setResult] = useState<{ qid: string; image: ShowImage | null }>()
+  useEffect(() => {
+    let live = true
+    fetchPerson(qid)
+      .then(p => p?.image ?? null)
+      .catch(() => null)
+      .then(image => live && setResult({ qid, image }))
+    return () => {
+      live = false
+    }
+  }, [qid])
+  return result?.qid === qid ? result.image : undefined
+}
+
+function BubblePhoto({ name, image }: { name: string; image: ShowImage | null | undefined }) {
+  const [failed, setFailed] = useState(false)
+  const box = 'h-16 w-16 shrink-0 rounded-lg border-2 border-[var(--hero-brass)]'
+  if (!image || failed) {
+    return (
+      <div aria-hidden="true" className={`flex items-center justify-center bg-black/30 font-heading text-xl font-bold text-[var(--hero-brass)] ${box}`}>
+        {initialsOf(name)}
+      </div>
+    )
+  }
+  return <img src={thumbUrl(image.url, 160)} alt={`Photo of ${name}`} onError={() => setFailed(true)} className={`bg-[var(--hero-emerald)] object-cover ${box}`} />
+}
+
+function Sentences({ sentences }: { sentences: CuratedSentence[] }) {
+  return (
+    <ul className="mt-3 space-y-2 text-sm leading-relaxed">
+      {sentences.map((s, i) => (
+        <li key={i} className="break-words">
+          {s.text}{' '}
+          <a className={`${bubbleLink} text-xs`} href={s.source} rel="noopener noreferrer">{sourceLabel(s.source)}</a>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+function WikipediaFallback({ info }: { info: PersonSummary }) {
+  if (!info.extract) return null
+  return (
+    <div className="mt-3 text-sm leading-relaxed">
+      <p className="text-xs font-semibold uppercase tracking-wide text-[var(--hero-brass)]">From Wikipedia</p>
+      <p className="mt-1">{info.extract}</p>
+      <p className="mt-1 text-xs text-[var(--hero-ink-soft)]">
+        <a className={bubbleLink} href={info.pageUrl} rel="noopener noreferrer">{sourceLabel(info.pageUrl)}</a>,{' '}
+        <a className={bubbleLink} href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">CC BY-SA 4.0</a>
+      </p>
+    </div>
+  )
+}
+
+function CardBody({ name, qid, to }: { name: string; qid: string; to: string }) {
+  const curated = getCuratedSentences(qid)
+  const hasCurated = curated.length > 0
+  const image = usePersonPhoto(qid)
+  const summary = usePersonSummary(hasCurated ? null : qid)
   const catalog = useCatalogIndex()
   const { load } = catalog
   useEffect(load, [load])
   const shows = knownFor(catalog.entries, name)
   const info = summary ?? null
-  const text = info?.extract ?? null
 
   return (
     <>
       <div className="flex gap-3">
-        {info?.thumbnailUrl && (
-          <img src={info.thumbnailUrl} alt={`Photo of ${name}`} className="h-16 w-16 shrink-0 rounded-md bg-neutral-800 object-cover" />
-        )}
+        <BubblePhoto name={name} image={image} />
         <div className="min-w-0">
-          <p className="font-bold text-white break-words">{name}</p>
-          {info?.description && <p className="text-sm text-amber-200 break-words">{info.description}</p>}
+          <p className="font-heading text-lg font-bold leading-tight break-words">{name}</p>
+          {info?.description && !hasCurated && <p className="text-sm text-[var(--hero-ink-soft)] break-words">{info.description}</p>}
+          {image && (
+            <p className="mt-1 text-xs text-[var(--hero-ink-soft)] break-words">
+              Photo by {image.author} (<a className={bubbleLink} href={image.source_url} rel="noopener noreferrer">source</a>), {image.license}
+            </p>
+          )}
         </div>
       </div>
-      {summary === undefined && <p className="mt-2 text-sm text-neutral-300">Loading…</p>}
-      {text && <p className="mt-2 text-sm leading-relaxed text-neutral-100">{text}</p>}
+      {hasCurated && <Sentences sentences={curated} />}
+      {!hasCurated && summary === undefined && <p className="mt-3 text-sm">Loading…</p>}
+      {!hasCurated && info && <WikipediaFallback info={info} />}
       {shows.length > 0 && (
-        <div className="mt-3">
-          <p className="text-xs font-semibold uppercase tracking-wide text-neutral-300">Known for</p>
-          <ul className="mt-1 space-y-0.5 text-sm">
-            {shows.map(s => (
-              <li key={s.slug}>
-                <Link className={linkClass} to={`/show/${s.slug}`}>{s.title}</Link>
-                {s.year && <span className="text-neutral-300"> ({s.year})</span>}
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-      {info && text && (
-        <p className="mt-3 border-t border-neutral-700 pt-2 text-xs text-neutral-300">
-          Excerpt from <a className={linkClass} href={info.pageUrl} rel="noopener noreferrer">Wikipedia</a>,{' '}
-          <a className={linkClass} href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">CC BY-SA 4.0</a>.
+        <p className="mt-3 text-sm">
+          <span className="text-xs font-semibold uppercase tracking-wide text-[var(--hero-ink-soft)]">Known for </span>
+          {shows.map((s, i) => (
+            <span key={s.slug}>
+              {i > 0 && ', '}
+              <Link className={bubbleLink} to={`/show/${s.slug}`}>{s.title}</Link>
+              {s.year && <span className="text-[var(--hero-ink-soft)]"> ({s.year})</span>}
+            </span>
+          ))}
         </p>
       )}
+      <Link to={to} className={`mt-3 inline-flex min-h-11 items-center font-semibold ${bubbleLink}`}>Full page</Link>
     </>
   )
 }
@@ -189,13 +254,13 @@ export default function PersonHoverCard({ name, qid, to, className = '' }: Props
           id={cardId}
           role="group"
           aria-label={`About ${name}`}
-          className="fixed inset-x-3 bottom-3 z-30 max-h-[70vh] overflow-y-auto rounded-xl border border-amber-400/60 bg-neutral-900 p-4 text-left font-normal shadow-2xl shadow-black sm:absolute sm:inset-x-auto sm:bottom-auto sm:left-0 sm:top-full sm:mt-1 sm:w-80"
+          className="fixed inset-x-3 bottom-3 z-30 max-h-[70vh] overflow-y-auto rounded-xl border-2 border-[var(--hero-brass)] bg-[var(--hero-deep)] p-4 text-left font-normal text-[var(--hero-ink)] shadow-2xl shadow-black sm:absolute sm:inset-x-auto sm:bottom-auto sm:left-0 sm:top-full sm:mt-1 sm:w-80"
         >
-          <CardBody name={name} qid={qid} />
+          <CardBody name={name} qid={qid} to={to} />
           <button
             type="button"
             onClick={closeAndRefocus}
-            className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-lg border-2 border-amber-400 font-semibold text-amber-300 sm:hidden"
+            className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-lg border-2 border-[var(--hero-brass)] font-semibold text-[var(--hero-brass)] sm:hidden"
           >
             Close
           </button>
