@@ -8,7 +8,7 @@ export interface HistoryParagraph {
   chapter: string
   /** YYYY, YYYY-MM or YYYY-MM-DD, when the chapter has a single date. */
   dates?: string
-  /** Display range from years the chapter text states: "2016" or "2015 to 2017". */
+  /** Shown under the heading: "2016" or "2015 to 2017". Years the chapter text states, only the show's own events (writing, workshops, premieres, transfers, awards, tours); never source-material or biography years; set by hand; omit when none. */
   years?: string
   text: string
   source: string

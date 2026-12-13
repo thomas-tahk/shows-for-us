@@ -16,11 +16,12 @@ const viewports = [
   { name: 'desktop-1280', width: 1280, height: 900 },
 ]
 for (const vp of viewports) {
+  test.describe(vp.name, () => {
+  test.use({ viewport: { width: vp.width, height: vp.height }, hasTouch: vp.width < 600, isMobile: vp.width < 600 })
   for (const theme of ['light', 'dark'] as const) {
     test(`Hamilton story chapters (${vp.name}, ${theme})`, async ({ page }) => {
       const errors: string[] = []
       page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
-      await page.setViewportSize({ width: vp.width, height: vp.height })
       await page.goto('/show/hamilton')
       await setTheme(page, theme)
 
@@ -37,15 +38,15 @@ for (const vp of viewports) {
 
       for (let i = 0; i < history.length; i++) {
         await expect(chapters.nth(i).getByRole('heading', { level: 3, name: history[i].chapter })).toBeVisible()
-        await expect(chapters.nth(i).getByRole('link', { name: /Wikipedia/ })).toHaveAttribute('href', /en\.wikipedia\.org/)
       }
+      await expect(story.getByRole('link', { name: /Wikipedia/ })).toHaveCount(1)
       expect(await story.innerText()).not.toMatch(/\b(Act|Prologue|Chapter)\b/i)
 
       expect(await page.evaluate(`document.scrollingElement.scrollWidth <= window.innerWidth`)).toBe(true)
       await story.scrollIntoViewIfNeeded()
-      await story.screenshot({ path: test.info().outputPath(`story-${vp.name}-${theme}.png`) })
-      await page.screenshot({ path: `/tmp/m3-7/story-${vp.name}-${theme}.png`, fullPage: true })
+      await story.screenshot({ path: `${process.env.SHOT_DIR ?? test.info().outputPath('.')}/story-${vp.name}-${theme}.png` })
       expect(errors).toEqual([])
     })
   }
+  })
 }

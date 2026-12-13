@@ -10,7 +10,7 @@ One file per flagship: `content/shows/<slug>.yaml`. The slug must match `data/fl
 | `status` | yes | `awaiting-owner-check` or `owner-checked`. See below. |
 | `sources_opened` | yes (boolean) | `false` = the cited URLs were not opened when drafting. See below. |
 | `creators[]` | yes (may be empty) | `name`, `role`, `source`. |
-| `history[]` | yes, 2 to 4 | A chapter: `chapter` (short title, unique in the file), `dates?` (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), `years?` (shown under the heading: `"2016"` or `"2015 to 2017"`, only years the chapter's own text states; omit when it states none), `text` (own words, short paragraph), `source`. Each chapter has its own source. |
+| `history[]` | yes, 2 to 4 | A chapter: `chapter` (short title, unique in the file), `dates?` (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), `years?` (shown under the heading: `"2016"` or `"2015 to 2017"`, years the chapter's own text states, only the show's own events (writing, workshops, premieres, transfers, awards, tours); never source-material or biography years; set by hand; omit when none), `text` (own words, short paragraph), `source`. Each chapter has its own source. |
 | `original_cast[]` | yes (may be empty) | `person`, `role`, `production?` (e.g. "Broadway 2015"), `source`. |
 | `productions[]` | yes (may be empty) | `name`, `chapter` (exact title of a `history[]` chapter; this is the timeline link), `venue`, `city`, `opened?`, `closed?` (each `YYYY`, `YYYY-MM` or `YYYY-MM-DD`, a real calendar date), `note?`, `source`. |
 | `awards[]` | yes (may be empty) | `name`, `year`, `source`. |

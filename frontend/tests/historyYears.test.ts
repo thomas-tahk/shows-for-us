@@ -26,7 +26,7 @@ describe('history years', () => {
 
   describe.each(files)('%s', (f) => {
     const { history } = read(f)
-    it('has years only from show events the text states: every year shown appears in the text', () => {
+    it('every year shown appears in the chapter text', () => {
       for (const h of history) {
         const stated = yearsIn(h.text)
         if (h.years === undefined) continue
