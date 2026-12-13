@@ -9,7 +9,13 @@ const writeup = load(readFileSync('content/shows/hamilton.yaml', 'utf8')) as {
   sources_opened: boolean
   original_cast: { person: string }[]
 }
-const isDraft = !writeup.sources_opened || writeup.status !== 'owner-checked'
+// Draft-note rule: only owner-checked removes it; opened sources soften it.
+const expectedNote =
+  writeup.status === 'owner-checked'
+    ? undefined
+    : writeup.sources_opened
+      ? 'Sources checked by the curator · not yet read by owner'
+      : "Draft: these facts haven't been checked against their sources yet."
 const dataLive = (JSON.parse(readFileSync('data/shows.json', 'utf8')) as { meta: { live: boolean } }).meta.live
 
 // String form: the e2e tsconfig has no DOM lib.
@@ -43,9 +49,9 @@ for (const width of [390, 1280]) {
     await expect(page.getByRole('heading', { name: 'Original cast' })).toBeVisible()
     await expect(page.getByText('Lin-Manuel Miranda').first()).toBeVisible()
     await expect(page.getByText(writeup.original_cast[0].person).first()).toBeVisible()
-    const banner = page.getByText("Draft: these facts haven't been checked")
-    if (isDraft) await expect(banner).toBeVisible()
-    else await expect(banner).toHaveCount(0)
+    const note = page.getByRole('note')
+    if (expectedNote) await expect(note).toHaveText(expectedNote)
+    else await expect(note).toHaveCount(0)
 
     const attr = page.getByTestId('wikipedia-attribution')
     await expect(attr).toBeVisible()

@@ -12,11 +12,14 @@ creators:
     role: "director"
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
 history:
-  - text: "Michael R. Jackson's musical follows Usher, a Black, queer writer working as an usher at a Broadway theatre while trying to write a musical about a Black, queer writer working as an usher."
+  - chapter: "The story"
+    text: "Michael R. Jackson's musical follows Usher, a Black, queer writer working as an usher at a Broadway theatre while trying to write a musical about a Black, queer writer working as an usher."
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
-  - text: "It premiered Off-Broadway at Playwrights Horizons in 2019 and opened on Broadway at the Lyceum Theatre in April 2022."
+  - chapter: "Premiere and transfers"
+    text: "It premiered Off-Broadway at Playwrights Horizons in 2019 and opened on Broadway at the Lyceum Theatre in April 2022."
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
-  - text: "It won the Pulitzer Prize for Drama in 2020 and the Tony Award for Best Musical in 2022."
+  - chapter: "Awards"
+    text: "It won the Pulitzer Prize for Drama in 2020 and the Tony Award for Best Musical in 2022."
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
 original_cast:
   - person: "Larry Owens"
@@ -29,11 +32,13 @@ original_cast:
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
 productions:
   - name: "Off-Broadway"
+    chapter: "Premiere and transfers"
     venue: "Playwrights Horizons"
     city: "New York"
     opened: "2019"
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Lyceum Theatre"
     city: "New York"
     opened: "2022-04-26"

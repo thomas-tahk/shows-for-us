@@ -12,11 +12,14 @@ creators:
     role: "book"
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
 history:
-  - text: "The musical is based on the 2005 British film of the same name, about a struggling shoe factory that turns to making boots for drag performers. Cyndi Lauper wrote the score, her first for the stage, and Harvey Fierstein the book."
+  - chapter: "The story"
+    text: "The musical is based on the 2005 British film of the same name, about a struggling shoe factory that turns to making boots for drag performers. Cyndi Lauper wrote the score, her first for the stage, and Harvey Fierstein the book."
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
-  - text: "After a tryout in Chicago in late 2012, it opened on Broadway at the Al Hirschfeld Theatre in April 2013. A West End production opened at the Adelphi Theatre in 2015."
+  - chapter: "Premiere and transfers"
+    text: "After a tryout in Chicago in late 2012, it opened on Broadway at the Al Hirschfeld Theatre in April 2013. A West End production opened at the Adelphi Theatre in 2015."
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
-  - text: "It won the Tony Award for Best Musical in 2013."
+  - chapter: "Awards"
+    text: "It won the Tony Award for Best Musical in 2013."
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
 original_cast:
   - person: "Billy Porter"
@@ -33,16 +36,19 @@ original_cast:
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
 productions:
   - name: "Pre-Broadway"
+    chapter: "Premiere and transfers"
     venue: "Bank of America Theatre"
     city: "Chicago"
     opened: "2012"
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Al Hirschfeld Theatre"
     city: "New York"
     opened: "2013-04-04"
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
   - name: "West End"
+    chapter: "Premiere and transfers"
     venue: "Adelphi Theatre"
     city: "London"
     opened: "2015"

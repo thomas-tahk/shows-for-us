@@ -18,11 +18,14 @@ creators:
     role: "director"
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
 history:
-  - text: "Andrew Lloyd Webber turned Gaston Leroux's early-20th-century French novel into a gothic romance: a masked composer lurks beneath the Paris Opera and fixes his obsession on the young singer Christine."
+  - chapter: "The story"
+    text: "Andrew Lloyd Webber turned Gaston Leroux's early-20th-century French novel into a gothic romance: a masked composer lurks beneath the Paris Opera and fixes his obsession on the young singer Christine."
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
-  - text: "It opened in the West End at Her Majesty's Theatre in October 1986 and on Broadway at the Majestic Theatre in January 1988. The Broadway production became the longest-running show in that city's history before closing in April 2023."
+  - chapter: "Premiere and transfers"
+    text: "It opened in the West End at Her Majesty's Theatre in October 1986 and on Broadway at the Majestic Theatre in January 1988. The Broadway production became the longest-running show in that city's history before closing in April 2023."
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
-  - text: "The Broadway production won the Tony Award for Best Musical in 1988."
+  - chapter: "Awards"
+    text: "The Broadway production won the Tony Award for Best Musical in 1988."
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
 original_cast:
   - person: "Michael Crawford"
@@ -39,11 +42,13 @@ original_cast:
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
 productions:
   - name: "West End"
+    chapter: "Premiere and transfers"
     venue: "Her Majesty's Theatre"
     city: "London"
     opened: "1986-10-09"
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Majestic Theatre"
     city: "New York"
     opened: "1988-01-26"

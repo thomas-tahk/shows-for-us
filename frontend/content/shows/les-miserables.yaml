@@ -18,11 +18,14 @@ creators:
     role: "English lyrics"
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
 history:
-  - text: "The musical adapts Victor Hugo's 1862 novel of the same name. It began as a French-language concept recording and stage show in Paris in 1980, before producer Cameron Mackintosh commissioned an English-language version."
+  - chapter: "The story"
+    text: "The musical adapts Victor Hugo's 1862 novel of the same name. It began as a French-language concept recording and stage show in Paris in 1980, before producer Cameron Mackintosh commissioned an English-language version."
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
-  - text: "The English production, co-produced with the Royal Shakespeare Company, opened at the Barbican in London in October 1985 and soon transferred to the Palace Theatre in the West End. It reached Broadway in March 1987 and has since toured widely and been staged around the world."
+  - chapter: "Premiere and transfers"
+    text: "The English production, co-produced with the Royal Shakespeare Company, opened at the Barbican in London in October 1985 and soon transferred to the Palace Theatre in the West End. It reached Broadway in March 1987 and has since toured widely and been staged around the world."
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
-  - text: "The Broadway production won the Tony Award for Best Musical in 1987."
+  - chapter: "Awards"
+    text: "The Broadway production won the Tony Award for Best Musical in 1987."
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
 original_cast:
   - person: "Colm Wilkinson"
@@ -47,17 +50,20 @@ original_cast:
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
 productions:
   - name: "Original French production"
+    chapter: "The story"
     venue: "Palais des Sports"
     city: "Paris"
     opened: "1980"
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
   - name: "London (English-language premiere)"
+    chapter: "Premiere and transfers"
     venue: "Barbican Theatre"
     city: "London"
     opened: "1985-10-08"
     note: "Later transferred to the Palace Theatre"
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Broadway Theatre"
     city: "New York"
     opened: "1987-03-12"

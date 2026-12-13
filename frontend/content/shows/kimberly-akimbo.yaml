@@ -12,11 +12,14 @@ creators:
     role: "music"
     source: https://en.wikipedia.org/wiki/Kimberly_Akimbo_(musical)
 history:
-  - text: "The musical is adapted from David Lindsay-Abaire's own 2000 play about a teenager with a rare condition that makes her age at several times the normal speed. Lindsay-Abaire wrote the book and lyrics, and Jeanine Tesori composed the score."
+  - chapter: "The story"
+    text: "The musical is adapted from David Lindsay-Abaire's own 2000 play about a teenager with a rare condition that makes her age at several times the normal speed. Lindsay-Abaire wrote the book and lyrics, and Jeanine Tesori composed the score."
     source: https://en.wikipedia.org/wiki/Kimberly_Akimbo_(musical)
-  - text: "It was developed at the Atlantic Theater Company Off-Broadway before opening on Broadway at the Booth Theatre in November 2022. A national tour followed."
+  - chapter: "Premiere and transfers"
+    text: "It was developed at the Atlantic Theater Company Off-Broadway before opening on Broadway at the Booth Theatre in November 2022. A national tour followed."
     source: https://en.wikipedia.org/wiki/Kimberly_Akimbo_(musical)
-  - text: "It won the Tony Award for Best Musical in 2023."
+  - chapter: "Awards"
+    text: "It won the Tony Award for Best Musical in 2023."
     source: https://en.wikipedia.org/wiki/Kimberly_Akimbo_(musical)
 original_cast:
   - person: "Victoria Clark"
@@ -41,10 +44,12 @@ original_cast:
     source: https://en.wikipedia.org/wiki/Kimberly_Akimbo_(musical)
 productions:
   - name: "Off-Broadway"
+    chapter: "Premiere and transfers"
     venue: "Atlantic Theater Company"
     city: "New York"
     source: https://en.wikipedia.org/wiki/Kimberly_Akimbo_(musical)
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Booth Theatre"
     city: "New York"
     opened: "2022-11-10"

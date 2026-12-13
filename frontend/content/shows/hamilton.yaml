@@ -9,11 +9,14 @@ creators:
     role: "book, music and lyrics"
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
 history:
-  - text: "Miranda was inspired by Ron Chernow's biography of Alexander Hamilton. He set the Founding Fathers' story to hip-hop, R&B and pop numbers alongside classic show tunes, casting performers of colour as the historical figures."
+  - chapter: "The story"
+    text: "Miranda was inspired by Ron Chernow's biography of Alexander Hamilton. He set the Founding Fathers' story to hip-hop, R&B and pop numbers alongside classic show tunes, casting performers of colour as the historical figures."
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
-  - text: "It opened Off-Broadway at the Public Theater in early 2015 and moved to Broadway's Richard Rodgers Theatre that August. A West End production followed at the Victoria Palace Theatre in late 2017, and touring companies have since played in many cities."
+  - chapter: "Premiere and transfers"
+    text: "It opened Off-Broadway at the Public Theater in early 2015 and moved to Broadway's Richard Rodgers Theatre that August. A West End production followed at the Victoria Palace Theatre in late 2017, and touring companies have since played in many cities."
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
-  - text: "The show won the Pulitzer Prize for Drama and the Tony Award for Best Musical in 2016."
+  - chapter: "Awards"
+    text: "The show won the Pulitzer Prize for Drama and the Tony Award for Best Musical in 2016."
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
 original_cast:
   - person: "Lin-Manuel Miranda"
@@ -42,16 +45,19 @@ original_cast:
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
 productions:
   - name: "Off-Broadway"
+    chapter: "Premiere and transfers"
     venue: "The Public Theater"
     city: "New York"
     opened: "2015"
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Richard Rodgers Theatre"
     city: "New York"
     opened: "2015-08-06"
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
   - name: "West End"
+    chapter: "Premiere and transfers"
     venue: "Victoria Palace Theatre"
     city: "London"
     opened: "2017-12"

@@ -12,11 +12,14 @@ creators:
     role: "co-lyrics and co-book"
     source: https://en.wikipedia.org/wiki/Maybe_Happy_Ending
 history:
-  - text: "Maybe Happy Ending is a chamber musical about two obsolete household robots in a near-future Seoul who form a bond. It was written by Will Aronson and Hue Park and first staged in South Korea before being reworked for English-language audiences."
+  - chapter: "The story"
+    text: "Maybe Happy Ending is a chamber musical about two obsolete household robots in a near-future Seoul who form a bond. It was written by Will Aronson and Hue Park and first staged in South Korea before being reworked for English-language audiences."
     source: https://en.wikipedia.org/wiki/Maybe_Happy_Ending
-  - text: "It opened on Broadway at the Belasco Theatre in November 2024, directed by Michael Arden."
+  - chapter: "Premiere and transfers"
+    text: "It opened on Broadway at the Belasco Theatre in November 2024, directed by Michael Arden."
     source: https://en.wikipedia.org/wiki/Maybe_Happy_Ending
-  - text: "It won the Tony Award for Best Musical in 2025."
+  - chapter: "Awards"
+    text: "It won the Tony Award for Best Musical in 2025."
     source: https://en.wikipedia.org/wiki/Maybe_Happy_Ending
 original_cast:
   - person: "Darren Criss"
@@ -33,6 +36,7 @@ original_cast:
     source: https://en.wikipedia.org/wiki/Maybe_Happy_Ending
 productions:
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Belasco Theatre"
     city: "New York"
     opened: "2024-11-12"

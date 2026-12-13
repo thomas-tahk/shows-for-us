@@ -4,6 +4,10 @@
 export type WriteupStatus = 'awaiting-owner-check' | 'owner-checked'
 
 export interface HistoryParagraph {
+  /** Short chapter title, unique within the write-up. Productions point at it. */
+  chapter: string
+  /** YYYY, YYYY-MM or YYYY-MM-DD, when the chapter has a single date. */
+  dates?: string
   text: string
   source: string
 }
@@ -25,6 +29,8 @@ export interface CastCredit {
 
 export interface Production {
   name: string
+  /** Title of the history chapter this production belongs to. */
+  chapter: string
   venue: string
   city: string
   /** YYYY, YYYY-MM or YYYY-MM-DD. */
@@ -155,21 +161,28 @@ export function parseWriteup(input: unknown): WriteupResult {
     role: str(c, 'role', p),
     source: url(c, 'source', p),
   }))
-  const history = list<HistoryParagraph>(o, 'history', ['text', 'source'], (h, p) => ({
+  const history = list<HistoryParagraph>(o, 'history', ['chapter', 'dates', 'text', 'source'], (h, p) => ({
+    chapter: str(h, 'chapter', p),
+    dates: date(h, 'dates', p, false, true),
     text: str(h, 'text', p),
     source: url(h, 'source', p),
   }))
   if (Array.isArray(o.history) && (history.length < 2 || history.length > 4)) {
     errors.push('history: needs 2 to 4 paragraphs')
   }
+  const titles = history.map(h => h.chapter)
+  titles.forEach((t, i) => {
+    if (t !== '' && titles.indexOf(t) !== i) errors.push(`history[${i}].chapter: duplicate chapter title`)
+  })
   const original_cast = list<CastCredit>(o, 'original_cast', ['person', 'role', 'production', 'source'], (c, p) => ({
     person: str(c, 'person', p),
     role: str(c, 'role', p),
     production: optStr(c, 'production', p),
     source: url(c, 'source', p),
   }))
-  const productions = list<Production>(o, 'productions', ['name', 'venue', 'city', 'opened', 'closed', 'note', 'source'], (x, p) => ({
+  const productions = list<Production>(o, 'productions', ['name', 'chapter', 'venue', 'city', 'opened', 'closed', 'note', 'source'], (x, p) => ({
     name: str(x, 'name', p),
+    chapter: str(x, 'chapter', p),
     venue: str(x, 'venue', p),
     city: str(x, 'city', p),
     opened: date(x, 'opened', p, false, true),
@@ -177,6 +190,9 @@ export function parseWriteup(input: unknown): WriteupResult {
     note: optStr(x, 'note', p),
     source: url(x, 'source', p),
   }))
+  productions.forEach((x, i) => {
+    if (x.chapter && !titles.includes(x.chapter)) errors.push(`productions[${i}].chapter: no history chapter titled "${x.chapter}"`)
+  })
   const awards = list<Award>(o, 'awards', ['name', 'year', 'source'], (a, p) => {
     if (!Number.isInteger(a.year)) errors.push(`${p}year: required integer`)
     return { name: str(a, 'name', p), year: a.year as number, source: url(a, 'source', p) }
@@ -221,4 +237,12 @@ export function parseWriteup(input: unknown): WriteupResult {
       ...(tickets ? { tickets } : {}),
     },
   }
+}
+
+/** Which note a write-up carries: only the owner's `owner-checked` removes it. */
+export function draftNote(w: { sources_opened: boolean; status: string }): string | undefined {
+  if (w.status === 'owner-checked') return undefined
+  return w.sources_opened
+    ? 'Sources checked by the curator · not yet read by owner'
+    : "Draft: these facts haven't been checked against their sources yet."
 }
