@@ -39,3 +39,15 @@ Unknown keys are rejected anywhere, so extra fields cannot slip in unsourced. Ev
 2. Add `runs` from the official site, with `checked:` today's date.
 3. When satisfied, set `sources_opened: true` and `status: owner-checked`.
 4. Run `npm test` (from `frontend/`) and commit. Once `sources_opened` is `true`, sources other than Wikipedia or the official site are allowed; IBDB, Playbill and BroadwayWorld stay banned.
+
+## Catalogue filter labels (data/catalog-labels.json)
+
+Hand labels for measuring the musical filter (`npm test` prints precision/recall per split).
+Each label: `{qid, title, label, source, split}`; `source` must be an http(s) URL.
+
+- `musical`: stage musical (incl. musical comedy, Victorian burlesque, jukebox).
+- `opera`: opera, operetta (even if billed a musical), zarzuela, singspiel, oratorio and similar.
+- `other`: ballet, revue, film, play, song, person, concert piece.
+
+The labels were rule-assisted: article categories/infobox/body (not the intro sentence) fed a rule, then about 90 were hand-overridden. The override script is not kept; the labels file is the record.
+`fixtures/catalog-labels/candidates.json` holds only the labelled candidate records (the full `data/catalog-candidates.json` is gitignored). Rebuild it after a fresh `npm run pull:catalog` with `npm run labels:fixture`.

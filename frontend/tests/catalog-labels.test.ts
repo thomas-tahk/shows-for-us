@@ -5,7 +5,7 @@ import { classifyShow, explainDecision } from '../scripts/catalog-classify.ts'
 import type { CandidateRecord } from '../scripts/catalog-lib.ts'
 
 const read = <T>(path: string) => JSON.parse(readFileSync(path, 'utf8')) as T
-const candidates = read<{ candidates: CandidateRecord[] }>('data/catalog-candidates.json').candidates
+const candidates = read<{ candidates: CandidateRecord[] }>('fixtures/catalog-labels/candidates.json').candidates
 const labels = read<LabelEntry[]>('data/catalog-labels.json')
 
 const entry = (over: Partial<LabelEntry> = {}): LabelEntry => ({ qid: 'Q1', title: 'A', label: 'musical', source: 'https://example.org/a', split: 'tune', ...over })
