@@ -60,6 +60,29 @@ test('bubble: person without a curated file shows "From Wikipedia"', async ({ pa
   await shoot(page, 'bubble-fallback')
 })
 
+test('bubble: loading shows skeleton bars and a skeleton photo, then the extract', async ({ page }) => {
+  let release = () => {}
+  const gate = new Promise<void>(r => (release = r))
+  await page.route('https://www.wikidata.org/**', async r => {
+    await gate
+    await r.fallback()
+  })
+  const bubble = await openBubble(page, 'love-story', 'Howard Goodall')
+  await expect(bubble.getByTestId('bubble-extract-skeleton')).toBeVisible()
+  await shoot(page, 'bubble-loading')
+  release()
+  await expect(bubble.getByText('From Wikipedia')).toBeVisible()
+  await expect(bubble.getByTestId('bubble-extract-skeleton')).toHaveCount(0)
+})
+
+test('bubble: failed summary shows "Summary unavailable" and still offers Full page', async ({ page }) => {
+  await page.route('https://www.wikidata.org/**', r => r.fulfill({ status: 500, body: 'x' }))
+  const bubble = await openBubble(page, 'love-story', 'Howard Goodall')
+  await expect(bubble.getByText('Summary unavailable. See the full page.')).toBeVisible()
+  await expect(bubble.getByRole('link', { name: 'Full page' })).toBeVisible()
+  await shoot(page, 'bubble-error')
+})
+
 test('bubble: Esc closes it', async ({ page }) => {
   const bubble = await openBubble(page, 'hamilton', 'Lin-Manuel Miranda')
   await page.keyboard.press('Escape')

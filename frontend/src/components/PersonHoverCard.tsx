@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom'
 import { getCuratedSentences } from '../data/loadPeopleSummaries'
 import type { CuratedSentence } from '../data/curatedPerson'
 import { initialsOf, thumbUrl } from '../data/castPhotos'
-import { fetchPerson } from '../data/person'
+import { fetchPerson, type Person } from '../data/person'
+import { rolesLine } from '../data/personRoles'
 import type { ShowImage } from '../data/show'
 import { sourceLabel } from '../data/sourceLabel'
 import { knownFor, loadPersonSummary, type PersonSummary } from '../data/personSummary'
@@ -45,49 +46,79 @@ function usePersonSummary(qid: string | null): PersonSummary | null | undefined 
 const bubbleLink = 'text-[var(--hero-brass)] underline [@media(hover:hover)]:hover:no-underline'
 
 /** undefined while loading; null when the person has no shard entry or it failed. */
-function usePersonPhoto(qid: string): ShowImage | null | undefined {
-  const [result, setResult] = useState<{ qid: string; image: ShowImage | null }>()
+function usePersonRecord(qid: string): Person | null | undefined {
+  const [result, setResult] = useState<{ qid: string; person: Person | null }>()
   useEffect(() => {
     let live = true
     fetchPerson(qid)
-      .then(p => p?.image ?? null)
       .catch(() => null)
-      .then(image => live && setResult({ qid, image }))
+      .then(person => live && setResult({ qid, person }))
     return () => {
       live = false
     }
   }, [qid])
-  return result?.qid === qid ? result.image : undefined
+  return result?.qid === qid ? result.person : undefined
 }
 
-function BubblePhoto({ name, image }: { name: string; image: ShowImage | null | undefined }) {
+const bar = 'rounded bg-[var(--hero-emerald)]'
+const photoBox = 'h-16 w-16 shrink-0 rounded-lg border-2 border-[var(--hero-brass)]'
+
+function BubblePhoto({ name, image, loading }: { name: string; image: ShowImage | null; loading: boolean }) {
   const [failed, setFailed] = useState(false)
-  const box = 'h-16 w-16 shrink-0 rounded-lg border-2 border-[var(--hero-brass)]'
+  if (loading) return <div aria-hidden="true" data-testid="bubble-photo-skeleton" className={`animate-pulse ${bar} ${photoBox}`} />
   if (!image || failed) {
     return (
-      <div aria-hidden="true" className={`flex items-center justify-center bg-black/30 font-heading text-xl font-bold text-[var(--hero-brass)] ${box}`}>
+      <div aria-hidden="true" className={`flex items-center justify-center bg-black/30 font-heading text-xl font-bold text-[var(--hero-brass)] ${photoBox}`}>
         {initialsOf(name)}
       </div>
     )
   }
-  return <img src={thumbUrl(image.url, 160)} alt={`Photo of ${name}`} onError={() => setFailed(true)} className={`bg-[var(--hero-emerald)] object-cover ${box}`} />
+  return <img src={thumbUrl(image.url, 160)} alt={`Photo of ${name}`} onError={() => setFailed(true)} className={`bg-[var(--hero-emerald)] object-cover ${photoBox}`} />
+}
+
+/** Consecutive sentences that share a source are shown together, with the link once after the last. */
+function groupBySource(sentences: CuratedSentence[]): { text: string; source: string }[] {
+  const groups: { text: string; source: string }[] = []
+  for (const s of sentences) {
+    const last = groups[groups.length - 1]
+    if (last?.source === s.source) last.text += ` ${s.text}`
+    else groups.push({ text: s.text, source: s.source })
+  }
+  return groups
 }
 
 function Sentences({ sentences }: { sentences: CuratedSentence[] }) {
   return (
     <ul className="mt-3 space-y-2 text-sm leading-relaxed">
-      {sentences.map((s, i) => (
+      {groupBySource(sentences).map((g, i) => (
         <li key={i} className="break-words">
-          {s.text}{' '}
-          <a className={`${bubbleLink} text-xs`} href={s.source} rel="noopener noreferrer">{sourceLabel(s.source)}</a>
+          {g.text}{' '}
+          <a className={`${bubbleLink} text-xs`} href={g.source} rel="noopener noreferrer">{sourceLabel(g.source)}</a>
         </li>
       ))}
     </ul>
   )
 }
 
+function ExtractSkeleton() {
+  return (
+    <div role="status" aria-label="Loading summary" data-testid="bubble-extract-skeleton" className="mt-3 animate-pulse space-y-2">
+      <div className={`h-3 w-full ${bar}`} />
+      <div className={`h-3 w-11/12 ${bar}`} />
+      <div className={`h-3 w-2/3 ${bar}`} />
+    </div>
+  )
+}
+
+function SummaryUnavailable() {
+  return (
+    <p className="mt-3 border-l-4 border-[var(--hero-brass)] pl-3 text-sm text-[var(--hero-ink-soft)]">
+      Summary unavailable. See the full page.
+    </p>
+  )
+}
+
 function WikipediaFallback({ info }: { info: PersonSummary }) {
-  if (!info.extract) return null
   return (
     <div className="mt-3 text-sm leading-relaxed">
       <p className="text-xs font-semibold uppercase tracking-wide text-[var(--hero-brass)]">From Wikipedia</p>
@@ -100,47 +131,61 @@ function WikipediaFallback({ info }: { info: PersonSummary }) {
   )
 }
 
-function CardBody({ name, qid, to }: { name: string; qid: string; to: string }) {
-  const curated = getCuratedSentences(qid)
-  const hasCurated = curated.length > 0
-  const image = usePersonPhoto(qid)
-  const summary = usePersonSummary(hasCurated ? null : qid)
+function PhotoCredit({ image }: { image: ShowImage }) {
+  return (
+    <p className="mt-3 text-xs text-[var(--hero-ink-soft)] break-words">
+      Photo by {image.author} (<a className={bubbleLink} href={image.source_url} rel="noopener noreferrer">source</a>), {image.license}
+    </p>
+  )
+}
+
+function Extract({ summary }: { summary: PersonSummary | null | undefined }) {
+  if (summary === undefined) return <ExtractSkeleton />
+  if (!summary?.extract) return <SummaryUnavailable />
+  return <WikipediaFallback info={summary} />
+}
+
+function KnownFor({ name }: { name: string }) {
   const catalog = useCatalogIndex()
   const { load } = catalog
   useEffect(load, [load])
   const shows = knownFor(catalog.entries, name)
-  const info = summary ?? null
+  if (shows.length === 0) return null
+  return (
+    <p className="mt-3 text-sm">
+      <span className="text-xs font-semibold uppercase tracking-wide text-[var(--hero-ink-soft)]">Known for </span>
+      {shows.map((s, i) => (
+        <span key={s.slug}>
+          {i > 0 && ', '}
+          <Link className={bubbleLink} to={`/show/${s.slug}`}>{s.title}</Link>
+          {s.year && <span className="text-[var(--hero-ink-soft)]"> ({s.year})</span>}
+        </span>
+      ))}
+    </p>
+  )
+}
+
+function CardBody({ name, qid, to }: { name: string; qid: string; to: string }) {
+  const curated = getCuratedSentences(qid)
+  const hasCurated = curated.length > 0
+  const person = usePersonRecord(qid)
+  const summary = usePersonSummary(hasCurated ? null : qid)
+  const image = person?.image ?? null
+  const subtitle = (person?.credits && rolesLine(person.credits)) ?? person?.description ?? summary?.description
 
   return (
     <>
       <div className="flex gap-3">
-        <BubblePhoto name={name} image={image} />
+        <BubblePhoto name={name} image={image} loading={person === undefined} />
         <div className="min-w-0">
           <p className="font-heading text-lg font-bold leading-tight break-words">{name}</p>
-          {info?.description && !hasCurated && <p className="text-sm text-[var(--hero-ink-soft)] break-words">{info.description}</p>}
-          {image && (
-            <p className="mt-1 text-xs text-[var(--hero-ink-soft)] break-words">
-              Photo by {image.author} (<a className={bubbleLink} href={image.source_url} rel="noopener noreferrer">source</a>), {image.license}
-            </p>
-          )}
+          {subtitle && <p className="text-sm text-[var(--hero-ink-soft)] break-words">{subtitle}</p>}
         </div>
       </div>
-      {hasCurated && <Sentences sentences={curated} />}
-      {!hasCurated && summary === undefined && <p className="mt-3 text-sm">Loading…</p>}
-      {!hasCurated && info && <WikipediaFallback info={info} />}
-      {shows.length > 0 && (
-        <p className="mt-3 text-sm">
-          <span className="text-xs font-semibold uppercase tracking-wide text-[var(--hero-ink-soft)]">Known for </span>
-          {shows.map((s, i) => (
-            <span key={s.slug}>
-              {i > 0 && ', '}
-              <Link className={bubbleLink} to={`/show/${s.slug}`}>{s.title}</Link>
-              {s.year && <span className="text-[var(--hero-ink-soft)]"> ({s.year})</span>}
-            </span>
-          ))}
-        </p>
-      )}
-      <Link to={to} className={`mt-3 inline-flex min-h-11 items-center font-semibold ${bubbleLink}`}>Full page</Link>
+      {hasCurated ? <Sentences sentences={curated} /> : <Extract summary={summary} />}
+      {image && <PhotoCredit image={image} />}
+      <KnownFor name={name} />
+      <Link to={to} className={`mt-3 flex min-h-11 items-center justify-center rounded-lg bg-[var(--hero-brass)] font-semibold text-[var(--hero-deep)] sm:inline-flex sm:justify-start sm:bg-transparent sm:text-[var(--hero-brass)] sm:underline`}>Full page</Link>
     </>
   )
 }
@@ -249,6 +294,9 @@ export default function PersonHoverCard({ name, qid, to, className = '' }: Props
           </button>
       </>
       {open && (
+        <div aria-hidden="true" onClick={closeAndRefocus} className="fixed inset-0 z-20 bg-black/60 sm:hidden" />
+      )}
+      {open && (
         <div
           ref={cardRef}
           id={cardId}
@@ -260,7 +308,7 @@ export default function PersonHoverCard({ name, qid, to, className = '' }: Props
           <button
             type="button"
             onClick={closeAndRefocus}
-            className="mt-3 inline-flex min-h-11 w-full items-center justify-center rounded-lg border-2 border-[var(--hero-brass)] font-semibold text-[var(--hero-brass)] sm:hidden"
+            className="inline-flex min-h-11 w-full items-center justify-center text-sm text-[var(--hero-ink-soft)] underline sm:hidden"
           >
             Close
           </button>

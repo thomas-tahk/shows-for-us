@@ -142,6 +142,7 @@ describe('PersonHoverCard', () => {
     expect(card.textContent).toContain('Jerome Kern')
     expect(screen.queryByRole('link', { name: 'CC BY-SA 4.0' })).toBeNull()
     expect(screen.queryByRole('img')).toBeNull()
+    expect(screen.getByText('Summary unavailable. See the full page.')).toBeTruthy()
     expect(screen.getByRole('link', { name: 'Full page' })).toBeTruthy()
   })
 })
