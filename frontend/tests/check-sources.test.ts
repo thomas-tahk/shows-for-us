@@ -2,7 +2,7 @@ import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { checkSources, pageContains, personSources, showSources, type PageFetcher } from '../scripts/check-sources-lib.ts'
+import { BOT_BLOCKED_HOSTS, checkSources, pageContains, personSources, showSources, type PageFetcher } from '../scripts/check-sources-lib.ts'
 
 const html = readFileSync(join(__dirname, '../fixtures/check-sources/page.html'), 'utf8')
 
@@ -10,6 +10,11 @@ describe('pageContains', () => {
   it('matches a name across entities, accents and case', () => {
     expect(pageContains(html, 'Renée Elise Goldsberry')).toBe(true)
     expect(pageContains(html, 'renee elise goldsberry')).toBe(true)
+  })
+  it('decodes a named entity that appears only in the body', () => {
+    const body = readFileSync(join(__dirname, '../fixtures/check-sources/entity-body-only.html'), 'utf8')
+    expect(pageContains(body, 'Café Society')).toBe(true)
+    expect(pageContains(body, 'Cafe Society')).toBe(true)
   })
   it('matches a title inside a link', () => {
     expect(pageContains(html, 'Hamilton')).toBe(true)
@@ -33,6 +38,17 @@ describe('source collection', () => {
     const d = mkdtempSync(join(tmpdir(), 'check-shows-'))
     writeFileSync(join(d, 's.yaml'), 'title: Show X\nhistory:\n  - source: https://example.org/h\ntickets:\n  source: https://example.org/t\n')
     expect(showSources(d).map((r) => [r.url, r.needle])).toEqual([['https://example.org/h', 'Show X'], ['https://example.org/t', 'Show X']])
+  })
+})
+
+describe('show write-up needles', () => {
+  it('uses the person name for creators and cast, the title elsewhere', () => {
+    const d = mkdtempSync(join(tmpdir(), 'check-needles-'))
+    writeFileSync(
+      join(d, 's.yaml'),
+      'title: Show X\ncreators:\n  - name: Ann A\n    source: https://e.org/c\noriginal_cast:\n  - person: Bo B\n    source: https://e.org/p\nproductions:\n  - name: Broadway\n    source: https://e.org/b\n',
+    )
+    expect(showSources(d).map((r) => r.needle)).toEqual(['Ann A', 'Bo B', 'Show X'])
   })
 })
 
@@ -62,5 +78,20 @@ describe('checkSources', () => {
     const counting: PageFetcher = async (u) => (n++, fetchPage(u))
     await checkSources([ref('https://e.org/ok'), { ...ref('https://e.org/ok'), file: 'people/Q2.yaml' }], counting)
     expect(n).toBe(1)
+  })
+  it('reports a qid missing from the index without fetching', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'check-missing-'))
+    writeFileSync(join(dir, 'Q9.yaml'), 'sentences:\n  - source: https://e.org/ok\n')
+    const v = await checkSources(personSources(dir, {}), fetchPage)
+    expect(v.map((x) => [x.ok, x.reason])).toEqual([[false, 'qid not in people index']])
+  })
+  it('skips a 403 from an allow-listed bot-blocking host, fails other 403s', async () => {
+    const host = Object.keys(BOT_BLOCKED_HOSTS)[0]
+    const blocked = async () => ({ status: 403, body: '' })
+    const [skip] = await checkSources([ref(`https://${host}/`)], blocked)
+    expect(skip.ok && skip.skipped).toBe(true)
+    expect(skip.reason).toMatch(/^skipped \(bot-blocked, .*2026-12-13/)
+    const [fail] = await checkSources([ref('https://e.org/other')], blocked)
+    expect([fail.ok, fail.reason]).toEqual([false, 'HTTP 403'])
   })
 })

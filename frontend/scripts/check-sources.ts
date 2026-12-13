@@ -23,13 +23,9 @@ const fetchPage: PageFetcher = async (url) => {
 }
 
 function peopleNames(): Record<string, string> {
-  const dir = join(root, 'public/people')
-  const names: Record<string, string> = {}
-  for (const f of ['index.json']) {
-    const idx = JSON.parse(readFileSync(join(dir, f), 'utf8')) as { people: Record<string, { name: string }> }
-    for (const [q, p] of Object.entries(idx.people)) names[q] = p.name
-  }
-  return names
+  const raw = readFileSync(join(root, 'public/people/index.json'), 'utf8')
+  const { people } = JSON.parse(raw) as { people: Record<string, { name: string }> }
+  return Object.fromEntries(Object.entries(people).map(([qid, p]) => [qid, p.name]))
 }
 
 const refs = [
@@ -37,7 +33,7 @@ const refs = [
   ...personSources(join(root, 'content/people'), peopleNames()),
 ]
 const verdicts = await checkSources(refs, fetchPage)
-for (const v of verdicts) console.log(`${v.ok ? 'PASS' : 'FAIL'} ${v.ref.file} ${v.ref.url} ${v.ok ? '' : v.reason}`.trimEnd())
+for (const v of verdicts) console.log(`${v.skipped ? 'SKIP' : v.ok ? 'PASS' : 'FAIL'} ${v.ref.file} ${v.ref.url} ${v.ok && !v.skipped ? '' : v.reason}`.trimEnd())
 const bad = verdicts.filter((v) => !v.ok)
-console.log(`${verdicts.length - bad.length}/${verdicts.length} source checks passed`)
+console.log(`${verdicts.length - bad.length}/${verdicts.length} source checks passed (${verdicts.filter((v) => v.skipped).length} skipped)`)
 process.exit(bad.length === 0 ? 0 : 1)
