@@ -4,10 +4,11 @@ import type { Person, PersonCredit } from '../data/person'
 import { ROLE_ORDER, rolesLine } from '../data/personRoles'
 import { initialsOf, thumbUrl } from '../data/castPhotos'
 import { getFlagship } from '../data/catalog'
+import { sourceLabel } from '../data/sourceLabel'
 import { getCuratedSentences } from '../data/loadPeopleSummaries'
 import { useCatalogIndex } from '../data/useCatalogIndex'
 import { usePerson } from '../data/usePerson'
-import ShowHero from '../components/show/ShowHero'
+import ShowHero, { HeroSkeleton } from '../components/show/ShowHero'
 import Section from '../components/show/Section'
 import NotFoundPage from './NotFoundPage'
 
@@ -28,14 +29,18 @@ function LoadedPerson({ qid }: { qid: string }) {
   if (state.status === 'ok') return <PersonBody person={state.person} />
   if (state.status === 'loading') {
     return (
-      <main className="mx-auto max-w-3xl px-4 py-12" aria-busy="true">
-        <p role="status" className="text-neutral-300">Loading…</p>
-      </main>
+      <>
+        <HeroSkeleton compact />
+        <main className="mx-auto max-w-4xl px-4 py-6" aria-busy="true">
+          <p role="status" className="sr-only">Loading…</p>
+        </main>
+      </>
     )
   }
   return (
-    <main className="mx-auto max-w-3xl px-4 py-12">
-      <p role="alert" className="text-neutral-200">This page didn&apos;t load. Check your connection.</p>
+    <main className="mx-auto max-w-4xl px-4 py-12">
+      <h1 className="text-3xl font-bold text-white">Couldn&apos;t load this page</h1>
+      <p role="alert" className="mt-2 text-neutral-300">This page didn&apos;t load. Check your connection.</p>
       <button type="button" onClick={retry} className={buttonClass}>Try again</button>
     </main>
   )
@@ -43,33 +48,46 @@ function LoadedPerson({ qid }: { qid: string }) {
 
 const heroLink = 'text-[var(--hero-brass)] underline'
 
-function Photo({ person }: { person: Person }) {
+/** The portrait's source: a ~400px thumbnail, then the original if that fails, then none (initials). */
+function usePersonPhoto(person: Person) {
   const image = person.image
-  const [src, setSrc] = useState(image ? thumbUrl(image.url, 400) : undefined)
-  const [failed, setFailed] = useState(false)
-  if (!image || failed || !src) {
+  const [src, setSrc] = useState<string | null>(image ? thumbUrl(image.url, 400) : null)
+  const onError = () => setSrc(current => (image && current !== image.url ? image.url : null))
+  return { image, src: image ? src : null, onError }
+}
+
+type PersonPhoto = ReturnType<typeof usePersonPhoto>
+
+const frame = 'h-40 w-40 rounded-2xl border-2 border-[var(--hero-brass)] sm:h-64 sm:w-64'
+
+function Portrait({ photo, name }: { photo: PersonPhoto; name: string }) {
+  if (!photo.src) {
     return (
-      <div aria-hidden="true" className="mb-5 flex h-40 w-40 items-center justify-center rounded-2xl border-2 border-[var(--hero-brass)] bg-black/30 font-heading text-5xl font-bold text-[var(--hero-brass)]">
-        {initialsOf(person.name)}
+      <div aria-hidden="true" className={`mb-5 flex items-center justify-center bg-black/30 font-heading text-5xl font-bold text-[var(--hero-brass)] sm:mb-0 sm:text-7xl ${frame}`}>
+        {initialsOf(name)}
       </div>
     )
   }
   return (
-    <figure className="mb-5 w-40">
-      <img
-        src={src}
-        alt={`Photo of ${person.name}`}
-        onError={() => (src !== image.url ? setSrc(image.url) : setFailed(true))}
-        className="h-40 w-40 rounded-2xl border-2 border-[var(--hero-brass)] bg-[var(--hero-deep)] object-cover shadow-2xl shadow-black/60"
-      />
-      <figcaption className="mt-2 text-xs text-[var(--hero-ink-soft)] break-words">
-        Photo by {image.author} (<a className={heroLink} href={image.source_url} rel="noopener noreferrer">source</a>),{' '}
-        {image.license_url ? <a className={heroLink} href={image.license_url} rel="noopener noreferrer">{image.license}</a> : image.license}
-      </figcaption>
-    </figure>
+    <img
+      src={photo.src}
+      alt={`Photo of ${name}`}
+      onError={photo.onError}
+      className={`mb-5 bg-[var(--hero-deep)] object-cover shadow-2xl shadow-black/60 sm:mb-0 ${frame}`}
+    />
   )
 }
 
+function PhotoCredit({ photo }: { photo: PersonPhoto }) {
+  const image = photo.image
+  if (!image || !photo.src) return null
+  return (
+    <p className="mt-6 text-xs text-[var(--hero-ink-soft)] break-words">
+      Photo by {image.author} (<a className={heroLink} href={image.source_url} rel="noopener noreferrer">source</a>),{' '}
+      {image.license_url ? <a className={heroLink} href={image.license_url} rel="noopener noreferrer">{image.license}</a> : image.license}
+    </p>
+  )
+}
 
 interface ShowCredit {
   slug: string
@@ -91,6 +109,17 @@ function groupCredits(credits: PersonCredit[]): ShowCredit[] {
 
 const titleFromSlug = (slug: string) => slug.replace(/-/g, ' ').replace(/\b\p{L}/gu, c => c.toUpperCase())
 
+function CreditTitle({ slug, title, pending }: { slug: string; title?: string; pending: boolean }) {
+  const text = title ?? titleFromSlug(slug)
+  // No catalogue entry once the index is loaded: no page to open, so no link styling.
+  if (!title && !pending) return <span className="flex min-h-11 items-center text-lg font-semibold text-neutral-100 break-words">{text}</span>
+  return (
+    <Link to={`/show/${slug}`} className={`inline-flex min-h-11 items-center text-lg font-semibold break-words ${link}`}>
+      {text}
+    </Link>
+  )
+}
+
 function Credits({ credits }: { credits: PersonCredit[] }) {
   const { entries, state, load } = useCatalogIndex()
   useEffect(load, [load])
@@ -102,9 +131,7 @@ function Credits({ credits }: { credits: PersonCredit[] }) {
       <ul className="divide-y divide-neutral-800">
         {grouped.map(c => (
           <li key={c.slug} className="py-1">
-            <Link to={`/show/${c.slug}`} className={`inline-flex min-h-11 items-center text-lg font-semibold break-words ${link}`}>
-              {titles.get(c.slug) ?? getFlagship(c.slug)?.title ?? titleFromSlug(c.slug)}
-            </Link>
+            <CreditTitle slug={c.slug} title={titles.get(c.slug) ?? getFlagship(c.slug)?.title} pending={state !== 'ready'} />
             <span className="block pb-2 text-sm text-neutral-300">{c.roles}</span>
           </li>
         ))}
@@ -133,8 +160,8 @@ export function Summary({ qid }: { qid: string }) {
       </p>
       <ol className="mt-3 list-decimal space-y-1 pl-5 text-sm text-neutral-300">
         {sentences.map((s, i) => (
-          <li key={i} className="break-all">
-            <a className={link} href={s.source} rel="noopener noreferrer">{s.source}</a>
+          <li key={i} className="break-words">
+            <a className={link} href={s.source} rel="noopener noreferrer">{sourceLabel(s.source)}</a>
           </li>
         ))}
       </ol>
@@ -143,9 +170,10 @@ export function Summary({ qid }: { qid: string }) {
 }
 
 export function PersonBody({ person }: { person: Person }) {
+  const photo = usePersonPhoto(person)
   return (
     <>
-      <ShowHero compact title={person.name} eyebrow={rolesLine(person.credits)} subtitle={person.description ?? undefined} lead={<Photo person={person} />}>
+      <ShowHero compact title={person.name} eyebrow={rolesLine(person.credits)} subtitle={person.description ?? undefined} lead={<Portrait photo={photo} name={person.name} />} credit={<PhotoCredit photo={photo} />}>
         <p className="mt-3 flex flex-wrap gap-x-5">
           {person.wikipedia_url && (
             <a className={`inline-flex min-h-11 items-center ${heroLink}`} href={person.wikipedia_url} rel="noopener noreferrer">Wikipedia</a>
