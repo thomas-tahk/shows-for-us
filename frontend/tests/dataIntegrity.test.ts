@@ -3,6 +3,8 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { shardOf } from '../src/data/catalogShow'
+import { load } from 'js-yaml'
 import { knownFor } from '../src/data/personSummary'
 import type { CatalogIndex, CatalogShard, CatalogShow } from '../src/data/catalogShow'
 import type { PeopleIndex, PeopleShard, Person } from '../src/data/person'
@@ -42,8 +44,13 @@ describe('data integrity (real generated files)', () => {
     expect({ missingShow, notInIndex }).toEqual({ missingShow: [], notInIndex: [] })
   })
 
-  it('every catalogue show key matches its slug and lives in its own shard', () => {
-    const bad = [...catalogShows].filter(([k, v]) => v.show.slug !== k).map(([k]) => k)
+  it('every catalogue show key matches its slug and sits in its own shard', () => {
+    const bad = [...catalogShows].filter(([k, v]) => v.show.slug !== k || `${shardOf(k)}.json` !== v.file).map(([k, v]) => `${k} in ${v.file}`)
+    expect(bad).toEqual([])
+  })
+
+  it('every person sits in its own shard', () => {
+    const bad = [...people].filter(([q, v]) => v.person.qid !== q || `${shardOf(q)}.json` !== v.file).map(([q, v]) => `${q} in ${v.file}`)
     expect(bad).toEqual([])
   })
 
@@ -87,8 +94,11 @@ describe('data integrity (real generated files)', () => {
 })
 
 describe('curated content references', () => {
-  it('every content/shows file is a flagship', () => {
-    const bad = contentFiles('content/shows').filter(f => !flagshipSlugs.has(f.replace(/\.yaml$/, '')))
+  it('every content/shows file declares the slug of a flagship (loadWriteups keys on the slug field)', () => {
+    const bad = contentFiles('content/shows').filter(f => {
+      const doc = load(readFileSync(join(root, 'content/shows', f), 'utf8')) as { slug?: string }
+      return !doc.slug || !flagshipSlugs.has(doc.slug)
+    })
     expect(bad).toEqual([])
   })
 
