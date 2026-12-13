@@ -10,7 +10,8 @@ const FIXTURE_DIR = join(import.meta.dirname, 'fixtures', 'catalog')
 export const IMAGE_STUB = {
   status: 200,
   contentType: 'image/svg+xml',
-  body: '<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a560a"/><stop offset="1" stop-color="#1d4a3c"/></linearGradient></defs><rect width="1600" height="900" fill="url(#g)"/><circle cx="800" cy="450" r="260" fill="#c9d6cf"/></svg>',
+  // Bright, stage-lit: pale gold sky with light beams over a warm stage. The worst case for light text.
+  body: '<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#fff0b8"/><stop offset="1" stop-color="#e6b93f"/></linearGradient></defs><rect width="1600" height="900" fill="url(#g)"/><polygon points="800,0 300,900 700,900" fill="#ffffff" opacity="0.7"/><polygon points="800,0 900,900 1300,900" fill="#ffffff" opacity="0.7"/></svg>',
 }
 const SPA_FALLBACK = '<!doctype html><html><head><title>Shows For Us</title></head><body><div id="root"></div></body></html>'
 

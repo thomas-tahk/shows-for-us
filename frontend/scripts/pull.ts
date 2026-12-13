@@ -28,7 +28,7 @@ const flagships = JSON.parse(await readFile(join(root, 'data/flagships.json'), '
 for (const f of flagships) {
   const raw = await readFile(join(root, 'content/shows', `${f.slug}.yaml`), 'utf8').catch(() => '')
   const heroFile = (load(raw) as { hero_file?: string } | undefined)?.hero_file
-  if (heroFile) f.hero_file = heroFile
+  if (heroFile) f.hero_commons_file = heroFile
 }
 const { shows, skipped } = await pullShows(flagships, fetcher, (m) => console.log(m))
 

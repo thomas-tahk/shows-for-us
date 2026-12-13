@@ -286,7 +286,7 @@ export async function pullShows(
       // Image and summary are optional: a missing fixture leaves the field null.
       let image: ShowImage | null = null
       const imgRow = pick(rows, 'image', qids, f.prefer_qid)[0]
-      const imageFile = f.hero_file ?? (imgRow ? commonsFileName(imgRow.v.value) : undefined)
+      const imageFile = f.hero_commons_file ?? (imgRow ? commonsFileName(imgRow.v.value) : undefined)
       if (imageFile) {
         const file = imageFile
         const url =
@@ -295,7 +295,7 @@ export async function pullShows(
         try {
           image = parseImage(
             file,
-            await fetcher({ path: `commons/${f.slug}${f.hero_file ? '.hero' : ''}.imageinfo.json`, url, accept: 'application/json' }),
+            await fetcher({ path: `commons/${f.slug}${f.hero_commons_file ? '.hero' : ''}.imageinfo.json`, url, accept: 'application/json' }),
           )
         } catch (e) {
           if (!(e instanceof FixtureMissing)) throw e
