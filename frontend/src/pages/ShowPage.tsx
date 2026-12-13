@@ -2,6 +2,7 @@ import { useParams } from 'react-router-dom'
 import { dataIsLive, getFlagship, getShowData } from '../data/catalog'
 import { getWriteup } from '../data/loadWriteups'
 import { draftNote } from '../data/writeup'
+import { creatorsByline } from '../data/byline'
 import CatalogShowPage from './CatalogShowPage'
 import Creators from '../components/show/Creators'
 import History from '../components/show/History'
@@ -20,11 +21,6 @@ export default function ShowPage() {
   const flagship = getFlagship(slug)
   if (!flagship) return <CatalogShowPage slug={slug} />
   return <FlagshipShowPage slug={slug} flagship={flagship} />
-}
-
-function creatorsByline(creators: { name: string; role: string }[]): string | undefined {
-  const parts = creators.slice(0, 3).map(c => `${c.role.charAt(0).toUpperCase()}${c.role.slice(1)} by ${c.name}`)
-  return parts.length > 0 ? parts.join(' · ') : undefined
 }
 
 function FlagshipShowPage({ slug, flagship }: { slug: string; flagship: NonNullable<ReturnType<typeof getFlagship>> }) {

@@ -109,3 +109,24 @@
   --hero-ink-soft: #e3ece6;
   --hero-brass: #f0cd6e;
 }
+
+/* Hero scrim. Phones: the photo has its own 4/3 band, dark only in its last third so the eyebrow and title
+   sit on a fade into --hero-deep (everything else is on solid --hero-deep below). Desktop: the photo is full
+   bleed; dark only behind the left text column, a soft fade from the navbar edge (no seam) and a gentle
+   bottom fade. */
+.hero-scrim {
+  background-image:
+    linear-gradient(to bottom, color-mix(in srgb, var(--hero-deep) 45%, transparent), transparent 4rem),
+    linear-gradient(to top, var(--hero-deep) 0, color-mix(in srgb, var(--hero-deep) 88%, transparent) 30%, transparent 52%);
+}
+@media (min-width: 40rem) {
+  .hero-scrim {
+    /* Text column: max-w-4xl container centred, 1rem padding, children max-w-lg (32rem). */
+    --text-left: max(1rem, calc(50% - 27rem));
+    --scrim: color-mix(in srgb, var(--hero-deep) 88%, transparent);
+    background-image:
+      linear-gradient(to bottom, color-mix(in srgb, var(--hero-deep) 45%, transparent), transparent 7rem),
+      linear-gradient(to top, color-mix(in srgb, var(--hero-deep) 55%, transparent), transparent 35%),
+      linear-gradient(to right, var(--scrim) 0, var(--scrim) calc(var(--text-left) + 33rem), transparent calc(var(--text-left) + 46rem));
+  }
+}
