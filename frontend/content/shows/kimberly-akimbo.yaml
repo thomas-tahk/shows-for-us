@@ -53,10 +53,8 @@ productions:
     chapter: "Premiere and transfers"
     venue: "Booth Theatre"
     city: "New York"
-    opened: "2022-11"
-    closed: "2024-04-28"
-    note: "The article gives both 9 and 10 November 2022 as the opening, so only the month is entered."
-    source: https://en.wikipedia.org/wiki/Kimberly_Akimbo_(musical)
+    opened: "2022-11-10"
+    source: https://nystagereview.com/2022/11/10/kimberly-akimbo-the-sweet-musical-treat-we-need-right-now/
 awards:
   - name: "Tony Award for Best Musical"
     year: 2023
