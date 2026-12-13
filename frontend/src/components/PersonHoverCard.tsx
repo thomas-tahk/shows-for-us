@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
+import { Fragment, useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { getCuratedSentences } from '../data/loadPeopleSummaries'
 import type { CuratedSentence } from '../data/curatedPerson'
@@ -157,6 +157,20 @@ function KnownFor({ name }: { name: string }) {
   )
 }
 
+/** Roles joined by "·": each part keeps its leading dot with it, so no dot hangs at a line end. */
+function Subtitle({ text }: { text: string }) {
+  return (
+    <p className="text-sm text-[var(--hero-ink-soft)] break-words">
+      {text.split(' · ').map((part, i) => (
+        <Fragment key={i}>
+          {i > 0 && ' '}
+          <span className="whitespace-nowrap">{i > 0 && '· '}{part}</span>
+        </Fragment>
+      ))}
+    </p>
+  )
+}
+
 function CardHeader({ name, person, summary, photoFailed, onPhotoError }: { name: string; person: Person | null | undefined; summary: PersonSummary | null | undefined; photoFailed: boolean; onPhotoError: () => void }) {
   const subtitle = (person?.credits && rolesLine(person.credits)) ?? person?.description ?? summary?.description
   return (
@@ -164,7 +178,7 @@ function CardHeader({ name, person, summary, photoFailed, onPhotoError }: { name
       <BubblePhoto name={name} image={person?.image ?? null} loading={person === undefined} failed={photoFailed} onError={onPhotoError} />
       <div className="min-w-0">
         <p className="font-heading text-lg font-bold leading-tight break-words">{name}</p>
-        {subtitle && <p className="text-sm text-[var(--hero-ink-soft)] break-words">{subtitle}</p>}
+        {subtitle && <Subtitle text={subtitle} />}
       </div>
     </div>
   )
@@ -183,7 +197,7 @@ function CardBody({ name, qid, to, textId }: { name: string; qid: string; to: st
       <div id={textId}>{curated.length > 0 ? <Sentences sentences={curated} /> : <Extract summary={summary} />}</div>
       {image && <PhotoCredit image={image} linkClass={bubbleLink} className="mt-3" />}
       <KnownFor name={name} />
-      <Link to={to} className="mt-3 flex min-h-11 items-center justify-center rounded-lg bg-[var(--hero-brass)] font-semibold text-[var(--hero-deep)] sm:inline-flex sm:justify-start sm:bg-transparent sm:text-[var(--hero-brass)] sm:underline">Full page</Link>
+      <Link to={to} className="mt-3 flex min-h-11 items-center justify-center rounded-lg bg-[var(--hero-brass)] font-semibold text-[var(--hero-deep)] sm:inline-flex sm:justify-start sm:px-4">Full page</Link>
     </>
   )
 }
@@ -223,7 +237,7 @@ interface Props {
 /**
  * A person's name that opens a summary card on hover, keyboard focus, or (touch) a tap.
  * The card is absolutely positioned: opening it never moves page content.
- * Data is fetched in the browser on first open; if that fails the card shows the name only.
+ * Data is fetched in the browser on first open; if that fails the card shows initials, the name, "Summary unavailable" and the Full page link.
  */
 export default function PersonHoverCard({ name, qid, to, className = '' }: Props) {
   const { open, schedule, set } = useOpenState()

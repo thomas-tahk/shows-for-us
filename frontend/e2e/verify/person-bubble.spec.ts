@@ -109,3 +109,14 @@ test('bubble: a photo that fails to load hides the photo and its credit', async 
   await expect(bubble.getByAltText('Photo of Lin-Manuel Miranda')).toHaveCount(0)
   await expect(bubble.getByText(/Photo by/)).toHaveCount(0)
 })
+
+test('bubble: person fetch and summary both fail -> initials, no role line, Summary unavailable', async ({ page }) => {
+  await page.route('https://www.wikidata.org/**', r => r.fulfill({ status: 500, body: 'x' }))
+  await page.route(/\/people\/\d{3}\.json$/, r => r.fulfill({ status: 500, body: 'x' }))
+  const bubble = await openBubble(page, 'love-story', 'Howard Goodall')
+  await expect(bubble.getByText('Summary unavailable. See the full page.')).toBeVisible()
+  await expect(bubble.getByText('HG')).toBeVisible()
+  await expect(bubble.getByAltText('Photo of Howard Goodall')).toHaveCount(0)
+  await expect(bubble.getByText('Composer')).toHaveCount(0)
+  await shoot(page, 'bubble-fullfail')
+})
