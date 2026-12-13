@@ -26,16 +26,14 @@ describe('history years', () => {
 
   describe.each(files)('%s', (f) => {
     const { history } = read(f)
-    it('has years exactly when the chapter text states a year, and only from that text', () => {
+    it('has years only from show events the text states: every year shown appears in the text', () => {
       for (const h of history) {
         const stated = yearsIn(h.text)
-        if (stated.length === 0) {
-          expect(h.years, h.chapter).toBeUndefined()
-          continue
-        }
-        expect(h.years, h.chapter).toBeDefined()
-        for (const y of yearsIn(h.years ?? '')) expect(stated, `${h.chapter}: ${y}`).toContain(y)
-        expect(yearsIn(h.years ?? '')[0], h.chapter).toBe([...stated].sort()[0])
+        if (h.years === undefined) continue
+        expect(stated.length, `${h.chapter}: years without a stated year`).toBeGreaterThan(0)
+        const shown = yearsIn(h.years)
+        expect(shown.length, h.chapter).toBeGreaterThan(0)
+        for (const y of shown) expect(stated, `${h.chapter}: ${y}`).toContain(y)
       }
     })
   })

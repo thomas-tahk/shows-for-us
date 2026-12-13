@@ -12,8 +12,7 @@ function Chapter({ chapter }: { chapter: HistoryParagraph }) {
         <p data-testid="chapter-years" className="mt-1 text-sm font-semibold text-neutral-300">{chapter.years}</p>
       )}
       <p className="mt-2 max-w-prose text-lg leading-relaxed text-neutral-100">{chapter.text}</p>
-      <p className="mt-2 break-words text-sm text-neutral-300">
-        Source:{' '}
+      <p className="mt-2 break-words text-sm">
         <a className={link} href={chapter.source} rel="noopener noreferrer">{sourceLabel(chapter.source)}</a>
       </p>
     </article>
