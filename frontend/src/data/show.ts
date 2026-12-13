@@ -79,4 +79,6 @@ export interface Flagship {
   /** The English-version item, whose credits win when items are merged. */
   prefer_qid?: string
   reason: string
+  /** Hero photo file under /heroes/ (lands with #31/#32); absent means gradient poster. */
+  hero_file?: string
 }
