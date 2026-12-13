@@ -7,7 +7,7 @@ import { load } from 'js-yaml'
 const writeup = load(readFileSync('content/shows/hamilton.yaml', 'utf8')) as {
   status: string
   sources_opened: boolean
-  original_cast: { person: string }[]
+  original_cast: { person: string; role: string }[]
 }
 // Draft-note rule: only owner-checked removes it; opened sources soften it.
 const expectedNote =
@@ -97,3 +97,15 @@ test('unknown route shows a not-found page', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Page not found' })).toBeVisible()
   await expect(page.getByRole('link', { name: 'Back to all shows' })).toBeVisible()
 })
+
+for (const width of [390, 1280]) {
+  test(`Hamilton cast list: one row per cast credit, no overflow (${width}px)`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto('/show/hamilton')
+    const rows = page.getByTestId('cast-row')
+    await expect(rows).toHaveCount(writeup.original_cast.length)
+    await expect(rows.first()).toContainText(writeup.original_cast[0].role)
+    await expect(rows.first()).toContainText(writeup.original_cast[0].person)
+    await expectNoHScroll(page)
+  })
+}
