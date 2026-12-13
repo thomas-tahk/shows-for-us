@@ -22,11 +22,15 @@ export function initialsOf(name: string): string {
   return letters.map(w => Array.from(w)[0].toUpperCase()).join('')
 }
 
-/** upload.wikimedia.org/wikipedia/commons/a/ab/F.jpg -> .../commons/thumb/a/ab/F.jpg/112px-F.jpg; anything else is kept as is. */
+/** upload.wikimedia.org/wikipedia/commons/a/ab/F.jpg -> .../commons/thumb/a/ab/F.jpg/112px-F.jpg (svg: .../F.svg/112px-F.svg.png); anything else is kept as is. */
 export function thumbUrl(url: string, width = 112): string {
   const m = /^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons)\/([0-9a-f]\/[0-9a-f]{2}\/([^/?]+))(?:\?.*)?$/.exec(url)
-  return m ? `${m[1]}/thumb/${m[2]}/${width}px-${m[3]}` : url
+  if (!m) return url
+  return `${m[1]}/thumb/${m[2]}/${width}px-${m[3]}${/\.svg$/i.test(m[3]) ? '.png' : ''}`
 }
+
+/** The Wikidata Q-id resolved for a cast member of a show, if any. */
+export const castQid = (slug: string, name: string): string | undefined => QIDS[slug]?.[name]
 
 export const toCastPhoto = (image: ShowImage): CastPhoto => ({
   thumbUrl: thumbUrl(image.url),
@@ -41,7 +45,7 @@ export async function loadCastPhotos(slug: string, names: string[], signal?: Abo
   const out: Record<string, CastPhoto> = {}
   await Promise.all(
     names.map(async name => {
-      const qid = QIDS[slug]?.[name]
+      const qid = castQid(slug, name)
       if (!qid) return
       try {
         const person = await fetchPerson(qid, signal)

@@ -1,6 +1,7 @@
 import type { CatalogShow } from '../../data/catalogShow'
 import { joinNames } from '../../data/byline'
 import { formatPremiereDate } from '../../data/catalogShard'
+import { personPath } from '../../data/personPath'
 import PersonHoverCard from '../PersonHoverCard'
 import AwardChips from './AwardChips'
 import Section from './Section'
@@ -24,7 +25,7 @@ function CreatedBy({ show }: { show: CatalogShow }) {
             {g.people.map((p, i) => (
               <span key={p.qid}>
                 {i > 0 && <span className="text-neutral-300">, </span>}
-                <PersonHoverCard name={p.name} qid={p.qid} href={p.ibdb_url} className="text-lg" />
+                <PersonHoverCard name={p.name} qid={p.qid} to={personPath(p.qid, p.name)} className="text-lg" />
               </span>
             ))}
           </li>

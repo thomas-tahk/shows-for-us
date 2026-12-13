@@ -14,6 +14,8 @@ describe('thumbUrl', () => {
     expect(thumbUrl('https://upload.wikimedia.org/wikipedia/commons/a/a7/Foo_%28x%29.jpg?utm_source=c')).toBe(
       'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Foo_%28x%29.jpg/112px-Foo_%28x%29.jpg',
     ))
+  it('renders svg as png at the asked width', () =>
+    expect(thumbUrl('https://upload.wikimedia.org/wikipedia/commons/a/a7/F.svg', 400)).toMatch(/\/400px-F\.svg\.png$/))
   it('leaves other URLs alone', () => expect(thumbUrl('https://example.com/a.jpg')).toBe('https://example.com/a.jpg'))
 })
 

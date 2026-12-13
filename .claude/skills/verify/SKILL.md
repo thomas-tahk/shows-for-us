@@ -34,6 +34,7 @@ assertion does not mean it looks right.
 |---|---|---|
 | open Hamilton | Home, type "hamilton", tap result, show page | H1, "Original cast", no horizontal scroll, no console errors; shots `home`, `open-hamilton` |
 | show hero photo (Hamilton + every show with a `hero_file`) | `/show/<slug>` | hero `<img>` is a Commons URL and, for curated shows, contains the `hero_file` name; credit links to the Commons file page; no horizontal scroll; shots `hero-<slug>`. `VERIFY_REAL_IMAGES=1` lets real Commons images through to look at them |
+| open a person | Hamilton, tap Lin-Manuel Miranda in Created by, person page, tap In the Heights | person H1, photo with credit line, no horizontal scroll, no console errors, lands on `/show/in-the-heights`; shot `open-person` |
 | theme toggle | Tap "Light mode", reload | `data-theme=light` persists; shot `theme-light` |
 
 ## What is real, what is stubbed
@@ -50,4 +51,4 @@ Keep the owner's data out of assertions where it changes (draft status, cast nam
 
 ## Not covered yet
 
-Catalogue show page, person hover card, Playing next with dates, not-found. Add as those features change.
+Catalogue show page, person hover card, person page error/not-found states (in `e2e/person.spec.ts`), Playing next with dates, not-found. Add as those features change.

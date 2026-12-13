@@ -1,12 +1,11 @@
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
-import type { Ref } from 'react'
 import { Link } from 'react-router-dom'
 import { knownFor, loadPersonSummary, type PersonSummary } from '../data/personSummary'
 import { useCatalogIndex } from '../data/useCatalogIndex'
 
 const OPEN_DELAY_MS = 150
 const CLOSE_DELAY_MS = 200
-const linkClass = 'text-amber-400 underline hover:no-underline'
+const linkClass = 'text-amber-400 underline [@media(hover:hover)]:hover:no-underline'
 
 function useOpenState() {
   const [open, setOpen] = useState(false)
@@ -96,11 +95,20 @@ function useClampToViewport(open: boolean) {
   return ref
 }
 
+/** True for keyboard focus (:focus-visible); engines that can't answer count as keyboard. */
+function isKeyboardFocus(el: Element): boolean {
+  try {
+    return el.matches(':focus-visible')
+  } catch {
+    return true
+  }
+}
+
 interface Props {
   name: string
   qid: string
-  /** When set, the name is a normal link (never blocked by the card). */
-  href?: string
+  /** In-site path the name links to (a normal link, never blocked by the card). */
+  to: string
   className?: string
 }
 
@@ -109,12 +117,12 @@ interface Props {
  * The card is absolutely positioned: opening it never moves page content.
  * Data is fetched in the browser on first open; if that fails the card shows the name only.
  */
-export default function PersonHoverCard({ name, qid, href, className = '' }: Props) {
+export default function PersonHoverCard({ name, qid, to, className = '' }: Props) {
   const { open, schedule, set } = useOpenState()
   const wrapper = useRef<HTMLSpanElement>(null)
   const cardRef = useClampToViewport(open)
   const cardId = useId()
-  const triggerRef = useRef<HTMLElement | null>(null)
+  const triggerRef = useRef<HTMLAnchorElement | null>(null)
   const suppressFocus = useRef(false)
   const closeAndRefocus = useCallback(() => {
     set(false)
@@ -144,8 +152,10 @@ export default function PersonHoverCard({ name, qid, href, className = '' }: Pro
       className="relative inline-block"
       onPointerEnter={e => e.pointerType === 'mouse' && schedule(true, OPEN_DELAY_MS)}
       onPointerLeave={e => e.pointerType === 'mouse' && schedule(false, CLOSE_DELAY_MS)}
-      onFocus={() => {
+      onFocus={e => {
         if (suppressFocus.current) return
+        // A pointer press on the name must navigate, not open a sheet over it: only keyboard focus opens the card.
+        if (e.target === triggerRef.current && !isKeyboardFocus(e.target)) return
         focusedAt.current = Date.now()
         set(true)
       }}
@@ -153,11 +163,15 @@ export default function PersonHoverCard({ name, qid, href, className = '' }: Pro
         if (!wrapper.current?.contains(e.relatedTarget as Node | null)) set(false)
       }}
     >
-      {href ? (
-        <>
-          <a ref={triggerRef as Ref<HTMLAnchorElement>} className={`${triggerClass} ${linkClass}`} href={href} rel="noopener noreferrer" aria-describedby={open ? cardId : undefined}>
+      <>
+          <Link
+            ref={triggerRef}
+            className={`${triggerClass} ${linkClass}`}
+            to={to}
+            aria-describedby={open ? cardId : undefined}
+          >
             {name}
-          </a>
+          </Link>
           <button
             type="button"
             aria-label={`About ${name}`}
@@ -168,19 +182,7 @@ export default function PersonHoverCard({ name, qid, href, className = '' }: Pro
           >
             <span aria-hidden="true" className="flex h-5 w-5 items-center justify-center rounded-full border border-amber-400 text-xs font-bold">i</span>
           </button>
-        </>
-      ) : (
-        <button
-          ref={triggerRef as Ref<HTMLButtonElement>}
-          type="button"
-          aria-expanded={open}
-          aria-controls={open ? cardId : undefined}
-          onClick={toggle}
-          className={`${triggerClass} text-left decoration-dotted underline underline-offset-4`}
-        >
-          {name}
-        </button>
-      )}
+      </>
       {open && (
         <div
           ref={cardRef}

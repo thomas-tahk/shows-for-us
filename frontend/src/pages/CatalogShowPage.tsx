@@ -1,5 +1,6 @@
 import { useCatalogShow } from '../data/catalogShard'
 import CatalogShowBody from '../components/show/CatalogShowBody'
+import { HeroSkeleton } from '../components/show/ShowHero'
 import NotFoundPage from './NotFoundPage'
 
 export default function CatalogShowPage({ slug }: { slug: string }) {
@@ -8,9 +9,12 @@ export default function CatalogShowPage({ slug }: { slug: string }) {
   if (state.status === 'ok') return <CatalogShowBody show={state.show} live={state.live} />
   if (state.status === 'loading') {
     return (
-      <main className="mx-auto max-w-3xl px-4 py-12" aria-busy="true">
-        <p role="status" className="text-neutral-300">Loading…</p>
-      </main>
+      <>
+        <HeroSkeleton />
+        <main className="mx-auto max-w-4xl px-4 py-6" aria-busy="true">
+          <p role="status" className="sr-only">Loading…</p>
+        </main>
+      </>
     )
   }
   return (

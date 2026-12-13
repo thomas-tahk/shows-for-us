@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
-import { initialsOf, loadCastPhotos, type CastPhoto } from '../../data/castPhotos'
+import { castQid, initialsOf, loadCastPhotos, type CastPhoto } from '../../data/castPhotos'
 import type { CastCredit } from '../../data/writeup'
+import PersonLink from '../PersonLink'
 import Section from './Section'
 
 function Headshot({ name, src }: { name: string; src?: string }) {
@@ -12,6 +13,12 @@ function Headshot({ name, src }: { name: string; src?: string }) {
   )
 }
 
+function CastName({ slug, name }: { slug: string; name: string }) {
+  const qid = castQid(slug, name)
+  if (!qid) return <span className="break-words font-semibold text-white">{name}</span>
+  return <PersonLink qid={qid} name={name} className="break-words" />
+}
+
 function PhotoCredits({ photos }: { photos: CastPhoto[] }) {
   if (photos.length === 0) return null
   return (
@@ -20,9 +27,9 @@ function PhotoCredits({ photos }: { photos: CastPhoto[] }) {
       {photos.map((p, i) => (
         <span key={p.sourceUrl}>
           {i > 0 && '; '}
-          <a href={p.sourceUrl} className="text-amber-400 underline hover:no-underline">{p.author}</a>
+          <a href={p.sourceUrl} className="text-amber-400 underline [@media(hover:hover)]:hover:no-underline">{p.author}</a>
           {', '}
-          {p.licenseUrl ? <a href={p.licenseUrl} className="text-amber-400 underline hover:no-underline">{p.license}</a> : p.license}
+          {p.licenseUrl ? <a href={p.licenseUrl} className="text-amber-400 underline [@media(hover:hover)]:hover:no-underline">{p.license}</a> : p.license}
           {', Wikimedia Commons'}
         </span>
       ))}
@@ -47,7 +54,7 @@ export default function OriginalCast({ slug, cast }: { slug: string; cast: CastC
             <div className="flex min-w-0 flex-1 flex-col sm:flex-row sm:items-baseline sm:gap-2">
               <span className="break-words font-heading italic text-neutral-300">{c.role}</span>
               <span aria-hidden="true" className="mb-1 hidden min-w-4 flex-1 border-b-2 border-dotted border-amber-400 sm:block" />
-              <span className="break-words font-semibold text-white">{c.person}</span>
+              <CastName slug={slug} name={c.person} />
             </div>
           </li>
         ))}
