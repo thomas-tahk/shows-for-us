@@ -40,29 +40,6 @@
         }
       ]
     },
-    "Q239177": {
-      "qid": "Q239177",
-      "name": "Lennon-McCartney",
-      "enwiki": "Lennon–McCartney",
-      "description": "songwriting partnership between John Lennon and Paul McCartney",
-      "image": {
-        "commons_file": "Lennon-McCartney.JPG",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Lennon-McCartney.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "United Press International, photographer unknown",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lennon-McCartney.JPG"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q239177",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Lennon%E2%80%93McCartney",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "let-it-be",
-          "role": "composer"
-        }
-      ]
-    },
     "Q3857460": {
       "qid": "Q3857460",
       "name": "Mike Stoller",

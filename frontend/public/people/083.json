@@ -75,10 +75,6 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "a-party-with-betty-comden-and-adolph-green",
-          "role": "lyricist"
-        },
-        {
           "slug": "applause",
           "role": "librettist"
         },
@@ -104,14 +100,6 @@
         },
         {
           "slug": "on-the-twentieth-century",
-          "role": "lyricist"
-        },
-        {
-          "slug": "two-on-the-aisle",
-          "role": "librettist"
-        },
-        {
-          "slug": "two-on-the-aisle",
           "role": "lyricist"
         }
       ]

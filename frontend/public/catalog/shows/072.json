@@ -305,30 +305,6 @@
         "modified": false
       }
     },
-    "make-me-a-song": {
-      "slug": "make-me-a-song",
-      "title": "Make Me a Song",
-      "qid": "Q48739424",
-      "enwiki": "Make Me a Song (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Make_Me_a_Song_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q48739424"
-      },
-      "summary": {
-        "text": "Make Me a Song is a musical revue, with lyrics and music by William Finn, which was conceived by Rob Ruggiero in 2006.\nThe revue includes songs from Finn's musicals In Trousers, Falsettos, A New Brain, Elegies: A Song Cycle and Romance in Hard Times, songs written for The Royal Family of Broadway and Songs of Innocence and Experience, musicals that were never professionally produced, and other unpublished songs, notably the title song. There is no dialogue or plot connecting the songs.",
-        "source_url": "https://en.wikipedia.org/wiki/Make_Me_a_Song_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "may-wine": {
       "slug": "may-wine",
       "title": "May Wine",
@@ -460,7 +436,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1968",
         "venue": null
       },
       "awards": [],
@@ -623,30 +599,6 @@
       "summary": {
         "text": "The Cat and the Fiddle is a musical with music by Jerome Kern and book and lyrics by Otto Harbach. The story is about love and conflict between an American popular music composer and a European classical composer. Hit numbers from the show included \"Try to Forget\", \"She Didn't Say Yes\", \"The Breeze Kissed Your Hair\" and \"The Night Was Made for Love.\"\nThe original Broadway production opened on October 15, 1931, and ran for 395 performances, a long run for the time period. A 1932 London production followed at the Palace Theatre. A 1934 film adaptation with a substantially altered storyline starred Jeanette MacDonald and Ramon Novarro.",
         "source_url": "https://en.wikipedia.org/wiki/The_Cat_and_the_Fiddle_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "theme-park-live-adaptations-of-the-lion-king": {
-      "slug": "theme-park-live-adaptations-of-the-lion-king",
-      "title": "Theme park live adaptations of The Lion King",
-      "qid": "Q860474",
-      "enwiki": "Theme park live adaptations of The Lion King",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Theme_park_live_adaptations_of_The_Lion_King",
-        "wikidata": "https://www.wikidata.org/wiki/Q860474"
-      },
-      "summary": {
-        "text": "There have been seven theme park live adaptations of The Lion King at Disney Parks since the Disney animated feature film The Lion King was released by Walt Disney Animation Studios in 1994. These have included a parade, two theater-in-the-round shows (both of which are versions of Festival of the Lion King), and four stage shows (three of which are live musical stage show retellings of the story with costumed performers).",
-        "source_url": "https://en.wikipedia.org/wiki/Theme_park_live_adaptations_of_The_Lion_King",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

@@ -39,6 +39,10 @@
           "role": "lyricist"
         },
         {
+          "slug": "oh-please",
+          "role": "librettist"
+        },
+        {
           "slug": "roberta",
           "role": "librettist"
         },
@@ -212,29 +216,6 @@
         }
       ]
     },
-    "Q352967": {
-      "qid": "Q352967",
-      "name": "W. C. Handy",
-      "enwiki": "W. C. Handy",
-      "description": "American blues composer and musician (1873–1958)",
-      "image": {
-        "commons_file": "W. C. Handy (1941 Van Vechten portrait).jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/W._C._Handy_%281941_Van_Vechten_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Carl Van Vechten",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:W._C._Handy_(1941_Van_Vechten_portrait).jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q352967",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/W._C._Handy",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "black-and-blue",
-          "role": "composer"
-        }
-      ]
-    },
     "Q4706975": {
       "qid": "Q4706975",
       "name": "Alan John",
@@ -293,7 +274,7 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "a-kurt-weill-cabaret",
+          "slug": "der-silbersee",
           "role": "composer"
         },
         {
@@ -330,6 +311,10 @@
         },
         {
           "slug": "one-touch-of-venus",
+          "role": "composer"
+        },
+        {
+          "slug": "the-threepenny-opera",
           "role": "composer"
         }
       ]

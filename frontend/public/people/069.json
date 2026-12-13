@@ -1,6 +1,29 @@
 {
   "live": true,
   "people": {
+    "Q104154699": {
+      "qid": "Q104154699",
+      "name": "Frank Pixley",
+      "enwiki": "Frank S. Pixley",
+      "description": "American librettist",
+      "image": {
+        "commons_file": "Frank Pixley (1867-1919) portrait illustration.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Frank_Pixley_%281867-1919%29_portrait_illustration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Baron(?)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Frank_Pixley_(1867-1919)_portrait_illustration.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q104154699",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frank_S._Pixley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-prince-of-pilsen",
+          "role": "librettist"
+        }
+      ]
+    },
     "Q1275145": {
       "qid": "Q1275145",
       "name": "Victor Herbert",
@@ -19,19 +42,11 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "miss-1917",
-          "role": "composer"
-        },
-        {
           "slug": "miss-dolly-dollars",
           "role": "composer"
         },
         {
           "slug": "sally",
-          "role": "composer"
-        },
-        {
-          "slug": "the-century-girl",
           "role": "composer"
         }
       ]

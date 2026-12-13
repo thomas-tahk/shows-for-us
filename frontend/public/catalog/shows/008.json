@@ -531,43 +531,6 @@
         "modified": false
       }
     },
-    "pins-and-needles": {
-      "slug": "pins-and-needles",
-      "title": "Pins and Needles",
-      "qid": "Q3493052",
-      "enwiki": "Pins and Needles",
-      "composers": [
-        {
-          "name": "Harold Rome",
-          "qid": "Q1585912",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6085"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Harold Rome",
-          "qid": "Q1585912",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6085"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/7102",
-        "wikipedia": "https://en.wikipedia.org/wiki/Pins_and_Needles",
-        "wikidata": "https://www.wikidata.org/wiki/Q3493052"
-      },
-      "summary": {
-        "text": "Pins and Needles is a musical revue of songs by Harold Rome, with a book by Arthur Arent, Marc Blitzstein, Emmanuel Eisenberg, Charles Friedman, David Gregory, Joseph Schrank, Arnold B. Horwitt, John Latouche, and Rome. The title Pins and Needles was created by Max Danish, long-time editor of the International Ladies Garment Workers Union (ILGWU) newspaper Justice. \nThe revue first ran on Broadway from 1937 to 1940, with a special White House performance in 1938 for President Franklin D. Roosevelt and his wife Eleanor.\nAn Off-Broadway revival was staged in 1978. A London production in 2010 received positive reviews. The show ran at the Provincetown Playhouse in 2016, produced by the Steinhardt School at New York University.",
-        "source_url": "https://en.wikipedia.org/wiki/Pins_and_Needles",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "poppy-1923-musical": {
       "slug": "poppy-1923-musical",
       "title": "Poppy",
@@ -951,7 +914,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1928-03-13",
         "venue": null
       },
       "awards": [],

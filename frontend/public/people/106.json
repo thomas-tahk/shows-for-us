@@ -82,10 +82,6 @@
           "role": "lyricist"
         },
         {
-          "slug": "a-spoonful-of-sherman",
-          "role": "librettist"
-        },
-        {
           "slug": "bumblescratch",
           "role": "composer"
         },
@@ -215,29 +211,6 @@
       "credits": [
         {
           "slug": "emilie-jolie",
-          "role": "composer"
-        }
-      ]
-    },
-    "Q339458": {
-      "qid": "Q339458",
-      "name": "Jeff Barry",
-      "enwiki": "Jeff Barry",
-      "description": "American pop music songwriter, singer, and record producer",
-      "image": {
-        "commons_file": "The Dixie Cups, Jeff Barry & Ellie Greenwich - Cash Box 1964.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/The_Dixie_Cups%2C_Jeff_Barry_%26_Ellie_Greenwich_-_Cash_Box_1964.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Red Bird",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:The_Dixie_Cups,_Jeff_Barry_%26_Ellie_Greenwich_-_Cash_Box_1964.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q339458",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Jeff_Barry",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "the-dirtiest-show-in-town",
           "role": "composer"
         }
       ]

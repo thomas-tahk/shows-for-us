@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T09:51:40.868Z",
+    "generated_at": "2026-12-13T10:37:37.033Z",
     "live": true,
     "missing": [],
-    "count": 1435
+    "count": 1379
   },
   "people": {
     "Q1010077": {
@@ -17,6 +17,9 @@
     },
     "Q10307839": {
       "name": "John Lionel Golden"
+    },
+    "Q104154699": {
+      "name": "Frank Pixley"
     },
     "Q104266": {
       "name": "Mel Brooks"
@@ -57,9 +60,6 @@
     "Q1072923": {
       "name": "Linda Woolverton"
     },
-    "Q10748975": {
-      "name": "Michael Flanders"
-    },
     "Q108560": {
       "name": "A. R. Rahman"
     },
@@ -74,9 +74,6 @@
     },
     "Q1095834": {
       "name": "Clarke Peters"
-    },
-    "Q109858135": {
-      "name": "Otto Motzan"
     },
     "Q1101276": {
       "name": "Clifford Grey"
@@ -153,9 +150,6 @@
     "Q1146861": {
       "name": "Cy Coleman"
     },
-    "Q1151": {
-      "name": "Hector Berlioz"
-    },
     "Q1159074": {
       "name": "Dan Goggin"
     },
@@ -170,9 +164,6 @@
     },
     "Q11770905": {
       "name": "Maryna Miklaszewska"
-    },
-    "Q117741": {
-      "name": "Andy Razaf"
     },
     "Q118213232": {
       "name": "Justin Cooley"
@@ -252,29 +243,14 @@
     "Q1252187": {
       "name": "Douglas Day Stewart"
     },
-    "Q1253673": {
-      "name": "Edward Eliscu"
-    },
     "Q125608": {
       "name": "Volker Ludwig"
-    },
-    "Q1256808": {
-      "name": "Edward Madden"
-    },
-    "Q1259115": {
-      "name": "Leiber-Stoller"
     },
     "Q125942": {
       "name": "Arthur Darvill"
     },
-    "Q1260972": {
-      "name": "Al Sherman"
-    },
     "Q1261012": {
       "name": "Noel Gay"
-    },
-    "Q1261023": {
-      "name": "Jack Yellen"
     },
     "Q1261038": {
       "name": "Richard A. Whiting"
@@ -290,9 +266,6 @@
     },
     "Q1272131": {
       "name": "Bruce Rowland"
-    },
-    "Q1273339": {
-      "name": "Alfred Bryan"
     },
     "Q1273413": {
       "name": "Alfi Kabiljo"
@@ -405,9 +378,6 @@
     "Q1334617": {
       "name": "Raymond Scott"
     },
-    "Q1336157": {
-      "name": "Ronan Hardiman"
-    },
     "Q133819253": {
       "name": "Kate Anderson"
     },
@@ -446,12 +416,6 @@
     },
     "Q1353559": {
       "name": "Mort Shuman"
-    },
-    "Q1354646": {
-      "name": "Peter Schickele"
-    },
-    "Q13560398": {
-      "name": "Nancy Hamilton"
     },
     "Q1360278": {
       "name": "Ernst Steffan"
@@ -497,9 +461,6 @@
     },
     "Q1389283": {
       "name": "Jon Conway"
-    },
-    "Q139223": {
-      "name": "Peter Maxwell Davies"
     },
     "Q1399392": {
       "name": "Richard Adler"
@@ -648,8 +609,8 @@
     "Q1587936": {
       "name": "Harvey Schmidt"
     },
-    "Q16009997": {
-      "name": "Harold Orlob"
+    "Q16006764": {
+      "name": "Jesse Greer"
     },
     "Q16019153": {
       "name": "Sidney Michaels"
@@ -741,14 +702,8 @@
     "Q16536179": {
       "name": "Carolin Petit"
     },
-    "Q165534": {
-      "name": "Carlo Goldoni"
-    },
     "Q1655589": {
       "name": "Ian McLellan Hunter"
-    },
-    "Q1666": {
-      "name": "Jacques Brel"
     },
     "Q1671519": {
       "name": "Thomas Zaufke"
@@ -819,9 +774,6 @@
     "Q1695443": {
       "name": "Stephan Barbarino"
     },
-    "Q16981477": {
-      "name": "William B. Friedlander"
-    },
     "Q1706986": {
       "name": "Joseph Fields"
     },
@@ -842,6 +794,9 @@
     },
     "Q1740104": {
       "name": "Kevin Chamberlin"
+    },
+    "Q1741508": {
+      "name": "Roger McGough"
     },
     "Q175078": {
       "name": "Betty Comden"
@@ -933,9 +888,6 @@
     "Q1900506": {
       "name": "Mark Watters"
     },
-    "Q191305": {
-      "name": "Gérard de Nerval"
-    },
     "Q191917": {
       "name": "Franz Lehár"
     },
@@ -975,9 +927,6 @@
     "Q19965153": {
       "name": "Kati Naumann"
     },
-    "Q1998209": {
-      "name": "S. J. Perelman"
-    },
     "Q2005146": {
       "name": "Nunnally Johnson"
     },
@@ -1004,9 +953,6 @@
     },
     "Q20685671": {
       "name": "Steven Boyer"
-    },
-    "Q20707413": {
-      "name": "Charles Gaynor"
     },
     "Q2071": {
       "name": "David Lynch"
@@ -1067,9 +1013,6 @@
     },
     "Q214582": {
       "name": "Benny Andersson"
-    },
-    "Q214959": {
-      "name": "Harry Belafonte"
     },
     "Q2149632": {
       "name": "Richard Greenberg"
@@ -1197,17 +1140,8 @@
     "Q238140": {
       "name": "Jean Webster"
     },
-    "Q23888": {
-      "name": "Bud Abbott"
-    },
-    "Q239177": {
-      "name": "Lennon-McCartney"
-    },
     "Q2395308": {
       "name": "Stephin Merritt"
-    },
-    "Q24005048": {
-      "name": "Tom Johnstone"
     },
     "Q2402383": {
       "name": "Paul Rubens"
@@ -1248,9 +1182,6 @@
     "Q2452637": {
       "name": "Jack Lawrence"
     },
-    "Q24731": {
-      "name": "Harry Arnold"
-    },
     "Q2479506": {
       "name": "Avery Hopwood"
     },
@@ -1268,9 +1199,6 @@
     },
     "Q252126": {
       "name": "Louie Bellson"
-    },
-    "Q2524132": {
-      "name": "Gyles Brandreth"
     },
     "Q2531955": {
       "name": "Melvin Van Peebles"
@@ -1371,6 +1299,9 @@
     "Q27973943": {
       "name": "Iskandar Ismail"
     },
+    "Q28033745": {
+      "name": "Eisa Davis"
+    },
     "Q2808": {
       "name": "Elton John"
     },
@@ -1397,9 +1328,6 @@
     },
     "Q2833504": {
       "name": "Alexandre Breffort"
-    },
-    "Q2839127": {
-      "name": "Almire Gandonnière"
     },
     "Q284540": {
       "name": "Alain Boublil"
@@ -1430,6 +1358,9 @@
     },
     "Q2898783": {
       "name": "Daniel B. Shapiro"
+    },
+    "Q290109": {
+      "name": "Egbert Van Alstyne"
     },
     "Q2903321": {
       "name": "Bill Owen"
@@ -1479,17 +1410,11 @@
     "Q295935": {
       "name": "John Philip Sousa"
     },
-    "Q2960096": {
-      "name": "Charles Redland"
-    },
     "Q2960275": {
       "name": "Charles Strouse"
     },
     "Q29650179": {
       "name": "Mike Faist"
-    },
-    "Q296804": {
-      "name": "Bernard Herrmann"
     },
     "Q298295": {
       "name": "Tim Rice"
@@ -1566,14 +1491,8 @@
     "Q3105229": {
       "name": "William Anthony McGuire"
     },
-    "Q310687": {
-      "name": "Niccolò Piccinni"
-    },
     "Q3108454": {
       "name": "Gladys Buchanan Unger"
-    },
-    "Q3108914": {
-      "name": "various artists"
     },
     "Q3110308": {
       "name": "James Kirkwood, Jr."
@@ -1634,9 +1553,6 @@
     },
     "Q315808": {
       "name": "Neil Simon"
-    },
-    "Q316685": {
-      "name": "Michael Flatley"
     },
     "Q3169057": {
       "name": "Jean-Pierre Bourtayre"
@@ -1806,9 +1722,6 @@
     "Q3379570": {
       "name": "Philippe Chatel"
     },
-    "Q339458": {
-      "name": "Jeff Barry"
-    },
     "Q3403159": {
       "name": "Leslie Thomas"
     },
@@ -1856,12 +1769,6 @@
     },
     "Q3498622": {
       "name": "Stephen Oliver"
-    },
-    "Q350472": {
-      "name": "Eddie Cantor"
-    },
-    "Q352967": {
-      "name": "W. C. Handy"
     },
     "Q3530721": {
       "name": "Tom Eyen"
@@ -1946,9 +1853,6 @@
     },
     "Q369485": {
       "name": "Peter Masterson"
-    },
-    "Q369724": {
-      "name": "Tom Lehrer"
     },
     "Q3703386": {
       "name": "David Zippel"
@@ -2148,9 +2052,6 @@
     "Q438254": {
       "name": "Carrie Rodriguez"
     },
-    "Q44086": {
-      "name": "Carl Orff"
-    },
     "Q442273": {
       "name": "Amy Heckerling"
     },
@@ -2159,9 +2060,6 @@
     },
     "Q442879": {
       "name": "Marilyn Bergman"
-    },
-    "Q443047": {
-      "name": "Con Conrad"
     },
     "Q443509": {
       "name": "Les Reed"
@@ -2205,9 +2103,6 @@
     "Q449235": {
       "name": "James Fenton"
     },
-    "Q4492744": {
-      "name": "David Freedman"
-    },
     "Q4496084": {
       "name": "Charles Hart"
     },
@@ -2240,6 +2135,9 @@
     },
     "Q465695": {
       "name": "Kathie Lee Gifford"
+    },
+    "Q4662098": {
+      "name": "Aaron Hoffman"
     },
     "Q4662181": {
       "name": "Aaron Latham"
@@ -2349,9 +2247,6 @@
     "Q47871": {
       "name": "Green Day"
     },
-    "Q4795158": {
-      "name": "Arnold M. Auerbach"
-    },
     "Q4795246": {
       "name": "Arnold Schulman"
     },
@@ -2397,9 +2292,6 @@
     "Q4894399": {
       "name": "Bernie Hanighen"
     },
-    "Q4912155": {
-      "name": "Billy Barnes"
-    },
     "Q4913177": {
       "name": "Billy Porter"
     },
@@ -2409,14 +2301,8 @@
     "Q4932103": {
       "name": "Bob Cole"
     },
-    "Q4932541": {
-      "name": "Bob Gill"
-    },
     "Q4933272": {
       "name": "Bob Martin"
-    },
-    "Q4933804": {
-      "name": "Bob Rodgers"
     },
     "Q4934165": {
       "name": "Bob Telson"
@@ -2435,6 +2321,9 @@
     },
     "Q4982515": {
       "name": "David Newman"
+    },
+    "Q4983853": {
+      "name": "Bud Green"
     },
     "Q5006692": {
       "name": "C. M. S. McLellan"
@@ -2514,8 +2403,8 @@
     "Q51337607": {
       "name": "Edward W. Hardy"
     },
-    "Q5136992": {
-      "name": "Clyde Otis"
+    "Q514210": {
+      "name": "Eleanor Bergstein"
     },
     "Q515274": {
       "name": "Christopher Hampton"
@@ -2544,9 +2433,6 @@
     "Q520751": {
       "name": "Gus Kahn"
     },
-    "Q52084170": {
-      "name": "Thomas J. Gray"
-    },
     "Q5212838": {
       "name": "Damon Intrabartolo"
     },
@@ -2558,9 +2444,6 @@
     },
     "Q5214803": {
       "name": "Dana P. Rowe"
-    },
-    "Q52155365": {
-      "name": "Joseph Williams"
     },
     "Q52156477": {
       "name": "Frank Mandel"
@@ -2625,9 +2508,6 @@
     "Q5293479": {
       "name": "Don Schlitz"
     },
-    "Q5294846": {
-      "name": "Donald McKayle"
-    },
     "Q529603": {
       "name": "Patrick Leonard"
     },
@@ -2648,9 +2528,6 @@
     },
     "Q531150": {
       "name": "George Robert Sims"
-    },
-    "Q5318139": {
-      "name": "Dwight Deere Wiman"
     },
     "Q5322119": {
       "name": "Edward Ray Goetz"
@@ -2778,9 +2655,6 @@
     "Q5496997": {
       "name": "Frederic Chapin"
     },
-    "Q5497008": {
-      "name": "Frederic Clay"
-    },
     "Q5497108": {
       "name": "Frederic Norton"
     },
@@ -2834,9 +2708,6 @@
     },
     "Q5544860": {
       "name": "George Stiles"
-    },
-    "Q5545696": {
-      "name": "George W. Meyer"
     },
     "Q554674": {
       "name": "Mark O'Donnell"
@@ -2910,14 +2781,14 @@
     "Q5667065": {
       "name": "Harry B. Smith"
     },
-    "Q5667534": {
-      "name": "Harry Brooks"
-    },
     "Q5669219": {
       "name": "Harry Graham"
     },
     "Q5669257": {
       "name": "Harry Greenbank"
+    },
+    "Q5673421": {
+      "name": "Harry Williams"
     },
     "Q5693854": {
       "name": "Heather Hach"
@@ -2930,9 +2801,6 @@
     },
     "Q5724487": {
       "name": "Henry Krieger"
-    },
-    "Q5725520": {
-      "name": "Herbert Farjeon"
     },
     "Q5734313": {
       "name": "Herbert Haines"
@@ -2994,6 +2862,9 @@
     "Q5992748": {
       "name": "Ignatius Jones"
     },
+    "Q60477": {
+      "name": "Georg Kaiser"
+    },
     "Q606593": {
       "name": "Peter Larson"
     },
@@ -3011,9 +2882,6 @@
     },
     "Q61059": {
       "name": "Ira Gershwin"
-    },
-    "Q6106688": {
-      "name": "J. P. McEvoy"
     },
     "Q6106960": {
       "name": "J. Robert Spencer"
@@ -3420,9 +3288,6 @@
     "Q6834631": {
       "name": "Michael Stewart"
     },
-    "Q6838839": {
-      "name": "Micki Grant"
-    },
     "Q6846436": {
       "name": "Mike Craver"
     },
@@ -3452,9 +3317,6 @@
     },
     "Q6908563": {
       "name": "Moose Charlap"
-    },
-    "Q6911746": {
-      "name": "Morgan Lewis"
     },
     "Q692": {
       "name": "William Shakespeare"
@@ -3504,6 +3366,9 @@
     "Q7052273": {
       "name": "Norman Gimbel"
     },
+    "Q706168": {
+      "name": "Conrad Helfrich"
+    },
     "Q706286": {
       "name": "Ben Adams"
     },
@@ -3530,12 +3395,6 @@
     },
     "Q70959": {
       "name": "Erik Charell"
-    },
-    "Q710073": {
-      "name": "Arthur Johnston"
-    },
-    "Q710220": {
-      "name": "Donald Swann"
     },
     "Q7103140": {
       "name": "Orlando Morgan"
@@ -3576,17 +3435,11 @@
     "Q712848": {
       "name": "Alan Ayckbourn"
     },
-    "Q712928": {
-      "name": "Cameron Mackintosh"
-    },
     "Q7141888": {
       "name": "Benj Pasek and Justin Paul"
     },
     "Q714317": {
       "name": "Gábor Presser"
-    },
-    "Q714325": {
-      "name": "Max Richter"
     },
     "Q7146510": {
       "name": "Patrick Flynn"
@@ -3599,9 +3452,6 @@
     },
     "Q714845": {
       "name": "The Edge"
-    },
-    "Q7150899": {
-      "name": "Paul Gilger"
     },
     "Q7150951": {
       "name": "Paul Gordon"
@@ -3680,9 +3530,6 @@
     },
     "Q726345": {
       "name": "David Greig"
-    },
-    "Q726556": {
-      "name": "Bengt Hallberg"
     },
     "Q7271638": {
       "name": "Quiara Alegría Hudes"
@@ -3768,9 +3615,6 @@
     "Q7339899": {
       "name": "Roark Bradford"
     },
-    "Q7341777": {
-      "name": "Robert B. Smith"
-    },
     "Q734207": {
       "name": "Conor McPherson"
     },
@@ -3831,14 +3675,14 @@
     "Q73781": {
       "name": "Elisabeth Hauptmann"
     },
-    "Q7383255": {
-      "name": "Ruth Wallis"
-    },
     "Q7383955": {
       "name": "Ryan Cayabyab"
     },
     "Q739583": {
       "name": "Will Marion Cook"
+    },
+    "Q7407557": {
+      "name": "Sam H. Stept"
     },
     "Q7410287": {
       "name": "Samrat Chakrabarti"
@@ -3872,9 +3716,6 @@
     },
     "Q7542": {
       "name": "Prince"
-    },
-    "Q75889": {
-      "name": "Friedrich Hölderlin"
     },
     "Q7597643": {
       "name": "Stan Freeman"
@@ -4011,9 +3852,6 @@
     "Q795022": {
       "name": "Julius J. Epstein"
     },
-    "Q7964331": {
-      "name": "Walter Bobbie"
-    },
     "Q7965339": {
       "name": "Walter Kent"
     },
@@ -4038,9 +3876,6 @@
     "Q8002681": {
       "name": "Will Aronson"
     },
-    "Q8002687": {
-      "name": "Will B. Johnstone"
-    },
     "Q8002823": {
       "name": "Will Glickman"
     },
@@ -4061,6 +3896,9 @@
     },
     "Q8013564": {
       "name": "William Jerome"
+    },
+    "Q8016489": {
+      "name": "William P. Perry"
     },
     "Q8017750": {
       "name": "William Roos"
@@ -4092,17 +3930,8 @@
     "Q80760": {
       "name": "Buddy DeSylva"
     },
-    "Q809196": {
-      "name": "Bart Howard"
-    },
     "Q81796": {
       "name": "J. M. Barrie"
-    },
-    "Q82116": {
-      "name": "Chic Johnson"
-    },
-    "Q82125": {
-      "name": "Ole Olsen"
     },
     "Q83309": {
       "name": "Johann Strauss II"
@@ -4286,6 +4115,9 @@
     },
     "Q976462": {
       "name": "Danny Rubin"
+    },
+    "Q978307": {
+      "name": "Stanley Adams"
     },
     "Q979312": {
       "name": "Marc Shaiman"

@@ -557,49 +557,6 @@
         "license": "CC BY-SA 4.0",
         "modified": false
       }
-    },
-    "walk-a-little-faster": {
-      "slug": "walk-a-little-faster",
-      "title": "Walk a Little Faster",
-      "qid": "Q7962058",
-      "enwiki": "Walk a Little Faster",
-      "composers": [
-        {
-          "name": "Vernon Duke",
-          "qid": "Q519693",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11610"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Yip Harburg",
-          "qid": "Q1273621",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/5177"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "S. J. Perelman",
-          "qid": "Q1998209",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/8556"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/9142",
-        "wikipedia": "https://en.wikipedia.org/wiki/Walk_a_Little_Faster",
-        "wikidata": "https://www.wikidata.org/wiki/Q7962058"
-      },
-      "summary": {
-        "text": "Walk a Little Faster is a musical revue with sketches by S. J. Perelman and Robert MacGunigle, music by Vernon Duke, and lyrics by E. Y. Harburg.",
-        "source_url": "https://en.wikipedia.org/wiki/Walk_a_Little_Faster",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
     }
   }
 }

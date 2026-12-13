@@ -119,29 +119,6 @@
         }
       ]
     },
-    "Q296804": {
-      "qid": "Q296804",
-      "name": "Bernard Herrmann",
-      "enwiki": "Bernard Herrmann",
-      "description": "American composer and conductor (1911-1975)",
-      "image": {
-        "commons_file": "Bernard-Herrmann.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bernard-Herrmann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "UnknownUnknown photographer",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bernard-Herrmann.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q296804",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Bernard_Herrmann",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "a-christmas-carol-shower-of-stars",
-          "role": "composer"
-        }
-      ]
-    },
     "Q326299": {
       "qid": "Q326299",
       "name": "Lionel Bart",

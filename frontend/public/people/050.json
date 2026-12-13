@@ -47,22 +47,6 @@
         }
       ]
     },
-    "Q2839127": {
-      "qid": "Q2839127",
-      "name": "Almire Gandonnière",
-      "enwiki": "Almire Gandonnière",
-      "description": "French writer (1814–1863)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q2839127",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Almire_Gandonni%C3%A8re",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "la-damnation-de-faust",
-          "role": "librettist"
-        }
-      ]
-    },
     "Q299679": {
       "qid": "Q299679",
       "name": "Ellie Greenwich",
@@ -117,26 +101,6 @@
         },
         {
           "slug": "pippin",
-          "role": "librettist"
-        }
-      ]
-    },
-    "Q4932541": {
-      "qid": "Q4932541",
-      "name": "Bob Gill",
-      "enwiki": "Bob Gill (artist)",
-      "description": "American artist",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q4932541",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Gill_(artist)",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "beatlemania",
-          "role": "librettist"
-        },
-        {
-          "slug": "rock-n-roll-the-first-5-000-years",
           "role": "librettist"
         }
       ]

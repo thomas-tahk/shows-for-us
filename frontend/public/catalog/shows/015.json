@@ -1,37 +1,6 @@
 {
   "live": true,
   "shows": {
-    "ain-t-misbehavin": {
-      "slug": "ain-t-misbehavin",
-      "title": "Ain't Misbehavin'",
-      "qid": "Q4697240",
-      "enwiki": "Ain't Misbehavin' (musical)",
-      "composers": [
-        {
-          "name": "Fats Waller",
-          "qid": "Q310476",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12543"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/1425",
-        "wikipedia": "https://en.wikipedia.org/wiki/Ain't_Misbehavin'_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q4697240"
-      },
-      "summary": {
-        "text": "Ain't Misbehavin' is a musical revue with a book by Murray Horwitz and Richard Maltby Jr., and music by various composers and lyricists as arranged and orchestrated by Luther Henderson. It is named after the song by Fats Waller (with Harry Brooks and Andy Razaf), \"Ain't Misbehavin'\".\nThe musical is a tribute to the music of Waller (1904–1943), who composed in a time when Manhattan nightclubs such as the Cotton Club and the Savoy Ballroom were the playgrounds of high society and Lenox Avenue dives were filled with piano players banging out the new beat known as swing. Five performers present an evening of rowdy, raunchy, and humorous songs that encapsulate the various moods of the era and reflect Waller's view of life as a journey meant for pleasure and play.",
-        "source_url": "https://en.wikipedia.org/wiki/Ain't_Misbehavin'_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "badjelly-s-bad-christmas": {
       "slug": "badjelly-s-bad-christmas",
       "title": "Badjelly's Bad Christmas",

@@ -142,31 +142,11 @@
           "role": "composer"
         },
         {
-          "slug": "at-home-abroad",
-          "role": "composer"
-        },
-        {
           "slug": "between-the-devil",
           "role": "composer"
         },
         {
           "slug": "by-the-beautiful-sea",
-          "role": "composer"
-        },
-        {
-          "slug": "flying-colors",
-          "role": "composer"
-        },
-        {
-          "slug": "flying-colors",
-          "role": "librettist"
-        },
-        {
-          "slug": "flying-colors",
-          "role": "lyricist"
-        },
-        {
-          "slug": "inside-u-s-a",
           "role": "composer"
         },
         {
@@ -182,23 +162,7 @@
           "role": "composer"
         },
         {
-          "slug": "the-band-wagon",
-          "role": "composer"
-        },
-        {
           "slug": "the-gay-life",
-          "role": "composer"
-        },
-        {
-          "slug": "the-little-show",
-          "role": "composer"
-        },
-        {
-          "slug": "the-second-little-show",
-          "role": "composer"
-        },
-        {
-          "slug": "three-s-a-crowd",
           "role": "composer"
         }
       ]
@@ -216,29 +180,6 @@
         {
           "slug": "people-are-wrong",
           "role": "lyricist"
-        }
-      ]
-    },
-    "Q75889": {
-      "qid": "Q75889",
-      "name": "Friedrich Hölderlin",
-      "enwiki": "Friedrich Hölderlin",
-      "description": "German poet",
-      "image": {
-        "commons_file": "FK Hiemer - Friedrich Hölderlin (Pastell 1792).jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/FK_Hiemer_-_Friedrich_H%C3%B6lderlin_%28Pastell_1792%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Franz Carl Hiemer",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:FK_Hiemer_-_Friedrich_H%C3%B6lderlin_(Pastell_1792).jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q75889",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Friedrich_H%C3%B6lderlin",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "antigonae",
-          "role": "librettist"
         }
       ]
     },

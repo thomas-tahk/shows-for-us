@@ -19,10 +19,6 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "an-evening-with-jerry-herman",
-          "role": "composer"
-        },
-        {
           "slug": "dear-world",
           "role": "composer"
         },
@@ -37,10 +33,6 @@
         {
           "slug": "hello-dolly",
           "role": "lyricist"
-        },
-        {
-          "slug": "jerry-s-girls",
-          "role": "composer"
         },
         {
           "slug": "la-cage-aux-folles",
@@ -88,14 +80,6 @@
         },
         {
           "slug": "miss-spectacular",
-          "role": "lyricist"
-        },
-        {
-          "slug": "showtune",
-          "role": "composer"
-        },
-        {
-          "slug": "showtune",
           "role": "lyricist"
         },
         {
@@ -126,31 +110,11 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "at-home-abroad",
-          "role": "lyricist"
-        },
-        {
           "slug": "between-the-devil",
           "role": "librettist"
         },
         {
           "slug": "between-the-devil",
-          "role": "lyricist"
-        },
-        {
-          "slug": "flying-colors",
-          "role": "composer"
-        },
-        {
-          "slug": "flying-colors",
-          "role": "librettist"
-        },
-        {
-          "slug": "flying-colors",
-          "role": "lyricist"
-        },
-        {
-          "slug": "inside-u-s-a",
           "role": "lyricist"
         },
         {
@@ -170,31 +134,7 @@
           "role": "lyricist"
         },
         {
-          "slug": "the-band-wagon",
-          "role": "librettist"
-        },
-        {
-          "slug": "the-band-wagon",
-          "role": "lyricist"
-        },
-        {
           "slug": "the-gay-life",
-          "role": "lyricist"
-        },
-        {
-          "slug": "the-little-show",
-          "role": "lyricist"
-        },
-        {
-          "slug": "the-second-little-show",
-          "role": "lyricist"
-        },
-        {
-          "slug": "three-s-a-crowd",
-          "role": "librettist"
-        },
-        {
-          "slug": "three-s-a-crowd",
           "role": "lyricist"
         }
       ]
@@ -274,22 +214,6 @@
       "credits": [
         {
           "slug": "a-trip-to-coontown",
-          "role": "composer"
-        }
-      ]
-    },
-    "Q5667534": {
-      "qid": "Q5667534",
-      "name": "Harry Brooks",
-      "enwiki": "Harry Brooks (composer)",
-      "description": "American musician (1895–1970)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q5667534",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Brooks_(composer)",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "hot-chocolates",
           "role": "composer"
         }
       ]

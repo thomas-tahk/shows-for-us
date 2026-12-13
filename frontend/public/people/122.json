@@ -101,10 +101,6 @@
           "role": "lyricist"
         },
         {
-          "slug": "the-bing-boys-are-here",
-          "role": "librettist"
-        },
-        {
           "slug": "the-cabaret-girl",
           "role": "lyricist"
         },
@@ -195,22 +191,6 @@
       "credits": [
         {
           "slug": "americano",
-          "role": "composer"
-        }
-      ]
-    },
-    "Q5545696": {
-      "qid": "Q5545696",
-      "name": "George W. Meyer",
-      "enwiki": "George W. Meyer",
-      "description": "American songwriter",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q5545696",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/George_W._Meyer",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "blackbirds-of-1926",
           "role": "composer"
         }
       ]

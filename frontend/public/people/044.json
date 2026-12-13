@@ -58,6 +58,10 @@
       "has_entity": true,
       "credits": [
         {
+          "slug": "oh-please",
+          "role": "librettist"
+        },
+        {
           "slug": "the-lady-in-red",
           "role": "librettist"
         },
@@ -146,26 +150,6 @@
         },
         {
           "slug": "the-geisha",
-          "role": "lyricist"
-        }
-      ]
-    },
-    "Q7341777": {
-      "qid": "Q7341777",
-      "name": "Robert B. Smith",
-      "enwiki": "Robert Bache Smith",
-      "description": "American librettist and lyricist (1875–1951)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q7341777",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Bache_Smith",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "town-topics",
-          "role": "librettist"
-        },
-        {
-          "slug": "town-topics",
           "role": "lyricist"
         }
       ]

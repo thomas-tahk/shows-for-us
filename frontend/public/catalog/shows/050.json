@@ -110,30 +110,6 @@
         "modified": false
       }
     },
-    "dorothy-fields-forever": {
-      "slug": "dorothy-fields-forever",
-      "title": "Dorothy Fields Forever",
-      "qid": "Q112061729",
-      "enwiki": "Dorothy Fields Forever",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Fields_Forever",
-        "wikidata": "https://www.wikidata.org/wiki/Q112061729"
-      },
-      "summary": {
-        "text": "Dorothy Fields Forever is a musical revue featuring the lyrics and life of Dorothy Fields and the music of Jerome Kern, Jimmy McHugh, Arthur Schwartz, Albert Hague, Sigmund Romberg and Cy Coleman.\n\nIt was devised and written by Eden Phillips, and co-devised and directed by David Kernan, with musical arrangements by Jason Carr and Nathan Martin. Choreography was by Nick Winston and the musical director was Nathan Martin.",
-        "source_url": "https://en.wikipedia.org/wiki/Dorothy_Fields_Forever",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "flahooley": {
       "slug": "flahooley",
       "title": "Flahooley",
@@ -268,6 +244,30 @@
         "modified": false
       }
     },
+    "pieces-of-eight": {
+      "slug": "pieces-of-eight",
+      "title": "Pieces of Eight",
+      "qid": "Q7191401",
+      "enwiki": "Pieces of Eight (1985 musical)",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pieces_of_Eight_(1985_musical)",
+        "wikidata": "https://www.wikidata.org/wiki/Q7191401"
+      },
+      "summary": {
+        "text": "Pieces of Eight is a musical with a book by Michael Stewart and Mark Bramble, lyrics by Susan Birkenhead, and music by Jule Styne. It is based on the classic 1883 novel Treasure Island by Robert Louis Stevenson.  \nThe central characters are Jim Hawkins, a young man in possession of a treasure map, and the mutinous pirate Long John Silver, who serves as a mentor and father-figure to the boy.\nThe world premiere opened on November 27, 1985 at the Citadel Theatre in Edmonton. Joe Layton was the director and choreographer, and the cast included George Hearn (as Silver), Jonathan Ross, Graeme Campbell, George Lee Andrews, Robert Fitch, and Brian McKay. \nAccording to theatre critic/historian Ken Mandelbaum, Pieces of Eight never got beyond its Edmonton production.",
+        "source_url": "https://en.wikipedia.org/wiki/Pieces_of_Eight_(1985_musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "pretty-woman": {
       "slug": "pretty-woman",
       "title": "Pretty Woman",
@@ -326,7 +326,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "2006",
         "venue": null
       },
       "awards": [],
@@ -445,7 +445,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q4481121"
       },
       "summary": {
-        "text": "The Fantasticks is a musical with music by Harvey Schmidt and lyrics and a book by Tom Jones, loosely based on the 1894 play Les Romanesques by Edmond Rostand. It tells an allegorical story concerning two neighboring parents who employ reverse psychology to get their children to fall in love by pretending to feud.\nThe show's original off-Broadway production ran a total of 42 years (until 2002) and 17,162 performances, making it the world's longest-running musical. The musical was produced by Lore Noto. It was awarded Tony Honors for Excellence in Theatre in 1992. The poetic book and breezy, inventive score, including such memorable songs as \"Try to Remember\", helped make the show durable. Many productions followed, as well as television and film versions. The Fantasticks has become a staple of regional, community and high school productions since its premiere, with approximately 250 new productions each year. It is played with a small cast, two- to three-person orchestra and minimalist set design.\nThe show was revived off Broadway from 2006 to 2017. As of 2010, its original investors had earned 240 times their original investments. The first Broadway production began in October 2026. The musical has played in all 50 US states and in at least 67 foreign countries.",
+        "text": "The Fantasticks is a musical with music by Harvey Schmidt and lyrics and a book by Tom Jones, loosely based on the 1894 play Les Romanesques by Edmond Rostand. It tells an allegorical story concerning two neighboring parents who employ reverse psychology to get their children to fall in love by pretending to feud.\nThe show's original off-Broadway production ran a total of 42 years (until 2002) and 17,162 performances, making it the world's longest-running musical. The musical was produced by Lore Noto. It was awarded Tony Honors for Excellence in Theatre in 1992. The poetic book and breezy, inventive score, including such memorable songs as \"Try to Remember\", helped make the show durable. Many productions followed, as well as television and film versions. The Fantasticks became a staple of regional, community and high school productions since its premiere.\nThe show was revived off Broadway from 2006 to 2017. As of 2010, its original investors had earned 240 times their original investments. The first Broadway production began in October 2026. The musical has played in all 50 US states and in at least 67 foreign countries.",
         "source_url": "https://en.wikipedia.org/wiki/The_Fantasticks",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -472,37 +472,6 @@
       "summary": {
         "text": "The Island of Doctor Moron is a rock musical written by Chris Dockrill, with music by his wife Lyn Dockrill.",
         "source_url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moron",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "the-passing-show-of-1918": {
-      "slug": "the-passing-show-of-1918",
-      "title": "The Passing Show of 1918",
-      "qid": "Q7756250",
-      "enwiki": "The Passing Show of 1918",
-      "composers": [
-        {
-          "name": "Sigmund Romberg",
-          "qid": "Q742945",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/8686"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/6965",
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Passing_Show_of_1918",
-        "wikidata": "https://www.wikidata.org/wiki/Q7756250"
-      },
-      "summary": {
-        "text": "The Passing Show of 1918 is a Broadway musical revue featuring music of Sigmund Romberg and Jean Schwartz (and other songwriters), with book and lyrics by Harold Atteridge.  The show introduced the hit songs \"I'm Forever Blowing Bubbles\" and \"Smiles\".\nStaged by J. C. Huffman and choreographed by Jack Mason, the show debuted at the Winter Garden Theater on July 25, 1918. Playing for 142 performances, it closed on November 9 of the same year. The show was produced by Lee and Jacob J. Shubert. The production featured an early appearance of Fred Astaire (with his sister Adele). The New York Times called it \"rattling good entertainment\" and praised the \"vaudeville team\" of Fred and Adele Astaire, as well as the brothers Willie and Eugene Howard.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Passing_Show_of_1918",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

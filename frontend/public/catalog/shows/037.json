@@ -35,40 +35,6 @@
         "modified": false
       }
     },
-    "antigonae": {
-      "slug": "antigonae",
-      "title": "Antigonae",
-      "qid": "Q575371",
-      "enwiki": "Antigonae",
-      "composers": [
-        {
-          "name": "Carl Orff",
-          "qid": "Q44086"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "Friedrich Hölderlin",
-          "qid": "Q75889"
-        }
-      ],
-      "premiere": {
-        "date": "1949-08-09",
-        "venue": "Felsenreitschule"
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Antigonae",
-        "wikidata": "https://www.wikidata.org/wiki/Q575371"
-      },
-      "summary": {
-        "text": "Antigonae (Antigone), written by Carl Orff, was first presented on 9 August 1949 under the direction of Ferenc Fricsay in the Felsenreitschule, Salzburg, Austria, as part of the Salzburg Festival. Antigonae is in Orff's words a \"musical setting\" for the Greek tragedy of the same name by Sophocles. However, it functions as an opera.\nThe opera is a line-by-line setting of the German translation of Sophocles' play by Friedrich Hölderlin. However, Orff did not treat Hölderlin's translation of the play as a traditional opera libretto, but rather as the basis for a \"musical transformation\" of the tragic language of the drama of Ancient Greece. Sophocles's play was written in 442 BC, and Hölderlin's 1804 translation copies faithfully the mood and movement of Greek tragedy.",
-        "source_url": "https://en.wikipedia.org/wiki/Antigonae",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "beauty-and-the-beast": {
       "slug": "beauty-and-the-beast",
       "title": "Beauty and the Beast",
@@ -246,49 +212,6 @@
       "summary": {
         "text": "The Mad Millennium is a Horrible Histories musical play written by Terry Deary and first performed in 1999. The play is about 7 kids in a history lesson with a new history teacher and their only hope is to race through the centuries. It is the only HH play written into a published book - The Mad Millennium: A Play by Terry Deary.",
         "source_url": "https://en.wikipedia.org/wiki/Horrible_Histories%3A_The_Mad_Millennium",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "inside-u-s-a": {
-      "slug": "inside-u-s-a",
-      "title": "Inside U.S.A.",
-      "qid": "Q6037861",
-      "enwiki": "Inside U.S.A. (musical)",
-      "composers": [
-        {
-          "name": "Arthur Schwartz",
-          "qid": "Q711473",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4324"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Howard Dietz",
-          "qid": "Q1631780",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6363"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Arnold M. Auerbach",
-          "qid": "Q4795158",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4240"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/4734",
-        "wikipedia": "https://en.wikipedia.org/wiki/Inside_U.S.A._(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q6037861"
-      },
-      "summary": {
-        "text": "Inside U.S.A. is a musical revue by Arthur Schwartz (music) and Howard Dietz (lyrics). It was loosely based on the book Inside U.S.A. by John Gunther. Sketches were written by Arnold M. Auerbach, Moss Hart, and Arnold B. Horwitt.\nAfter a tryout in Philadelphia at the Shubert Theatre in March 1948, the revue opened on Broadway at the New Century Theatre the following month and transferred to the Majestic Theatre in September. It closed in February 1949 after a total of 399 performances. It returned to Philadelphia in March 1949.",
-        "source_url": "https://en.wikipedia.org/wiki/Inside_U.S.A._(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

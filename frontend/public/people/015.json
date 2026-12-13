@@ -25,29 +25,6 @@
         }
       ]
     },
-    "Q117741": {
-      "qid": "Q117741",
-      "name": "Andy Razaf",
-      "enwiki": "Andy Razaf",
-      "description": "Malagasy-American poet, composer and lyricist (1895-1973)",
-      "image": {
-        "commons_file": "Andy Razaf, 1954.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Andy_Razaf%2C_1954.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY 4.0",
-        "author": "Los Angeles Daily News",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Andy_Razaf,_1954.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q117741",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Andy_Razaf",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "hot-chocolates",
-          "role": "librettist"
-        }
-      ]
-    },
     "Q1566335": {
       "qid": "Q1566335",
       "name": "Terrence McNally",
@@ -75,10 +52,6 @@
         },
         {
           "slug": "catch-me-if-you-can",
-          "role": "librettist"
-        },
-        {
-          "slug": "chita-rivera-the-dancer-s-life",
           "role": "librettist"
         },
         {
@@ -135,14 +108,6 @@
         {
           "slug": "i-can-get-it-for-you-wholesale",
           "role": "composer"
-        },
-        {
-          "slug": "pins-and-needles",
-          "role": "composer"
-        },
-        {
-          "slug": "pins-and-needles",
-          "role": "lyricist"
         },
         {
           "slug": "scarlett",

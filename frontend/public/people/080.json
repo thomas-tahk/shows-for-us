@@ -129,10 +129,6 @@
           "role": "lyricist"
         },
         {
-          "slug": "the-century-girl",
-          "role": "composer"
-        },
-        {
           "slug": "the-co-optimists",
           "role": "composer"
         },
@@ -163,37 +159,6 @@
         {
           "slug": "wise-guy",
           "role": "composer"
-        },
-        {
-          "slug": "yip-yip-yaphank",
-          "role": "composer"
-        },
-        {
-          "slug": "yip-yip-yaphank",
-          "role": "lyricist"
-        }
-      ]
-    },
-    "Q1998209": {
-      "qid": "Q1998209",
-      "name": "S. J. Perelman",
-      "enwiki": "S. J. Perelman",
-      "description": "American humorist, author, and screenwriter (1904–1979)",
-      "image": {
-        "commons_file": "SJ Perelman (cropped).jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/SJ_Perelman_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Bernard Gotfryd",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:SJ_Perelman_(cropped).jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1998209",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/S._J._Perelman",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "walk-a-little-faster",
-          "role": "librettist"
         }
       ]
     },

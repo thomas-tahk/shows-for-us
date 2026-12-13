@@ -24,22 +24,6 @@
         }
       ]
     },
-    "Q1256808": {
-      "qid": "Q1256808",
-      "name": "Edward Madden",
-      "enwiki": "Edward Madden (lyricist)",
-      "description": "American lyricist (1878–1952)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1256808",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Edward_Madden_(lyricist)",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "la-belle-paree",
-          "role": "lyricist"
-        }
-      ]
-    },
     "Q1806065": {
       "qid": "Q1806065",
       "name": "Larry Gelbart",
@@ -106,10 +90,6 @@
       "credits": [
         {
           "slug": "juno-and-avos",
-          "role": "composer"
-        },
-        {
-          "slug": "the-star-and-death-of-joaquin-murieta",
           "role": "composer"
         }
       ]

@@ -17,6 +17,45 @@
         }
       ]
     },
+    "Q16006764": {
+      "qid": "Q16006764",
+      "name": "Jesse Greer",
+      "enwiki": "Jesse Greer",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16006764",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jesse_Greer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shady-lady",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q28033745": {
+      "qid": "Q28033745",
+      "name": "Eisa Davis",
+      "enwiki": "Eisa Davis",
+      "description": "American playwright, actress, singer-songwriter (born 1971)",
+      "image": {
+        "commons_file": "Eisa Davis sings at NYC Hip-Hop Theater Festival 10th Anniversary (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Eisa_Davis_sings_at_NYC_Hip-Hop_Theater_Festival_10th_Anniversary_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Hip-Hop Theater Festival",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eisa_Davis_sings_at_NYC_Hip-Hop_Theater_Festival_10th_Anniversary_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q28033745",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eisa_Davis",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "warriors",
+          "role": "composer"
+        }
+      ]
+    },
     "Q39983": {
       "qid": "Q39983",
       "name": "Anthony Rapp",
@@ -38,29 +77,6 @@
           "slug": "rent",
           "role": "cast",
           "character": "Mark Cohen"
-        }
-      ]
-    },
-    "Q443047": {
-      "qid": "Q443047",
-      "name": "Con Conrad",
-      "enwiki": "Con Conrad",
-      "description": "American songwriter, record producer (1891-1938)",
-      "image": {
-        "commons_file": "Con Conrad circa September 1929 (cropped).jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Con_Conrad_circa_September_1929_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Photoplay",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Con_Conrad_circa_September_1929_(cropped).jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q443047",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Con_Conrad",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "americana",
-          "role": "composer"
         }
       ]
     },
@@ -202,22 +218,6 @@
         {
           "slug": "in-the-green",
           "role": "lyricist"
-        }
-      ]
-    },
-    "Q710073": {
-      "qid": "Q710073",
-      "name": "Arthur Johnston",
-      "enwiki": "Arthur Johnston (composer)",
-      "description": "American composer (1898-1954)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q710073",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Johnston_(composer)",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "blackbirds-of-1926",
-          "role": "composer"
         }
       ]
     }

@@ -81,43 +81,6 @@
         "modified": false
       }
     },
-    "americana": {
-      "slug": "americana",
-      "title": "Americana",
-      "qid": "Q21998344",
-      "enwiki": "Americana (revue)",
-      "composers": [
-        {
-          "name": "Con Conrad",
-          "qid": "Q443047",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11534"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "J. P. McEvoy",
-          "qid": "Q6106688",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6521"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/9971",
-        "wikipedia": "https://en.wikipedia.org/wiki/Americana_(revue)",
-        "wikidata": "https://www.wikidata.org/wiki/Q21998344"
-      },
-      "summary": {
-        "text": "Americana is a musical revue in two parts, with book and lyrics by J. P. McEvoy, and music by Con Conrad with additional numbers by George Gershwin, Ira Gershwin, Philip Charig, James Hanley, B. G. DeSylva, Morrie Ryskind, Arthur Schwartz, Theo Goodwin, Joe Young, and Sam Lewis. The show was presented by Richard Herndon at the Belmont Theatre (121 W. 48th Street, New York, NY), and, after many postponements, opened July 26, 1926.  The show was staged by Allan Dinehart with dance numbers by Larry Ceballos. The production was designed by John Held, Jr. It ran for 224 performances, closing in February 1927.  The cast headlined Lew Brice, Roy Atwell, Betty Compton, Charles Butterworth and the Eddie Elkins Orchestra. The New York Times review called it a \"witty, ingenious and sophisticated evening of fun-making, it made up in its abundant humor for more than it lacked in some other departments.\" The other departments referred to were lack of chorus girls and opulent settings.\nThe revue was revived on October 30, 1928, at Lew Fields’ Mansfield Theatre for 12 performances, closing November 3, 1928.  It had music by Roger Wolfe Kahn and lyrics by J. P. McEvoy and Irving Caesar.  The cast included Frances Gershwin, the younger sister of George and Ira Gershwin. The New York Times review called it \"a reasonably bright and generally entertaining revue . . .\"\nAfter trying out in Philadelphia, the show was revived once again on October 5, 1932, at the Shubert Theatre running for 77 performances until December 1932. It was produced by Lee Shubert and had music by Jay Gorney, Harold Arlen, Herman Hupfeld, and Richard Myers, with lyrics by E. Y. Harburg and sketches by J. P. McEvoy.  It was directed by Harold Johnsrud with scenic design by Albert R. Johnson.  The cast included Don Barclay, George Givot, the Doris Humphrey Dance Group, Lloyd Nolan, and the Charles Weidman Dancers.  It contained the famous song, “Brother, Can You Spare a Dime?”, which a New York Times review called \"the first song of the year that can be sung\" and remarked \"Mr. Gorney has expressed the spirit of these times with more heart-breaking anguish than any of the prose bards of the day.\" The show was also favorably reviewed for its dance numbers.",
-        "source_url": "https://en.wikipedia.org/wiki/Americana_(revue)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "attack-of-the-elvis-impersonators": {
       "slug": "attack-of-the-elvis-impersonators",
       "title": "Attack of the Elvis Impersonators",
@@ -586,47 +549,6 @@
       "summary": {
         "text": "Schwestern im Geiste (English: Sisters in Spirit) is a 2014 German-language musical written by Peter Lund (lyrics), with music by Thomas Zaufke and choreography by Neva Howard. The musical was co-produced by the University of Arts Berlin and the Neukölln Opera. The issue of emancipation is told from the perspective of three young women in contemporary Berlin and by the three Brontë sisters living in Victorian England.",
         "source_url": "https://en.wikipedia.org/wiki/Schwestern_im_Geiste",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "showtune": {
-      "slug": "showtune",
-      "title": "Showtune",
-      "qid": "Q7503324",
-      "enwiki": "Showtune (musical)",
-      "composers": [
-        {
-          "name": "Jerry Herman",
-          "qid": "Q1363692",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6278"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Jerry Herman",
-          "qid": "Q1363692",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6278"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Paul Gilger",
-          "qid": "Q7150899"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Showtune_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q7503324"
-      },
-      "summary": {
-        "text": "Showtune is a musical revue celebrating the words and music of Broadway composer and lyricist Jerry Herman. Its title was inspired by Herman's autobiography of the same name. The revue's original title was Tune the Grand Up. After its 1985 San Francisco premiere and several regional productions through the 1990s, the piece played in the West End in 1998 under the title The Best of Times, and Off-Broadway in 2003, titled Showtune.\nThe forty songs featured in Showtune come from Herman's Broadway musicals Milk and Honey (1961), Hello, Dolly! (1964), Mame (1966), Dear World (1969), Mack & Mabel (1974), The Grand Tour (1979), A Day in Hollywood / A Night in the Ukraine (1980), and La Cage aux Folles (1983).\nConceived by Paul Gilger, the revue has no dialogue. Its songs are grouped into thematic scenes that tell stories and place a strong emphasis on Herman's lyrics and their optimistic messages. The song-cycle format creates dramatic sub-texts giving through-lines to the show.",
-        "source_url": "https://en.wikipedia.org/wiki/Showtune_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

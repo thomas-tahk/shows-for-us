@@ -29,22 +29,6 @@
         }
       ]
     },
-    "Q109858135": {
-      "qid": "Q109858135",
-      "name": "Otto Motzan",
-      "enwiki": "Otto Motzan",
-      "description": "American composer",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q109858135",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Otto_Motzan",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "the-passing-show-of-1916",
-          "role": "composer"
-        }
-      ]
-    },
     "Q110146704": {
       "qid": "Q110146704",
       "name": "Robert Winterberg",
@@ -321,33 +305,6 @@
         }
       ]
     },
-    "Q710220": {
-      "qid": "Q710220",
-      "name": "Donald Swann",
-      "enwiki": "Donald Swann",
-      "description": "British composer (1923-1994)",
-      "image": {
-        "commons_file": "Donald Swann (1966 publicity photo).jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Donald_Swann_%281966_publicity_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Photograph by Bill Doll and Company, a New York-based publicity agency",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Donald_Swann_(1966_publicity_photo).jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q710220",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Donald_Swann",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "at-the-drop-of-a-hat",
-          "role": "composer"
-        },
-        {
-          "slug": "at-the-drop-of-another-hat",
-          "role": "composer"
-        }
-      ]
-    },
     "Q7339899": {
       "qid": "Q7339899",
       "name": "Roark Bradford",
@@ -398,26 +355,19 @@
         }
       ]
     },
-    "Q82125": {
-      "qid": "Q82125",
-      "name": "Ole Olsen",
-      "enwiki": "Ole Olsen (comedian)",
-      "description": "American vaudevillian and comedian (1892-1963)",
-      "image": {
-        "commons_file": "Ole Olsen 1952.JPG",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ole_Olsen_1952.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "William Morris Agency (management)",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Ole_Olsen_1952.JPG"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q82125",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Ole_Olsen_(comedian)",
+    "Q978307": {
+      "qid": "Q978307",
+      "name": "Stanley Adams",
+      "enwiki": "Stanley Adams (songwriter)",
+      "description": "American lyricist and songwriter (1907–1994)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q978307",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stanley_Adams_(songwriter)",
       "has_entity": true,
       "credits": [
         {
-          "slug": "sons-o-fun",
-          "role": "librettist"
+          "slug": "shady-lady",
+          "role": "lyricist"
         }
       ]
     }

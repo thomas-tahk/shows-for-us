@@ -46,30 +46,6 @@
         "modified": false
       }
     },
-    "bare-facts-of-1926": {
-      "slug": "bare-facts-of-1926",
-      "title": "Bare Facts of 1926",
-      "qid": "Q118902264",
-      "enwiki": "Bare Facts of 1926",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": "1926-07-16",
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Bare_Facts_of_1926",
-        "wikidata": "https://www.wikidata.org/wiki/Q118902264"
-      },
-      "summary": {
-        "text": "Bare Facts of 1926 is a Broadway musical revue with lyrics by Henry Myers, music by Charles M. Schwab, and a book by Stuart Hamill. It premiered on July 16, 1926, at the Triangle Theatre, and closed on October 1, 1926, after a total 107 performances.",
-        "source_url": "https://en.wikipedia.org/wiki/Bare_Facts_of_1926",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "beautiful-the-carole-king-musical": {
       "slug": "beautiful-the-carole-king-musical",
       "title": "Beautiful: The Carole King Musical",
@@ -253,42 +229,6 @@
       "summary": {
         "text": "Robinson Crusoe, Jr. is a 1916 musical with a book by Edgar Smith, lyrics by Harold Atteridge, and music by Sigmund Romberg and James Hanley.",
         "source_url": "https://en.wikipedia.org/wiki/Robinson_Crusoe%2C_Jr.",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "sigh-no-more": {
-      "slug": "sigh-no-more",
-      "title": "Sigh No More",
-      "qid": "Q7512065",
-      "enwiki": "Sigh No More (musical)",
-      "composers": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Sigh_No_More_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q7512065"
-      },
-      "summary": {
-        "text": "Sigh No More is a musical revue consisting of twenty-two scenes and numbers composed, written and produced by Noël Coward, with additional items by Joyce Grenfell, Richard Addinsell and Norman Hackforth. The show was Coward's first post-World War II musical and starred Cyril Ritchard, his wife Madge Elliott and Joyce Grenfell.  It also featured Graham Payn, Coward's longtime partner, who sang the best-known song in the show, the wistful \"Matelot\".\nIt opened at the Manchester Opera House on 11 July 1945, before transferring to London's West End, where it opened at the Piccadilly Theatre on 22 August 1945, running for 213 performances and closing on 23 February 1946.  Despite its indifferent success, it contained songs that endured in Coward's later cabaret act and elsewhere.",
-        "source_url": "https://en.wikipedia.org/wiki/Sigh_No_More_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

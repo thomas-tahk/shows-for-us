@@ -1,43 +1,6 @@
 {
   "live": true,
   "shows": {
-    "a-kurt-weill-cabaret": {
-      "slug": "a-kurt-weill-cabaret",
-      "title": "A Kurt Weill Cabaret",
-      "qid": "Q4657604",
-      "enwiki": "A Kurt Weill Cabaret",
-      "composers": [
-        {
-          "name": "Kurt Weill",
-          "qid": "Q55004",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/7112"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Bertolt Brecht",
-          "qid": "Q38757",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4511"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/1141",
-        "wikipedia": "https://en.wikipedia.org/wiki/A_Kurt_Weill_Cabaret",
-        "wikidata": "https://www.wikidata.org/wiki/Q4657604"
-      },
-      "summary": {
-        "text": "A Kurt Weill Cabaret was a Broadway and off-Broadway production featuring the music of Kurt Weill. A precursor, The World of Kurt Weill in Song, opened off-Broadway at One Sheridan Square in the West Village on June 6, 1963, starring Will Holt and Martha Schlamme. In 1979, it was revised as A Kurt Weill Cabaret and opened at the Bijou Theater on Broadway, with Alvin Epstein and Martha Schlamme and ran for 72 performances. The Harold Clurman Theatre (now Theatre Five in the Theatre Row Building) showed it in 1984.\nA recording of the original production was released by MGM Records (E/SE 4180 OC) in 1963.",
-        "source_url": "https://en.wikipedia.org/wiki/A_Kurt_Weill_Cabaret",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "boogie-nights": {
       "slug": "boogie-nights",
       "title": "Boogie Nights",
@@ -435,7 +398,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q21160932"
       },
       "summary": {
-        "text": "Save the Last Dance for Me is a jukebox musical written by Laurence Marks and Maurice Gran. It primarily uses songs from the 1960s written by Doc Pomus and Mort Shuman such as A Teenager in Love, Sweets For My Sweet, Little Sister, Viva Las Vegas, Can't Get Used to Losing You and the title song Save the Last Dance for Me. It opened at the Churchill Theatre Bromley on 9 January 2012 before embarking on a nationwide tour.  A spin-off production from Dreamboats and Petticoats, it reunited the writing team with producer Bill Kenwright and director Keith Strachan. The choreography was by Olivier Award winner, Bill Deamer. As was the case in Dreamboats and Petticoats, all of the music was played live by the actors on stage. A new production has been announced, due to open April 2016 at Windsor Theatre Royal, before touring the UK again.",
+        "text": "Save the Last Dance for Me is a jukebox musical written by Laurence Marks and Maurice Gran. It primarily uses songs from the 1960s written by Doc Pomus and Mort Shuman such as A Teenager in Love, Sweets For My Sweet, Little Sister, Viva Las Vegas, Can't Get Used to Losing You and the title song Save the Last Dance for Me. It opened at the Churchill Theatre Bromley on 9 January 2012 before embarking on a nationwide tour.  A spin-off production from Dreamboats and Petticoats, it reunited the writing team with producer Bill Kenwright and director Keith Strachan. The choreography was by Olivier Award winner, Bill Deamer. As was the case in Dreamboats and Petticoats, all of the music was played live by the actors on stage. The most recent production was a UK tour which opened April 2016 at Theatre Royal, Windsor.",
         "source_url": "https://en.wikipedia.org/wiki/Save_the_Last_Dance_for_Me_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false

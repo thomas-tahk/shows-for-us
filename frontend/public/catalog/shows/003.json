@@ -484,41 +484,6 @@
         "modified": false
       }
     },
-    "tomfoolery": {
-      "slug": "tomfoolery",
-      "title": "Tomfoolery",
-      "qid": "Q7815828",
-      "enwiki": "Tomfoolery (musical)",
-      "composers": [
-        {
-          "name": "Tom Lehrer",
-          "qid": "Q369724"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "Cameron Mackintosh",
-          "qid": "Q712928",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/21395"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Tomfoolery_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q7815828"
-      },
-      "summary": {
-        "text": "Tomfoolery (or Tom Foolery) is a musical revue based on the songs of American satirist Tom Lehrer.\nDevised and produced by Cameron Mackintosh, it premiered in London at the Criterion Theatre, directed by Gillian Lynne, on 5 June 1980, where it had a successful run. It subsequently opened on December 14, 1981 Off-Broadway at the Top of the Gate in Greenwich Village, New York, where it ran for 120 performances. The cast included Jonathan Hadary.  Lehrer himself was brought in as a consultant.\nThe revue features 28 of Lehrer's satirical songs that were written in the 1950s and 1960s, known for their \"witty naughtiness\".  Stage directions suggest each actor use their own name and wait onstage in a bar area while the others perform.\nTwo cast recordings have been released, one by the original London cast (Robin Ray, Jonathan Adams, Martin Connor and Tricia George), the other much rarer one by the Canadian cast.",
-        "source_url": "https://en.wikipedia.org/wiki/Tomfoolery_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "ushers-the-front-of-house-musical": {
       "slug": "ushers-the-front-of-house-musical",
       "title": "USHERS: The Front of House Musical",

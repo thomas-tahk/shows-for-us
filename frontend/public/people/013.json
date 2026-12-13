@@ -25,26 +25,6 @@
         }
       ]
     },
-    "Q1260972": {
-      "qid": "Q1260972",
-      "name": "Al Sherman",
-      "enwiki": "Al Sherman",
-      "description": "Russian-American songwriter and composer (1897-1973)",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1260972",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Al_Sherman",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "a-spoonful-of-sherman",
-          "role": "composer"
-        },
-        {
-          "slug": "a-spoonful-of-sherman",
-          "role": "lyricist"
-        }
-      ]
-    },
     "Q160433": {
       "qid": "Q160433",
       "name": "Gilbert Bécaud",

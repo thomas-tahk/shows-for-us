@@ -97,35 +97,6 @@
         "modified": false
       }
     },
-    "dance-in-the-smoke": {
-      "slug": "dance-in-the-smoke",
-      "title": "Dance in the Smoke",
-      "qid": "Q10533226",
-      "enwiki": "Dance in the Smoke",
-      "composers": [
-        {
-          "name": "Charles Redland",
-          "qid": "Q2960096"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Dance_in_the_Smoke",
-        "wikidata": "https://www.wikidata.org/wiki/Q10533226"
-      },
-      "summary": {
-        "text": "Dance in the Smoke (Swedish: I rök och dans) is a 1954 Swedish musical comedy film directed by Bengt Blomgren and Yngve Gamlin and starring Martin Ljung, Annalisa Ericson and Stig Järrel.\nIt was shot at the Råsunda Studios in Stockholm. The film's sets were designed by the art director Nils Svenwall. The film premiered on July 30, 1954, at the Spegeln cinema in Stockholm. It has been shown on several occasions on SVT, including in 1969, 1983, 2019, 2021 and in May 2022.",
-        "source_url": "https://en.wikipedia.org/wiki/Dance_in_the_Smoke",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "greenwillow": {
       "slug": "greenwillow",
       "title": "Greenwillow",
@@ -208,35 +179,6 @@
       "summary": {
         "text": "Havana is an Edwardian musical comedy in three acts, with a book by George Grossmith, Jr. and Graham Hill, music by Leslie Stuart, lyrics by Adrian Ross and additional lyrics by George Arthurs. It premiered on 25 April 1908 at the Gaiety Theatre, London, starring Evie Greene as Consuelo, W. H. Berry as Reginald Brown, Lawrence Grossmith as Don Adolfo and Mabel Russell as Pepita.  A young Gladys Cooper was in the chorus.\nThe production ran for 221 performances before touring the provinces.  It also soon played in Berlin, Germany.  An American production played at the Casino Theatre in New York after a Philadelphia tryout, with revisions by its star, James T. Powers. This production was staged by Ned Wayburn and ran from 11 February 1909 to 25 September 1909 for a total of 236 performances.\nAmong the show's musical numbers are the songs Little Miquette, Cupid's Telephone, How Did the Bird Know That? and Pensacola. Musical selections from the show were recorded by the Victor Light Opera Company in 1909.",
         "source_url": "https://en.wikipedia.org/wiki/Havana_(Edwardian_musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "let-it-be": {
-      "slug": "let-it-be",
-      "title": "Let It Be",
-      "qid": "Q6532701",
-      "enwiki": "Let It Be (musical)",
-      "composers": [
-        {
-          "name": "Lennon-McCartney",
-          "qid": "Q239177"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": "2012-09-24",
-        "venue": "Prince of Wales Theatre"
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Let_It_Be_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q6532701"
-      },
-      "summary": {
-        "text": "Let It Be is a West End and Broadway concert revue based on the career of English rock band, The Beatles, from 1962 to their breakup in 1970.",
-        "source_url": "https://en.wikipedia.org/wiki/Let_It_Be_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -371,7 +313,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1963-04-23",
         "venue": null
       },
       "awards": [],

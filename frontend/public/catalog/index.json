@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-04T13:53:15.758Z",
+    "generated_at": "2026-12-13T10:34:54.177Z",
     "mode": "live",
     "live": true,
-    "count": 2396
+    "count": 2221
   },
   "shows": [
     {
@@ -113,12 +113,6 @@
       ]
     },
     {
-      "slug": "3-for-tonight",
-      "title": "3 for Tonight",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "36-questions",
       "title": "36 Questions",
       "year": null,
@@ -224,21 +218,13 @@
       ]
     },
     {
-      "slug": "a-christmas-carol-musical",
+      "slug": "a-christmas-carol",
       "title": "A Christmas Carol",
       "year": null,
       "creators": [
         "Alan Menken",
         "Lynn Ahrens",
         "Mike Ockrent"
-      ]
-    },
-    {
-      "slug": "a-christmas-carol-shower-of-stars",
-      "title": "A Christmas Carol",
-      "year": "1954",
-      "creators": [
-        "Bernard Herrmann"
       ]
     },
     {
@@ -382,16 +368,6 @@
       ]
     },
     {
-      "slug": "a-grand-night-for-singing",
-      "title": "A Grand Night for Singing",
-      "year": null,
-      "creators": [
-        "Richard Rodgers",
-        "Oscar Hammerstein II",
-        "Walter Bobbie"
-      ]
-    },
-    {
       "slug": "a-greek-slave",
       "title": "A Greek Slave",
       "year": null,
@@ -412,6 +388,12 @@
       ]
     },
     {
+      "slug": "a-khasene-in-shtetl",
+      "title": "A Khasene in Shtetl",
+      "year": null,
+      "creators": []
+    },
+    {
       "slug": "a-killer-party",
       "title": "A Killer Party",
       "year": null,
@@ -422,15 +404,6 @@
       "title": "A Knight's Tale",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "a-kurt-weill-cabaret",
-      "title": "A Kurt Weill Cabaret",
-      "year": null,
-      "creators": [
-        "Kurt Weill",
-        "Bertolt Brecht"
-      ]
     },
     {
       "slug": "a-little-night-music",
@@ -484,16 +457,6 @@
       ]
     },
     {
-      "slug": "a-night-in-spain",
-      "title": "A Night in Spain",
-      "year": null,
-      "creators": [
-        "Jean Schwartz",
-        "Alfred Bryan",
-        "Harold R. Atteridge"
-      ]
-    },
-    {
       "slug": "a-night-with-janis-joplin",
       "title": "A Night with Janis Joplin",
       "year": "2013",
@@ -506,16 +469,6 @@
       "title": "A Parisian Model",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "a-party-with-betty-comden-and-adolph-green",
-      "title": "A Party with Betty Comden and Adolph Green",
-      "year": null,
-      "creators": [
-        "Leonard Bernstein",
-        "Betty Comden",
-        "Adolph Green"
-      ]
     },
     {
       "slug": "a-persian-princess",
@@ -570,15 +523,6 @@
       "title": "A Song to Sing, O",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "a-spoonful-of-sherman",
-      "title": "A Spoonful of Sherman",
-      "year": null,
-      "creators": [
-        "Al Sherman",
-        "Robert J. Sherman"
-      ]
     },
     {
       "slug": "a-stoop-on-orchard-street",
@@ -727,12 +671,6 @@
       ]
     },
     {
-      "slug": "a-my-name-is-alice",
-      "title": "A... My Name Is Alice",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "abbacadabra",
       "title": "Abbacadabra",
       "year": null,
@@ -832,15 +770,6 @@
       ]
     },
     {
-      "slug": "ages-ago",
-      "title": "Ages Ago",
-      "year": "1869",
-      "creators": [
-        "Frederic Clay",
-        "W. S. Gilbert"
-      ]
-    },
-    {
       "slug": "aida",
       "title": "Aida",
       "year": "1998",
@@ -848,14 +777,6 @@
         "Elton John",
         "Tim Rice",
         "Linda Woolverton"
-      ]
-    },
-    {
-      "slug": "ain-t-misbehavin",
-      "title": "Ain't Misbehavin'",
-      "year": null,
-      "creators": [
-        "Fats Waller"
       ]
     },
     {
@@ -870,12 +791,6 @@
       "slug": "ain-t-too-proud",
       "title": "Ain't Too Proud",
       "year": "2017",
-      "creators": []
-    },
-    {
-      "slug": "airs-on-a-shoestring",
-      "title": "Airs on a Shoestring",
-      "year": null,
       "creators": []
     },
     {
@@ -931,12 +846,6 @@
       "creators": [
         "Leo Butler"
       ]
-    },
-    {
-      "slug": "alive-and-kicking",
-      "title": "Alive and Kicking",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "all-aboard",
@@ -1023,12 +932,6 @@
       "creators": []
     },
     {
-      "slug": "along-fifth-avenue",
-      "title": "Along Fifth Avenue",
-      "year": "1949",
-      "creators": []
-    },
-    {
       "slug": "altar-boyz",
       "title": "Altar Boyz",
       "year": null,
@@ -1086,15 +989,6 @@
       ]
     },
     {
-      "slug": "americana",
-      "title": "Americana",
-      "year": null,
-      "creators": [
-        "Con Conrad",
-        "J. P. McEvoy"
-      ]
-    },
-    {
       "slug": "amour",
       "title": "Amour",
       "year": null,
@@ -1144,14 +1038,6 @@
       ]
     },
     {
-      "slug": "an-evening-with-jerry-herman",
-      "title": "An Evening with Jerry Herman",
-      "year": null,
-      "creators": [
-        "Jerry Herman"
-      ]
-    },
-    {
       "slug": "an-imaginary-report-on-an-american-rock-festival",
       "title": "An Imaginary Report on an American Rock Festival",
       "year": "1973",
@@ -1181,15 +1067,6 @@
       ]
     },
     {
-      "slug": "and-the-world-goes-round",
-      "title": "And the World Goes 'Round",
-      "year": null,
-      "creators": [
-        "John Kander",
-        "Fred Ebb"
-      ]
-    },
-    {
       "slug": "ang-huling-el-bimbo",
       "title": "Ang Huling El Bimbo",
       "year": null,
@@ -1198,12 +1075,6 @@
     {
       "slug": "angel",
       "title": "Angel",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "angel-in-the-wings",
-      "title": "Angel in the Wings",
       "year": null,
       "creators": []
     },
@@ -1219,7 +1090,8 @@
       "year": null,
       "creators": [
         "Bert Kalmar",
-        "George S. Kaufman"
+        "George S. Kaufman",
+        "Morrie Ryskind"
       ]
     },
     {
@@ -1295,15 +1167,6 @@
       ]
     },
     {
-      "slug": "antigonae",
-      "title": "Antigonae",
-      "year": "1949",
-      "creators": [
-        "Carl Orff",
-        "Friedrich Hölderlin"
-      ]
-    },
-    {
       "slug": "anya",
       "title": "Anya",
       "year": null,
@@ -1324,7 +1187,7 @@
     {
       "slug": "anything-goes",
       "title": "Anything Goes",
-      "year": null,
+      "year": "1934",
       "creators": [
         "Cole Porter",
         "P. G. Wodehouse",
@@ -1422,33 +1285,6 @@
       "creators": [
         "Stephen Sondheim",
         "John Weidman"
-      ]
-    },
-    {
-      "slug": "at-home-abroad",
-      "title": "At Home Abroad",
-      "year": null,
-      "creators": [
-        "Arthur Schwartz",
-        "Howard Dietz"
-      ]
-    },
-    {
-      "slug": "at-the-drop-of-another-hat",
-      "title": "At the Drop of Another Hat",
-      "year": null,
-      "creators": [
-        "Donald Swann",
-        "Michael Flanders"
-      ]
-    },
-    {
-      "slug": "at-the-drop-of-a-hat",
-      "title": "At the Drop of a Hat",
-      "year": null,
-      "creators": [
-        "Donald Swann",
-        "Michael Flanders"
       ]
     },
     {
@@ -1709,12 +1545,6 @@
       "creators": []
     },
     {
-      "slug": "bare-facts-of-1926",
-      "title": "Bare Facts of 1926",
-      "year": "1926",
-      "creators": []
-    },
-    {
       "slug": "bare-a-pop-opera",
       "title": "Bare: A Pop Opera",
       "year": null,
@@ -1815,12 +1645,6 @@
       ]
     },
     {
-      "slug": "beach-blanket-babylon",
-      "title": "Beach Blanket Babylon",
-      "year": "1974",
-      "creators": []
-    },
-    {
       "slug": "beach-blanket-tempest",
       "title": "Beach Blanket Tempest",
       "year": "1984",
@@ -1832,14 +1656,6 @@
       "year": "2014",
       "creators": [
         "Mike Stoller"
-      ]
-    },
-    {
-      "slug": "beatlemania",
-      "title": "Beatlemania",
-      "year": null,
-      "creators": [
-        "Bob Gill"
       ]
     },
     {
@@ -1926,12 +1742,6 @@
       ]
     },
     {
-      "slug": "beguiled-again",
-      "title": "Beguiled Again",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "behind-the-iron-mask",
       "title": "Behind the Iron Mask",
       "year": null,
@@ -1997,12 +1807,6 @@
       ]
     },
     {
-      "slug": "berlin-to-broadway-with-kurt-weill",
-      "title": "Berlin to Broadway with Kurt Weill",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "bernarda-alba",
       "title": "Bernarda Alba",
       "year": null,
@@ -2066,12 +1870,6 @@
     {
       "slug": "beyond-eden",
       "title": "Beyond Eden",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "beyond-the-fringe",
-      "title": "Beyond the Fringe",
       "year": null,
       "creators": []
     },
@@ -2208,52 +2006,14 @@
       "creators": []
     },
     {
-      "slug": "black-velvet",
-      "title": "Black Velvet",
-      "year": "1938",
-      "creators": []
-    },
-    {
-      "slug": "black-and-blue",
-      "title": "Black and Blue",
-      "year": "1989",
-      "creators": [
-        "W. C. Handy"
-      ]
-    },
-    {
       "slug": "blackbeard",
       "title": "Blackbeard",
       "year": null,
       "creators": []
     },
     {
-      "slug": "blackbirds-of-1926",
-      "title": "Blackbirds of 1926",
-      "year": null,
-      "creators": [
-        "George W. Meyer",
-        "Arthur Johnston"
-      ]
-    },
-    {
-      "slug": "blackbirds-of-1928",
-      "title": "Blackbirds of 1928",
-      "year": null,
-      "creators": [
-        "Jimmy McHugh",
-        "Dorothy Fields"
-      ]
-    },
-    {
       "slug": "blackbirds-of-1933",
       "title": "Blackbirds of 1933",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "blackbirds-of-1939",
-      "title": "Blackbirds of 1939",
       "year": null,
       "creators": []
     },
@@ -2368,12 +2128,6 @@
       ]
     },
     {
-      "slug": "blues-in-the-night",
-      "title": "Blues in the Night",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "bob-s-your-uncle",
       "title": "Bob's Your Uncle",
       "year": null,
@@ -2420,14 +2174,6 @@
       "creators": [
         "Frank Wildhorn",
         "Don Black"
-      ]
-    },
-    {
-      "slug": "boobs-the-musical",
-      "title": "Boobs! The Musical",
-      "year": null,
-      "creators": [
-        "Ruth Wallis"
       ]
     },
     {
@@ -2518,15 +2264,6 @@
       ]
     },
     {
-      "slug": "bright-lights-of-1944",
-      "title": "Bright Lights of 1944",
-      "year": null,
-      "creators": [
-        "Jerry Livingston",
-        "Mack David"
-      ]
-    },
-    {
       "slug": "bright-lights-big-city",
       "title": "Bright Lights, Big City",
       "year": null,
@@ -2563,12 +2300,6 @@
     {
       "slug": "bring-in-da-noise-bring-in-da-funk",
       "title": "Bring in 'da Noise, Bring in 'da Funk",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "broadway-rastus",
-      "title": "Broadway Rastus",
       "year": null,
       "creators": []
     },
@@ -2633,12 +2364,6 @@
       "slug": "bubble-boy",
       "title": "Bubble Boy",
       "year": "2013",
-      "creators": []
-    },
-    {
-      "slug": "bubbling-brown-sugar",
-      "title": "Bubbling Brown Sugar",
-      "year": null,
       "creators": []
     },
     {
@@ -2853,12 +2578,6 @@
       "creators": []
     },
     {
-      "slug": "cafe-muller",
-      "title": "Café Müller",
-      "year": "1978",
-      "creators": []
-    },
-    {
       "slug": "calamity-jane",
       "title": "Calamity Jane",
       "year": "1961",
@@ -2892,12 +2611,6 @@
       ]
     },
     {
-      "slug": "call-me-mister",
-      "title": "Call Me Mister",
-      "year": "1946",
-      "creators": []
-    },
-    {
       "slug": "calling-all-stars",
       "title": "Calling All Stars",
       "year": "1934",
@@ -2907,12 +2620,6 @@
       "slug": "calvin-berger",
       "title": "Calvin Berger",
       "year": "2006",
-      "creators": []
-    },
-    {
-      "slug": "cambridge-footlights-revue",
-      "title": "Cambridge Footlights Revue",
-      "year": null,
       "creators": []
     },
     {
@@ -2942,7 +2649,7 @@
     {
       "slug": "can-can",
       "title": "Can-Can",
-      "year": null,
+      "year": "1953",
       "creators": [
         "Cole Porter",
         "Abe Burrows"
@@ -2987,14 +2694,6 @@
       "creators": [
         "Baldwin Bergersen",
         "William Archibald"
-      ]
-    },
-    {
-      "slug": "carioca",
-      "title": "Carioca",
-      "year": null,
-      "creators": [
-        "Edward Eliscu"
       ]
     },
     {
@@ -3271,16 +2970,6 @@
       ]
     },
     {
-      "slug": "chita-rivera-the-dancer-s-life",
-      "title": "Chita Rivera: The Dancer's Life",
-      "year": null,
-      "creators": [
-        "Stephen Flaherty",
-        "Lynn Ahrens",
-        "Terrence McNally"
-      ]
-    },
-    {
       "slug": "chitty-chitty-bang-bang",
       "title": "Chitty Chitty Bang Bang",
       "year": null,
@@ -3401,12 +3090,6 @@
       "creators": [
         "Johnny Brandon"
       ]
-    },
-    {
-      "slug": "cirkusrevyen",
-      "title": "Cirkusrevyen",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "city-of-angels",
@@ -3585,12 +3268,6 @@
       ]
     },
     {
-      "slug": "conway-christ-redneck-superstar",
-      "title": "Conway Christ Redneck Superstar",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "cool-rider",
       "title": "Cool Rider",
       "year": null,
@@ -3645,12 +3322,6 @@
       "creators": [
         "Harry Chapin"
       ]
-    },
-    {
-      "slug": "cowardy-custard",
-      "title": "Cowardy Custard",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "crazy-for-you",
@@ -3719,12 +3390,6 @@
       ]
     },
     {
-      "slug": "cups-and-saucers",
-      "title": "Cups and Saucers",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "curley-mcdimple",
       "title": "Curley McDimple",
       "year": null,
@@ -3779,6 +3444,12 @@
       ]
     },
     {
+      "slug": "diva-live-from-hell",
+      "title": "DIVA: Live From Hell",
+      "year": null,
+      "creators": []
+    },
+    {
       "slug": "daddy-cool",
       "title": "Daddy Cool",
       "year": null,
@@ -3819,14 +3490,6 @@
       ]
     },
     {
-      "slug": "dance-in-the-smoke",
-      "title": "Dance in the Smoke",
-      "year": null,
-      "creators": [
-        "Charles Redland"
-      ]
-    },
-    {
       "slug": "dance-of-the-vampires",
       "title": "Dance of the Vampires",
       "year": null,
@@ -3842,12 +3505,6 @@
       "creators": [
         "Greg Antonacci"
       ]
-    },
-    {
-      "slug": "dancin",
-      "title": "Dancin'",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "darling-of-the-day",
@@ -3992,6 +3649,15 @@
       "creators": []
     },
     {
+      "slug": "der-silbersee",
+      "title": "Der Silbersee",
+      "year": "1933",
+      "creators": [
+        "Kurt Weill",
+        "Georg Kaiser"
+      ]
+    },
+    {
       "slug": "der-kleine-tag",
       "title": "Der kleine Tag",
       "year": null,
@@ -4033,15 +3699,6 @@
       ]
     },
     {
-      "slug": "diamonds",
-      "title": "Diamonds",
-      "year": null,
-      "creators": [
-        "Gerard Alessandrini",
-        "Bud Abbott"
-      ]
-    },
-    {
       "slug": "diana",
       "title": "Diana",
       "year": null,
@@ -4066,9 +3723,18 @@
       ]
     },
     {
+      "slug": "dirty-dancing",
+      "title": "Dirty Dancing",
+      "year": "2005",
+      "creators": [
+        "Conrad Helfrich",
+        "Eleanor Bergstein"
+      ]
+    },
+    {
       "slug": "dirty-rotten-scoundrels",
       "title": "Dirty Rotten Scoundrels",
-      "year": null,
+      "year": "2004",
       "creators": [
         "David Yazbek",
         "Jeffrey Lane"
@@ -4216,6 +3882,12 @@
       ]
     },
     {
+      "slug": "dolly-a-true-original-musical",
+      "title": "Dolly: A True Original Musical",
+      "year": null,
+      "creators": []
+    },
+    {
       "slug": "dolphin-show",
       "title": "Dolphin Show",
       "year": null,
@@ -4226,14 +3898,6 @@
       "title": "Don Juan",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "don-t-bother-me-i-can-t-cope",
-      "title": "Don't Bother Me, I Can't Cope",
-      "year": null,
-      "creators": [
-        "Micki Grant"
-      ]
     },
     {
       "slug": "don-t-play-us-cheap",
@@ -4265,12 +3929,6 @@
         "Elizabeth Swados",
         "Garry Trudeau"
       ]
-    },
-    {
-      "slug": "dorothy-fields-forever",
-      "title": "Dorothy Fields Forever",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "dr-seuss-how-the-grinch-stole-christmas-the-musical",
@@ -4329,12 +3987,6 @@
         "Milton Schafer",
         "Ira Levin"
       ]
-    },
-    {
-      "slug": "dream",
-      "title": "Dream",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "dream-street",
@@ -4452,7 +4104,7 @@
     {
       "slug": "el-medico",
       "title": "El médico",
-      "year": null,
+      "year": "2018",
       "creators": []
     },
     {
@@ -4548,15 +4200,6 @@
       "title": "Escape to Margaritaville",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "eubie",
-      "title": "Eubie!",
-      "year": null,
-      "creators": [
-        "Eubie Blake",
-        "Noble Sissle"
-      ]
     },
     {
       "slug": "eugenius",
@@ -4679,16 +4322,6 @@
       ]
     },
     {
-      "slug": "eyes-and-no-eyes",
-      "title": "Eyes and No Eyes",
-      "year": null,
-      "creators": [
-        "Joseph Williams",
-        "Thomas German Reed",
-        "W. S. Gilbert"
-      ]
-    },
-    {
       "slug": "f-f-f",
       "title": "F.F.F.",
       "year": null,
@@ -4739,7 +4372,7 @@
     {
       "slug": "fame",
       "title": "Fame",
-      "year": null,
+      "year": "1988",
       "creators": [
         "Jacques Levy"
       ]
@@ -4823,6 +4456,12 @@
       ]
     },
     {
+      "slug": "fidler-afn-dakh",
+      "title": "Fidler Afn Dakh",
+      "year": null,
+      "creators": []
+    },
+    {
       "slug": "fifty-million-frenchmen",
       "title": "Fifty Million Frenchmen",
       "year": "1929",
@@ -4830,6 +4469,12 @@
         "Cole Porter",
         "Herbert Fields"
       ]
+    },
+    {
+      "slug": "figaro-an-original-musical",
+      "title": "Figaro: An Original Musical",
+      "year": null,
+      "creators": []
     },
     {
       "slug": "filmzauber",
@@ -4878,7 +4523,7 @@
     {
       "slug": "finian-s-rainbow",
       "title": "Finian's Rainbow",
-      "year": null,
+      "year": "1947",
       "creators": [
         "Burton Lane",
         "Yip Harburg",
@@ -4910,7 +4555,7 @@
     {
       "slug": "first-date",
       "title": "First Date",
-      "year": null,
+      "year": "2012",
       "creators": []
     },
     {
@@ -4966,15 +4611,6 @@
       "creators": [
         "Louis Jordan",
         "Clarke Peters"
-      ]
-    },
-    {
-      "slug": "five-movements-three-repeats",
-      "title": "Five Movements, Three Repeats",
-      "year": "2012",
-      "creators": [
-        "Clyde Otis",
-        "Max Richter"
       ]
     },
     {
@@ -5039,7 +4675,7 @@
     {
       "slug": "flowers-for-mrs-harris",
       "title": "Flowers for Mrs Harris",
-      "year": null,
+      "year": "2016",
       "creators": []
     },
     {
@@ -5062,15 +4698,6 @@
       "title": "Fly with Me",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "flying-colors",
-      "title": "Flying Colors",
-      "year": null,
-      "creators": [
-        "Howard Dietz",
-        "Arthur Schwartz"
-      ]
     },
     {
       "slug": "flying-high",
@@ -5165,48 +4792,9 @@
       ]
     },
     {
-      "slug": "forbidden-broadway-2001-a-spoof-odyssey",
-      "title": "Forbidden Broadway 2001: A Spoof Odyssey",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "forbidden-broadway-cleans-up-its-act",
-      "title": "Forbidden Broadway Cleans Up Its Act",
-      "year": null,
-      "creators": [
-        "Gerard Alessandrini"
-      ]
-    },
-    {
-      "slug": "forbidden-broadway-goes-to-rehab",
-      "title": "Forbidden Broadway Goes to Rehab",
-      "year": "2008",
-      "creators": [
-        "Gerard Alessandrini"
-      ]
-    },
-    {
       "slug": "forbidden-broadway-strikes-back",
       "title": "Forbidden Broadway Strikes Back",
       "year": null,
-      "creators": [
-        "Gerard Alessandrini"
-      ]
-    },
-    {
-      "slug": "forbidden-broadway-rude-awakening",
-      "title": "Forbidden Broadway: Rude Awakening",
-      "year": null,
-      "creators": [
-        "various artists",
-        "Gerard Alessandrini"
-      ]
-    },
-    {
-      "slug": "forbidden-broadway-special-victims-unit",
-      "title": "Forbidden Broadway: Special Victims Unit",
-      "year": "2004",
       "creators": [
         "Gerard Alessandrini"
       ]
@@ -5224,12 +4812,6 @@
       "creators": [
         "Kirsten Holly Smith"
       ]
-    },
-    {
-      "slug": "forever-plaid",
-      "title": "Forever Plaid",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "fort-griffin-fandangle",
@@ -5295,12 +4877,6 @@
       ]
     },
     {
-      "slug": "fresh-airs",
-      "title": "Fresh Airs",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "fritz-in-tammany-hall",
       "title": "Fritz in Tammany Hall",
       "year": null,
@@ -5311,15 +4887,6 @@
       "title": "Fritzi",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "from-a-to-z",
-      "title": "From A to Z",
-      "year": null,
-      "creators": [
-        "Woody Allen",
-        "Herbert Farjeon"
-      ]
     },
     {
       "slug": "from-here-to-eternity",
@@ -5391,8 +4958,8 @@
       ]
     },
     {
-      "slug": "gambols",
-      "title": "Gambols",
+      "slug": "galileo",
+      "title": "Galileo",
       "year": null,
       "creators": []
     },
@@ -5509,7 +5076,7 @@
     {
       "slug": "ghost",
       "title": "Ghost",
-      "year": null,
+      "year": "2011",
       "creators": [
         "David A. Stewart",
         "Glen Ballard",
@@ -5576,7 +5143,7 @@
     {
       "slug": "girl-crazy",
       "title": "Girl Crazy",
-      "year": null,
+      "year": "1930",
       "creators": [
         "George Gershwin",
         "Ira Gershwin",
@@ -5890,6 +5457,12 @@
       ]
     },
     {
+      "slug": "grindr-the-opera",
+      "title": "Grindr: The Opera",
+      "year": null,
+      "creators": []
+    },
+    {
       "slug": "groundhog-day",
       "title": "Groundhog Day",
       "year": "2016",
@@ -5907,12 +5480,6 @@
         "Nick Meglin",
         "Dan Remmes"
       ]
-    },
-    {
-      "slug": "grona-hund",
-      "title": "Gröna hund",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "gutenberg-the-musical",
@@ -6035,12 +5602,6 @@
       "creators": []
     },
     {
-      "slug": "happy-arcadia",
-      "title": "Happy Arcadia",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "happy-days",
       "title": "Happy Days",
       "year": null,
@@ -6109,12 +5670,6 @@
         "Peter Walker",
         "Michael Stewart"
       ]
-    },
-    {
-      "slug": "harry-delmar-s-revels",
-      "title": "Harry Delmar's Revels",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "harry-potter-and-the-cursed-child",
@@ -6227,27 +5782,12 @@
       ]
     },
     {
-      "slug": "hello-muddah-hello-faddah",
-      "title": "Hello Muddah, Hello Faddah!",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "hello-dolly",
       "title": "Hello, Dolly!",
       "year": null,
       "creators": [
         "Jerry Herman",
         "Michael Stewart"
-      ]
-    },
-    {
-      "slug": "hellzapoppin",
-      "title": "Hellzapoppin",
-      "year": null,
-      "creators": [
-        "Sammy Fain",
-        "Chic Johnson"
       ]
     },
     {
@@ -6454,21 +5994,6 @@
       "creators": []
     },
     {
-      "slug": "hitchy-koo",
-      "title": "Hitchy-Koo",
-      "year": null,
-      "creators": [
-        "Cole Porter",
-        "George V. Hobart"
-      ]
-    },
-    {
-      "slug": "hitchy-koo-of-1919",
-      "title": "Hitchy-Koo of 1919",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "hold-everything",
       "title": "Hold Everything!",
       "year": null,
@@ -6600,16 +6125,6 @@
       "title": "Horrible Histories: The Mad Millennium",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "hot-chocolates",
-      "title": "Hot Chocolates",
-      "year": null,
-      "creators": [
-        "Fats Waller",
-        "Harry Brooks",
-        "Andy Razaf"
-      ]
     },
     {
       "slug": "hot-feet",
@@ -6874,15 +6389,6 @@
       ]
     },
     {
-      "slug": "i-ll-say-she-is",
-      "title": "I'll Say She Is",
-      "year": null,
-      "creators": [
-        "Tom Johnstone",
-        "Will B. Johnstone"
-      ]
-    },
-    {
       "slug": "i-m-getting-my-act-together-and-taking-it-on-the-road",
       "title": "I'm Getting My Act Together and Taking It on the Road",
       "year": null,
@@ -6936,12 +6442,6 @@
       ]
     },
     {
-      "slug": "il-trionfo-d-amore",
-      "title": "Il trionfo d'amore",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "illinoise",
       "title": "Illinoise",
       "year": null,
@@ -6977,12 +6477,6 @@
       ]
     },
     {
-      "slug": "imagine-tap",
-      "title": "Imagine Tap",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "imagine-this",
       "title": "Imagine This",
       "year": null,
@@ -7005,15 +6499,6 @@
       "title": "In Dreams",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "in-gay-new-york",
-      "title": "In Gay New York",
-      "year": null,
-      "creators": [
-        "Gustave Kerker",
-        "C. M. S. McLellan"
-      ]
     },
     {
       "slug": "in-hayti",
@@ -7052,12 +6537,6 @@
       ]
     },
     {
-      "slug": "in-at-the-death",
-      "title": "In at the Death",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "in-the-green",
       "title": "In the Green",
       "year": null,
@@ -7084,28 +6563,10 @@
       ]
     },
     {
-      "slug": "infinite-joy",
-      "title": "Infinite Joy",
-      "year": null,
-      "creators": [
-        "William Finn"
-      ]
-    },
-    {
       "slug": "innocent-eyes",
       "title": "Innocent Eyes",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "inside-u-s-a",
-      "title": "Inside U.S.A.",
-      "year": null,
-      "creators": [
-        "Arthur Schwartz",
-        "Howard Dietz",
-        "Arnold M. Auerbach"
-      ]
     },
     {
       "slug": "instant-marriage",
@@ -7170,7 +6631,7 @@
     {
       "slug": "irma-la-douce",
       "title": "Irma La Douce",
-      "year": null,
+      "year": "1956",
       "creators": [
         "Marguerite Monnot",
         "Alexandre Breffort"
@@ -7277,14 +6738,6 @@
       ]
     },
     {
-      "slug": "jacques-brel-is-alive-and-well-and-living-in-paris",
-      "title": "Jacques Brel is Alive and Well and Living in Paris",
-      "year": null,
-      "creators": [
-        "Jacques Brel"
-      ]
-    },
-    {
       "slug": "jagged-little-pill",
       "title": "Jagged Little Pill",
       "year": null,
@@ -7328,7 +6781,7 @@
     {
       "slug": "jane-eyre",
       "title": "Jane Eyre",
-      "year": null,
+      "year": "1996",
       "creators": [
         "Paul Gordon",
         "John Caird"
@@ -7345,7 +6798,7 @@
     {
       "slug": "jekyll-hyde",
       "title": "Jekyll & Hyde",
-      "year": null,
+      "year": "1990",
       "creators": [
         "Frank Wildhorn",
         "Leslie Bricusse"
@@ -7396,14 +6849,6 @@
       "creators": [
         "Richard Thomas",
         "Stewart Lee"
-      ]
-    },
-    {
-      "slug": "jerry-s-girls",
-      "title": "Jerry's Girls",
-      "year": null,
-      "creators": [
-        "Jerry Herman"
       ]
     },
     {
@@ -7474,16 +6919,6 @@
       ]
     },
     {
-      "slug": "john-murray-anderson-s-almanac",
-      "title": "John Murray Anderson's Almanac",
-      "year": null,
-      "creators": [
-        "Richard Adler",
-        "Jerry Ross",
-        "Cy Coleman"
-      ]
-    },
-    {
       "slug": "johnny-baseball",
       "title": "Johnny Baseball",
       "year": null,
@@ -7548,12 +6983,6 @@
       ]
     },
     {
-      "slug": "joseph-mccarthy-is-alive-and-living-in-dade-county",
-      "title": "Joseph McCarthy is Alive and Living in Dade County",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "joseph-and-the-amazing-technicolor-dreamcoat",
       "title": "Joseph and the Amazing Technicolor Dreamcoat",
       "year": "1968",
@@ -7567,14 +6996,6 @@
       "title": "Joy",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "joy-bells",
-      "title": "Joy Bells",
-      "year": null,
-      "creators": [
-        "Albert de Courville"
-      ]
     },
     {
       "slug": "joyride-the-musical",
@@ -7615,14 +7036,6 @@
         "Richard Rodgers",
         "Lorenz Hart",
         "Ben Hecht"
-      ]
-    },
-    {
-      "slug": "jump-for-joy",
-      "title": "Jump for Joy",
-      "year": "1941",
-      "creators": [
-        "Duke Ellington"
       ]
     },
     {
@@ -7858,7 +7271,7 @@
     {
       "slug": "kiss-me-kate",
       "title": "Kiss Me, Kate",
-      "year": null,
+      "year": "1948",
       "creators": [
         "Cole Porter",
         "Samuel and Bella Spewack"
@@ -7914,24 +7327,12 @@
       "creators": []
     },
     {
-      "slug": "knappupp",
-      "title": "Knäppupp",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "krampus",
       "title": "Krampus",
       "year": null,
       "creators": [
         "Nils-Petter Ankarblom"
       ]
-    },
-    {
-      "slug": "kristin-chenoweth-for-the-girls",
-      "title": "Kristin Chenoweth: For the Girls",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "kristin-chenoweth-my-love-letter-to-broadway",
@@ -7973,26 +7374,10 @@
       ]
     },
     {
-      "slug": "l-angelica",
-      "title": "L'Angelica",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "l-accademia-di-musica",
       "title": "L'accademia di musica",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "la-belle-paree",
-      "title": "La Belle Paree",
-      "year": null,
-      "creators": [
-        "Jerome Kern",
-        "Edward Madden",
-        "Edgar Smith"
-      ]
     },
     {
       "slug": "la-cage-aux-folles",
@@ -8008,16 +7393,6 @@
       "title": "La Cava",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "la-damnation-de-faust",
-      "title": "La Damnation de Faust",
-      "year": "1846",
-      "creators": [
-        "Hector Berlioz",
-        "Gérard de Nerval",
-        "Almire Gandonnière"
-      ]
     },
     {
       "slug": "la-la-lucille",
@@ -8124,14 +7499,6 @@
       "creators": []
     },
     {
-      "slug": "laffing-room-only",
-      "title": "Laffing Room Only",
-      "year": null,
-      "creators": [
-        "Burton Lane"
-      ]
-    },
-    {
       "slug": "lasseter",
       "title": "Lasseter",
       "year": null,
@@ -8166,7 +7533,7 @@
     {
       "slug": "lazarus",
       "title": "Lazarus",
-      "year": null,
+      "year": "2015",
       "creators": [
         "David Bowie",
         "Enda Walsh"
@@ -8186,15 +7553,6 @@
       "year": null,
       "creators": [
         "Kamel Ouali"
-      ]
-    },
-    {
-      "slug": "le-donne-vendicate",
-      "title": "Le donne vendicate",
-      "year": "1763",
-      "creators": [
-        "Niccolò Piccinni",
-        "Carlo Goldoni"
       ]
     },
     {
@@ -8277,14 +7635,6 @@
       "creators": []
     },
     {
-      "slug": "lend-an-ear",
-      "title": "Lend an Ear",
-      "year": null,
-      "creators": [
-        "Charles Gaynor"
-      ]
-    },
-    {
       "slug": "lennon",
       "title": "Lennon",
       "year": "2005",
@@ -8292,12 +7642,6 @@
         "John Lennon",
         "Don Scardino"
       ]
-    },
-    {
-      "slug": "leonard-sillman-s-new-faces-of-1968",
-      "title": "Leonard Sillman's New Faces of 1968",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "leonardo-the-musical-a-portrait-of-love",
@@ -8343,14 +7687,6 @@
       ]
     },
     {
-      "slug": "let-it-be",
-      "title": "Let It Be",
-      "year": "2012",
-      "creators": [
-        "Lennon-McCartney"
-      ]
-    },
-    {
       "slug": "let-it-ride",
       "title": "Let It Ride",
       "year": null,
@@ -8393,15 +7729,6 @@
         "Gene de Paul",
         "Johnny Mercer",
         "Norman Panama"
-      ]
-    },
-    {
-      "slug": "life-begins-at-8-40",
-      "title": "Life Begins at 8:40",
-      "year": null,
-      "creators": [
-        "Harold Arlen",
-        "Ira Gershwin"
       ]
     },
     {
@@ -8674,15 +8001,6 @@
       "title": "Looking Through a Glass Onion",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "lord-of-the-dance",
-      "title": "Lord of the Dance",
-      "year": "1996",
-      "creators": [
-        "Ronan Hardiman",
-        "Michael Flatley"
-      ]
     },
     {
       "slug": "lorelei",
@@ -9040,28 +8358,6 @@
       "creators": []
     },
     {
-      "slug": "make-it-snappy",
-      "title": "Make It Snappy",
-      "year": null,
-      "creators": [
-        "William B. Friedlander",
-        "Jean Schwartz",
-        "Alfred Bryan"
-      ]
-    },
-    {
-      "slug": "make-me-a-song",
-      "title": "Make Me a Song",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "make-mine-manhattan",
-      "title": "Make Mine Manhattan",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "make-a-wish",
       "title": "Make a Wish",
       "year": null,
@@ -9089,12 +8385,6 @@
       "slug": "malory-towers",
       "title": "Malory Towers",
       "year": "2019",
-      "creators": []
-    },
-    {
-      "slug": "mam-zelle-champagne",
-      "title": "Mam'zelle Champagne",
-      "year": null,
       "creators": []
     },
     {
@@ -9137,7 +8427,7 @@
     {
       "slug": "man-of-la-mancha",
       "title": "Man of La Mancha",
-      "year": null,
+      "year": "1965",
       "creators": [
         "Mitch Leigh",
         "Joe Darion",
@@ -9403,14 +8693,6 @@
       ]
     },
     {
-      "slug": "me-and-bessie",
-      "title": "Me and Bessie",
-      "year": null,
-      "creators": [
-        "Will Holt"
-      ]
-    },
-    {
       "slug": "me-and-juliet",
       "title": "Me and Juliet",
       "year": null,
@@ -9468,12 +8750,6 @@
         "Hugh Martin",
         "Hugh Wheeler"
       ]
-    },
-    {
-      "slug": "meet-the-navy",
-      "title": "Meet the Navy",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "meine-schwester-und-ich",
@@ -9576,12 +8852,6 @@
       ]
     },
     {
-      "slug": "michael-todd-s-peep-show",
-      "title": "Michael Todd's Peep Show",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "midnight",
       "title": "Midnight",
       "year": null,
@@ -9662,16 +8932,6 @@
       "title": "Miracle City",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "miss-1917",
-      "title": "Miss 1917",
-      "year": null,
-      "creators": [
-        "Victor Herbert",
-        "Harry B. Smith",
-        "Guy Bolton"
-      ]
     },
     {
       "slug": "miss-dolly-dollars",
@@ -9800,12 +9060,6 @@
       "creators": [
         "Stephen Edwards"
       ]
-    },
-    {
-      "slug": "moon-water",
-      "title": "Moon Water",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "more-than-you-deserve",
@@ -10154,6 +9408,12 @@
       "creators": []
     },
     {
+      "slug": "nalapanima",
+      "title": "Nalapanima",
+      "year": null,
+      "creators": []
+    },
+    {
       "slug": "nancy-brown",
       "title": "Nancy Brown",
       "year": null,
@@ -10269,12 +9529,6 @@
       "creators": []
     },
     {
-      "slug": "new-faces-of-1952",
-      "title": "New Faces of 1952",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "new-girl-in-town",
       "title": "New Girl in Town",
       "year": null,
@@ -10365,7 +9619,7 @@
     {
       "slug": "nine",
       "title": "Nine",
-      "year": null,
+      "year": "1982",
       "creators": [
         "Maury Yeston",
         "Arthur Kopit"
@@ -10374,12 +9628,6 @@
     {
       "slug": "nite-club-confidential",
       "title": "Nite Club Confidential",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "no-cards",
-      "title": "No Cards",
       "year": null,
       "creators": []
     },
@@ -10478,12 +9726,6 @@
       ]
     },
     {
-      "slug": "nuts-and-wine",
-      "title": "Nuts and Wine",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "nymph-errant",
       "title": "Nymph Errant",
       "year": null,
@@ -10499,14 +9741,6 @@
       "creators": []
     },
     {
-      "slug": "oedipus-der-tyrann",
-      "title": "Oedipus der Tyrann",
-      "year": null,
-      "creators": [
-        "Carl Orff"
-      ]
-    },
-    {
       "slug": "of-thee-i-sing",
       "title": "Of Thee I Sing",
       "year": "1931",
@@ -10517,24 +9751,10 @@
       ]
     },
     {
-      "slug": "of-v-we-sing",
-      "title": "Of V We Sing",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "oh-dad-poor-dad-mamma-s-hung-you-in-the-closet-and-i-m-feelin-so-sad",
       "title": "Oh Dad, Poor Dad, Mamma's Hung You in the Closet and I'm Feelin' So Sad",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "oh-calcutta",
-      "title": "Oh! Calcutta!",
-      "year": null,
-      "creators": [
-        "Peter Schickele"
-      ]
     },
     {
       "slug": "oh-oh-delphine",
@@ -10562,14 +9782,6 @@
       ]
     },
     {
-      "slug": "oh-coward",
-      "title": "Oh, Coward!",
-      "year": null,
-      "creators": [
-        "Noël Coward"
-      ]
-    },
-    {
       "slug": "oh-kay",
       "title": "Oh, Kay!",
       "year": null,
@@ -10594,6 +9806,16 @@
       "title": "Oh, My Dear!",
       "year": null,
       "creators": []
+    },
+    {
+      "slug": "oh-please",
+      "title": "Oh, Please!",
+      "year": "1926",
+      "creators": [
+        "Vincent Youmans",
+        "Otto Harbach",
+        "Anne Caldwell"
+      ]
     },
     {
       "slug": "oh-what-a-girl",
@@ -10706,12 +9928,6 @@
       ]
     },
     {
-      "slug": "on-with-the-dance",
-      "title": "On with the Dance",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "once",
       "title": "Once",
       "year": null,
@@ -10776,12 +9992,6 @@
       "creators": []
     },
     {
-      "slug": "one-mo-time",
-      "title": "One Mo' Time",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "one-night-stand",
       "title": "One Night Stand",
       "year": null,
@@ -10789,12 +9999,6 @@
         "Jule Styne",
         "Herb Gardner"
       ]
-    },
-    {
-      "slug": "one-over-the-eight",
-      "title": "One Over The Eight",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "one-touch-of-venus",
@@ -10882,12 +10086,6 @@
       ]
     },
     {
-      "slug": "our-island-home",
-      "title": "Our Island Home",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "our-man-crichton",
       "title": "Our Man Crichton",
       "year": null,
@@ -10940,6 +10138,12 @@
         "Stephen Sondheim",
         "John Weidman"
       ]
+    },
+    {
+      "slug": "paddington-the-musical",
+      "title": "Paddington: The Musical",
+      "year": null,
+      "creators": []
     },
     {
       "slug": "paint-your-wagon",
@@ -11167,12 +10371,6 @@
       "creators": []
     },
     {
-      "slug": "personals",
-      "title": "Personals",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "peter-pan-1950-musical",
       "title": "Peter Pan",
       "year": "1950",
@@ -11243,13 +10441,7 @@
       ]
     },
     {
-      "slug": "pieces-of-eight-1959-revue",
-      "title": "Pieces of Eight",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "pieces-of-eight-1985-musical",
+      "slug": "pieces-of-eight",
       "title": "Pieces of Eight",
       "year": null,
       "creators": []
@@ -11260,14 +10452,6 @@
       "year": null,
       "creators": [
         "Jean Schwartz"
-      ]
-    },
-    {
-      "slug": "pins-and-needles",
-      "title": "Pins and Needles",
-      "year": null,
-      "creators": [
-        "Harold Rome"
       ]
     },
     {
@@ -11307,6 +10491,12 @@
     {
       "slug": "plantation-days",
       "title": "Plantation Days",
+      "year": null,
+      "creators": []
+    },
+    {
+      "slug": "plantation-revue",
+      "title": "Plantation Revue",
       "year": null,
       "creators": []
     },
@@ -11482,12 +10672,6 @@
       "creators": []
     },
     {
-      "slug": "prince-of-broadway",
-      "title": "Prince of Broadway",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "prince-of-central-park",
       "title": "Prince of Central Park",
       "year": null,
@@ -11533,7 +10717,7 @@
     {
       "slug": "promises-promises",
       "title": "Promises, Promises",
-      "year": null,
+      "year": "1968",
       "creators": [
         "Burt Bacharach",
         "Hal David",
@@ -11543,7 +10727,7 @@
     {
       "slug": "pump-boys-and-dinettes",
       "title": "Pump Boys and Dinettes",
-      "year": null,
+      "year": "1982",
       "creators": []
     },
     {
@@ -11566,14 +10750,6 @@
       "year": null,
       "creators": [
         "Dick Lee"
-      ]
-    },
-    {
-      "slug": "putting-it-together",
-      "title": "Putting It Together",
-      "year": null,
-      "creators": [
-        "Stephen Sondheim"
       ]
     },
     {
@@ -11747,7 +10923,7 @@
     {
       "slug": "rebecca",
       "title": "Rebecca",
-      "year": null,
+      "year": "2006",
       "creators": [
         "Sylvester Levay",
         "Michael Kunze"
@@ -11768,12 +10944,6 @@
         "Howard Lindsay",
         "Russel Crouse"
       ]
-    },
-    {
-      "slug": "red-white-and-maddox",
-      "title": "Red, White and Maddox",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "redcliffe",
@@ -11833,20 +11003,6 @@
       ]
     },
     {
-      "slug": "reuben-reuben",
-      "title": "Reuben, Reuben",
-      "year": "1955",
-      "creators": [
-        "Marc Blitzstein"
-      ]
-    },
-    {
-      "slug": "revelations",
-      "title": "Revelations",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "revenge-with-music",
       "title": "Revenge with Music",
       "year": null,
@@ -11854,12 +11010,6 @@
         "Arthur Schwartz",
         "Howard Dietz"
       ]
-    },
-    {
-      "slug": "revista-portena",
-      "title": "Revista porteña",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "rex",
@@ -11970,14 +11120,6 @@
       ]
     },
     {
-      "slug": "rock-n-roll-the-first-5-000-years",
-      "title": "Rock 'N Roll! The First 5,000 Years",
-      "year": null,
-      "creators": [
-        "Bob Gill"
-      ]
-    },
-    {
       "slug": "rock-musical-bleach",
       "title": "Rock Musical Bleach",
       "year": null,
@@ -11998,12 +11140,6 @@
     {
       "slug": "rockford-s-rock-opera",
       "title": "Rockford's Rock Opera",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "rockquiem",
-      "title": "Rockquiem",
       "year": null,
       "creators": []
     },
@@ -12267,12 +11403,6 @@
       ]
     },
     {
-      "slug": "sandy",
-      "title": "Sandy",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "sarafina",
       "title": "Sarafina!",
       "year": null,
@@ -12500,14 +11630,6 @@
       "creators": []
     },
     {
-      "slug": "set-to-music",
-      "title": "Set to Music",
-      "year": null,
-      "creators": [
-        "Noël Coward"
-      ]
-    },
-    {
       "slug": "seussical",
       "title": "Seussical",
       "year": null,
@@ -12567,6 +11689,16 @@
       "creators": []
     },
     {
+      "slug": "shady-lady",
+      "title": "Shady Lady",
+      "year": "1933",
+      "creators": [
+        "Jesse Greer",
+        "Sam H. Stept",
+        "Bud Green"
+      ]
+    },
+    {
       "slug": "shane-warne-the-musical",
       "title": "Shane Warne: The Musical",
       "year": "2008",
@@ -12587,7 +11719,7 @@
     {
       "slug": "she-loves-me",
       "title": "She Loves Me",
-      "year": null,
+      "year": "1963",
       "creators": [
         "Jerry Bock",
         "Sheldon Harnick",
@@ -12718,15 +11850,6 @@
       "creators": []
     },
     {
-      "slug": "showtune",
-      "title": "Showtune",
-      "year": null,
-      "creators": [
-        "Jerry Herman",
-        "Paul Gilger"
-      ]
-    },
-    {
       "slug": "shrek-the-musical",
       "title": "Shrek the Musical",
       "year": "2012",
@@ -12792,14 +11915,6 @@
       ]
     },
     {
-      "slug": "side-by-side-by-sondheim",
-      "title": "Side by Side by Sondheim",
-      "year": null,
-      "creators": [
-        "Stephen Sondheim"
-      ]
-    },
-    {
       "slug": "sideshow-alley",
       "title": "Sideshow Alley",
       "year": null,
@@ -12810,14 +11925,6 @@
       "title": "Sideways",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "sigh-no-more",
-      "title": "Sigh No More",
-      "year": null,
-      "creators": [
-        "Noël Coward"
-      ]
     },
     {
       "slug": "silence-the-musical",
@@ -12997,14 +12104,6 @@
       "creators": []
     },
     {
-      "slug": "smokey-joe-s-cafe",
-      "title": "Smokey Joe's Cafe",
-      "year": "1995",
-      "creators": [
-        "Leiber-Stoller"
-      ]
-    },
-    {
       "slug": "snoopy-the-musical",
       "title": "Snoopy! The Musical",
       "year": null,
@@ -13127,15 +12226,6 @@
       ]
     },
     {
-      "slug": "sondheim-on-sondheim",
-      "title": "Sondheim on Sondheim",
-      "year": null,
-      "creators": [
-        "Stephen Sondheim",
-        "James Lapine"
-      ]
-    },
-    {
       "slug": "song-reader-the-musical",
       "title": "Song Reader: The Musical",
       "year": null,
@@ -13191,16 +12281,6 @@
       ]
     },
     {
-      "slug": "sons-o-fun",
-      "title": "Sons o' Fun",
-      "year": "1941",
-      "creators": [
-        "Jack Yellen",
-        "Sammy Fain",
-        "Chic Johnson"
-      ]
-    },
-    {
       "slug": "sons-of-ham",
       "title": "Sons of Ham",
       "year": null,
@@ -13212,15 +12292,6 @@
       "year": null,
       "creators": [
         "Martin Duberman"
-      ]
-    },
-    {
-      "slug": "sophisticated-ladies",
-      "title": "Sophisticated Ladies",
-      "year": null,
-      "creators": [
-        "Duke Ellington",
-        "Donald McKayle"
       ]
     },
     {
@@ -13247,12 +12318,6 @@
         "Oscar Hammerstein II",
         "Joshua Logan"
       ]
-    },
-    {
-      "slug": "spader-madame",
-      "title": "Spader, Madame!",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "spamalot",
@@ -13298,12 +12363,6 @@
       ]
     },
     {
-      "slug": "splinters",
-      "title": "Splinters",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "spongebob-squarepants",
       "title": "SpongeBob SquarePants",
       "year": null,
@@ -13339,12 +12398,6 @@
     {
       "slug": "standing-at-the-sky-s-edge",
       "title": "Standing at the Sky's Edge",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "star-and-garter",
-      "title": "Star and Garter",
       "year": null,
       "creators": []
     },
@@ -13393,12 +12446,6 @@
       "creators": []
     },
     {
-      "slug": "starting-here-starting-now",
-      "title": "Starting Here, Starting Now",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "state-fair",
       "title": "State Fair",
       "year": null,
@@ -13410,7 +12457,7 @@
     {
       "slug": "steel-pier",
       "title": "Steel Pier",
-      "year": null,
+      "year": "1997",
       "creators": [
         "John Kander",
         "Fred Ebb",
@@ -13442,12 +12489,6 @@
       "creators": [
         "Jerome Kern"
       ]
-    },
-    {
-      "slug": "still-dancing",
-      "title": "Still Dancing",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "stinkfoot-a-comic-opera",
@@ -13507,6 +12548,7 @@
       "year": null,
       "creators": [
         "George Gershwin",
+        "Ira Gershwin",
         "Morrie Ryskind"
       ]
     },
@@ -13545,15 +12587,6 @@
         "Jule Styne",
         "Bob Merrill",
         "Peter Stone"
-      ]
-    },
-    {
-      "slug": "sugar-babies",
-      "title": "Sugar Babies",
-      "year": null,
-      "creators": [
-        "Jimmy McHugh",
-        "Dorothy Fields"
       ]
     },
     {
@@ -13667,12 +12700,6 @@
       "creators": []
     },
     {
-      "slug": "svea-hund",
-      "title": "Svea hund",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "svengali",
       "title": "Svengali",
       "year": null,
@@ -13731,26 +12758,16 @@
       ]
     },
     {
-      "slug": "sweet-and-low",
-      "title": "Sweet and Low",
+      "slug": "swept-away",
+      "title": "Swept Away",
       "year": null,
-      "creators": [
-        "David Freedman"
-      ]
+      "creators": []
     },
     {
       "slug": "swing",
       "title": "Swing!",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "swinging-on-a-star",
-      "title": "Swinging on a Star",
-      "year": null,
-      "creators": [
-        "Johnny Burke"
-      ]
     },
     {
       "slug": "sylvia",
@@ -13787,18 +12804,6 @@
       "creators": [
         "Boy George"
       ]
-    },
-    {
-      "slug": "tails-up",
-      "title": "Tails Up!",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "take-five",
-      "title": "Take Five",
-      "year": "1957",
-      "creators": []
     },
     {
       "slug": "take-flight",
@@ -13954,12 +12959,6 @@
       ]
     },
     {
-      "slug": "that-ll-be-the-day",
-      "title": "That'll Be the Day",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "the-post-mistress",
       "title": "The (Post) Mistress",
       "year": null,
@@ -14076,16 +13075,6 @@
       ]
     },
     {
-      "slug": "the-band-wagon",
-      "title": "The Band Wagon",
-      "year": null,
-      "creators": [
-        "Arthur Schwartz",
-        "Howard Dietz",
-        "George S. Kaufman"
-      ]
-    },
-    {
       "slug": "the-band-s-visit",
       "title": "The Band's Visit",
       "year": "2016",
@@ -14196,6 +13185,12 @@
       ]
     },
     {
+      "slug": "the-big-gay-jamboree",
+      "title": "The Big Gay Jamboree",
+      "year": null,
+      "creators": []
+    },
+    {
       "slug": "the-big-life",
       "title": "The Big Life",
       "year": null,
@@ -14208,25 +13203,6 @@
       "creators": [
         "Gustave Kerker",
         "Harry B. Smith"
-      ]
-    },
-    {
-      "slug": "the-billy-barnes-revue",
-      "title": "The Billy Barnes Revue",
-      "year": null,
-      "creators": [
-        "Billy Barnes",
-        "Bob Rodgers"
-      ]
-    },
-    {
-      "slug": "the-bing-boys-are-here",
-      "title": "The Bing Boys Are Here",
-      "year": "1916",
-      "creators": [
-        "Nat Ayer",
-        "Clifford Grey",
-        "George Grossmith Jr."
       ]
     },
     {
@@ -14290,12 +13266,6 @@
       ]
     },
     {
-      "slug": "the-blues-brothers-show",
-      "title": "The Blues Brothers Show",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "the-body-beautiful",
       "title": "The Body Beautiful",
       "year": null,
@@ -14308,7 +13278,7 @@
     {
       "slug": "the-bodyguard",
       "title": "The Bodyguard",
-      "year": null,
+      "year": "2012",
       "creators": []
     },
     {
@@ -14484,24 +13454,6 @@
       "year": null,
       "creators": [
         "Varney Monk"
-      ]
-    },
-    {
-      "slug": "the-century-girl",
-      "title": "The Century Girl",
-      "year": null,
-      "creators": [
-        "Victor Herbert",
-        "Irving Berlin"
-      ]
-    },
-    {
-      "slug": "the-century-revue",
-      "title": "The Century Revue",
-      "year": null,
-      "creators": [
-        "Jean Schwartz",
-        "Alfred Bryan"
       ]
     },
     {
@@ -14735,6 +13687,12 @@
       ]
     },
     {
+      "slug": "the-days-of-98-show",
+      "title": "The Days of '98 Show",
+      "year": null,
+      "creators": []
+    },
+    {
       "slug": "the-deb",
       "title": "The Deb",
       "year": null,
@@ -14756,15 +13714,6 @@
         "Elton John",
         "Mark Sonnenblick",
         "Shaina Taub"
-      ]
-    },
-    {
-      "slug": "the-dirtiest-show-in-town",
-      "title": "The Dirtiest Show in Town",
-      "year": null,
-      "creators": [
-        "Jeff Barry",
-        "Tom Eyen"
       ]
     },
     {
@@ -14931,12 +13880,6 @@
     {
       "slug": "the-floor-walkers",
       "title": "The Floor Walkers",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "the-follies-of-1907",
-      "title": "The Follies of 1907",
       "year": null,
       "creators": []
     },
@@ -15247,14 +14190,6 @@
       "creators": []
     },
     {
-      "slug": "the-great-amateur",
-      "title": "The Great Amateur",
-      "year": null,
-      "creators": [
-        "Bengt Hallberg"
-      ]
-    },
-    {
       "slug": "the-great-american-trailer-park-musical",
       "title": "The Great American Trailer Park Musical",
       "year": null,
@@ -15304,8 +14239,8 @@
       ]
     },
     {
-      "slug": "the-greenwich-village-follies",
-      "title": "The Greenwich Village Follies",
+      "slug": "the-grim-goblin",
+      "title": "The Grim Goblin",
       "year": null,
       "creators": []
     },
@@ -15327,6 +14262,12 @@
       "slug": "the-guy-who-didn-t-like-musicals",
       "title": "The Guy Who Didn't Like Musicals",
       "year": "2018",
+      "creators": []
+    },
+    {
+      "slug": "the-guy-who-didn-t-like-musicals-reprised",
+      "title": "The Guy Who Didn't Like Musicals: Reprised!",
+      "year": null,
       "creators": []
     },
     {
@@ -15569,7 +14510,7 @@
     {
       "slug": "the-last-ship",
       "title": "The Last Ship",
-      "year": null,
+      "year": "2014",
       "creators": [
         "Sting",
         "John Logan"
@@ -15693,12 +14634,6 @@
       "creators": []
     },
     {
-      "slug": "the-little-prince",
-      "title": "The Little Prince",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "the-little-prince-and-the-aviator",
       "title": "The Little Prince and the Aviator",
       "year": null,
@@ -15709,22 +14644,10 @@
       ]
     },
     {
-      "slug": "the-little-show",
-      "title": "The Little Show",
-      "year": "1929",
-      "creators": [
-        "Arthur Schwartz",
-        "Howard Dietz"
-      ]
-    },
-    {
-      "slug": "the-look-of-love",
-      "title": "The Look of Love",
-      "year": "2003",
-      "creators": [
-        "Burt Bacharach",
-        "Hal David"
-      ]
+      "slug": "the-liturgy-of-the-heathens",
+      "title": "The Liturgy of the Heathens",
+      "year": null,
+      "creators": []
     },
     {
       "slug": "the-lord-of-the-rings",
@@ -15752,15 +14675,6 @@
       "title": "The Lovers",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "the-mad-show",
-      "title": "The Mad Show",
-      "year": null,
-      "creators": [
-        "Mary Rodgers",
-        "Marshall Barer"
-      ]
     },
     {
       "slug": "the-madwoman-of-central-park-west",
@@ -15900,12 +14814,6 @@
         "Raymond Hubbell",
         "Glen MacDonough"
       ]
-    },
-    {
-      "slug": "the-mimic-world",
-      "title": "The Mimic World",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "the-ministry-of-biscuits",
@@ -16095,30 +15003,6 @@
       ]
     },
     {
-      "slug": "the-passing-show",
-      "title": "The Passing Show",
-      "year": "1894",
-      "creators": []
-    },
-    {
-      "slug": "the-passing-show-of-1916",
-      "title": "The Passing Show of 1916",
-      "year": null,
-      "creators": [
-        "Otto Motzan",
-        "Sigmund Romberg",
-        "Harold R. Atteridge"
-      ]
-    },
-    {
-      "slug": "the-passing-show-of-1918",
-      "title": "The Passing Show of 1918",
-      "year": null,
-      "creators": [
-        "Sigmund Romberg"
-      ]
-    },
-    {
       "slug": "the-penny-friend",
       "title": "The Penny Friend",
       "year": null,
@@ -16139,6 +15023,16 @@
       "title": "The Perfect City",
       "year": null,
       "creators": []
+    },
+    {
+      "slug": "the-phantom-of-the-opera-musical",
+      "title": "The Phantom of the Opera",
+      "year": "1986",
+      "creators": [
+        "Andrew Lloyd Webber",
+        "Richard Stilgoe",
+        "Charles Hart"
+      ]
     },
     {
       "slug": "the-pink-lady",
@@ -16164,6 +15058,15 @@
       "year": "2017",
       "creators": [
         "Stephen Schwartz"
+      ]
+    },
+    {
+      "slug": "the-prince-of-pilsen",
+      "title": "The Prince of Pilsen",
+      "year": null,
+      "creators": [
+        "Gustav Luders",
+        "Frank Pixley"
       ]
     },
     {
@@ -16262,12 +15165,6 @@
       "creators": []
     },
     {
-      "slug": "the-ring",
-      "title": "The Ring",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "the-rink",
       "title": "The Rink",
       "year": null,
@@ -16361,16 +15258,6 @@
       "title": "The Seat of Our Pants",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "the-second-little-show",
-      "title": "The Second Little Show",
-      "year": null,
-      "creators": [
-        "Arthur Schwartz",
-        "Howard Dietz",
-        "Dwight Deere Wiman"
-      ]
     },
     {
       "slug": "the-secret-diary-of-adrian-mole-aged-133-4",
@@ -16501,28 +15388,6 @@
       ]
     },
     {
-      "slug": "the-squab-farm",
-      "title": "The Squab Farm",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "the-staffan-stolle-story",
-      "title": "The Staffan Stolle Story",
-      "year": null,
-      "creators": [
-        "Harry Arnold"
-      ]
-    },
-    {
-      "slug": "the-star-and-death-of-joaquin-murieta",
-      "title": "The Star and Death of Joaquin Murieta",
-      "year": null,
-      "creators": [
-        "Alexey Rybnikov"
-      ]
-    },
-    {
       "slug": "the-sting",
       "title": "The Sting",
       "year": null,
@@ -16536,12 +15401,6 @@
         "Neil Bartram",
         "Brian Hill"
       ]
-    },
-    {
-      "slug": "the-straw-hat-revue",
-      "title": "The Straw Hat Revue",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "the-street-singer",
@@ -16661,7 +15520,7 @@
     {
       "slug": "the-three-musketeers",
       "title": "The Three Musketeers",
-      "year": null,
+      "year": "1928",
       "creators": [
         "Rudolf Friml",
         "Clifford Grey",
@@ -16673,6 +15532,15 @@
       "title": "The Three Musketeers: One For All, All For One!",
       "year": null,
       "creators": []
+    },
+    {
+      "slug": "the-threepenny-opera",
+      "title": "The Threepenny Opera",
+      "year": "1928",
+      "creators": [
+        "Kurt Weill",
+        "Bertolt Brecht"
+      ]
     },
     {
       "slug": "the-tik-tok-man-of-oz",
@@ -16937,7 +15805,7 @@
     {
       "slug": "the-witches-of-eastwick",
       "title": "The Witches of Eastwick",
-      "year": null,
+      "year": "2000",
       "creators": [
         "Dana P. Rowe",
         "John Dempsey"
@@ -17046,14 +15914,6 @@
       "creators": []
     },
     {
-      "slug": "the-yellow-cake-revue",
-      "title": "The Yellow Cake Revue",
-      "year": null,
-      "creators": [
-        "Peter Maxwell Davies"
-      ]
-    },
-    {
       "slug": "the-young-messiah",
       "title": "The Young Messiah",
       "year": null,
@@ -17075,18 +15935,18 @@
       "creators": []
     },
     {
-      "slug": "theme-park-live-adaptations-of-the-lion-king",
-      "title": "Theme park live adaptations of The Lion King",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "theodore-co",
       "title": "Theodore & Co",
       "year": null,
       "creators": [
         "Ivor Novello"
       ]
+    },
+    {
+      "slug": "thespians-greece-the-musical",
+      "title": "Thespians: Greece The Musical",
+      "year": null,
+      "creators": []
     },
     {
       "slug": "thespis",
@@ -17100,7 +15960,7 @@
     {
       "slug": "they-re-playing-our-song",
       "title": "They're Playing Our Song",
-      "year": null,
+      "year": "1979",
       "creators": [
         "Marvin Hamlisch",
         "Carole Bayer Sager",
@@ -17120,20 +15980,6 @@
       "title": "This Is My Family",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "this-is-the-army",
-      "title": "This Is the Army",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "this-year-of-grace",
-      "title": "This Year of Grace",
-      "year": null,
-      "creators": [
-        "Noël Coward"
-      ]
     },
     {
       "slug": "this-ll-make-you-whistle",
@@ -17203,45 +16049,11 @@
       ]
     },
     {
-      "slug": "three-to-make-ready",
-      "title": "Three to Make Ready",
-      "year": null,
-      "creators": [
-        "Morgan Lewis",
-        "Nancy Hamilton"
-      ]
-    },
-    {
-      "slug": "three-s-a-crowd",
-      "title": "Three's a Crowd",
-      "year": null,
-      "creators": [
-        "Arthur Schwartz",
-        "Howard Dietz"
-      ]
-    },
-    {
       "slug": "thrill-me",
       "title": "Thrill Me",
       "year": null,
       "creators": [
         "Stephen Dolginoff"
-      ]
-    },
-    {
-      "slug": "thriller-live",
-      "title": "Thriller – Live",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "thumbs-up",
-      "title": "Thumbs Up!",
-      "year": "1934",
-      "creators": [
-        "James F. Hanley",
-        "Ballard MacDonald",
-        "Harold R. Atteridge"
       ]
     },
     {
@@ -17251,18 +16063,6 @@
       "creators": [
         "Jonathan Larson"
       ]
-    },
-    {
-      "slug": "tickets-please",
-      "title": "Tickets, Please!",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "tiger-queens-the-tiger-king-musical",
-      "title": "Tiger Queens: The Tiger King Musical",
-      "year": null,
-      "creators": []
     },
     {
       "slug": "timbuktu",
@@ -17306,12 +16106,6 @@
       ]
     },
     {
-      "slug": "tintypes",
-      "title": "Tintypes",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "tip-toes",
       "title": "Tip-Toes",
       "year": null,
@@ -17330,7 +16124,7 @@
     {
       "slug": "titanic",
       "title": "Titanic",
-      "year": null,
+      "year": "1997",
       "creators": [
         "Maury Yeston",
         "Peter Stone"
@@ -17373,12 +16167,13 @@
       "creators": []
     },
     {
-      "slug": "tomfoolery",
-      "title": "Tomfoolery",
-      "year": null,
+      "slug": "tom-dick-and-harry",
+      "title": "Tom, Dick and Harry",
+      "year": "1905",
       "creators": [
-        "Tom Lehrer",
-        "Cameron Mackintosh"
+        "Egbert Van Alstyne",
+        "Aaron Hoffman",
+        "Harry Williams"
       ]
     },
     {
@@ -17470,16 +16265,6 @@
       "year": null,
       "creators": [
         "Lee Pockriss"
-      ]
-    },
-    {
-      "slug": "town-topics",
-      "title": "Town Topics",
-      "year": null,
-      "creators": [
-        "Harold Orlob",
-        "Thomas J. Gray",
-        "Robert B. Smith"
       ]
     },
     {
@@ -17639,35 +16424,6 @@
         "Richard Rodgers",
         "Martin Charnin",
         "Peter Stone"
-      ]
-    },
-    {
-      "slug": "two-for-the-show",
-      "title": "Two for the Show",
-      "year": "1940",
-      "creators": [
-        "Morgan Lewis",
-        "Nancy Hamilton"
-      ]
-    },
-    {
-      "slug": "two-on-the-aisle",
-      "title": "Two on the Aisle",
-      "year": null,
-      "creators": [
-        "Jule Styne",
-        "Betty Comden",
-        "Adolph Green"
-      ]
-    },
-    {
-      "slug": "two-s-company",
-      "title": "Two's Company",
-      "year": null,
-      "creators": [
-        "Vernon Duke",
-        "Sammy Cahn",
-        "Ogden Nash"
       ]
     },
     {
@@ -17869,12 +16625,6 @@
       ]
     },
     {
-      "slug": "wait-a-minim",
-      "title": "Wait a Minim!",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "waiting-for-the-moon",
       "title": "Waiting for the Moon",
       "year": null,
@@ -17897,28 +16647,10 @@
       "creators": []
     },
     {
-      "slug": "wake-up-and-dream",
-      "title": "Wake Up and Dream",
-      "year": null,
-      "creators": [
-        "Cole Porter"
-      ]
-    },
-    {
       "slug": "waking-ned-devine",
       "title": "Waking Ned Devine",
       "year": null,
       "creators": []
-    },
-    {
-      "slug": "walk-a-little-faster",
-      "title": "Walk a Little Faster",
-      "year": null,
-      "creators": [
-        "Vernon Duke",
-        "Yip Harburg",
-        "S. J. Perelman"
-      ]
     },
     {
       "slug": "walker-and-williams-in-dahomey",
@@ -17968,6 +16700,15 @@
         "Scott Frankel",
         "Michael Korie",
         "Doug Wright"
+      ]
+    },
+    {
+      "slug": "warriors",
+      "title": "Warriors",
+      "year": "2027",
+      "creators": [
+        "Lin-Manuel Miranda",
+        "Eisa Davis"
       ]
     },
     {
@@ -18073,12 +16814,6 @@
       ]
     },
     {
-      "slug": "when-pigs-fly",
-      "title": "When Pigs Fly",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "when-we-are-married",
       "title": "When We Are Married",
       "year": null,
@@ -18089,7 +16824,7 @@
     {
       "slug": "where-s-charley",
       "title": "Where's Charley?",
-      "year": null,
+      "year": "1948",
       "creators": [
         "Frank Loesser",
         "George Abbott"
@@ -18119,7 +16854,7 @@
     {
       "slug": "whistle-down-the-wind-1996-musical",
       "title": "Whistle Down the Wind",
-      "year": null,
+      "year": "1996",
       "creators": [
         "Andrew Lloyd Webber",
         "Jim Steinman",
@@ -18154,14 +16889,8 @@
       "creators": []
     },
     {
-      "slug": "whoop-dee-doo-q7997614",
+      "slug": "whoop-dee-doo",
       "title": "Whoop-Dee-Doo",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "whoop-dee-doo-q7997615",
-      "title": "Whoop-Dee-Doo!",
       "year": null,
       "creators": []
     },
@@ -18241,8 +16970,11 @@
     {
       "slug": "wind-in-the-willows",
       "title": "Wind in the Willows",
-      "year": null,
-      "creators": []
+      "year": "1983",
+      "creators": [
+        "William P. Perry",
+        "Roger McGough"
+      ]
     },
     {
       "slug": "windy-city",
@@ -18300,7 +17032,7 @@
     {
       "slug": "women-on-the-verge-of-a-nervous-breakdown",
       "title": "Women on the Verge of a Nervous Breakdown",
-      "year": null,
+      "year": "2010",
       "creators": [
         "David Yazbek",
         "Jeffrey Lane"
@@ -18342,9 +17074,7 @@
       "slug": "words-and-music",
       "title": "Words and Music",
       "year": null,
-      "creators": [
-        "Noël Coward"
-      ]
+      "creators": []
     },
     {
       "slug": "working",
@@ -18397,12 +17127,6 @@
       ]
     },
     {
-      "slug": "yankee-dutch-crossing",
-      "title": "Yankee Dutch crossing",
-      "year": null,
-      "creators": []
-    },
-    {
       "slug": "yarico",
       "title": "Yarico",
       "year": null,
@@ -18412,12 +17136,6 @@
       "slug": "yeast-nation",
       "title": "Yeast Nation",
       "year": null,
-      "creators": []
-    },
-    {
-      "slug": "yellow-dog",
-      "title": "Yellow Dog",
-      "year": "1964",
       "creators": []
     },
     {
@@ -18439,14 +17157,6 @@
       ]
     },
     {
-      "slug": "yip-yip-yaphank",
-      "title": "Yip Yip Yaphank",
-      "year": null,
-      "creators": [
-        "Irving Berlin"
-      ]
-    },
-    {
       "slug": "you-never-know",
       "title": "You Never Know",
       "year": null,
@@ -18465,7 +17175,7 @@
     {
       "slug": "you-re-a-good-man-charlie-brown",
       "title": "You're a Good Man, Charlie Brown",
-      "year": null,
+      "year": "1967",
       "creators": [
         "Clark Gesner"
       ]
@@ -18534,21 +17244,6 @@
       ]
     },
     {
-      "slug": "ziegfeld-follies-of-1919",
-      "title": "Ziegfeld Follies of 1919",
-      "year": null,
-      "creators": []
-    },
-    {
-      "slug": "ziegfeld-follies-of-1936",
-      "title": "Ziegfeld Follies of 1936",
-      "year": null,
-      "creators": [
-        "Vernon Duke",
-        "Ira Gershwin"
-      ]
-    },
-    {
       "slug": "zig-zag",
       "title": "Zig-Zag!",
       "year": null,
@@ -18565,14 +17260,6 @@
       "creators": [
         "George Posford",
         "Eric Maschwitz"
-      ]
-    },
-    {
-      "slug": "zipp",
-      "title": "Zipp!",
-      "year": null,
-      "creators": [
-        "Gyles Brandreth"
       ]
     },
     {
@@ -18611,7 +17298,7 @@
     {
       "slug": "zorro",
       "title": "Zorro",
-      "year": null,
+      "year": "2008",
       "creators": []
     },
     {

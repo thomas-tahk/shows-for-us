@@ -223,31 +223,6 @@
         "modified": false
       }
     },
-    "dream": {
-      "slug": "dream",
-      "title": "Dream",
-      "qid": "Q12125325",
-      "enwiki": "Dream (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/3191",
-        "wikipedia": "https://en.wikipedia.org/wiki/Dream_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q12125325"
-      },
-      "summary": {
-        "text": "Dream is a musical revue based on the songs of Johnny Mercer. The book is by Jack Wrangler and co-producer Louise Westergaard. The show ran on Broadway in 1997.",
-        "source_url": "https://en.wikipedia.org/wiki/Dream_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "dulcamara-or-the-little-duck-and-the-great-quack": {
       "slug": "dulcamara-or-the-little-duck-and-the-great-quack",
       "title": "Dulcamara, or the Little Duck and the Great Quack",
@@ -382,47 +357,6 @@
         "modified": false
       }
     },
-    "lord-of-the-dance": {
-      "slug": "lord-of-the-dance",
-      "title": "Lord of the Dance",
-      "qid": "Q1500282",
-      "enwiki": "Lord of the Dance (musical)",
-      "composers": [
-        {
-          "name": "Ronan Hardiman",
-          "qid": "Q1336157"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Michael Flatley",
-          "qid": "Q316685",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/82186"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Michael Flatley",
-          "qid": "Q316685",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/82186"
-        }
-      ],
-      "premiere": {
-        "date": "1996-06-27",
-        "venue": "Point Theatre"
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Lord_of_the_Dance_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q1500282"
-      },
-      "summary": {
-        "text": "Lord of the Dance  is an Irish dance show and dance production that was created, choreographed, and produced by Irish-American dancer Michael Flatley, who also took a starring role.  The music for the show was written by Ronan Hardiman.",
-        "source_url": "https://en.wikipedia.org/wiki/Lord_of_the_Dance_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "miss-hook-of-holland": {
       "slug": "miss-hook-of-holland",
       "title": "Miss Hook of Holland",
@@ -542,30 +476,6 @@
       "summary": {
         "text": "Passing Strange is a 2006 rock musical by Stew. An adaptation filmed by Spike Lee was shown at the 2009 Sundance Film Festival.\nPassing Strange may also refer to:\n\nPassing Strange, a 1980 novel by Catherine Aird\nPassing Strange (novella), a 2017 novella by Ellen Klages\nPassing Strange: True Tales of New England Hauntings and Horrors, a book by folklorist Joseph A. Citro",
         "source_url": "https://en.wikipedia.org/wiki/Passing_Strange_(disambiguation)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "still-dancing": {
-      "slug": "still-dancing",
-      "title": "Still Dancing",
-      "qid": "Q126727023",
-      "enwiki": "Still Dancing (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Still_Dancing_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q126727023"
-      },
-      "summary": {
-        "text": "Still Dancing (or Still Dancing!) is a 1925 musical revue produced by Charles B. Cochran, with book by Arthur Wimperis and Ronald Jeans, lyrics by Philip Braham, Noble Sissle & Eubie Blake, and music by Ivor Novello, Irving Berlin, Vivian Ellis, Isham Jones and Marc Anthony. Dialogue was by Ernest Thesiger, and ballet numbers were choreographed by Leonid Massine. The cast included Alice Delysia, Joan Clarkson, Hermione Baddeley, Florence Desmond, Nigel Bruce, Douglas Byng, Richard Dolman, Walter Gore, as well as Thesiger and Massine.\nThe show opened at the London Pavilion on 19 November 1925 and closed on 27 February 1926, after 114 performances.",
-        "source_url": "https://en.wikipedia.org/wiki/Still_Dancing_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

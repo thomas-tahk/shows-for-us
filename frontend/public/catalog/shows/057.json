@@ -1,66 +1,6 @@
 {
   "live": true,
   "shows": {
-    "ages-ago": {
-      "slug": "ages-ago",
-      "title": "Ages Ago",
-      "qid": "Q4692141",
-      "enwiki": "Ages Ago",
-      "composers": [
-        {
-          "name": "Frederic Clay",
-          "qid": "Q5497008"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "W. S. Gilbert",
-          "qid": "Q348513",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/5905"
-        }
-      ],
-      "premiere": {
-        "date": "1869-11-22",
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Ages_Ago",
-        "wikidata": "https://www.wikidata.org/wiki/Q4692141"
-      },
-      "summary": {
-        "text": "Ages Ago, sometimes stylised as Ages Ago! or Ages Ago!!, is a musical entertainment with a libretto by W. S. Gilbert and music by Frederic Clay that premiered on 22 November 1869 at the Royal Gallery of Illustration. It marked the beginning of a seven-year collaboration between Gilbert and Clay. The piece was a critical and popular success and was revived many times, including at St. George's Hall, London in 1870 and 1874, and in New York in 1880.",
-        "source_url": "https://en.wikipedia.org/wiki/Ages_Ago",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "angel-in-the-wings": {
-      "slug": "angel-in-the-wings",
-      "title": "Angel in the Wings",
-      "qid": "Q48977927",
-      "enwiki": "Angel in the Wings",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/1590",
-        "wikipedia": "https://en.wikipedia.org/wiki/Angel_in_the_Wings",
-        "wikidata": "https://www.wikidata.org/wiki/Q48977927"
-      },
-      "summary": {
-        "text": "Angel in the Wings is a 1947 musical revue with songs by Bob Hilliard and Carl Sigman and sketches by Hank Ladd, Ted Luce, Paul Hartman, and Grace Hartman.",
-        "source_url": "https://en.wikipedia.org/wiki/Angel_in_the_Wings",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "big": {
       "slug": "big",
       "title": "Big",
@@ -205,6 +145,30 @@
       "summary": {
         "text": "Come Summer is a Broadway musical with a book and lyrics by Will Holt and music by David Baker, based on Rainbow on the Road by Esther Forbes and vocal arrangements by Trude Rittmann. The original Broadway production opened on March 18, 1969 at the Lunt-Fontanne Theatre starring, Ray Bolger, Leonard John Crofoot, David Cryer, Cathryn Damon, Margaret Hamilton, and Barbara Sharma. Directed by Agnes de Mille it closed after 7 performances on March 22, 1969. Despite its short run, David Cryer won the 1969 Theatre World Award.\nThe story tells of an itinerant peddlar in 19th century New England, and the people whose lives he affects.\nBehind the scenes, the musical was a disaster.  Ray Bolger demanded that the producers expand his role; several rewrites later, de Mille herself was fired and replaced by Burt Shevelove.  Only a few days after that, Shevelove exited, and \"the producers asked Agnes to come back, but only to choreograph.\"  De Mille's assistant director, James Mitchell, turned down the director's chair, but became the de facto director anyway.  As a result, \"neither she [de Mille] nor anyone else could say who directed the show.\"  Come Summer turned out to be de Mille's final Broadway production.",
         "source_url": "https://en.wikipedia.org/wiki/Come_Summer",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "diva-live-from-hell": {
+      "slug": "diva-live-from-hell",
+      "title": "DIVA: Live From Hell",
+      "qid": "Q134599885",
+      "enwiki": "DIVA: Live From Hell",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/DIVA%3A_Live_From_Hell",
+        "wikidata": "https://www.wikidata.org/wiki/Q134599885"
+      },
+      "summary": {
+        "text": "DIVA: Live from Hell is a one-man musical with a score by Alexander Sage Oyen and book and characters by Nora Brigid Monahan. The musical is a dark comedy following Desmond Channing, a deranged high school theatre student, as he retells the events that drove him to murder his drama club rival to an audience at his long-running cabaret act in Hell. The show was originally developed by Less Than Rent Theatre as a short solo comedy under the title Diva and premiered at Theatre Row as part of the 2013 United Solo Theatre Festival.",
+        "source_url": "https://en.wikipedia.org/wiki/DIVA%3A_Live_From_Hell",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -774,7 +738,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q7747285"
       },
       "summary": {
-        "text": "The Light in the Piazza is a musical with music and lyrics by Adam Guettel, and a book by Craig Lucas. \nBased on the 1960 novella by Elizabeth Spencer, the show is set in the 1950s and tells the story of Margaret Johnson, a wealthy woman from the American South, and Clara, her daughter, who is developmentally disabled due to a childhood accident. The two spend a summer together in Florence, Italy. When Clara falls in love with a young Italian man, Fabrizio, Margaret is forced to reconsider not only Clara's future, but her own deep-seated hopes and regrets as well.\nThe score breaks from the 21st century tradition of pop music on Broadway by moving into the territory of Neoromantic classical music and opera, with unexpected harmonic shifts and extended melodic structures, and is more heavily orchestrated than most Broadway scores. Many of the lyrics are in Italian or broken English, as many of the characters are fluent only in Italian.",
+        "text": "The Light in the Piazza is an American musical with music and lyrics by Adam Guettel and book by Craig Lucas. \nBased on the 1960 novella by Elizabeth Spencer, the story is set in the 1950s and tells the story of Margaret Johnson, a wealthy woman from the American South, and Clara, her daughter, who is developmentally disabled due to a childhood accident. The two spend a summer together in Florence, Italy. When Clara falls in love with a young Italian man, Fabrizio, Margaret is forced to reconsider not only Clara's future, but her own deep-seated hopes and regrets as well.\nThe score breaks from the 21st century tradition of pop music on Broadway by moving into the territory of Neoromantic classical music and opera, with unexpected harmonic shifts and extended melodic structures, and is more heavily orchestrated than most Broadway scores. Many of the lyrics are in Italian or broken English, as many of the characters are fluent only in Italian.",
         "source_url": "https://en.wikipedia.org/wiki/The_Light_in_the_Piazza_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false

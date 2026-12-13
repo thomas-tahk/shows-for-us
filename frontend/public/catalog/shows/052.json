@@ -26,37 +26,6 @@
         "modified": false
       }
     },
-    "beatlemania": {
-      "slug": "beatlemania",
-      "title": "Beatlemania",
-      "qid": "Q2892971",
-      "enwiki": "Beatlemania (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "Bob Gill",
-          "qid": "Q4932541",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4565"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/1881",
-        "wikipedia": "https://en.wikipedia.org/wiki/Beatlemania_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q2892971"
-      },
-      "summary": {
-        "text": "Beatlemania was a Broadway musical revue focused on the music of the Beatles as it related to the events and changing attitudes of the tumultuous 1960s. A \"rockumentary,\" advertised as \"Not the Beatles, but an incredible simulation,\" it ran from May 1977 to October 1979 for a total of 1,006 performances.",
-        "source_url": "https://en.wikipedia.org/wiki/Beatlemania_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "do-i-hear-a-waltz": {
       "slug": "do-i-hear-a-waltz",
       "title": "Do I Hear a Waltz?",
@@ -94,7 +63,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q5286034"
       },
       "summary": {
-        "text": "Do I Hear a Waltz? is a musical with a book by Arthur Laurents, music by Richard Rodgers, and lyrics by Stephen Sondheim. It was adapted from Laurents' 1952 play The Time of the Cuckoo, which was the basis for the 1955 film Summertime starring Katharine Hepburn.",
+        "text": "Do I Hear a Waltz? is a musical with a book by Arthur Laurents, music by Richard Rodgers, and lyrics by Stephen Sondheim. It was adapted from Laurents's 1952 play The Time of the Cuckoo, the basis for David Lean's 1955 film Summertime.",
         "source_url": "https://en.wikipedia.org/wiki/Do_I_Hear_a_Waltz%3F",
         "license": "CC BY-SA 4.0",
         "modified": false

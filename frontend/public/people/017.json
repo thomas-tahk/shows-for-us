@@ -40,33 +40,6 @@
         }
       ]
     },
-    "Q1261023": {
-      "qid": "Q1261023",
-      "name": "Jack Yellen",
-      "enwiki": "Jack Yellen",
-      "description": "American lyricist and screenwriter (1892–1991)",
-      "image": {
-        "commons_file": "Jack Yellen 1924.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Jack_Yellen_1924.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Unknown, taken before 1927",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Jack_Yellen_1924.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1261023",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Jack_Yellen",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "sons-o-fun",
-          "role": "composer"
-        },
-        {
-          "slug": "sons-o-fun",
-          "role": "lyricist"
-        }
-      ]
-    },
     "Q302242": {
       "qid": "Q302242",
       "name": "László Dés",

@@ -169,26 +169,6 @@
         }
       ]
     },
-    "Q4912155": {
-      "qid": "Q4912155",
-      "name": "Billy Barnes",
-      "enwiki": "Billy Barnes (composer)",
-      "description": "American composer and writer",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q4912155",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Billy_Barnes_(composer)",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "the-billy-barnes-revue",
-          "role": "composer"
-        },
-        {
-          "slug": "the-billy-barnes-revue",
-          "role": "lyricist"
-        }
-      ]
-    },
     "Q5301318": {
       "qid": "Q5301318",
       "name": "Douglas Carter Beane",

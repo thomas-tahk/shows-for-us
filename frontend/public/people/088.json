@@ -1,22 +1,6 @@
 {
   "live": true,
   "people": {
-    "Q1336157": {
-      "qid": "Q1336157",
-      "name": "Ronan Hardiman",
-      "enwiki": "Ronan Hardiman",
-      "description": "Irish composer",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1336157",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Ronan_Hardiman",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "lord-of-the-dance",
-          "role": "composer"
-        }
-      ]
-    },
     "Q267441": {
       "qid": "Q267441",
       "name": "Ben Hecht",
@@ -192,33 +176,6 @@
         },
         {
           "slug": "the-red-shoes",
-          "role": "composer"
-        },
-        {
-          "slug": "two-on-the-aisle",
-          "role": "composer"
-        }
-      ]
-    },
-    "Q714325": {
-      "qid": "Q714325",
-      "name": "Max Richter",
-      "enwiki": "Max Richter",
-      "description": "British composer (born 1966)",
-      "image": {
-        "commons_file": "Max Richter at the 2026 Berlin International Film Festival-68476.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Max_Richter_at_the_2026_Berlin_International_Film_Festival-68476.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 4.0",
-        "author": "Harald Krichel",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Max_Richter_at_the_2026_Berlin_International_Film_Festival-68476.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q714325",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Richter",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "five-movements-three-repeats",
           "role": "composer"
         }
       ]

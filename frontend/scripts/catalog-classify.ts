@@ -4,11 +4,16 @@
 export type Decision = 'text-keep' | 'text-drop' | 'class-keep' | 'class-drop'
 
 export const TEXT_WINDOW = 250
-const SOFT_OPERA = /\b(rock|folk|pop)[ -]operas?\b/gi
+const SOFT_OPERA = /\b(rock|pop)[ -]operas?\b/gi
 /** Non-musical stage forms, optional plural. Shared with the summary-sanity metric in catalog-lib.ts. */
 export const FORM_WORDS = /\b(opera|opéra|operetta|opérette|ballet|oratorio|cantata|masque|zarzuela|singspiel)s?\b/i
 /** "musical", or "play with music" (e.g. The Threepenny Opera). Shared likewise. */
 export const MUSICAL_WORDS = /\b(musical|play with music)\b/i
+
+/** "musical" naming a kind of piece that is not a stage musical ("musical composition", "musical comedy film"). */
+export const NON_STAGE_MUSICAL = /\bmusical(?:\s+(?:comedy|drama|romance|fantasy))?\s+(?:composition|setting|piece|entertainment|sketch|farce|group|film|revue|special)s?\b/gi
+/** Forms that are not stage musicals. Only the first sentence is read, since a musical's intro mentions its film adaptation later. */
+export const NON_STAGE_FORMS = /\b(revue|film|dance|variety show|television|episode|serenata|cabaret)s?\b/i
 
 const escapeRegex = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
@@ -18,10 +23,12 @@ function withoutTitle(head: string, title: string | undefined): string {
   return bare ? head.replace(new RegExp(`(?<!\\w)${escapeRegex(bare)}(?!\\w)`, 'gi'), ' ') : head
 }
 
+const firstSentence = (text: string) => text.split(/(?<=[a-z0-9)"])\.\s/)[0]
+
 function textDecision(window: string): 'text-keep' | 'text-drop' | undefined {
   const text = window.replace(SOFT_OPERA, 'musical')
-  const musical = MUSICAL_WORDS.test(text)
-  const other = FORM_WORDS.test(text)
+  const musical = MUSICAL_WORDS.test(text.replace(NON_STAGE_MUSICAL, ' '))
+  const other = FORM_WORDS.test(text) || (!musical && NON_STAGE_FORMS.test(firstSentence(text)))
   if (musical && !other) return 'text-keep'
   if (other && !musical) return 'text-drop'
   return undefined

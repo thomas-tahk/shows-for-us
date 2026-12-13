@@ -108,6 +108,11 @@
           "name": "George S. Kaufman",
           "qid": "Q163662",
           "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/5827"
+        },
+        {
+          "name": "Morrie Ryskind",
+          "qid": "Q323516",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/7807"
         }
       ],
       "premiere": {
@@ -290,7 +295,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q4305798"
       },
       "summary": {
-        "text": "Husband and Wife (Azerbaijani: Ər və Arvad) is a musical comedy in three acts with music and libretto written by Azerbaijani composer Uzeyir Hajibeyov, and an early example of the genre in Azerbaijan. It is the first of Hajibeyov's trilogy of three musical comedies, which also includes If Not That One, Then This One and Arshin mal alan.\nThe operetta's themes centre on the family and everyday life, oppression in the family and Azerbaijani woman in society.\nThe premiere was held on May 24, 1910, in Baku, in the theatre-circus of the Nikitin brothers. Huseyngulu Sarabski (Marjan bey), Ahmed Agdamski (Minnat khanim), M.H.Teregulov (Safi) and Mirzagha Aliyev (Kerbelayi Gubad) played the leading parts, Huseyn Arablinski was the stage director and Uzeyir Hajibeyov was the conductor. Husband and Wife was subsequently staged in other theatres in Azerbaijan, including Nakhchivan, Aghdam and Shaki.",
+        "text": "Husband and Wife (Azerbaijani: Ər və Arvad) is a musical comedy in three acts with music and libretto written by Azerbaijani composer Uzeyir Hajibeyov, and an early example of the genre in Azerbaijan. It is the first of Hajibeyov's trilogy of three musical comedies, which includes If Not That One, Then This One and Arshin mal alan.\nThe operetta's themes centre on the family and everyday life, oppression in the family and Azerbaijani woman in society.\nThe premiere was held on 24 May 1910 in Baku, in the theatre-circus of the Nikitin brothers. Huseyngulu Sarabski (Marjan bey), Ahmed Agdamski (Minnat khanim), M.H.Teregulov (Safi) and Mirzagha Aliyev (Kerbelayi Gubad) played the leading parts, Huseyn Arablinski was the stage director and Uzeyir Hajibeyov was the conductor. Husband and Wife was subsequently staged in other theatres in Azerbaijan, including Nakhchivan, Aghdam and Shaki.",
         "source_url": "https://en.wikipedia.org/wiki/Husband_and_Wife_(operetta)",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -524,59 +529,6 @@
         "modified": false
       }
     },
-    "two-on-the-aisle": {
-      "slug": "two-on-the-aisle",
-      "title": "Two on the Aisle",
-      "qid": "Q7859432",
-      "enwiki": "Two on the Aisle",
-      "composers": [
-        {
-          "name": "Jule Styne",
-          "qid": "Q587741",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12466"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Betty Comden",
-          "qid": "Q175078",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4525"
-        },
-        {
-          "name": "Adolph Green",
-          "qid": "Q329849",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/3911"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Betty Comden",
-          "qid": "Q175078",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4525"
-        },
-        {
-          "name": "Adolph Green",
-          "qid": "Q329849",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/3911"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/8975",
-        "wikipedia": "https://en.wikipedia.org/wiki/Two_on_the_Aisle",
-        "wikidata": "https://www.wikidata.org/wiki/Q7859432"
-      },
-      "summary": {
-        "text": "Two on the Aisle is a musical revue with a book and lyrics by Betty Comden and Adolph Green and music by Jule Styne.\nThe project marked Comden and Green's return to Broadway following their successful reign at MGM (where they penned the classic Singin' in the Rain and The Band Wagon, among others) and their first teaming with composer Styne. An evening of comedy routines and splashy musical numbers with Las Vegas-type showgirls, it was developed specifically to showcase the talents of Bert Lahr.\nAfter one preview, the show, directed by Abe Burrows, and choreographed by Ron Fletcher, opened on July 19, 1951 at the Mark Hellinger Theatre, where it ran for 276 performances. The marquee is shown briefly at 37 min 46 seconds into the movie, Pat and Mike.  In addition to Lahr, the cast included Dolores Gray and Stanley Prager. Lahr and Gray disliked each other, with the trouble starting in New Haven. The lead spot (number 3 in the show) for the first star was given to Lahr, but Gray argued that she should have it; the director Burrows settled the matter by threatening to quit. The show became notorious for their efforts to upstage each other.\nAn original cast album was released by Decca Records.",
-        "source_url": "https://en.wikipedia.org/wiki/Two_on_the_Aisle",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "wildflower": {
       "slug": "wildflower",
       "title": "Wildflower",
@@ -598,30 +550,6 @@
       "summary": {
         "text": "Wildflower  or The Wildflower (as styled on the sheet music), is a musical in three acts with book and lyrics by Otto Harbach and Oscar Hammerstein II and music by Herbert Stothart and Vincent Youmans. The plot concerns a pretty Italian farmgirl, Nina, who has a fiery temper. She stands to inherit a fortune provided that she can keep her temper under control for six months. If she fails, the money goes to her cousin Bianca, who tries to provoke her. She manages to do it, and gets the money, as well as her man, Guido. Several of the songs were published, among which \"Bambalina\" and the title song were the most popular. The musical proved to be Day's last Broadway show before moving to London.\nThe original Broadway production at the Casino Theatre on February 7, 1923 and ran for 477 performances, closing on March 29, 1924. \"Wildflower was one of the biggest successes of the Twenties.\" It was directed by Oscar Eagle and choreographed by David Bennett, with orchestration by Robert Russell Bennett. Costumes were by Charles LeMaire. Arthur Hammerstein produced the production. The cast starred Edith Day as Nina, Charles Judels as Gaston and Esther Howard as Lucrezia. The musical then toured for two seasons and was given an Australian production in 1924 and a London West End production, opening on February 17, 1926, and running for 114 performances, starring Kitty Reidy as Nina, with  Peter Gawthorne as Alberto and Mark Daley as Gabrielle. Its London run was hampered by the 1926 national strike in Britain.\nWildflower was Oscar Hammerstein's first successful musical and Vincent Youmans' second show.  It ran over a year because of its simple-minded story.\nThe New York Times' opening night review stated erroneously that the show \"contains the most tuneful score that Rudolph Friml has written in a number of seasons\" and never mentions Youmans or Stothart. The review goes on to say: \"To be sure, it is practically never funny, and now and then even a little dull.\" Other critics also dismissed the show, although they conceded that the songs were good. Notwithstanding the reviews, Wildflower was an instant success for its operetta-like score, Edith Day's performance, and the singing, dancing and Italian setting.",
         "source_url": "https://en.wikipedia.org/wiki/Wildflower_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "yellow-dog": {
-      "slug": "yellow-dog",
-      "title": "Yellow Dog",
-      "qid": "Q8051712",
-      "enwiki": "Yellow Dog (variety show)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": "1964-06-05",
-        "venue": "Chinateatern"
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Yellow_Dog_(variety_show)",
-        "wikidata": "https://www.wikidata.org/wiki/Q8051712"
-      },
-      "summary": {
-        "text": "Gula Hund (English title: Yellow Dog) is a Swedish variety show that had its première the 5 June 1964 on Chinateatern in Stockholm. It was written by Hans Alfredsson and Tage Danielsson and directed by Tage. Both of the writers starred in various roles.\nIt was the second of \"three dog-revues\" (so called because they all have \"dog\" in their name). The first one being Gröna Hund (Green Dog) and the third and last one was Svea hund.",
-        "source_url": "https://en.wikipedia.org/wiki/Yellow_Dog_(variety_show)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

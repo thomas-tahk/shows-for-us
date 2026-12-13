@@ -28,10 +28,6 @@
           "role": "librettist"
         },
         {
-          "slug": "the-bing-boys-are-here",
-          "role": "lyricist"
-        },
-        {
           "slug": "the-co-optimists",
           "role": "composer"
         },
@@ -255,29 +251,6 @@
       "credits": [
         {
           "slug": "destry-rides-again",
-          "role": "librettist"
-        }
-      ]
-    },
-    "Q4492744": {
-      "qid": "Q4492744",
-      "name": "David Freedman",
-      "enwiki": "David Freedman",
-      "description": "American playwright and biographer (1898–1936)",
-      "image": {
-        "commons_file": "David Freedman (1898–1936).png",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/David_Freedman_%281898%E2%80%931936%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Unknown authorUnknown author",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:David_Freedman_(1898%E2%80%931936).png"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q4492744",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Freedman",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "sweet-and-low",
           "role": "librettist"
         }
       ]

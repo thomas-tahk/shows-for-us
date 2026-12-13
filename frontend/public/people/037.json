@@ -1,29 +1,6 @@
 {
   "live": true,
   "people": {
-    "Q191305": {
-      "qid": "Q191305",
-      "name": "Gérard de Nerval",
-      "enwiki": "Gérard de Nerval",
-      "description": "French writer, poet, essayist and translator (1808–1855)",
-      "image": {
-        "commons_file": "Félix Nadar 1820-1910 portraits Gérard de Nerval.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/F%C3%A9lix_Nadar_1820-1910_portraits_G%C3%A9rard_de_Nerval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "Nadar / Adrien Alban Tournachon",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Nadar_1820-1910_portraits_G%C3%A9rard_de_Nerval.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q191305",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/G%C3%A9rard_de_Nerval",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "la-damnation-de-faust",
-          "role": "librettist"
-        }
-      ]
-    },
     "Q2157024": {
       "qid": "Q2157024",
       "name": "Robert E. Dolan",

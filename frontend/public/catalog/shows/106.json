@@ -290,43 +290,6 @@
         "modified": false
       }
     },
-    "hitchy-koo": {
-      "slug": "hitchy-koo",
-      "title": "Hitchy-Koo",
-      "qid": "Q16386050",
-      "enwiki": "Hitchy-Koo",
-      "composers": [
-        {
-          "name": "Cole Porter",
-          "qid": "Q215120",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12257"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "George V. Hobart",
-          "qid": "Q47492844",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/5867"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/9643",
-        "wikipedia": "https://en.wikipedia.org/wiki/Hitchy-Koo",
-        "wikidata": "https://www.wikidata.org/wiki/Q16386050"
-      },
-      "summary": {
-        "text": "Hitchy-Koo is a 1912 American popular song and a series of musical revues, inspired by the song, staged on Broadway each year from 1917 through 1920 and on tour in 1922.\nDescribed by Variety magazine as a \"hit song of 1912\", the song was composed by Lewis F. Muir and Maurice Abrahams with lyrics by L. Wolfe Gilbert. Historian Eve Golden stated that the song is \"a popular standard from the second-wave of ragtime tunes\". Ian Whitcomb wrote that it was one of the first American popular songs to influence musical taste and culture in the United Kingdom with the \"invasion of American popular music\" in 1912.",
-        "source_url": "https://en.wikipedia.org/wiki/Hitchy-Koo",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "home-and-away-the-musical": {
       "slug": "home-and-away-the-musical",
       "title": "Home and Away: The Musical",
@@ -552,30 +515,6 @@
       "summary": {
         "text": "My Life with Albertine is a musical with music and lyrics by Ricky Ian Gordon and book and lyrics Richard Nelson. The story was adapted from parts of the 1913-1927 seven-volume novel In Search of Lost Time by Marcel Proust. It ran Off-Broadway in 2003.\nThe musical is set in a salle du théâtre (private theatre in a home) in Paris, 1919. For much of the story, the Narrator stands beside a piano and speaks to the audience, as the curtain opens to reveal scenes from his life.",
         "source_url": "https://en.wikipedia.org/wiki/My_Life_with_Albertine",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "prince-of-broadway": {
-      "slug": "prince-of-broadway",
-      "title": "Prince of Broadway",
-      "qid": "Q30668455",
-      "enwiki": "Prince of Broadway",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Prince_of_Broadway",
-        "wikidata": "https://www.wikidata.org/wiki/Q30668455"
-      },
-      "summary": {
-        "text": "Prince of Broadway is a musical revue showcasing the producing career of Harold Prince. Prince himself directed the production, his final Broadway credit.\nThe show features a book by two-time Tony Award nominee David Thompson and is co-directed and choreographed by five-time Tony winner Susan Stroman. Jason Robert Brown is the musical's arranger, musical director, and orchestrator.\nThe musical premiered in October 2015 in Japan and made its Broadway debut on August 3, 2017 at the Manhattan Theatre Club's Samuel J. Friedman Theatre.",
-        "source_url": "https://en.wikipedia.org/wiki/Prince_of_Broadway",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

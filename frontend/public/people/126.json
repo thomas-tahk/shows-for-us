@@ -83,26 +83,6 @@
         }
       ]
     },
-    "Q6911746": {
-      "qid": "Q6911746",
-      "name": "Morgan Lewis",
-      "enwiki": "Morgan Lewis (songwriter)",
-      "description": "American musician",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q6911746",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Morgan_Lewis_(songwriter)",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "three-to-make-ready",
-          "role": "composer"
-        },
-        {
-          "slug": "two-for-the-show",
-          "role": "composer"
-        }
-      ]
-    },
     "Q6969389": {
       "qid": "Q6969389",
       "name": "Nathan Tysen",

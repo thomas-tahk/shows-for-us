@@ -92,43 +92,6 @@
         "modified": false
       }
     },
-    "eubie": {
-      "slug": "eubie",
-      "title": "Eubie!",
-      "qid": "Q5405380",
-      "enwiki": "Eubie!",
-      "composers": [
-        {
-          "name": "Eubie Blake",
-          "qid": "Q919632",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4552"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Noble Sissle",
-          "qid": "Q563239",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/8701"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/3375",
-        "wikipedia": "https://en.wikipedia.org/wiki/Eubie!",
-        "wikidata": "https://www.wikidata.org/wiki/Q5405380"
-      },
-      "summary": {
-        "text": "Eubie! is a revue featuring the jazz and ragtime music of composer Eubie Blake, with lyrics by Noble Sissle, Andy Razaf, Johnny Brandon, F. E. Miller, and Jim Europe. The revue features no book, simply showcasing 23 of Eubie Blake's popular songs. The show was conceived by Julianne Boyd and opened in 1978, receiving positive reviews from Time, Newsweek, Variety, Backstage, and The Today Show.",
-        "source_url": "https://en.wikipedia.org/wiki/Eubie!",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "f-f-f": {
       "slug": "f-f-f",
       "title": "F.F.F.",
@@ -630,7 +593,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q1164043"
       },
       "summary": {
-        "text": "The Hunchback of Notre Dame is a musical with music by Alan Menken and lyrics by Stephen Schwartz, based upon Walt Disney Animation Studios' 1996 film and the 1831 novel by Victor Hugo. The musical premiered in 1999 in Berlin as Der Glöckner von Notre Dame, with a book by James Lapine. It was produced by Disney Theatrical Productions, being the company's first musical to premiere outside the United States. It ran for three years, becoming one of Berlin's longest-running musicals.\nThe English-language version, with a revised book by Peter Parnell, had its debut at La Jolla Playhouse in San Diego, California on October 28, 2014, and ran until December 7, 2014. Subsequently, the show went on to open on March 4, 2015, at the Paper Mill Playhouse in Millburn, New Jersey, with more changes in the libretto. The show closed on April 5, 2015.\nThe musical is notably darker and thematically closer to the source material than the animated film, with composer Alan Menken and lyricist Stephen Schwartz rewriting several songs to match the original tone of the Hugo novel.",
+        "text": "The Hunchback of Notre Dame is a musical with music by Alan Menken and lyrics by Stephen Schwartz, based upon the 1831 novel by Victor Hugo with songs from  Walt Disney Animation Studios' 1996 film. The musical premiered in 1999 in Berlin as Der Glöckner von Notre Dame, with a book by James Lapine. It was produced by Disney Theatrical Productions, being the company's first musical to premiere outside the United States. It ran for three years, becoming one of Berlin's longest-running musicals.\nThe English-language version, with a revised book by Peter Parnell, had its debut at La Jolla Playhouse in San Diego, California on October 28, 2014, and ran until December 7, 2014. Subsequently, the show went on to open on March 4, 2015, at the Paper Mill Playhouse in Millburn, New Jersey, with more changes in the libretto. The show closed on April 5, 2015.\nThe musical is notably darker and thematically closer to the source material than the animated film, with composer Alan Menken and lyricist Stephen Schwartz rewriting several songs to match the original tone of the Hugo novel.",
         "source_url": "https://en.wikipedia.org/wiki/The_Hunchback_of_Notre_Dame_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -661,7 +624,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q7771856"
       },
       "summary": {
-        "text": "The Utter Glory of Morrissey Hall is a musical with music and lyrics by Clark Gesner and a book by Gesner and Nagle Jackson. The production opened and closed on May 13, 1979 at the Mark Hellinger Theatre on Broadway after only seven previews and one regular performance.",
+        "text": "The Utter Glory of Morrissey Hall is a musical with music and lyrics by Clark Gesner and a book by Gesner and Nagle Jackson. The production opened and closed on May 13, 1979, at the Mark Hellinger Theatre on Broadway after only seven previews and one regular performance.",
         "source_url": "https://en.wikipedia.org/wiki/The_Utter_Glory_of_Morrissey_Hall",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -693,55 +656,6 @@
       "summary": {
         "text": "The Woodsman is a 2012 American stage play written by James Ortiz with music composed by Edward W. Hardy and lyrics by Jay Adana. It focuses on the story of the Tin Woodman character from L. Frank Baum's series of books set in the fictional Land of Oz, notably Baum's 1918 book The Tin Woodman of Oz. The production employs live performers, puppets, music, and very few spoken words.\nThe play was conceived by Strangemen Theatre Company, originally created by James Ortiz & Diana Stahl and produced by Steven Laing & Jason Ralph. \nThe play has received critical praise, and won a 2016 Obie Award for Ortiz's puppet design.  On May 29, 2016, the cast recording of the musical soundtrack was released worldwide. On September 2, 2016, a filmed performance of the work was broadcast by PBS stations, as part of the Theater Close-Up series produced by WNET in association with BroadwayHD.",
         "source_url": "https://en.wikipedia.org/wiki/The_Woodsman_(play)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "wait-a-minim": {
-      "slug": "wait-a-minim",
-      "title": "Wait a Minim!",
-      "qid": "Q7960397",
-      "enwiki": "Wait a Minim!",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/9130",
-        "wikipedia": "https://en.wikipedia.org/wiki/Wait_a_Minim!",
-        "wikidata": "https://www.wikidata.org/wiki/Q7960397"
-      },
-      "summary": {
-        "text": "Wait a Minim! (1962–68) was a musical revue conceived by Leon Gluckman, with original songs by Jeremy Taylor, and a collection of international folk music arranged by Andrew Tracey. Many authentic instruments were played to accompany dances and pantomimes satirizing the national characteristics and political and social eccentricities of many countries. The only spoken words were when the cast was introduced, and in the South African scene where apartheid was ridiculed.\nThe revue originated in South Africa and toured Southern Rhodesia (now Zimbabwe), and London before opening on Broadway in New York City.",
-        "source_url": "https://en.wikipedia.org/wiki/Wait_a_Minim!",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "when-pigs-fly": {
-      "slug": "when-pigs-fly",
-      "title": "When Pigs Fly",
-      "qid": "Q7992709",
-      "enwiki": "When Pigs Fly (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/When_Pigs_Fly_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q7992709"
-      },
-      "summary": {
-        "text": "Howard Crabtree's When Pigs Fly is a musical revue in two acts conceived by Howard Crabtree and Mark Waldrop. The revue has music by Dick Gallagher and lyrics by co-conceiver, sketch writer and director Mark Waldrop. The revue opened Off-Broadway in 1996 and ran for two years, and received the Outer Critics Circle Award for Best Off-Broadway Musical and the Drama Desk Award for Best Musical Revue.",
-        "source_url": "https://en.wikipedia.org/wiki/When_Pigs_Fly_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

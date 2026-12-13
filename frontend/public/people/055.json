@@ -167,10 +167,6 @@
       "has_entity": true,
       "credits": [
         {
-          "slug": "a-night-in-spain",
-          "role": "librettist"
-        },
-        {
           "slug": "big-boy",
           "role": "librettist"
         },
@@ -180,14 +176,6 @@
         },
         {
           "slug": "bombo",
-          "role": "lyricist"
-        },
-        {
-          "slug": "make-it-snappy",
-          "role": "librettist"
-        },
-        {
-          "slug": "make-it-snappy",
           "role": "lyricist"
         },
         {
@@ -203,20 +191,8 @@
           "role": "lyricist"
         },
         {
-          "slug": "the-passing-show-of-1916",
-          "role": "librettist"
-        },
-        {
-          "slug": "the-passing-show-of-1916",
-          "role": "lyricist"
-        },
-        {
           "slug": "the-whirl-of-the-world",
           "role": "lyricist"
-        },
-        {
-          "slug": "thumbs-up",
-          "role": "librettist"
         }
       ]
     },

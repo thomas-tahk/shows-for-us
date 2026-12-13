@@ -1,72 +1,6 @@
 {
   "live": true,
   "shows": {
-    "a-christmas-carol-shower-of-stars": {
-      "slug": "a-christmas-carol-shower-of-stars",
-      "title": "A Christmas Carol",
-      "qid": "Q4655897",
-      "enwiki": "A Christmas Carol (Shower of Stars)",
-      "composers": [
-        {
-          "name": "Bernard Herrmann",
-          "qid": "Q296804"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": "1954-12-23",
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(Shower_of_Stars)",
-        "wikidata": "https://www.wikidata.org/wiki/Q4655897"
-      },
-      "summary": {
-        "text": "\"A Christmas Carol\" is the December 23, 1954 episode of the hourlong American television anthology variety series, Shower of Stars. The episode is an adaptation of Charles Dickens' 1843 novella of the same name, and was filmed by Desilu Productions, Inc.\nShower of Stars had a four-season run from 1954 to 1958 on CBS, alternating every fourth week with the dramatic anthology series Climax!. It was also one of the few American TV productions of the time telecast in the UK, in 1956. Unusually for the time, it was presented on film and in color.\nA Christmas Carol was reprinted in black-and-white for schools and libraries by Carousel Films (which distributed many CBS television specials on 16mm film). The original broadcast included a live prologue and epilogue with host William Lundigan; a black-and-white kinescope preserved these segments on film. A Christmas Carol has been released on DVD, in black-and-white.\nThe production boasted a script and lyrics by noted American playwright Maxwell Anderson, and a score by Bernard Herrmann. Fredric March, in his only known portrayal of the role, starred as Ebenezer Scrooge, and Basil Rathbone portrayed Marley's Ghost.\nThe production featured few songs, but those it did feature forced the adapters to severely condense the story, especially the final third. Rather than having a Ghost of Christmas Yet to Come, the adaptation featured a mynah bird, who leads Scrooge to a graveyard in which he sees not only his own grave, but that of Tiny Tim.\nThe script added an unusual twist to the story in having the Ghost of Christmas Past (Sally Fraser) and the Ghost of Christmas Present (Ray Middleton) be portrayed by the same actors who played Scrooge's sweetheart Belle and his nephew Fred, respectively, and Scrooge not only notices the resemblance, but mistakes the Ghost of Christmas Present for his nephew.",
-        "source_url": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(Shower_of_Stars)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "at-the-drop-of-a-hat": {
-      "slug": "at-the-drop-of-a-hat",
-      "title": "At the Drop of a Hat",
-      "qid": "Q4812494",
-      "enwiki": "At the Drop of a Hat",
-      "composers": [
-        {
-          "name": "Donald Swann",
-          "qid": "Q710220",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/61548"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Michael Flanders",
-          "qid": "Q10748975",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/7725"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/1735",
-        "wikipedia": "https://en.wikipedia.org/wiki/At_the_Drop_of_a_Hat",
-        "wikidata": "https://www.wikidata.org/wiki/Q4812494"
-      },
-      "summary": {
-        "text": "At the Drop of a Hat is a musical revue by Flanders and Swann, described by them as \"an after-dinner farrago\". In the show, they both sang on a nearly bare stage, accompanied by Swann on the piano. The songs were linked by contemporary social commentary, mostly by Flanders. After a long London run the show played in the US, Switzerland, and on tour in Britain.",
-        "source_url": "https://en.wikipedia.org/wiki/At_the_Drop_of_a_Hat",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "baby-case": {
       "slug": "baby-case",
       "title": "Baby Case",
@@ -100,7 +34,7 @@
       "lyricists": [],
       "librettists": [],
       "premiere": {
-        "date": null,
+        "date": "2012",
         "venue": null
       },
       "awards": [],
@@ -113,31 +47,6 @@
       "summary": {
         "text": "First Date is a musical with a book by Austin Winsberg and music and lyrics by Alan Zachary and Michael Weiner.  Based around the concept of a blind date, the musical made its world premiere during 2012 at Seattle's ACT Theatre in a 5th Avenue Theatre co-production and made its Broadway debut August 8, 2013, at the Longacre Theatre.",
         "source_url": "https://en.wikipedia.org/wiki/First_Date_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "leonard-sillman-s-new-faces-of-1968": {
-      "slug": "leonard-sillman-s-new-faces-of-1968",
-      "title": "Leonard Sillman's New Faces of 1968",
-      "qid": "Q16909972",
-      "enwiki": "Leonard Sillman's New Faces of 1968",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/5335",
-        "wikipedia": "https://en.wikipedia.org/wiki/Leonard_Sillman's_New_Faces_of_1968",
-        "wikidata": "https://www.wikidata.org/wiki/Q16909972"
-      },
-      "summary": {
-        "text": "Leonard Sillman's New Faces of 1968 is a 1968 musical revue produced by Leonard Sillman. The original production included Madeline Kahn and Robert Klein.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway.",
-        "source_url": "https://en.wikipedia.org/wiki/Leonard_Sillman's_New_Faces_of_1968",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -498,6 +407,48 @@
       "summary": {
         "text": "Tip-Toes is a musical with a book by Guy Bolton and Fred Thompson, lyrics by Ira Gershwin, and music by George Gershwin. It centers on a vaudeville act composed of Tip-Toes, her brother and her uncle, who try to pass her off as an aristocrat to snare a millionaire husband. Farcical complications ensue involving Tip-Toes' temporary amnesia and a marital infidelity subplot.\nThe musical was modestly successful on Broadway in 1925 and in London in 1926.  It was quickly adapted as a silent film starring Dorothy Gish and Will Rogers.",
         "source_url": "https://en.wikipedia.org/wiki/Tip-Toes",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "tom-dick-and-harry": {
+      "slug": "tom-dick-and-harry",
+      "title": "Tom, Dick and Harry",
+      "qid": "Q142213475",
+      "enwiki": "Tom, Dick and Harry (musical)",
+      "composers": [
+        {
+          "name": "Egbert Van Alstyne",
+          "qid": "Q290109",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/392666"
+        }
+      ],
+      "lyricists": [],
+      "librettists": [
+        {
+          "name": "Aaron Hoffman",
+          "qid": "Q4662098",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/3866"
+        },
+        {
+          "name": "Harry Williams",
+          "qid": "Q5673421",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/13404"
+        }
+      ],
+      "premiere": {
+        "date": "1905",
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/410647",
+        "wikipedia": "https://en.wikipedia.org/wiki/Tom%2C_Dick_and_Harry_(musical)",
+        "wikidata": "https://www.wikidata.org/wiki/Q142213475"
+      },
+      "summary": {
+        "text": "Tom, Dick and Harry is a musical two acts with music by Egbert Van Alstyne. The show's book and lyrics were co-authored by Aaron Hoffman and Harry Williams. Written not long after the Wright brothers made their first historic flights, the musical is about three spies from the fictional Port O'Domingo who attempt to steel a flying machine from the United States Military Academy in West Point, New York.\nTom, Dick and Harry opened on Broadway at the American Theatre on September 25, 1905. It ran for just 8 performances at this theatre in a planned limited engagement, and then toured both in and out of New York. It was ultimately performed a total of 41 times on Broadway collectively across short runs at a variety of Broadway playhouses. It starred comedians George L. Bickel (as Tom), Harry Watson Jr. (as Dick), and Ed Lee Wrothe (as Harry). It was a sequel of sorts to the earlier musical Me, Him and I which played on Broadway with the same trio of comedians in the 1904–1905 season.",
+        "source_url": "https://en.wikipedia.org/wiki/Tom%2C_Dick_and_Harry_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

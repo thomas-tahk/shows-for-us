@@ -25,33 +25,6 @@
         }
       ]
     },
-    "Q13560398": {
-      "qid": "Q13560398",
-      "name": "Nancy Hamilton",
-      "enwiki": "Nancy Hamilton",
-      "description": "American actress, playwright, lyricist, director and producer (1908-1985)",
-      "image": {
-        "commons_file": "Nancy Hamilton.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Nancy_Hamilton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "National Photo Company Collection.",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:Nancy_Hamilton.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q13560398",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Nancy_Hamilton",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "three-to-make-ready",
-          "role": "lyricist"
-        },
-        {
-          "slug": "two-for-the-show",
-          "role": "lyricist"
-        }
-      ]
-    },
     "Q1367518": {
       "qid": "Q1367518",
       "name": "Leigh Harline",
@@ -324,22 +297,6 @@
       "credits": [
         {
           "slug": "the-confession-room",
-          "role": "librettist"
-        }
-      ]
-    },
-    "Q7964331": {
-      "qid": "Q7964331",
-      "name": "Walter Bobbie",
-      "enwiki": "Walter Bobbie",
-      "description": "American theatre director and choreographer",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q7964331",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Walter_Bobbie",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "a-grand-night-for-singing",
           "role": "librettist"
         }
       ]

@@ -222,22 +222,6 @@
         }
       ]
     },
-    "Q3108914": {
-      "qid": "Q3108914",
-      "name": "various artists",
-      "enwiki": "Various Artists",
-      "description": "special purpose performer (P175) credit used for compilations, tribute albums, soundtracks, etc.",
-      "image": null,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q3108914",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Various_Artists",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "forbidden-broadway-rude-awakening",
-          "role": "composer"
-        }
-      ]
-    },
     "Q3192377": {
       "qid": "Q3192377",
       "name": "Kamel Ouali",
@@ -316,6 +300,29 @@
         },
         {
           "slug": "follies",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5673421": {
+      "qid": "Q5673421",
+      "name": "Harry Williams",
+      "enwiki": "Harry Williams (songwriter)",
+      "description": "American composer, lyricist, and film director/producer (1879-1922)",
+      "image": {
+        "commons_file": "Harry Williams - réalisateur - c.1915.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Harry_Williams_-_r%C3%A9alisateur_-_c.1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unknown ; inconnu",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harry_Williams_-_r%C3%A9alisateur_-_c.1915.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5673421",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Williams_(songwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "tom-dick-and-harry",
           "role": "librettist"
         }
       ]

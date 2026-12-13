@@ -188,10 +188,6 @@
           "role": "librettist"
         },
         {
-          "slug": "the-band-wagon",
-          "role": "librettist"
-        },
-        {
           "slug": "the-cocoanuts",
           "role": "librettist"
         }
@@ -271,6 +267,22 @@
         }
       ]
     },
+    "Q4983853": {
+      "qid": "Q4983853",
+      "name": "Bud Green",
+      "enwiki": "Bud Green",
+      "description": "Austrian-American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4983853",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bud_Green",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shady-lady",
+          "role": "lyricist"
+        }
+      ]
+    },
     "Q5337462": {
       "qid": "Q5337462",
       "name": "Edgar Smith",
@@ -281,10 +293,6 @@
       "wikipedia_url": "https://en.wikipedia.org/wiki/Edgar_Smith_(murderer)",
       "has_entity": true,
       "credits": [
-        {
-          "slug": "la-belle-paree",
-          "role": "librettist"
-        },
         {
           "slug": "the-blue-paradise",
           "role": "librettist"

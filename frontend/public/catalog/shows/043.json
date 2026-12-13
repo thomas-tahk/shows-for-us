@@ -49,48 +49,6 @@
         "modified": false
       }
     },
-    "a-party-with-betty-comden-and-adolph-green": {
-      "slug": "a-party-with-betty-comden-and-adolph-green",
-      "title": "A Party with Betty Comden and Adolph Green",
-      "qid": "Q4658713",
-      "enwiki": "A Party with Betty Comden and Adolph Green",
-      "composers": [
-        {
-          "name": "Leonard Bernstein",
-          "qid": "Q152505",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/7257"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Betty Comden",
-          "qid": "Q175078",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4525"
-        },
-        {
-          "name": "Adolph Green",
-          "qid": "Q329849",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/3911"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/1229",
-        "wikipedia": "https://en.wikipedia.org/wiki/A_Party_with_Betty_Comden_and_Adolph_Green",
-        "wikidata": "https://www.wikidata.org/wiki/Q4658713"
-      },
-      "summary": {
-        "text": "A Party with Betty Comden and Adolph Green is a musical revue with a book and lyrics by Betty Comden and Adolph Green and music by Leonard Bernstein, Jule Styne, André Previn, Saul Chaplin, and Roger Edens.\nThe performance was composed of material written by Comden and Green for stage shows, films, and their former comedy troupe The Revuers.\nComden and Green originally performed the revue A Party Off-Broadway at the Cherry Lane Theatre for 5 performances in November 1958.\nThe revue was then produced on Broadway by the Theatre Guild, opening on December 23, 1958, at the John Golden Theatre, where it closed on May 23, 1959, after 82 performances. It won the Obie Award for Best Musical  An original cast recording was released by Capitol Records (LP# SWAO-1197).\nAfter four previews, a revival opened on Broadway on February 10, 1977, at the Morosco Theatre, where it remained for six weeks before transferring to the Little Theatre to complete its 92-performance run on April 30, 1977. This production included material written since the original 1958 show, including Do Re Mi and Subways Are For Sleeping. The duo then took the show on tour, starting in Washington, DC. A revival cast album was recorded live at the Arena Theatre in Washington, D.C. was released by DRG.",
-        "source_url": "https://en.wikipedia.org/wiki/A_Party_with_Betty_Comden_and_Adolph_Green",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "between-the-lines": {
       "slug": "between-the-lines",
       "title": "Between the Lines",
@@ -366,7 +324,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q6411075"
       },
       "summary": {
-        "text": "King's Rhapsody is a musical with book and music by Ivor Novello and lyrics by Christopher Hassall.\nThe musical was first produced at the Palace Theatre, London, on 15 September 1949 and ran for 841 performances, surviving its author, who died in 1951. It starred Novello in the title role of the heir to the throne under pressure from his long-lived mother, Queen Elana, to abdicate in favour of his infant son, with Phyllis Dare as his mistress Marta Karillos, Zena Dare as Queen Elana, Vanessa Lee as Princess Cristiane, Robert Andrews as Vanescu, and Olive Gilbert as Countess Vera.\nA 1955 film adaptation was made, starring Errol Flynn.",
+        "text": "King's Rhapsody is a musical with book and music by Ivor Novello and lyrics by Christopher Hassall. After his father's death, Prince Nikki is called back from exile with the woman he loves, and his mother the queen pressures him into a political marriage with a neighboring princess Cristiane to produce an heir; as the Cristiane gains popularity, Nikki is now pressured to abdicate in favor of his own son.\nThe musical was first produced at the Palace Theatre, London, on 15 September 1949 and ran for 841 performances, surviving its author, who died in 1951. It starred Novello in the title role of the heir to the throne under pressure from his long-lived mother, Queen Elana, to abdicate in favour of his infant son, with Phyllis Dare as his mistress Marta Karillos, Zena Dare as Queen Elana, Vanessa Lee as Princess Cristiane, Robert Andrews as Vanescu, and Olive Gilbert as Countess Vera.\nA 1955 film adaptation was made, starring Errol Flynn.",
         "source_url": "https://en.wikipedia.org/wiki/King's_Rhapsody",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -402,6 +360,30 @@
       "summary": {
         "text": "Local Hero is a musical with music and lyrics by Mark Knopfler, and a book by Bill Forsyth and David Greig. The musical is based on the 1983 film of the same name, written by Bill Forsyth. It tells the story of an American oil company representative who is sent to the fictional village of Furness on the west coast of Scotland to purchase the town and surrounding property for his company. The musical made its world premiere at the Royal Lyceum Theatre in Edinburgh in March 2019.",
         "source_url": "https://en.wikipedia.org/wiki/Local_Hero_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "nalapanima": {
+      "slug": "nalapanima",
+      "title": "Nalapanima",
+      "qid": "Q6960815",
+      "enwiki": "Nalapanima",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nalapanima",
+        "wikidata": "https://www.wikidata.org/wiki/Q6960815"
+      },
+      "summary": {
+        "text": "Nalapanima is a musical play (Geeti Natak) about the patriotism of a Nepalese soldier during the Battle of Nalapani in 1814 in the Anglo-Nepalese War, fought under the command of Balbhadra Kunwar. Lyrics were written by Bala Krishna ‘Sama’ and music composed by Shiva Shankar Manandhar.",
+        "source_url": "https://en.wikipedia.org/wiki/Nalapanima",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -583,6 +565,31 @@
         "modified": false
       }
     },
+    "swept-away": {
+      "slug": "swept-away",
+      "title": "Swept Away",
+      "qid": "Q126922610",
+      "enwiki": "Swept Away (musical)",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/539887",
+        "wikipedia": "https://en.wikipedia.org/wiki/Swept_Away_(musical)",
+        "wikidata": "https://www.wikidata.org/wiki/Q126922610"
+      },
+      "summary": {
+        "text": "Swept Away is a jukebox musical featuring the music of The Avett Brothers, primarily from the album Mignonette. The show's book is by John Logan. It premiered at the Berkeley Repertory Theatre in 2022 before moving to Arena Stage in Washington, D.C., where it ran from November 25 to January 14, 2024. It began previews on Broadway at the Longacre Theatre on October 29, 2024, opening on November 19, 2024. It announced a closing date of December 15, 2024. A two week extension was added, setting the new closing date for December 29, 2024.\nThe show follows four sailors, who are shipwrecked off the coast of New Bedford, Massachusetts in 1888. The story is drawn from the 1884 shipwreck which also inspired the Avett Brothers' album. The show is 90 minutes in total runtime with no intermission.",
+        "source_url": "https://en.wikipedia.org/wiki/Swept_Away_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
     "the-donkey-show": {
       "slug": "the-donkey-show",
       "title": "The Donkey Show",
@@ -645,31 +652,6 @@
       "summary": {
         "text": "Thespis, or The Gods Grown Old, is an operatic extravaganza that was the first collaboration between dramatist W. S. Gilbert and composer Arthur Sullivan.  No musical score of Thespis was ever published, and most of the music has been lost. Gilbert and Sullivan went on to become the most famous and successful artistic partnership in Victorian England, creating a string of enduring comic opera hits, including H.M.S. Pinafore, The Pirates of Penzance and The Mikado.\nThespis premièred in London at the Gaiety Theatre on 26 December 1871. Like many productions at that theatre, it was written in a broad, burlesque style, considerably different from Gilbert and Sullivan's later works. It was a success, for a Christmas entertainment of the time, and closed on 8 March 1872, after a run of 63 performances. It was advertised as \"An entirely original Grotesque Opera in Two Acts\".\nThe story follows an acting troupe headed by Thespis, the legendary Greek father of the drama, who temporarily trade places with the gods on Mount Olympus, who have grown elderly and ignored. The actors turn out to be comically inept rulers. Having seen the ensuing mayhem down below, the angry gods return, sending the actors back to Earth as \"eminent tragedians, whom no one ever goes to see\". Gilbert would return to this theme twenty-five years later in his last opera with Sullivan, The Grand Duke, in which a theatre company temporarily replaces the ruler of a small country and decides to \"revive the classic memories of Athens at its best\".\nSeasonal works like Thespis were not normally expected to endure, and apart from a benefit performance shortly after the original staging, Thespis was not performed again during its creators' lifetimes.  A renewed interest in the piece began in the 1950s, and numerous productions have been performed since, either with music taken from Sullivan's other works, or with original music.",
         "source_url": "https://en.wikipedia.org/wiki/Thespis_(opera)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "tickets-please": {
-      "slug": "tickets-please",
-      "title": "Tickets, Please!",
-      "qid": "Q7800677",
-      "enwiki": "Tickets, Please!",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/8712",
-        "wikipedia": "https://en.wikipedia.org/wiki/Tickets%2C_Please!",
-        "wikidata": "https://www.wikidata.org/wiki/Q7800677"
-      },
-      "summary": {
-        "text": "Tickets, Please! is a musical revue.  It contains sketches by Sketches by Harry Herrmann, Edmund Rice, Jack Roche and Ted Luce, with music and lyrics by Lyn Duddy, Joan Edwards, Mel Tolkin, Lucille Kallen and Clay Warnick.  Incidental music is by Phil Ingalls and Harold Hastings.\nIt first played on Broadway at the Coronet Theatre from April 27, 1950 to November 4, 1950.  It then moved to the Mark Hellinger Theatre for a further three weeks, closing on November 27, 1950, for a total of 245 performances.  The production was directed by Mervyn Nelson and choreographed by Joan Mann.  It starred Grace Hartman and Paul Hartman and featured Jack Albertson, Roger Price and Tommy Wonder.\t It is also notable as the first Broadway credit of Larry Kert and Hal Prince (assistant stage manager).  Time magazine wrote that the piece \"is that always attractive idea, an intimate revue. Its stars are those always entertaining zanies, the Hartmans, who are in excellent form. The pity is that the rest of the show constitutes a sort of conspiracy against them.\"",
-        "source_url": "https://en.wikipedia.org/wiki/Tickets%2C_Please!",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

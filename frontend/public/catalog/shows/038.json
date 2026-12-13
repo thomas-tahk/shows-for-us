@@ -43,47 +43,6 @@
         "modified": false
       }
     },
-    "a-spoonful-of-sherman": {
-      "slug": "a-spoonful-of-sherman",
-      "title": "A Spoonful of Sherman",
-      "qid": "Q17509198",
-      "enwiki": "A Spoonful of Sherman",
-      "composers": [
-        {
-          "name": "Al Sherman",
-          "qid": "Q1260972",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/83536"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Al Sherman",
-          "qid": "Q1260972",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/83536"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Robert J. Sherman",
-          "qid": "Q21062391"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/A_Spoonful_of_Sherman",
-        "wikidata": "https://www.wikidata.org/wiki/Q17509198"
-      },
-      "summary": {
-        "text": "A Spoonful of Sherman is a musical revue written and emceed by Robert J. Sherman which premiered on January 6, 2014 at the St. James Theatre in London. \nThe cast consisted of four rising West End theatre stars including Charlotte Wakefield, Emma Williams, Stuart Matthew Price and Greg Castiglioni.  Musical Direction was provided by Colin Billing and the show was directed by Stewart Nicholls. Lighting was designed by the show's Stage Manager Andrew Holton. In the 2017 version of the show, focus of the show's narrative shifted to both Sherman Brothers' lives as well as to the life of their father, Al Sherman.",
-        "source_url": "https://en.wikipedia.org/wiki/A_Spoonful_of_Sherman",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "bandanna-land": {
       "slug": "bandanna-land",
       "title": "Bandanna Land",
@@ -291,30 +250,6 @@
       "summary": {
         "text": "King of Cadonia is an English musical in two acts with a book by Frederick Lonsdale, lyrics by Adrian Ross and Arthur Wimperis and music by Sidney Jones and Frederick Rosse. It opened at the Prince of Wales Theatre in London on 3 September 1908, produced by Frank Curzon, and ran for 333 performances. It starred Isabel Jay, Huntley Wright, and Bertram Wallis. There was a brief Broadway production in 1910 with additional music by Jerome Kern at the Fifth Avenue Theatre and directed by Joseph W. Herbert.\nThis was Lonsdale's first success.  Famous songs included \"The Wind of Love\", \"The Portrait\" and \"Disguises\".",
         "source_url": "https://en.wikipedia.org/wiki/King_of_Cadonia",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "l-angelica": {
-      "slug": "l-angelica",
-      "title": "L'Angelica",
-      "qid": "Q85775252",
-      "enwiki": "L'Angelica (Carvalho)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/L'Angelica_(Carvalho)",
-        "wikidata": "https://www.wikidata.org/wiki/Q85775252"
-      },
-      "summary": {
-        "text": "L'Angelica is a serenata by João de Sousa Carvalho to a libretto by Metastasio previously set by other composers. The plot concerns how Angelica thwarts the noble Orlando and elopes with Medoro. The 1720 serenata Angelica e Medoro by Nicola Porpora is a setting of the same libretto.",
-        "source_url": "https://en.wikipedia.org/wiki/L'Angelica_(Carvalho)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

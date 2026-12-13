@@ -79,29 +79,6 @@
         }
       ]
     },
-    "Q2960096": {
-      "qid": "Q2960096",
-      "name": "Charles Redland",
-      "enwiki": "Charles Redland",
-      "description": "Swedish composer and musician",
-      "image": {
-        "commons_file": "CharlesRedland1939.jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/CharlesRedland1939.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "author": "unknown",
-        "license_url": null,
-        "source_url": "https://commons.wikimedia.org/wiki/File:CharlesRedland1939.jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q2960096",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Redland",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "dance-in-the-smoke",
-          "role": "composer"
-        }
-      ]
-    },
     "Q3105229": {
       "qid": "Q3105229",
       "name": "William Anthony McGuire",
