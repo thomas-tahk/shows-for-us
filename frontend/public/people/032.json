@@ -192,33 +192,6 @@
         }
       ]
     },
-    "Q318475": {
-      "qid": "Q318475",
-      "name": "Randy Newman",
-      "enwiki": "Randy Newman",
-      "description": "American singer-songwriter and pianist",
-      "image": {
-        "commons_file": "Randy Newman HWOF Aug 2012 (levels adjusted).jpg",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Randy_Newman_HWOF_Aug_2012_%28levels_adjusted%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 3.0",
-        "author": "Angela George",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Randy_Newman_HWOF_Aug_2012_(levels_adjusted).jpg"
-      },
-      "wikidata_url": "https://www.wikidata.org/wiki/Q318475",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Randy_Newman",
-      "has_entity": true,
-      "credits": [
-        {
-          "slug": "on-the-record",
-          "role": "composer"
-        },
-        {
-          "slug": "on-the-record",
-          "role": "lyricist"
-        }
-      ]
-    },
     "Q3441242": {
       "qid": "Q3441242",
       "name": "Romney Brent",

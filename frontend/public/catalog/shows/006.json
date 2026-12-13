@@ -201,36 +201,6 @@
         "modified": false
       }
     },
-    "london-calling": {
-      "slug": "london-calling",
-      "title": "London Calling!",
-      "qid": "Q6670191",
-      "enwiki": "London Calling! (musical)",
-      "composers": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/London_Calling!_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q6670191"
-      },
-      "summary": {
-        "text": "London Calling! was a musical revue, produced by André Charlot with music and lyrics by Noël Coward, which opened at the Duke of York's Theatre, London on 4 September 1923. It was Noël Coward's first publicly produced musical work. The song \"Parisian Pierrot\", sung by Gertrude Lawrence, was his first big hit and became one of his signature tunes.",
-        "source_url": "https://en.wikipedia.org/wiki/London_Calling!_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "me-and-my-dick": {
       "slug": "me-and-my-dick",
       "title": "Me and My Dick",

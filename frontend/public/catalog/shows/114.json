@@ -192,45 +192,6 @@
         "modified": false
       }
     },
-    "giant-green-lizard-the-musical": {
-      "slug": "giant-green-lizard-the-musical",
-      "title": "Giant Green Lizard! The Musical",
-      "qid": "Q5558372",
-      "enwiki": "Giant Green Lizard! The Musical",
-      "composers": [
-        {
-          "name": "Jeremy Gable",
-          "qid": "Q16221741"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Jeremy Gable",
-          "qid": "Q16221741"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Jeremy Gable",
-          "qid": "Q16221741"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Giant_Green_Lizard!_The_Musical",
-        "wikidata": "https://www.wikidata.org/wiki/Q5558372"
-      },
-      "summary": {
-        "text": "Jeremy Joseph Gable (born May 10, 1982) is an American playwright and game designer living in Philadelphia.",
-        "source_url": "https://en.wikipedia.org/wiki/Giant_Green_Lizard!_The_Musical",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "giuditta": {
       "slug": "giuditta",
       "title": "Giuditta",
