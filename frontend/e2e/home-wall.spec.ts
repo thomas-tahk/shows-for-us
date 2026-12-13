@@ -44,6 +44,18 @@ for (const width of [390, 1280]) {
       await page.screenshot({ path: test.info().outputPath(`home-marquee-${width}.png`), fullPage: true })
     })
 
+    test('poster badge: only shows with dates', async ({ page }) => {
+      await page.route('**/api/events?slugs=*', r =>
+        r.fulfill({ json: { events: [ev('hamilton', 'b', '2026-12-21')], failed: [] } }),
+      )
+      await page.goto('/')
+      const wall = page.getByRole('region', { name: 'Featured shows' })
+      await expect(wall.locator('[data-badge="playing-now"]')).toHaveCount(1)
+      await expect(wall.getByRole('link', { name: 'Hamilton, playing now' }).getByText('Playing now')).toBeVisible()
+      await expect(wall.getByRole('link', { name: 'Les Misérables', exact: true })).toBeVisible()
+      await page.screenshot({ path: test.info().outputPath(`home-badge-${width}.png`) })
+    })
+
     test('no marquee when empty', async ({ page }) => {
       await page.route('**/api/events?slugs=*', r => r.fulfill({ json: { events: [], failed: [] } }))
       await page.goto('/')

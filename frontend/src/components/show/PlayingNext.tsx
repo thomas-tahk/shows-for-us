@@ -37,7 +37,7 @@ function runDates(run: Run): string {
 }
 
 const itemClass =
-  'flex flex-col items-start gap-3 rounded-lg border border-neutral-700 p-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between'
+  'flex flex-col items-start gap-3 rounded-lg border border-neutral-700 bg-neutral-950 p-4 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between'
 
 export default function PlayingNext({ state, events, runs: allRuns, officialUrl, title, today }: Props) {
   const showEvents = state === 'ok' && events.length > 0
@@ -51,7 +51,8 @@ export default function PlayingNext({ state, events, runs: allRuns, officialUrl,
           ? 'No upcoming dates found on Ticketmaster.'
           : `${events.length} upcoming ${events.length === 1 ? 'date' : 'dates'} from Ticketmaster.`
   return (
-    <Section id="playing-next-h" title="Playing next">
+    <div id="tickets" tabIndex={-1} className="scroll-mt-4 rounded-xl outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-400">
+    <Section id="playing-next-h" title="Playing next" className="border-amber-400! shadow-[0_0_0_1px_var(--color-amber-400),0_8px_30px_-12px_var(--color-amber-400)]">
       <p role="status" className={showEvents ? 'sr-only' : 'text-neutral-200'}>{status}</p>
 
       {showEvents && (
@@ -62,8 +63,8 @@ export default function PlayingNext({ state, events, runs: allRuns, officialUrl,
               return (
                 <li key={e.id} className={itemClass}>
                   <div className="min-w-0">
-                    <p className="font-semibold text-white">{when}</p>
-                    <p className="text-sm text-neutral-300 break-words">{place(e.venue, e.city, e.state)}</p>
+                    <p className="font-heading text-lg font-bold text-white">{when}</p>
+                    <p className="text-base text-neutral-200 break-words">{place(e.venue, e.city, e.state)}</p>
                   </div>
                   <OutLink href={e.url} label="Tickets" detail={`for ${when}${e.venue ? ` at ${e.venue}` : ''}`} />
                 </li>
@@ -104,5 +105,6 @@ export default function PlayingNext({ state, events, runs: allRuns, officialUrl,
         )}
       </p>
     </Section>
+    </div>
   )
 }
