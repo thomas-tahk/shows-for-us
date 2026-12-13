@@ -1,10 +1,9 @@
 # Chief state
-Vision: docs/chief/vision.md (M3 picks + #23 answers recorded on branch fix-phantom-wiki-title / PR #25)
-Plan: docs/chief/plan-M3.md (+ .html; page https://thomas-tahk.github.io/mockups/shows-for-us/m3-plan/)
-Phase: Plan — M3 (branch m3-look-people, draft PR #26)
-Next action: on his approval, create the 18 GitHub issues from plan-M3.md, then Build per build.md (start 1, 2, 4, 8a, 9, 15)
-Waiting on him: PR #26 approval; merge PR #25 (refresh fix + vision updates)
-Mockup: https://thomas-tahk.github.io/mockups/shows-for-us/23/combined.html
-Data: weekly "Refresh data" Action failing since 11-23 until #25 merges; PR #22 stale refresh, close after
-Cloud limits seen: no Wikidata/Wikipedia/Commons/IBDB/Ticketmaster access; Vercel preview behind login; Actions can fetch → curator issues run on Mac
-Updated: 2026-12-12
+Vision: docs/chief/vision.md
+Plan: docs/chief/plan-M3.md (approved 2026-12-13 with changes: emerald & brass, tickets prominent #46, 3 story options in #33)
+Phase: Build — M3 (branch m3-look-people, PR #26)
+Merged: #27 verify, #28 delete backend/shared, #29 look, #30 schema v2, #31 hero, #44 events API, #46 tickets, #47 Home
+Next action: Mac-only data issues (#49 people pull, #50 cast, #64 filter set, #32 hero photos) -> then #53, #52, #55, #33 (3 story options), #56-62 curation, #65-66, #67 gate
+Waiting on him: needs-you issue "run M3 data pulls at the Mac"
+Cloud limits seen: no Wikidata/Wikipedia/Commons/Ticketmaster; github.io blocked; Impeccable npx denied for workers (judge ran it: clean)
+Updated: 2026-12-13
