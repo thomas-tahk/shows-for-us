@@ -1,9 +1,7 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: the-outsiders
 title: "The Outsiders"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Adam Rapp"
     role: "book"
@@ -19,13 +17,15 @@ creators:
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
 history:
   - chapter: "The story"
-    text: "The musical is based on S. E. Hinton's 1967 novel about two rival groups of teenagers in 1960s Oklahoma, the working-class Greasers and the wealthy Socs."
+    text: "S. E. Hinton's novel, first published in 1967, and the 1983 Francis Ford Coppola film are the sources. Set in 1960s Tulsa, Oklahoma, it follows a gang of poor teenagers and a rival, richer one. Adam Rapp and Justin Levine wrote the book, and Levine joined the folk duo Jamestown Revival (Jonathan Clay and Zach Chance) on the songs."
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
   - chapter: "Premiere and transfers"
-    text: "It premiered at La Jolla Playhouse in California in 2023 and opened on Broadway at the Bernard B. Jacobs Theatre in April 2024. A national tour followed."
+    dates: "2023"
+    text: "La Jolla Playhouse in San Diego staged the first production, beginning 19 February 2023 and closing on 9 April after one extension. Danya Taymor directed the Broadway version, with previews from 16 March 2024 and an opening on 11 April at the Bernard B. Jacobs Theatre. A North American tour began in Tulsa on 17 September 2025."
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
   - chapter: "Awards"
-    text: "It won the Tony Award for Best Musical in 2024."
+    dates: "2024"
+    text: "The 77th Tony Awards in 2024 gave the show Best Musical among 12 nominations and four wins. The others were Best Direction of a Musical for Taymor, lighting design and sound design."
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
 original_cast:
   - person: "Brody Grant"
@@ -45,7 +45,8 @@ productions:
     chapter: "Premiere and transfers"
     venue: "La Jolla Playhouse"
     city: "San Diego"
-    opened: "2023"
+    opened: "2023-02-19"
+    closed: "2023-04-09"
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
   - name: "Broadway"
     chapter: "Premiere and transfers"
@@ -57,6 +58,9 @@ awards:
   - name: "Tony Award for Best Musical"
     year: 2024
     source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
+  - name: "Tony Award for Best Direction of a Musical"
+    year: 2024
+    source: https://en.wikipedia.org/wiki/The_Outsiders_(musical)
 # Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
-# Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
+# No official site is recorded for this show (no P856 link in data/shows.json), so no run is entered.
 runs: []

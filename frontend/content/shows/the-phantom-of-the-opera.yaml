@@ -1,12 +1,10 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: the-phantom-of-the-opera
 title: "The Phantom of the Opera"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Andrew Lloyd Webber"
-    role: "music"
+    role: "music and co-book"
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
   - name: "Charles Hart"
     role: "lyrics"
@@ -19,13 +17,15 @@ creators:
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
 history:
   - chapter: "The story"
-    text: "Andrew Lloyd Webber turned Gaston Leroux's early-20th-century French novel into a gothic romance: a masked composer lurks beneath the Paris Opera and fixes his obsession on the young singer Christine."
+    text: "Gaston Leroux's 1910 novel supplies the plot: a disfigured, masked genius haunts the Paris Opera House and becomes fixated on the young soprano Christine Daa\u00e9. The main action is set in 1881, wrapped in a 1919 auction scene. Lloyd Webber and Stilgoe shaped the book, with lyrics by Charles Hart and Stilgoe."
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
   - chapter: "Premiere and transfers"
-    text: "It opened in the West End at Her Majesty's Theatre in October 1986 and on Broadway at the Majestic Theatre in January 1988. The Broadway production became the longest-running show in that city's history before closing in April 2023."
+    dates: "1986-10"
+    text: "London came first: previews at Her Majesty's Theatre from 27 September 1986 and an opening on 9 October. Broadway followed at the Majestic Theatre, with previews on 9 January 1988 and the opening on 26 January. The New York run ended on 16 April 2023 after 35 years, and the article calls it the longest-running show in Broadway history. In London, performances paused on 16 March 2020 because of COVID-19, and a revised staging reopened in July 2021."
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
   - chapter: "Awards"
-    text: "The Broadway production won the Tony Award for Best Musical in 1988."
+    dates: "1988"
+    text: "The London production won the Olivier Award for Best New Musical. On Broadway in 1988 it won seven Tonys from ten nominations, among them Best Musical, Best Actor in a Musical for Michael Crawford and Best Direction for Prince."
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
 original_cast:
   - person: "Michael Crawford"
@@ -46,6 +46,7 @@ productions:
     venue: "Her Majesty's Theatre"
     city: "London"
     opened: "1986-10-09"
+    note: "Now called His Majesty's Theatre"
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
   - name: "Broadway"
     chapter: "Premiere and transfers"
@@ -58,9 +59,14 @@ awards:
   - name: "Tony Award for Best Musical"
     year: 1988
     source: https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)
-# Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
-# Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
-runs: []
+# Checked 2026-12-13: phantomoftheopera.com lists London, a North American tour, a Shanghai tour, Seoul and Nagoya; only London gives a ticket link and no dates.
+runs:
+  - name: "West End"
+    venue: "His Majesty's Theatre"
+    city: "London"
+    ticket_url: https://ticketing.lwtheatres.co.uk/event/121/
+    source: https://www.phantomoftheopera.com/
+    checked: "2026-12-13"
 tickets:
-  official_url: https://www.thephantomoftheopera.com
-  source: https://www.thephantomoftheopera.com
+  official_url: https://www.phantomoftheopera.com/
+  source: https://www.phantomoftheopera.com/

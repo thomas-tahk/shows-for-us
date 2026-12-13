@@ -1,9 +1,7 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: the-lion-king
 title: "The Lion King"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Elton John"
     role: "music"
@@ -22,13 +20,15 @@ creators:
     source: https://en.wikipedia.org/wiki/The_Lion_King_(musical)
 history:
   - chapter: "The story"
-    text: "The stage show adapts Disney's 1994 animated film. Director Julie Taymor became known for its approach to staging, using elaborate puppetry and masks worn by performers rather than costumes that hide them."
+    text: "Disney turned its 1994 animated film into a stage show with a book by Roger Allers and Irene Mecchi. Julie Taymor's staging keeps the performers in view: actors in animal costumes or behind mechanical headpieces, plus oversized hollow puppets she designed with Michael Curry. Elton John and Tim Rice's film songs are joined by extra music from several other writers, among them Tsidii Le Loka, who played Rafiki."
     source: https://en.wikipedia.org/wiki/The_Lion_King_(musical)
   - chapter: "Premiere and transfers"
-    text: "After a tryout in Minneapolis in 1997, it opened on Broadway at the New Amsterdam Theatre in November 1997. It later moved to the Minskoff Theatre, and a West End production opened at the Lyceum Theatre in 1999. Companies have toured and settled in many countries since."
+    dates: "1997-07"
+    text: "The production first played the Orpheum Theatre in Minneapolis from 8 July 1997. Broadway previews started on 15 October at the New Amsterdam Theatre and the official opening was 13 November. In June 2006 it relocated to the Minskoff Theatre to free the New Amsterdam for Mary Poppins. London's Lyceum Theatre opened its own production on 19 October 1999."
     source: https://en.wikipedia.org/wiki/The_Lion_King_(musical)
   - chapter: "Awards"
-    text: "It won the Tony Award for Best Musical in 1998."
+    dates: "1998"
+    text: "At the 52nd Tony Awards in 1998 the show took Best Musical, with wins for Taymor in direction and costume design as well as for choreography and lighting. Its Broadway box-office total later passed $2 billion, the highest of any Broadway production."
     source: https://en.wikipedia.org/wiki/The_Lion_King_(musical)
 original_cast:
   - person: "Jason Raize"
@@ -52,25 +52,34 @@ original_cast:
     production: "Broadway 1997"
     source: https://en.wikipedia.org/wiki/The_Lion_King_(musical)
 productions:
+  - name: "Minneapolis tryout"
+    chapter: "Premiere and transfers"
+    venue: "Orpheum Theatre"
+    city: "Minneapolis"
+    opened: "1997-07-08"
+    source: https://en.wikipedia.org/wiki/The_Lion_King_(musical)
   - name: "Broadway"
     chapter: "Premiere and transfers"
     venue: "New Amsterdam Theatre"
     city: "New York"
     opened: "1997-11-13"
-    note: "Later moved to the Minskoff Theatre"
+    note: "Moved to the Minskoff Theatre in June 2006"
     source: https://en.wikipedia.org/wiki/The_Lion_King_(musical)
   - name: "West End"
     chapter: "Premiere and transfers"
     venue: "Lyceum Theatre"
     city: "London"
-    opened: "1999-10"
+    opened: "1999-10-19"
     source: https://en.wikipedia.org/wiki/The_Lion_King_(musical)
 awards:
   - name: "Tony Award for Best Musical"
     year: 1998
     source: https://en.wikipedia.org/wiki/The_Lion_King_(musical)
+  - name: "Tony Award for Best Direction of a Musical"
+    year: 1998
+    source: https://en.wikipedia.org/wiki/The_Lion_King_(musical)
 # Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
-# Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
+# Checked 2026-12-13: lionking.com answers bots with 403 (BOT_BLOCKED_HOSTS), so its run listings could not be read; no run is entered.
 runs: []
 tickets:
   official_url: https://www.lionking.com
