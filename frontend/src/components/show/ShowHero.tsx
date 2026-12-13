@@ -1,5 +1,6 @@
 import { useState, type MouseEvent, type ReactNode } from 'react'
 import type { ShowImage as Img } from '../../data/show'
+import { displayAuthor } from '../../data/photoAuthor'
 import ShowImage from './ShowImage'
 import { useParallax } from './useParallax'
 
@@ -15,7 +16,7 @@ function Credit({ image }: { image: Img }) {
   const link = 'text-[var(--hero-brass)] underline'
   return (
     <p className="mt-6 text-xs text-[var(--hero-ink-soft)] break-words">
-      Image by {image.author} (<a className={link} href={image.source_url}>source</a>),{' '}
+      Image by {displayAuthor(image.author)} (<a className={link} href={image.source_url}>source</a>),{' '}
       {image.license_url ? <a className={link} href={image.license_url}>{image.license}</a> : image.license}
     </p>
   )
