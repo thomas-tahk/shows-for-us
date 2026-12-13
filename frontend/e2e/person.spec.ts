@@ -16,7 +16,7 @@ for (const width of [390, 1280]) {
     await expect(page).toHaveURL(/\/person\/Q1646482\/lin-manuel-miranda$/)
     await expect(page.getByRole('heading', { level: 1, name: 'Lin-Manuel Miranda', exact: true })).toBeVisible()
     await expect(page.getByText('Composer · Lyricist · Librettist · Performer')).toBeVisible()
-    await expect(page.getByAltText('Photo of Lin-Manuel Miranda')).toHaveAttribute('src', /\/thumb\/.*\/400px-/)
+    await expect(page.getByAltText('Photo of Lin-Manuel Miranda')).toHaveAttribute('src', /\/thumb\/.*\/500px-/)
     await expect(page.getByText(/Photo by Gage Skidmore/)).toBeVisible()
     await expect(page.getByRole('link', { name: 'Hamilton', exact: true })).toHaveAttribute('href', '/show/hamilton')
     await expect(page.getByText('Composer, lyricist, librettist · played Alexander Hamilton')).toBeVisible()

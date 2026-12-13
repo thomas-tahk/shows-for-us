@@ -113,7 +113,7 @@ for (const width of [390, 1280]) {
 test('Hamilton cast: a resolved actor with a Commons photo gets a thumbnail and credit; others show initials', async ({ page }) => {
   await page.goto('/show/hamilton')
   const miranda = page.getByTestId('cast-row').filter({ hasText: 'Lin-Manuel Miranda' })
-  await expect(miranda.locator('img')).toHaveAttribute('src', /\/commons\/thumb\/.+\/112px-/)
+  await expect(miranda.locator('img')).toHaveAttribute('src', /\/commons\/thumb\/.+\/120px-/)
   const diggs = page.getByTestId('cast-row').filter({ hasText: 'Daveed Diggs' })
   await expect(diggs.locator('img')).toHaveCount(0)
   await expect(diggs).toContainText('DD')

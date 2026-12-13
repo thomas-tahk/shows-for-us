@@ -12,10 +12,12 @@ describe('initialsOf', () => {
 describe('thumbUrl', () => {
   it('builds the standard /thumb/ path and drops the query', () =>
     expect(thumbUrl('https://upload.wikimedia.org/wikipedia/commons/a/a7/Foo_%28x%29.jpg?utm_source=c')).toBe(
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Foo_%28x%29.jpg/112px-Foo_%28x%29.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Foo_%28x%29.jpg/120px-Foo_%28x%29.jpg',
     ))
-  it('renders svg as png at the asked width', () =>
-    expect(thumbUrl('https://upload.wikimedia.org/wikipedia/commons/a/a7/F.svg', 400)).toMatch(/\/400px-F\.svg\.png$/))
+  it('renders svg as png', () =>
+    expect(thumbUrl('https://upload.wikimedia.org/wikipedia/commons/a/a7/F.svg', 400)).toMatch(/\/500px-F\.svg\.png$/))
+  it('snaps every width up to a size Wikimedia serves (others 400)', () =>
+    expect([112, 120, 160, 251, 2000].map(w => /\/(\d+)px-/.exec(thumbUrl('https://upload.wikimedia.org/wikipedia/commons/a/a7/F.jpg', w))?.[1])).toEqual(['120', '120', '250', '330', '1920']))
   it('leaves other URLs alone', () => expect(thumbUrl('https://example.com/a.jpg')).toBe('https://example.com/a.jpg'))
 })
 
