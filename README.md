@@ -20,8 +20,6 @@ A full-stack web application for tracking traveling musical performances and cas
 ```
 shows-for-us/
 ├── frontend/     # React application
-├── backend/      # Node.js API server
-├── shared/       # Shared TypeScript types
 └── docs/         # Project documentation
 ```
 
@@ -33,4 +31,3 @@ shows-for-us/
 
 ## Development
 - Frontend: `npm run dev` (from frontend/)
-- Backend: `npm run dev` (from backend/)
