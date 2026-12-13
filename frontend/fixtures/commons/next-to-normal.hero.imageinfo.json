@@ -9,6 +9,20 @@
         "imagerepository": "local",
         "imageinfo": [
           {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Next_to_Normal_Habima_five.jpg/1920px-Next_to_Normal_Habima_five.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1920,
+            "thumbheight": 1280,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/7/77/Next_to_Normal_Habima_five.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Next_to_Normal_Habima_five.jpg/1920px-Next_to_Normal_Habima_five.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1920,
+              "height": 1280,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/7/77/Next_to_Normal_Habima_five.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
             "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Next_to_Normal_Habima_five.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
             "descriptionurl": "https://commons.wikimedia.org/wiki/File:Next_to_Normal_Habima_five.jpg",
             "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/20720075",

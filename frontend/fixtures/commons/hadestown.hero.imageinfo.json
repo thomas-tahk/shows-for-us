@@ -9,6 +9,16 @@
         "imagerepository": "local",
         "imageinfo": [
           {
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Broadway%E2%80%99s%2C_Soara-Joye_Ross_as_Persephone_in_Hadestown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1920,
+            "thumbheight": 1082,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Broadway%E2%80%99s%2C_Soara-Joye_Ross_as_Persephone_in_Hadestown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1920,
+              "height": 1082
+            },
             "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Broadway%E2%80%99s%2C_Soara-Joye_Ross_as_Persephone_in_Hadestown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
             "descriptionurl": "https://commons.wikimedia.org/wiki/File:Broadway%E2%80%99s,_Soara-Joye_Ross_as_Persephone_in_Hadestown.jpg",
             "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/166762132",

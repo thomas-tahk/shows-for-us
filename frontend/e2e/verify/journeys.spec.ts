@@ -1,18 +1,20 @@
-import { mkdirSync } from 'node:fs'
+import { mkdirSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Page } from '@playwright/test'
 import { test, expect } from '@playwright/test'
+import { load } from 'js-yaml'
 import { IMAGE_STUB } from '../catalogFixture'
 
 // Named journeys against the REAL public/ catalogue and data/ (no catalogue fixture).
-// Only upload.wikimedia.org is stubbed, so runs need no internet.
+// Commons image hosts are stubbed, so runs need no internet. VERIFY_REAL_IMAGES=1 lets the real images
+// through in the hero photo journey only (to look at them); CI never sets it.
 // Screenshots: frontend/verify-screenshots/<journey>-<project>.png
 const SHOTS = join(import.meta.dirname, '..', '..', 'verify-screenshots')
 
 test.beforeEach(async ({ page }) => {
-  await page.route('https://upload.wikimedia.org/**', route =>
-    route.fulfill(IMAGE_STUB),
-  )
+  for (const host of ['upload', 'thumb']) {
+    await page.route(`https://${host}.wikimedia.org/**`, route => route.fulfill(IMAGE_STUB))
+  }
 })
 
 async function shoot(page: Page, journey: string) {
@@ -55,16 +57,26 @@ test('journey: theme toggle sticks across reload', async ({ page }) => {
   await shoot(page, 'theme-light')
 })
 
-// Hamilton keeps its pulled photo; the other three carry a curated `hero_file`. This journey lets the real
-// Commons images through (needs internet to look right); the assertions only read the DOM, so offline still passes.
-for (const slug of ['hamilton', 'les-miserables', 'rent', 'kinky-boots']) {
+// Every show with a curated `hero_file` must serve that file (not the pulled Wikidata image), plus Hamilton,
+// which deliberately keeps its pulled photo. js-yaml's types are not in the e2e tsconfig, hence the casts.
+const CONTENT = join(import.meta.dirname, '..', '..', 'content', 'shows')
+const curated = readdirSync(CONTENT)
+  .filter(f => f.endsWith('.yaml'))
+  .map(f => load(readFileSync(join(CONTENT, f), 'utf8')) as { slug: string; hero_file?: string })
+  .filter(y => y.hero_file)
+const heroShows = [{ slug: 'hamilton', hero_file: undefined as string | undefined }, ...curated]
+const realImages = process.env.VERIFY_REAL_IMAGES === '1'
+
+for (const { slug, hero_file } of heroShows) {
   test(`journey: show hero photo (${slug})`, async ({ page }) => {
-    await page.unroute('https://upload.wikimedia.org/**')
+    if (realImages) for (const host of ['upload', 'thumb']) await page.unroute(`https://${host}.wikimedia.org/**`)
     await page.goto(`/show/${slug}`)
     const hero = page.locator('header[data-hero]').first()
-    await expect(hero.locator('img')).toHaveAttribute('src', /^https:\/\/upload\.wikimedia\.org\//)
+    const src = await hero.locator('img').getAttribute('src')
+    expect(src).toMatch(/^https:\/\/(upload|thumb)\.wikimedia\.org\//)
+    if (hero_file) expect(decodeURIComponent(src ?? '').replace(/_/g, ' ')).toContain(hero_file)
     await expect(hero.getByRole('link', { name: 'source' })).toHaveAttribute('href', /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/)
-    await page.waitForFunction(`[...document.images].every(i => i.complete)`, undefined, { timeout: 15_000 }).catch(() => {})
+    if (realImages) await page.waitForFunction(`[...document.images].every(i => i.complete)`, undefined, { timeout: 15_000 }).catch(() => {})
     await expectNoHScroll(page)
     await shoot(page, `hero-${slug}`)
   })

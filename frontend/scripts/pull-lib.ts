@@ -175,6 +175,7 @@ export function stripHtml(s: string): string {
 interface ImageInfoPage {
   imageinfo?: {
     url: string
+    thumburl?: string
     descriptionurl: string
     extmetadata?: Record<string, { value: string } | undefined>
   }[]
@@ -187,7 +188,7 @@ export function parseImage(file: string, res: unknown): ShowImage | null {
   const meta = info.extmetadata ?? {}
   return {
     commons_file: file,
-    url: info.url,
+    url: info.thumburl ?? info.url,
     license: meta.LicenseShortName?.value ?? 'unknown',
     author: stripHtml(meta.Artist?.value ?? '') || 'unknown',
     license_url: meta.LicenseUrl?.value ?? null,
@@ -290,7 +291,7 @@ export async function pullShows(
       if (imageFile) {
         const file = imageFile
         const url =
-          'https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&formatversion=2&titles=' +
+          'https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=1920&format=json&formatversion=2&titles=' +
           encodeURIComponent(`File:${file}`)
         try {
           image = parseImage(

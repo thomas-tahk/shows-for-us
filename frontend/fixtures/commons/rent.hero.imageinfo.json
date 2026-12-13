@@ -9,6 +9,16 @@
         "imagerepository": "local",
         "imageinfo": [
           {
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/7/79/RENT_2015_%2821222113053%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1920,
+            "thumbheight": 1280,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/RENT_2015_%2821222113053%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1920,
+              "height": 1280
+            },
             "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/RENT_2015_%2821222113053%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
             "descriptionurl": "https://commons.wikimedia.org/wiki/File:RENT_2015_(21222113053).jpg",
             "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/63489376",

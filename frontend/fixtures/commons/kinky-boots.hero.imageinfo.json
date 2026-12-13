@@ -9,6 +9,20 @@
         "imagerepository": "local",
         "imageinfo": [
           {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Musical_Kinky_Boots_in_Operettenhaus%2C_Hamburg%2C_Germany_%28May_2018%29_-_02.jpg/1920px-Musical_Kinky_Boots_in_Operettenhaus%2C_Hamburg%2C_Germany_%28May_2018%29_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1920,
+            "thumbheight": 1175,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Musical_Kinky_Boots_in_Operettenhaus%2C_Hamburg%2C_Germany_%28May_2018%29_-_02.jpg/3840px-Musical_Kinky_Boots_in_Operettenhaus%2C_Hamburg%2C_Germany_%28May_2018%29_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Musical_Kinky_Boots_in_Operettenhaus%2C_Hamburg%2C_Germany_%28May_2018%29_-_02.jpg/1920px-Musical_Kinky_Boots_in_Operettenhaus%2C_Hamburg%2C_Germany_%28May_2018%29_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1920,
+              "height": 1175,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Musical_Kinky_Boots_in_Operettenhaus%2C_Hamburg%2C_Germany_%28May_2018%29_-_02.jpg/3840px-Musical_Kinky_Boots_in_Operettenhaus%2C_Hamburg%2C_Germany_%28May_2018%29_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
             "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Musical_Kinky_Boots_in_Operettenhaus%2C_Hamburg%2C_Germany_%28May_2018%29_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
             "descriptionurl": "https://commons.wikimedia.org/wiki/File:Musical_Kinky_Boots_in_Operettenhaus,_Hamburg,_Germany_(May_2018)_-_02.jpg",
             "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/70375732",
