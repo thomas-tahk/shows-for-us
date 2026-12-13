@@ -1,0 +1,97 @@
+import { readFileSync, readdirSync } from 'node:fs'
+import { join } from 'node:path'
+import { load } from 'js-yaml'
+
+export interface SourceRef {
+  file: string
+  url: string
+  /** Text the page must contain: the person's name, or the show title. */
+  needle: string
+}
+
+const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' }
+
+function decodeEntities(s: string): string {
+  return s
+    .replace(/&#x([0-9a-f]+);/gi, (_, h: string) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d: string) => String.fromCodePoint(Number(d)))
+    .replace(/&([a-z]+);/gi, (m, n: string) => ENTITIES[n.toLowerCase()] ?? m)
+}
+
+/** Lowercase, drop diacritics and punctuation, collapse whitespace. */
+export function normalize(s: string): string {
+  return s
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim()
+}
+
+export function visibleText(html: string): string {
+  const body = html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]*>/g, ' ')
+  return decodeEntities(body)
+}
+
+export function pageContains(html: string, needle: string): boolean {
+  const n = normalize(needle)
+  return n !== '' && ` ${normalize(visibleText(html))} `.includes(` ${n} `)
+}
+
+const urlsIn = (v: unknown): string[] => {
+  if (Array.isArray(v)) return v.flatMap(urlsIn)
+  if (typeof v !== 'object' || v === null) return []
+  return Object.entries(v).flatMap(([k, x]) => (k === 'source' && typeof x === 'string' ? [x] : urlsIn(x)))
+}
+
+export function showSources(dir: string): SourceRef[] {
+  return readdirSync(dir)
+    .filter((f) => f.endsWith('.yaml'))
+    .flatMap((f) => {
+      const doc = load(readFileSync(join(dir, f), 'utf8')) as { title: string }
+      return urlsIn(doc).map((url) => ({ file: `shows/${f}`, url, needle: doc.title }))
+    })
+}
+
+export function personSources(dir: string, names: Record<string, string>): SourceRef[] {
+  return readdirSync(dir)
+    .filter((f) => f.endsWith('.yaml'))
+    .flatMap((f) => {
+      const qid = f.replace(/\.yaml$/, '')
+      const name = names[qid] ?? ''
+      return urlsIn(load(readFileSync(join(dir, f), 'utf8'))).map((url) => ({ file: `people/${f}`, url, needle: name }))
+    })
+}
+
+export interface PageResult {
+  status: number
+  body: string
+}
+export type PageFetcher = (url: string) => Promise<PageResult>
+
+export interface Verdict {
+  ref: SourceRef
+  ok: boolean
+  reason: string
+}
+
+/** One verdict per distinct (file, url): HTTP 200 after redirects, and the needle is in the page text. */
+export async function checkSources(refs: SourceRef[], fetchPage: PageFetcher): Promise<Verdict[]> {
+  const cache = new Map<string, PageResult | Error>()
+  const out: Verdict[] = []
+  const seen = new Set<string>()
+  for (const ref of refs) {
+    const key = `${ref.file}\n${ref.url}`
+    if (seen.has(key)) continue
+    seen.add(key)
+    if (!cache.has(ref.url)) {
+      cache.set(ref.url, await fetchPage(ref.url).catch((e: Error) => e))
+    }
+    const page = cache.get(ref.url)!
+    if (page instanceof Error) out.push({ ref, ok: false, reason: `fetch failed: ${page.message}` })
+    else if (page.status !== 200) out.push({ ref, ok: false, reason: `HTTP ${page.status}` })
+    else if (!pageContains(page.body, ref.needle)) out.push({ ref, ok: false, reason: `page lacks "${ref.needle}"` })
+    else out.push({ ref, ok: true, reason: 'ok' })
+  }
+  return out
+}

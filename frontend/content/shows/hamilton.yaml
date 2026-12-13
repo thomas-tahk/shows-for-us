@@ -1,22 +1,20 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: hamilton
 title: "Hamilton"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Lin-Manuel Miranda"
     role: "book, music and lyrics"
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
 history:
   - chapter: "The story"
-    text: "Miranda was inspired by Ron Chernow's biography of Alexander Hamilton. He set the Founding Fathers' story to hip-hop, R&B and pop numbers alongside classic show tunes, casting performers of colour as the historical figures."
+    text: "Miranda read Ron Chernow's 2004 biography of Alexander Hamilton on a holiday in 2008 and turned it into a stage show. The score leans heavily on hip-hop, with R&B, pop, soul and traditional-style show tunes, and the Founding Fathers and other historical figures are played by non-white actors."
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
   - chapter: "Premiere and transfers"
-    text: "It opened Off-Broadway at the Public Theater in early 2015 and moved to Broadway's Richard Rodgers Theatre that August. A West End production followed at the Victoria Palace Theatre in late 2017, and touring companies have since played in many cities."
+    text: "It opened Off-Broadway at the Public Theater in February 2015 and moved to Broadway's Richard Rodgers Theatre, opening on 6 August 2015. The West End production opened at the Victoria Palace Theatre on 21 December 2017. The first US national tour began in San Francisco in March 2017, and further tours and productions in other countries have followed."
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
   - chapter: "Awards"
-    text: "The show won the Pulitzer Prize for Drama and the Tony Award for Best Musical in 2016."
+    text: "The show won the Pulitzer Prize for Drama in 2016. At the 70th Tony Awards that year it earned a record 16 nominations and won 11, including Best Musical."
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
 original_cast:
   - person: "Lin-Manuel Miranda"
@@ -48,7 +46,7 @@ productions:
     chapter: "Premiere and transfers"
     venue: "The Public Theater"
     city: "New York"
-    opened: "2015"
+    opened: "2015-02-17"
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
   - name: "Broadway"
     chapter: "Premiere and transfers"
@@ -60,7 +58,7 @@ productions:
     chapter: "Premiere and transfers"
     venue: "Victoria Palace Theatre"
     city: "London"
-    opened: "2017-12"
+    opened: "2017-12-21"
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
 awards:
   - name: "Pulitzer Prize for Drama"
@@ -71,6 +69,7 @@ awards:
     source: https://en.wikipedia.org/wiki/Hamilton_(musical)
 # Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
 # Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
+# Checked 2026-12-13: hamiltonmusical.com links New York, North American tour, London and Korea pages but shows no dates on its home page, so no run is entered.
 runs: []
 tickets:
   official_url: https://hamiltonmusical.com
