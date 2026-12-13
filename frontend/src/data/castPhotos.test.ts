@@ -1,0 +1,31 @@
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import { initialsOf, loadCastPhotos, thumbUrl } from './castPhotos'
+
+afterEach(() => vi.unstubAllGlobals())
+
+describe('initialsOf', () => {
+  it('uses first and last name', () => expect(initialsOf('Renée Elise Goldsberry')).toBe('RG'))
+  it('skips Jr.', () => expect(initialsOf('Leslie Odom Jr.')).toBe('LO'))
+  it('handles one name', () => expect(initialsOf('Cher')).toBe('C'))
+})
+
+describe('thumbUrl', () => {
+  it('builds the standard /thumb/ path and drops the query', () =>
+    expect(thumbUrl('https://upload.wikimedia.org/wikipedia/commons/a/a7/Foo_%28x%29.jpg?utm_source=c')).toBe(
+      'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Foo_%28x%29.jpg/112px-Foo_%28x%29.jpg',
+    ))
+  it('leaves other URLs alone', () => expect(thumbUrl('https://example.com/a.jpg')).toBe('https://example.com/a.jpg'))
+})
+
+describe('loadCastPhotos', () => {
+  it('returns {} when the fetch fails', async () => {
+    vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('offline')))
+    expect(await loadCastPhotos('hamilton', ['Daveed Diggs'])).toEqual({})
+  })
+  it('returns {} for a name with no resolved Q-id, without fetching', async () => {
+    const f = vi.fn()
+    vi.stubGlobal('fetch', f)
+    expect(await loadCastPhotos('hamilton', ['Nobody Atall'])).toEqual({})
+    expect(f).not.toHaveBeenCalled()
+  })
+})

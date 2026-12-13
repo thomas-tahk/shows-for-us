@@ -1,0 +1,55 @@
+// Headshots for the cast list. data/cast-qids.json maps show slug -> actor name -> Wikidata Q-id
+// (names in cast-unresolved.json are absent, so they get initials, never a namesake's photo).
+import castQids from '../../data/cast-qids.json'
+import { fetchPerson } from './person'
+import type { ShowImage } from './show'
+
+const QIDS = castQids as Record<string, Record<string, string>>
+
+export interface CastPhoto {
+  /** ~112px thumbnail for the 56px circle. */
+  thumbUrl: string
+  /** Credit line parts from Commons. */
+  author: string
+  license: string
+  licenseUrl: string | null
+  sourceUrl: string
+}
+
+export function initialsOf(name: string): string {
+  const words = name.split(/\s+/).filter(w => /^\p{L}/u.test(w) && !/^(jr|sr)\.?$/i.test(w))
+  const letters = [words[0], words.length > 1 ? words[words.length - 1] : undefined].filter(Boolean) as string[]
+  return letters.map(w => Array.from(w)[0].toUpperCase()).join('')
+}
+
+/** upload.wikimedia.org/wikipedia/commons/a/ab/F.jpg -> .../commons/thumb/a/ab/F.jpg/112px-F.jpg; anything else is kept as is. */
+export function thumbUrl(url: string, width = 112): string {
+  const m = /^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons)\/([0-9a-f]\/[0-9a-f]{2}\/([^/?]+))(?:\?.*)?$/.exec(url)
+  return m ? `${m[1]}/thumb/${m[2]}/${width}px-${m[3]}` : url
+}
+
+export const toCastPhoto = (image: ShowImage): CastPhoto => ({
+  thumbUrl: thumbUrl(image.url),
+  author: image.author,
+  license: image.license,
+  licenseUrl: image.license_url,
+  sourceUrl: image.source_url,
+})
+
+/** name -> photo for the cast of `slug` who have a resolved Q-id and a Commons image. Never rejects. */
+export async function loadCastPhotos(slug: string, names: string[], signal?: AbortSignal): Promise<Record<string, CastPhoto>> {
+  const out: Record<string, CastPhoto> = {}
+  await Promise.all(
+    names.map(async name => {
+      const qid = QIDS[slug]?.[name]
+      if (!qid) return
+      try {
+        const person = await fetchPerson(qid, signal)
+        if (person?.image) out[name] = toCastPhoto(person.image)
+      } catch {
+        // no photo: initials show
+      }
+    }),
+  )
+  return out
+}
