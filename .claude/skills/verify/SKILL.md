@@ -33,12 +33,13 @@ assertion does not mean it looks right.
 | Name | Steps | Asserts |
 |---|---|---|
 | open Hamilton | Home, type "hamilton", tap result, show page | H1, "Original cast", no horizontal scroll, no console errors; shots `home`, `open-hamilton` |
+| show hero photo (Hamilton, Les Mis, Rent, Kinky Boots) | `/show/<slug>` | hero `<img>` points at Commons, credit links to the Commons file page, no horizontal scroll; shots `hero-<slug>`. Lets real Commons images through (internet needed to see them) |
 | theme toggle | Tap "Light mode", reload | `data-theme=light` persists; shot `theme-light` |
 
 ## What is real, what is stubbed
 
 Real: built app, `public/catalog/`, `data/shows.json`, `content/shows/*.yaml`.
-Stubbed: `upload.wikimedia.org` images (1px PNG; no internet needed). `/api/events` (Ticketmaster) is not
+Stubbed: `upload.wikimedia.org` images (1px PNG; no internet needed), except in the show hero photo journey. `/api/events` (Ticketmaster) is not
 served by `vite preview`; Playing next falls back to its no-live-dates state (not asserted).
 
 ## Adding a journey

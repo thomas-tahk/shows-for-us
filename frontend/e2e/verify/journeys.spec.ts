@@ -54,3 +54,18 @@ test('journey: theme toggle sticks across reload', async ({ page }) => {
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
   await shoot(page, 'theme-light')
 })
+
+// Hamilton keeps its pulled photo; the other three carry a curated `hero_file`. This journey lets the real
+// Commons images through (needs internet to look right); the assertions only read the DOM, so offline still passes.
+for (const slug of ['hamilton', 'les-miserables', 'rent', 'kinky-boots']) {
+  test(`journey: show hero photo (${slug})`, async ({ page }) => {
+    await page.unroute('https://upload.wikimedia.org/**')
+    await page.goto(`/show/${slug}`)
+    const hero = page.locator('header[data-hero]').first()
+    await expect(hero.locator('img')).toHaveAttribute('src', /^https:\/\/upload\.wikimedia\.org\//)
+    await expect(hero.getByRole('link', { name: 'source' })).toHaveAttribute('href', /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/)
+    await page.waitForFunction(`[...document.images].every(i => i.complete)`, undefined, { timeout: 15_000 }).catch(() => {})
+    await expectNoHScroll(page)
+    await shoot(page, `hero-${slug}`)
+  })
+}
