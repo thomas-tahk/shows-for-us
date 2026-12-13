@@ -23,6 +23,7 @@ Unknown keys are rejected anywhere, so extra fields cannot slip in unsourced. Ev
 ## License rules
 
 - Write in your own words. Do not paste or lightly reword text from Wikipedia. Quoting Wikipedia is not allowed in write-ups: the schema has no fields for quoted text or its attribution, so history must be in our own words.
+- `npm run check:sources` enforces this: a sourced sentence or chapter fails if it shares a run of 7 or more words with its source page. Each proper name or title (for example "The Phantom of the Opera") counts as one word. Chosen from the real data: 7 catches the known copies of the Lion King and Dear Evan Hansen reviews; shorter runs flag ordinary phrasing.
 - IBDB, Playbill and BroadwayWorld (list in `src/data/bannedSources.ts`): never copy their text, cast lists or tables, and never use them as a `source`. They are linked only, through Wikidata IDs, by the pull script.
 - Sources should be the show's Wikipedia article, another page you actually opened, or the official site.
 - Ticketmaster event data never goes in these files. `runs` come from the show's official site only; if the site lists no run, leave it out.

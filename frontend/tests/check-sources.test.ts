@@ -2,7 +2,7 @@ import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { BOT_BLOCKED_HOSTS, checkSources, pageContains, personSources, showSources, type PageFetcher } from '../scripts/check-sources-lib.ts'
+import { BOT_BLOCKED_HOSTS, checkSources, copiedRuns, pageContains, personSources, showSources, type PageFetcher } from '../scripts/check-sources-lib.ts'
 
 const html = readFileSync(join(__dirname, '../fixtures/check-sources/page.html'), 'utf8')
 
@@ -38,7 +38,7 @@ describe('source collection', () => {
   const dir = mkdtempSync(join(tmpdir(), 'check-sources-'))
   writeFileSync(join(dir, 'Q1.yaml'), 'sources_opened: true\nsentences:\n  - text: x\n    source: https://example.org/a\n')
   it('reads person sources with the indexed name', () => {
-    expect(personSources(dir, { Q1: 'Ann Example' })).toEqual([{ file: 'people/Q1.yaml', url: 'https://example.org/a', needle: 'Ann Example' }])
+    expect(personSources(dir, { Q1: 'Ann Example' })).toEqual([{ file: 'people/Q1.yaml', url: 'https://example.org/a', needle: 'Ann Example', texts: [{ text: 'x' }] }])
   })
   it('reads nested show sources with the title', () => {
     const d = mkdtempSync(join(tmpdir(), 'check-shows-'))
@@ -99,5 +99,45 @@ describe('checkSources', () => {
     expect(skip.reason).toMatch(/^skipped \(bot-blocked, .*2026-12-13/)
     const [fail] = await checkSources([ref('https://e.org/other')], blocked)
     expect([fail.ok, fail.reason]).toEqual([false, 'HTTP 403'])
+  })
+})
+
+describe('copied runs', () => {
+  const page = (s: string) => `<html><body><p>${s}</p><script>var x = "ignored words here";</script></body></html>`
+  const wiki = page(
+    'Evan Hansen, a high school senior with social anxiety, sees a letter. Tsidii Le Loka was cast as Rafiki in the first Broadway cast of The Lion King. The Phantom of the Opera won the Tony Award for Best Original Score.',
+  )
+  it('flags a run of seven or more shared words', () => {
+    expect(copiedRuns('Evan Hansen, a high school senior with social anxiety, writes to himself.', wiki)).toEqual([
+      'evan hansen a high school senior with social anxiety',
+    ])
+    expect(copiedRuns('She was cast as Rafiki in the first Broadway cast of The Lion King.', wiki)).toHaveLength(1)
+  })
+  it('lets a long title or name through', () => {
+    expect(copiedRuns('It beat The Phantom of the Opera to the Tony Award for Best Original Score.', wiki)).toEqual([])
+  })
+  it('passes a sentence in fresh words', () => {
+    expect(copiedRuns('Rafiki was first played on Broadway by Tsidii Le Loka, who also wrote the song.', wiki)).toEqual([])
+  })
+  it('ignores script text on the page', () => {
+    expect(copiedRuns('Some ignored words here again and again in the text.', wiki)).toEqual([])
+  })
+  it('fails checkSources with file, sentence start and run, fetching each page once', async () => {
+    const d = mkdtempSync(join(tmpdir(), 'check-copy-'))
+    const u = 'https://example.org/p'
+    writeFileSync(join(d, 'Q1.yaml'), `sentences:\n  - text: "Ann Example was cast as Rafiki in the first Broadway cast of The Lion King."\n    source: ${u}\n  - text: "Fresh words only."\n    source: ${u}\n`)
+    const refs = personSources(d, { Q1: 'Ann Example' })
+    let calls = 0
+    const fetchPage: PageFetcher = async () => (calls++, { status: 200, body: page('Ann Example was cast as Rafiki in the first Broadway cast of The Lion King.') })
+    const [v] = await checkSources(refs, fetchPage)
+    expect(v!.ok).toBe(false)
+    expect(v!.reason).toContain('Ann Example was cast as Rafiki')
+    expect(v!.reason).toContain('was cast as rafiki in the first broadway cast of the lion king')
+    expect(calls).toBe(1)
+  })
+  it('collects show history chapters with their text', () => {
+    const d = mkdtempSync(join(tmpdir(), 'check-hist-'))
+    writeFileSync(join(d, 's.yaml'), 'title: S\nhistory:\n  - chapter: One\n    text: hello there\n    source: https://example.org/h\n')
+    expect(showSources(d)[0]!.texts).toEqual([{ label: 'One', text: 'hello there' }])
   })
 })
