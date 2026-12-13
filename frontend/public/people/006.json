@@ -292,6 +292,30 @@
         }
       ]
     },
+    "Q934543": {
+      "qid": "Q934543",
+      "name": "Michael Ball",
+      "enwiki": "Michael Ball",
+      "description": "English singer, presenter and actor (born 1962)",
+      "image": {
+        "commons_file": "Michael Ball -Cardiff 21Oct2006.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Michael_Ball_-Cardiff_21Oct2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "aunt agatha",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Ball_-Cardiff_21Oct2006.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q934543",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Ball",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "les-miserables",
+          "role": "cast",
+          "character": "Marius"
+        }
+      ]
+    },
     "Q947044": {
       "qid": "Q947044",
       "name": "Jay Livingston",

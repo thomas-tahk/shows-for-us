@@ -1,6 +1,30 @@
 {
   "live": true,
   "people": {
+    "Q1110119": {
+      "qid": "Q1110119",
+      "name": "Colm Wilkinson",
+      "enwiki": "Colm Wilkinson",
+      "description": "Irish tenor",
+      "image": {
+        "commons_file": "Colm Wilkinson in 2007 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Colm_Wilkinson_in_2007_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Adam Schwabe",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Colm_Wilkinson_in_2007_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1110119",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Colm_Wilkinson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "les-miserables",
+          "role": "cast",
+          "character": "Jean Valjean"
+        }
+      ]
+    },
     "Q1151": {
       "qid": "Q1151",
       "name": "Hector Berlioz",
@@ -167,6 +191,23 @@
         {
           "slug": "mozart-l-opera-rock",
           "role": "librettist"
+        }
+      ]
+    },
+    "Q4732255": {
+      "qid": "Q4732255",
+      "name": "Alli Mauzey",
+      "enwiki": "Alli Mauzey",
+      "description": "American actress",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4732255",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alli_Mauzey",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kimberly-akimbo",
+          "role": "cast",
+          "character": "Pattie Levaco"
         }
       ]
     },

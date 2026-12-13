@@ -360,6 +360,30 @@
         }
       ]
     },
+    "Q534006": {
+      "qid": "Q534006",
+      "name": "Taye Diggs",
+      "enwiki": "Taye Diggs",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Taye Diggs 2015.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Taye_Diggs_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Larry D. Moore",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taye_Diggs_2015.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q534006",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Taye_Diggs",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rent",
+          "role": "cast",
+          "character": "Benny"
+        }
+      ]
+    },
     "Q5591561": {
       "qid": "Q5591561",
       "name": "Graciela Daniele",

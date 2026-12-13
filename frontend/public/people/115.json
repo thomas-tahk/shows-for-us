@@ -1,6 +1,30 @@
 {
   "live": true,
   "people": {
+    "Q118213232": {
+      "qid": "Q118213232",
+      "name": "Justin Cooley",
+      "enwiki": "Justin Cooley",
+      "description": "American actor",
+      "image": {
+        "commons_file": "JustinCooley-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/JustinCooley-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JustinCooley-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q118213232",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Justin_Cooley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kimberly-akimbo",
+          "role": "cast",
+          "character": "Seth Weetis"
+        }
+      ]
+    },
     "Q1383628": {
       "qid": "Q1383628",
       "name": "George Furth",
@@ -256,6 +280,30 @@
         {
           "slug": "sarafina",
           "role": "composer"
+        }
+      ]
+    },
+    "Q7147440": {
+      "qid": "Q7147440",
+      "name": "Patrick Page",
+      "enwiki": "Patrick Page",
+      "description": "American actor, low bass singer, and playwright",
+      "image": {
+        "commons_file": "PatrickPage-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/PatrickPage-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:PatrickPage-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7147440",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Patrick_Page",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hadestown",
+          "role": "cast",
+          "character": "Hades"
         }
       ]
     },

@@ -1,0 +1,944 @@
+{
+  "parse": {
+    "title": "The Outsiders (musical)",
+    "pageid": 76385560,
+    "redirects": [],
+    "links": [
+      {
+        "ns": 0,
+        "title": "The Outsiders (novel)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Outsiders (film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ponyboy Curtis",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Outsiders (American TV series)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "1776 (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "33 Snowfish",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "42nd Street (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "67th Annual Grammy Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "77th Tony Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Chorus Line",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Funny Thing Happened on the Way to the Forum",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Gentleman's Guide to Love and Murder",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Little Night Music",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Strange Loop",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Adam Rapp",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ain't Misbehavin' (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "American Zoetrope",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Angelina Jolie",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Annie (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Applause (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Avenue Q",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bernard B. Jacobs Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Big River (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Billboard (magazine)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Billboard charts",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Billy Elliot the Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Blackbird (2007 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Book (musical theatre)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Brent Comer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Brian MacDevitt",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Broadway theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Buffalo, New York",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bye Bye Birdie",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cabaret (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Casey Likes",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cats (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chita Rivera Awards for Dance and Choreography",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "City of Angels (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Coming-of-age story",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Company (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Contact (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Crazy for You (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Damn Yankees",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Danya Taymor",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dear Evan Hansen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Debra Martin Chase",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dorian Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Choreography",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Direction of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Lead Performance in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Lighting Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Lyrics",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Music",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Set Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Sound Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama League Award",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama League Distinguished Performance Award",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Evita (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fiddler on the Roof",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fiorello!",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Folk rock",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fosse (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Francis Ford Coppola",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fun Home (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Goodman Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Grammy Award for Best Musical Theater Album",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Greaser (subculture)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Great Expectations",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Guys and Dolls",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hadestown",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hairspray (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hallelujah, Baby!",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hamilton (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hawkes Harbor",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hello, Dolly! (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "How to Succeed in Business Without Really Trying (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Impact of the COVID-19 pandemic on the performing arts",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "In the Heights",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Internet Broadway Database",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jack Viertel",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jamestown Revival",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jerome Robbins' Broadway",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jersey Boys",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jonathan Clay (musician)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Joshua Boone",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Julie Taymor",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kimberly Akimbo (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kinky Boots (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kismet (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kiss Me, Kate",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kiss of the Spider Woman (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "LaChanze",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "La Cage aux Folles (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "La Jolla Playhouse",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Liesl Tommy",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Little Chicago (novel)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Loitering with Intent (film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Man of La Mancha",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Masterworks Broadway",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Maybe Happy Ending",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Memphis (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Moulin Rouge! (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Musical theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "My Fair Lady",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nine (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Once (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Outer Critics Circle Award for Outstanding New Broadway Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Outer Critics Circle Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Passion (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Raisin (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Red Light Winter",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Redhead (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rent (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rumble Fish",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rumble Fish (novel)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "S. E. Hinton",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "S. E. Hinton bibliography",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Schmigadoon! (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shea's Performing Arts Center",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Socialite",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Socioeconomic status",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Some of Tim's Stories",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sony Masterworks",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "South Pacific (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Spamalot",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Spring Awakening (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sunset Boulevard (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sweeney Todd: The Demon Barber of Fleet Street",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Taming the Star Runner",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tex (film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tex (novel)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "That Was Then, This Is Now",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "That Was Then... This Is Now",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Araca Group",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Band's Visit (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Book of Mormon (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Copper Elephant",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The King and I",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Music Man",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Mystery of Edwin Drood (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The New York Times",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Pajama Game",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Phantom of the Opera (1986 musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Producers (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Puppy Sister",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Shubert Organization",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Sound Inside (play)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Sound of Music",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Will Rogers Follies",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Wiz",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Theatre World Award",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Thoroughly Modern Millie (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Titanic (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Book of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Choreography",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Direction of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Featured Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Lighting Design in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Orchestrations",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Original Score",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Scenic Design in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Sound Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tulsa, Oklahoma",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tulsa Performing Arts Center",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Two Gentlemen of Verona (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Upper middle class in the United States",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Warner Bros. Theatre Ventures",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Winter Passing",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wonderful Town",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Working class in the United States",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Outer Critics Circle Award for Outstanding Choreography",
+        "exists": false
+      },
+      {
+        "ns": 0,
+        "title": "Outer Critics Circle Award for Outstanding Lighting Design",
+        "exists": false
+      },
+      {
+        "ns": 0,
+        "title": "Dorian Award for Outstanding Broadway Musical",
+        "exists": false
+      },
+      {
+        "ns": 10,
+        "title": "Template:S. E. Hinton",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Adam Rapp",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:TonyAward Musical",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:Adam Rapp",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:S. E. Hinton",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:TonyAward Musical",
+        "exists": true
+      },
+      {
+        "ns": 12,
+        "title": "Help:IPA/English",
+        "exists": true
+      },
+      {
+        "ns": 12,
+        "title": "Help:Pronunciation respelling key",
+        "exists": true
+      }
+    ]
+  }
+}

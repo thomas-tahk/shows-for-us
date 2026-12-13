@@ -277,6 +277,23 @@
         }
       ]
     },
+    "Q6178240": {
+      "qid": "Q6178240",
+      "name": "Jennifer Damiano",
+      "enwiki": "Jennifer Damiano",
+      "description": "actress and singer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6178240",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jennifer_Damiano",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "next-to-normal",
+          "role": "cast",
+          "character": "Natalie"
+        }
+      ]
+    },
     "Q632678": {
       "qid": "Q632678",
       "name": "Nacho Cano",

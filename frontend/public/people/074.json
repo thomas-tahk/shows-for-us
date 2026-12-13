@@ -110,6 +110,30 @@
         }
       ]
     },
+    "Q2424994": {
+      "qid": "Q2424994",
+      "name": "Roger Allam",
+      "enwiki": "Roger Allam",
+      "description": "British actor",
+      "image": {
+        "commons_file": "Roger Allam La Cage 120909 DSCF1622.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Roger_Allam_La_Cage_120909_DSCF1622.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Sonnenuntergang",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Allam_La_Cage_120909_DSCF1622.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2424994",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roger_Allam",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "les-miserables",
+          "role": "cast",
+          "character": "Javert"
+        }
+      ]
+    },
     "Q3014471": {
       "qid": "Q3014471",
       "name": "Daniel Moyne",

@@ -107,6 +107,30 @@
         }
       ]
     },
+    "Q27881107": {
+      "qid": "Q27881107",
+      "name": "Amber Gray",
+      "enwiki": "Amber Gray",
+      "description": "American actress",
+      "image": {
+        "commons_file": "Amber Gray Tribeca 2026 7.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Amber_Gray_Tribeca_2026_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Casey \"Poppins\" Nedelka",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Amber_Gray_Tribeca_2026_7.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q27881107",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Amber_Gray",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hadestown",
+          "role": "cast",
+          "character": "Persephone"
+        }
+      ]
+    },
     "Q4716727": {
       "qid": "Q4716727",
       "name": "Alex Bradford",

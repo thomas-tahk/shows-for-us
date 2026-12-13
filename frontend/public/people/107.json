@@ -48,6 +48,23 @@
         }
       ]
     },
+    "Q3182652": {
+      "qid": "Q3182652",
+      "name": "John Vickery",
+      "enwiki": "John Vickery (actor)",
+      "description": "American actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3182652",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Vickery_(actor)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lion-king",
+          "role": "cast",
+          "character": "Scar"
+        }
+      ]
+    },
     "Q3339739": {
       "qid": "Q3339739",
       "name": "Nick Enright",

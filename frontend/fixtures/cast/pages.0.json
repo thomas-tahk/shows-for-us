@@ -1,0 +1,408 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Michael Potts",
+        "to": "Mike Potts"
+      },
+      {
+        "from": "Christopher Jackson",
+        "to": "Chris Jackson"
+      },
+      {
+        "from": "Ben Platt (actor)",
+        "to": "Ben Platt"
+      },
+      {
+        "from": "Billy Porter (actor)",
+        "to": "Billy Porter"
+      },
+      {
+        "from": "Helen J Shen",
+        "to": "Helen J. Shen"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Marcus Choi",
+        "missing": true
+      },
+      {
+        "ns": 0,
+        "title": "Daniel Reichard",
+        "missing": true
+      },
+      {
+        "ns": 0,
+        "title": "Brody Grant",
+        "missing": true
+      },
+      {
+        "pageid": 163368,
+        "ns": 0,
+        "title": "Michael Crawford",
+        "pageprops": {
+          "wikibase_item": "Q656035"
+        }
+      },
+      {
+        "pageid": 526477,
+        "ns": 0,
+        "title": "Heather Headley",
+        "pageprops": {
+          "wikibase_item": "Q458000"
+        }
+      },
+      {
+        "pageid": 784200,
+        "ns": 0,
+        "title": "Michael Ball",
+        "pageprops": {
+          "wikibase_item": "Q934543"
+        }
+      },
+      {
+        "pageid": 784256,
+        "ns": 0,
+        "title": "Colm Wilkinson",
+        "pageprops": {
+          "wikibase_item": "Q1110119"
+        }
+      },
+      {
+        "pageid": 794688,
+        "ns": 0,
+        "title": "Idina Menzel",
+        "pageprops": {
+          "wikibase_item": "Q157400"
+        }
+      },
+      {
+        "pageid": 1008352,
+        "ns": 0,
+        "title": "Anthony Rapp",
+        "pageprops": {
+          "wikibase_item": "Q39983"
+        }
+      },
+      {
+        "pageid": 1030414,
+        "ns": 0,
+        "title": "Adam Pascal",
+        "pageprops": {
+          "wikibase_item": "Q2787296"
+        }
+      },
+      {
+        "pageid": 1107510,
+        "ns": 0,
+        "title": "Jesse L. Martin",
+        "pageprops": {
+          "wikibase_item": "Q728496"
+        }
+      },
+      {
+        "pageid": 1421277,
+        "ns": 0,
+        "title": "Daphne Rubin-Vega",
+        "pageprops": {
+          "wikibase_item": "Q3015861"
+        }
+      },
+      {
+        "pageid": 2204171,
+        "ns": 0,
+        "title": "Frances Ruffelle",
+        "pageprops": {
+          "wikibase_item": "Q466934"
+        }
+      },
+      {
+        "pageid": 3648861,
+        "ns": 0,
+        "title": "André De Shields",
+        "pageprops": {
+          "wikibase_item": "Q4759878"
+        }
+      },
+      {
+        "pageid": 4140236,
+        "ns": 0,
+        "title": "Christian Hoff",
+        "pageprops": {
+          "wikibase_item": "Q2325177"
+        }
+      },
+      {
+        "pageid": 4872915,
+        "ns": 0,
+        "title": "Jason Raize",
+        "pageprops": {
+          "wikibase_item": "Q108647"
+        }
+      },
+      {
+        "pageid": 5304994,
+        "ns": 0,
+        "title": "Andrew Rannells",
+        "pageprops": {
+          "wikibase_item": "Q560516"
+        }
+      },
+      {
+        "pageid": 5606675,
+        "ns": 0,
+        "title": "John Lloyd Young",
+        "pageprops": {
+          "wikibase_item": "Q6245076"
+        }
+      },
+      {
+        "pageid": 6779776,
+        "ns": 0,
+        "title": "John Vickery (actor)",
+        "pageprops": {
+          "wikibase_item": "Q3182652"
+        }
+      },
+      {
+        "pageid": 9056283,
+        "ns": 0,
+        "title": "Alice Ripley",
+        "pageprops": {
+          "wikibase_item": "Q4726067"
+        }
+      },
+      {
+        "pageid": 9150046,
+        "ns": 0,
+        "title": "Chris Jackson",
+        "pageprops": {
+          "disambiguation": "",
+          "wikibase_item": "Q5106981"
+        }
+      },
+      {
+        "pageid": 12466945,
+        "ns": 0,
+        "title": "Josh Gad",
+        "pageprops": {
+          "wikibase_item": "Q1190319"
+        }
+      },
+      {
+        "pageid": 13072534,
+        "ns": 0,
+        "title": "Lin-Manuel Miranda",
+        "pageprops": {
+          "wikibase_item": "Q1646482"
+        }
+      },
+      {
+        "pageid": 13498620,
+        "ns": 0,
+        "title": "Annaleigh Ashford",
+        "pageprops": {
+          "wikibase_item": "Q4767815"
+        }
+      },
+      {
+        "pageid": 18577674,
+        "ns": 0,
+        "title": "Billy Porter",
+        "pageprops": {
+          "wikibase_item": "Q4913177"
+        }
+      },
+      {
+        "pageid": 21623179,
+        "ns": 0,
+        "title": "Aaron Tveit",
+        "pageprops": {
+          "wikibase_item": "Q321770"
+        }
+      },
+      {
+        "pageid": 21641647,
+        "ns": 0,
+        "title": "Alli Mauzey",
+        "pageprops": {
+          "wikibase_item": "Q4732255"
+        }
+      },
+      {
+        "pageid": 22693559,
+        "ns": 0,
+        "title": "J. Robert Spencer",
+        "pageprops": {
+          "wikibase_item": "Q6106960"
+        }
+      },
+      {
+        "pageid": 23109791,
+        "ns": 0,
+        "title": "Jennifer Damiano",
+        "pageprops": {
+          "wikibase_item": "Q6178240"
+        }
+      },
+      {
+        "pageid": 29056942,
+        "ns": 0,
+        "title": "Darren Criss",
+        "pageprops": {
+          "wikibase_item": "Q295502"
+        }
+      },
+      {
+        "pageid": 30054394,
+        "ns": 0,
+        "title": "Adam Chanler-Berat",
+        "pageprops": {
+          "wikibase_item": "Q4678842"
+        }
+      },
+      {
+        "pageid": 31967453,
+        "ns": 0,
+        "title": "Mike Potts",
+        "pageprops": {
+          "disambiguation": "",
+          "wikibase_item": "Q6848433"
+        }
+      },
+      {
+        "pageid": 34545958,
+        "ns": 0,
+        "title": "Michael Potts (actor)",
+        "pageprops": {
+          "wikibase_item": "Q6833594"
+        }
+      },
+      {
+        "pageid": 37474605,
+        "ns": 0,
+        "title": "Joshua Boone",
+        "pageprops": {
+          "wikibase_item": "Q121518781"
+        }
+      },
+      {
+        "pageid": 40854965,
+        "ns": 0,
+        "title": "Ben Platt",
+        "pageprops": {
+          "wikibase_item": "Q16236455"
+        }
+      },
+      {
+        "pageid": 45667448,
+        "ns": 0,
+        "title": "Laura Dreyfuss",
+        "pageprops": {
+          "wikibase_item": "Q19588975"
+        }
+      },
+      {
+        "pageid": 47394747,
+        "ns": 0,
+        "title": "Leslie Odom Jr.",
+        "pageprops": {
+          "wikibase_item": "Q18089198"
+        }
+      },
+      {
+        "pageid": 47475914,
+        "ns": 0,
+        "title": "John Vickery",
+        "pageprops": {
+          "disambiguation": "",
+          "wikibase_item": "Q20815918"
+        }
+      },
+      {
+        "pageid": 47502475,
+        "ns": 0,
+        "title": "Daveed Diggs",
+        "pageprops": {
+          "wikibase_item": "Q20973977"
+        }
+      },
+      {
+        "pageid": 47507452,
+        "ns": 0,
+        "title": "Christopher Jackson (actor)",
+        "pageprops": {
+          "wikibase_item": "Q20973972"
+        }
+      },
+      {
+        "pageid": 52281744,
+        "ns": 0,
+        "title": "Amber Gray",
+        "pageprops": {
+          "wikibase_item": "Q27881107"
+        }
+      },
+      {
+        "pageid": 54360780,
+        "ns": 0,
+        "title": "Eva Noblezada",
+        "pageprops": {
+          "wikibase_item": "Q27553608"
+        }
+      },
+      {
+        "pageid": 70462111,
+        "ns": 0,
+        "title": "Larry Owens (actor)",
+        "pageprops": {
+          "wikibase_item": "Q111952573"
+        }
+      },
+      {
+        "pageid": 70689232,
+        "ns": 0,
+        "title": "Bonnie Milligan",
+        "pageprops": {
+          "wikibase_item": "Q111820598"
+        }
+      },
+      {
+        "pageid": 73748534,
+        "ns": 0,
+        "title": "Jaquel Spivey",
+        "pageprops": {
+          "wikibase_item": "Q112291617"
+        }
+      },
+      {
+        "pageid": 73750533,
+        "ns": 0,
+        "title": "Justin Cooley",
+        "pageprops": {
+          "wikibase_item": "Q118213232"
+        }
+      },
+      {
+        "pageid": 79334427,
+        "ns": 0,
+        "title": "Helen J. Shen",
+        "pageprops": {
+          "wikibase_item": "Q132778643"
+        }
+      },
+      {
+        "pageid": 79359164,
+        "ns": 0,
+        "title": "Larry Owens",
+        "pageprops": {
+          "disambiguation": "",
+          "wikibase_item": "Q132856877"
+        }
+      }
+    ]
+  }
+}

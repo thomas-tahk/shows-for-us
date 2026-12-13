@@ -40,3 +40,7 @@ Unknown keys are rejected anywhere, so extra fields cannot slip in unsourced. Ev
 2. Add `runs` from the official site, with `checked:` today's date.
 3. When satisfied, set `sources_opened: true` and `status: owner-checked`.
 4. Run `npm test` (from `frontend/`) and commit. Once `sources_opened` is `true`, sources other than Wikipedia or the official site are allowed; IBDB, Playbill and BroadwayWorld stay banned.
+
+## Original cast -> Wikidata
+
+`npm run pull:people` reads every `original_cast[].person` (bare name, no qid in the YAML) and resolves it to a Wikidata Q-id: first the name linked from the show's enwiki article (name or its redirect target), then a single exact English-label match. Only human (P31 Q5) performers qualify (actor, singer, dancer, performing artist). Output: `data/cast-qids.json` (`slug -> name as written -> qid`) and `data/cast-unresolved.json` (`slug, name, reason`). Resolved people get a `{ slug, role: "cast", character }` credit in `public/people/`. Renaming a name in the YAML un-resolves it until the next pull; the people tests then fail until the pull is rerun.

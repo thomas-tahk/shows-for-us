@@ -1,6 +1,30 @@
 {
   "live": true,
   "people": {
+    "Q132778643": {
+      "qid": "Q132778643",
+      "name": "Helen J. Shen",
+      "enwiki": "Helen J. Shen",
+      "description": "American actress",
+      "image": {
+        "commons_file": "HelenJShen-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/HelenJShen-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HelenJShen-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q132778643",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Helen_J._Shen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "maybe-happy-ending",
+          "role": "cast",
+          "character": "Claire"
+        }
+      ]
+    },
     "Q13560398": {
       "qid": "Q13560398",
       "name": "Nancy Hamilton",
@@ -204,6 +228,30 @@
         {
           "slug": "hair",
           "role": "lyricist"
+        }
+      ]
+    },
+    "Q3541558": {
+      "qid": "Q3541558",
+      "name": "Tsidii Le Loka",
+      "enwiki": "Tsidii Le Loka",
+      "description": "actress, vocalist and composer from South Africa and The Kingdom of Lesotho.",
+      "image": {
+        "commons_file": "Tsidii Le Loka.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Tsidii_Le_Loka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Tsidii Le Loka",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tsidii_Le_Loka.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3541558",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tsidii_Le_Loka",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lion-king",
+          "role": "cast",
+          "character": "Rafiki"
         }
       ]
     },

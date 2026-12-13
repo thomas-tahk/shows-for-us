@@ -146,6 +146,30 @@
         }
       ]
     },
+    "Q656035": {
+      "qid": "Q656035",
+      "name": "Michael Crawford",
+      "enwiki": "Michael Crawford",
+      "description": "British actor and singer",
+      "image": {
+        "commons_file": "Michael Crawford.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Michael_Crawford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Eva Rinaldi",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Crawford.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q656035",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Crawford",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-phantom-of-the-opera",
+          "role": "cast",
+          "character": "The Phantom"
+        }
+      ]
+    },
     "Q7816676": {
       "qid": "Q7816676",
       "name": "Tom MacRae",

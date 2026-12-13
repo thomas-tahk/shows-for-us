@@ -170,6 +170,30 @@
         }
       ]
     },
+    "Q926362": {
+      "qid": "Q926362",
+      "name": "Samuel E. Wright",
+      "enwiki": "Samuel E. Wright",
+      "description": "American actor (1946–2021)",
+      "image": {
+        "commons_file": "Samuel E. Wright \"Enos\" (1981 CBS press photo).JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Samuel_E._Wright_%22Enos%22_%281981_CBS_press_photo%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "CBS Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Samuel_E._Wright_%22Enos%22_(1981_CBS_press_photo).JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q926362",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Samuel_E._Wright",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lion-king",
+          "role": "cast",
+          "character": "Mufasa"
+        }
+      ]
+    },
     "Q952835": {
       "qid": "Q952835",
       "name": "Lee Kernaghan",

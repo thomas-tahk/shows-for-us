@@ -1,6 +1,23 @@
 {
   "live": true,
   "people": {
+    "Q108647": {
+      "qid": "Q108647",
+      "name": "Jason Raize",
+      "enwiki": "Jason Raize",
+      "description": "American actor and singer (1975–2004)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q108647",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jason_Raize",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lion-king",
+          "role": "cast",
+          "character": "Simba"
+        }
+      ]
+    },
     "Q1259115": {
       "qid": "Q1259115",
       "name": "Leiber-Stoller",
@@ -160,6 +177,30 @@
         {
           "slug": "the-first",
           "role": "librettist"
+        }
+      ]
+    },
+    "Q728496": {
+      "qid": "Q728496",
+      "name": "Jesse L. Martin",
+      "enwiki": "Jesse L. Martin",
+      "description": "American stage, musical theatre, film and television actor",
+      "image": {
+        "commons_file": "Jesse L. Martin at Paleyfest 2014.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Jesse_L._Martin_at_Paleyfest_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Dominick D",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jesse_L._Martin_at_Paleyfest_2014.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q728496",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jesse_L._Martin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rent",
+          "role": "cast",
+          "character": "Tom Collins"
         }
       ]
     },
