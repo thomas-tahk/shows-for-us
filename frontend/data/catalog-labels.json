@@ -1,0 +1,1584 @@
+[
+  {
+    "qid": "Q1338894",
+    "title": "Lost in the Stars",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Lost_in_the_Stars_(1949_musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q4788478",
+    "title": "Are You There?",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Are_You_There%3F",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7753496",
+    "title": "The New Aladdin",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_New_Aladdin",
+    "split": "tune"
+  },
+  {
+    "qid": "Q5818526",
+    "title": "Oedipus der Tyrann",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Oedipus_der_Tyrann",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q1212880",
+    "title": "The Geisha",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Geisha",
+    "split": "tune"
+  },
+  {
+    "qid": "Q5449187",
+    "title": "Filmzauber",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Filmzauber",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q4692141",
+    "title": "Ages Ago",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Ages_Ago",
+    "split": "tune"
+  },
+  {
+    "qid": "Q769086",
+    "title": "Notre-Dame de Paris",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7044018",
+    "title": "No Cards",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/No_Cards",
+    "split": "tune"
+  },
+  {
+    "qid": "Q141404872",
+    "title": "Grindr: The Opera",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Grindr:_The_Opera",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q4189403",
+    "title": "The Star and Death of Joaquin Murieta",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/The_Star_and_Death_of_Joaquin_Murieta",
+    "split": "tune"
+  },
+  {
+    "qid": "Q5274498",
+    "title": "Die verwandelten Weiber",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Die_verwandelten_Weiber",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q16801939",
+    "title": "The Liturgy of the Heathens",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/The_Liturgy_of_the_Heathens",
+    "split": "tune"
+  },
+  {
+    "qid": "Q4659401",
+    "title": "A Sensation Novel",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/A_Sensation_Novel",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q4305798",
+    "title": "Husband and Wife",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Husband_and_Wife_(operetta)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q96378007",
+    "title": "Five Anniversaries",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Five_Anniversaries",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q1144992",
+    "title": "La Damnation de Faust",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/La_Damnation_de_Faust",
+    "split": "tune"
+  },
+  {
+    "qid": "Q16387253",
+    "title": "Natasha, Pierre & The Great Comet of 1812",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Natasha,_Pierre_%26_The_Great_Comet_of_1812",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q575371",
+    "title": "Antigonae",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Antigonae",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7751118",
+    "title": "The Merveilleuses",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Merveilleuses",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q5302976",
+    "title": "Down in the Valley",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Down_in_the_Valley_(opera)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q17018614",
+    "title": "Our Island Home",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Our_Island_Home",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q5194586",
+    "title": "Cups and Saucers",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Cups_and_Saucers",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7859090",
+    "title": "Two Merry Monarchs",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Two_Merry_Monarchs",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q277018",
+    "title": "Das Feuerwerk",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Das_Feuerwerk",
+    "split": "tune"
+  },
+  {
+    "qid": "Q180452",
+    "title": "Meine Schwester und ich",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Meine_Schwester_und_ich",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q5287000",
+    "title": "Dobře placená procházka",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Dob%C5%99e_placen%C3%A1_proch%C3%A1zka",
+    "split": "tune"
+  },
+  {
+    "qid": "Q972539",
+    "title": "Thespis",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Thespis_(opera)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q3828695",
+    "title": "Le donne vendicate",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Le_donne_vendicate",
+    "split": "tune"
+  },
+  {
+    "qid": "Q8012876",
+    "title": "Reuben, Reuben",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Reuben,_Reuben_(opera)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q104843653",
+    "title": "Blue",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Blue_(opera)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q116846101",
+    "title": "Apple Blossoms",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Apple_Blossoms",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q69608804",
+    "title": "The Charlatan",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/The_Charlatan_(operetta)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7752061",
+    "title": "The Monks of Malabar",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/The_Monks_of_Malabar",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q113364513",
+    "title": "Ungdom og Galskap",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Ungdom_og_Galskap",
+    "split": "tune"
+  },
+  {
+    "qid": "Q60791620",
+    "title": "Il Trionfo della divina Giustizia",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Il_Trionfo_della_divina_Giustizia",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q60792354",
+    "title": "Divadlo za branou",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Divadlo_za_branou_(opera)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q60788632",
+    "title": "Les Cent Vierges",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Les_Cent_Vierges",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q116846295",
+    "title": "Babette",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Babette_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q60791621",
+    "title": "Los elementos",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Los_elementos",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q60744447",
+    "title": "Ifigenia in Tauride",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Ifigenia_in_Tauride_(Vinci)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q55603866",
+    "title": "An American Soldier",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/An_American_Soldier_(opera)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q110912796",
+    "title": "Raymond, ou Le secret de la reine",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Raymond,_ou_Le_secret_de_la_reine",
+    "split": "tune"
+  },
+  {
+    "qid": "Q60791740",
+    "title": "Júpiter y Semele",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/J%C3%BApiter_y_Semele",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q114733462",
+    "title": "Amor aumenta el valor",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Amor_aumenta_el_valor",
+    "split": "tune"
+  },
+  {
+    "qid": "Q16955698",
+    "title": "The Slutcracker",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/The_Slutcracker",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q65073145",
+    "title": "Les bergers",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Les_bergers",
+    "split": "tune"
+  },
+  {
+    "qid": "Q60791622",
+    "title": "Acis y Galatea",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Acis_y_Galatea",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q60788588",
+    "title": "Doriclea",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Doriclea_(Stradella)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q85744959",
+    "title": "Bajazet",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Bajazet_(Gasparini_opera)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q131561937",
+    "title": "Krishna",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Krishna_(opera)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7351467",
+    "title": "Robert the Devil",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Robert_the_Devil_(Gilbert)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q105085938",
+    "title": "The Paisley Pirates of Penzance",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Paisley_Pirates_of_Penzance",
+    "split": "tune"
+  },
+  {
+    "qid": "Q85797893",
+    "title": "Rosamond",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Rosamond_(Arne)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q5477326",
+    "title": "Foxy Ladies Love/Boogie 70's Explosion",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Foxy_Ladies_Love%2FBoogie_70's_Explosion",
+    "split": "tune"
+  },
+  {
+    "qid": "Q114733443",
+    "title": "Iphigenia en Tracia",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Iphigenia_en_Tracia",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q85767830",
+    "title": "Hydaspes",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Hydaspes_(Mancini)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q85741167",
+    "title": "Ambleto",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Ambleto",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q3212892",
+    "title": "La somnambule, ou L'arrivée d'un nouveau seigneur",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/La_somnambule,_ou_L'arriv%C3%A9e_d'un_nouveau_seigneur",
+    "split": "tune"
+  },
+  {
+    "qid": "Q104842173",
+    "title": "The Jew of Mogadore",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/The_Jew_of_Mogadore",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q4911771",
+    "title": "Billboards",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Billboards_(ballet)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q3032157",
+    "title": "Eileen",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Eileen_(opera)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q65074847",
+    "title": "Margherita",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Margherita_(opera)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7751112",
+    "title": "The Merry Zingara",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Merry_Zingara",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q1396725",
+    "title": "Oh! Calcutta!",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Oh!_Calcutta!",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7756249",
+    "title": "The Passing Show of 1916",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/The_Passing_Show_of_1916",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q105038167",
+    "title": "Il trionfo d'amore",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Il_trionfo_d'amore_(Almeida)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7134306",
+    "title": "Paradise Lost: Shadows and Wings",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Paradise_Lost:_Shadows_and_Wings",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q98091037",
+    "title": "Five Movements, Three Repeats",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Five_Movements,_Three_Repeats",
+    "split": "tune"
+  },
+  {
+    "qid": "Q111181548",
+    "title": "A Different Stage",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/A_Different_Stage_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7572784",
+    "title": "Spader, Madame!",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Spader,_Madame!",
+    "split": "tune"
+  },
+  {
+    "qid": "Q4952043",
+    "title": "BoyBand the Musical",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/BoyBand_the_Musical",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q108113014",
+    "title": "Broadway Rastus",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Broadway_Rastus_(revue)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q5116417",
+    "title": "Chunhyangga",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Chunhyangga",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q10468798",
+    "title": "The Great Amateur",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/The_Great_Amateur",
+    "split": "tune"
+  },
+  {
+    "qid": "Q21767564",
+    "title": "Call Me Mister",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Call_Me_Mister",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q140610597",
+    "title": "Spring Thaw",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Spring_Thaw",
+    "split": "tune"
+  },
+  {
+    "qid": "Q13424336",
+    "title": "Carmen Jones",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Carmen_Jones",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q2291188",
+    "title": "Phantom",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Phantom_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q17025823",
+    "title": "Miss Esmeralda",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Miss_Esmeralda",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q85865438",
+    "title": "The Ring",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/The_Ring_(ballet)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q4549881",
+    "title": "1492 Up to Date",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/1492_Up_to_Date",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q4655897",
+    "title": "A Christmas Carol",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(Shower_of_Stars)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q21072764",
+    "title": "The Imbible",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Imbible",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7776513",
+    "title": "The Yashmak",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Yashmak",
+    "split": "tune"
+  },
+  {
+    "qid": "Q4812324",
+    "title": "At Home Abroad",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/At_Home_Abroad",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q48742772",
+    "title": "Memphis Bound",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Memphis_Bound",
+    "split": "tune"
+  },
+  {
+    "qid": "Q2938825",
+    "title": "Carioca",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Carioca_(1933_song)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q1742049",
+    "title": "King Kong",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/King_Kong_(1959_musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7497280",
+    "title": "Shinbone Alley",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Shinbone_Alley",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7775381",
+    "title": "The Wizard of Oz",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1942_musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q96415744",
+    "title": "Yankee Dutch crossing",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Yankee_Dutch_crossing",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q6798036",
+    "title": "Maytime",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Maytime_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q5612859",
+    "title": "Gröna hund",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Gr%C3%B6na_hund",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q121608727",
+    "title": "Gay New York",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Gay_New_York_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7718820",
+    "title": "The Blue Paradise",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Blue_Paradise",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q4657604",
+    "title": "A Kurt Weill Cabaret",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/A_Kurt_Weill_Cabaret",
+    "split": "tune"
+  },
+  {
+    "qid": "Q60791392",
+    "title": "Monte Cristo Jr.",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Monte_Cristo_Jr._(Victorian_burlesque)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q23035318",
+    "title": "Bacchanale",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Bacchanale_(ballet)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q24041189",
+    "title": "Vision of the Apocalypse",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Vision_of_the_Apocalypse",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q25217502",
+    "title": "Resurrection",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Resurrection_(ballet)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q1194594",
+    "title": "The Jacobin",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/The_Jacobin",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q2284321",
+    "title": "La Silvia",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/La_Silvia",
+    "split": "tune"
+  },
+  {
+    "qid": "Q1659560",
+    "title": "The White Horse Inn",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/The_White_Horse_Inn_(operetta)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q3327043",
+    "title": "Mozart",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Mozart_(com%C3%A9die_musicale)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q794233",
+    "title": "Betly",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Betly",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q123115096",
+    "title": "The Ship of Heaven",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/The_Ship_of_Heaven",
+    "split": "tune"
+  },
+  {
+    "qid": "Q16165327",
+    "title": "Ali Baba",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Ali_Baba_(Cherubini)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q3216714",
+    "title": "Lamentation",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Lamentation_(ballet)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q3355893",
+    "title": "Oresteia",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Oresteia_(opera)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q527447",
+    "title": "Székely fonó",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Sz%C3%A9kely_fon%C3%B3",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7974370",
+    "title": "Watermill",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Watermill_(ballet)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q4417600",
+    "title": "The Recruiting Serjeant",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/The_Recruiting_Serjeant",
+    "split": "tune"
+  },
+  {
+    "qid": "Q17150119",
+    "title": "The Dybbuk: Between Two Worlds",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/The_Dybbuk:_Between_Two_Worlds",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q6667986",
+    "title": "Lohengrin",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Lohengrin_(Sciarrino)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q3323503",
+    "title": "Monumentum pro Gesualdo",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Monumentum_pro_Gesualdo",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q5261174",
+    "title": "Der Kuhreigen",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Der_Kuhreigen",
+    "split": "tune"
+  },
+  {
+    "qid": "Q669382",
+    "title": "Linda di Chamounix",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Linda_di_Chamounix",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q115802771",
+    "title": "Animal Farm",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Animal_Farm_(opera)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q470983",
+    "title": "Il viaggio a Reims",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Il_viaggio_a_Reims",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q25217779",
+    "title": "Scherza",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Scherza_(ballet)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7730106",
+    "title": "The Diary of Anne Frank",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_(opera)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q25217477",
+    "title": "Insincerities",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Insincerities_(ballet)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q341482",
+    "title": "Acis and Galatea",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Acis_and_Galatea_(Handel)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q220340",
+    "title": "Parsifal",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Parsifal",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7531128",
+    "title": "Sister Jiang",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Sister_Jiang_(opera)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q5058821",
+    "title": "Cendrillon",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Cendrillon_(Isouard)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q125202865",
+    "title": "Marcelle",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Marcelle_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q428319",
+    "title": "Il matrimonio segreto",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Il_matrimonio_segreto",
+    "split": "tune"
+  },
+  {
+    "qid": "Q4797347",
+    "title": "Artaserse",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Artaserse_(Vinci)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q28601490",
+    "title": "Ode",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Ode_(ballet)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q3520166",
+    "title": "The Burning Fiery Furnace",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/The_Burning_Fiery_Furnace",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q1996297",
+    "title": "Männerlist größer als Frauenlist",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/M%C3%A4nnerlist_gr%C3%B6%C3%9Fer_als_Frauenlist",
+    "split": "tune"
+  },
+  {
+    "qid": "Q119240880",
+    "title": "Polydorus",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Polydorus_(Graun)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q648981",
+    "title": "Alina, regina di Golconda",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Alina,_regina_di_Golconda",
+    "split": "tune"
+  },
+  {
+    "qid": "Q470739",
+    "title": "Dinorah",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Dinorah",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q722394",
+    "title": "Aschenbrödel",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Aschenbr%C3%B6del",
+    "split": "tune"
+  },
+  {
+    "qid": "Q5996711",
+    "title": "Il finto astrologo",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Il_finto_astrologo",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q224571",
+    "title": "Flavius Bertaridus",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Flavius_Bertaridus",
+    "split": "tune"
+  },
+  {
+    "qid": "Q65078463",
+    "title": "Approaching Ali",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Approaching_Ali",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7207431",
+    "title": "Poet Li Bai",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Poet_Li_Bai",
+    "split": "tune"
+  },
+  {
+    "qid": "Q4778370",
+    "title": "Anyuta",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Anyuta",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q211307",
+    "title": "Der Mond",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Der_Mond",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7203088",
+    "title": "Play Without Words",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Play_Without_Words",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q205984",
+    "title": "Circus Polka",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Circus_Polka",
+    "split": "tune"
+  },
+  {
+    "qid": "Q539410",
+    "title": "Gianni di Calais",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Gianni_di_Calais",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q119038423",
+    "title": "Yes",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Yes_(operetta)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q5253954",
+    "title": "Delight of the Muses",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Delight_of_the_Muses",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q2879944",
+    "title": "Artaserse",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Artaserse_(Myslive%C4%8Dek)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7620903",
+    "title": "Stradella",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Stradella_(Niedermeyer)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q5221748",
+    "title": "Daphnis et Chloé",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Daphnis_et_Chlo%C3%A9_(Offenbach)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q15990882",
+    "title": "Boule-de-Neige",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Boule-de-Neige",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q2870199",
+    "title": "Atys",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Atys_(Lully)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q3232871",
+    "title": "Les fêtes d'Hébé",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Les_f%C3%AAtes_d'H%C3%A9b%C3%A9",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q3293743",
+    "title": "Maritana",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Maritana",
+    "split": "tune"
+  },
+  {
+    "qid": "Q5505273",
+    "title": "Harun and Leyla",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Harun_and_Leyla",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q684721",
+    "title": "Zémire et Azor",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Z%C3%A9mire_et_Azor",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7034124",
+    "title": "Nigredo Hotel",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Nigredo_Hotel",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q48996269",
+    "title": "Kafka's Trial",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Kafka's_Trial",
+    "split": "tune"
+  },
+  {
+    "qid": "Q3410202",
+    "title": "Psyché",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Psych%C3%A9_(play)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q136556178",
+    "title": "Bamboo Princess",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Bamboo_Princess",
+    "split": "tune"
+  },
+  {
+    "qid": "Q3476600",
+    "title": "Scènes de ballet",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/Sc%C3%A8nes_de_ballet_(Ashton)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7730294",
+    "title": "The Disappointment",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/The_Disappointment",
+    "split": "tune"
+  },
+  {
+    "qid": "Q6530139",
+    "title": "Les deux avares",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/Les_deux_avares",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q48778780",
+    "title": "The Scarlet Letter",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/The_Scarlet_Letter_(Laitman_opera)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q19892453",
+    "title": "La diavolessa",
+    "label": "opera",
+    "source": "https://en.wikipedia.org/wiki/La_diavolessa",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q29026817",
+    "title": "Boys Own McBeth",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Boys_Own_McBeth",
+    "split": "tune"
+  },
+  {
+    "qid": "Q30610908",
+    "title": "The Band's Visit",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Band's_Visit_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q134581580",
+    "title": "Dolly: A True Original Musical",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Dolly:_A_True_Original_Musical",
+    "split": "tune"
+  },
+  {
+    "qid": "Q16386117",
+    "title": "House of Flowers",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/House_of_Flowers_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q30593425",
+    "title": "Bashville",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Bashville",
+    "split": "tune"
+  },
+  {
+    "qid": "Q85794570",
+    "title": "Prisoner Cell Block H: The Musical",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Prisoner_Cell_Block_H:_The_Musical",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7538007",
+    "title": "Skyscraper",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Skyscraper_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q6571778",
+    "title": "Tarzan and Jane",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Tarzan_and_Jane_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q120467197",
+    "title": "Sally in Our Alley",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Sally_in_Our_Alley_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q6946015",
+    "title": "My Maryland",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/My_Maryland",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q5169535",
+    "title": "Coraline",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Coraline_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q8031938",
+    "title": "Wonderworld",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Wonderworld_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q4705486",
+    "title": "Aladdin",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Aladdin_(1979_musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q3823275",
+    "title": "They're Playing Our Song",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/They're_Playing_Our_Song",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q3597401",
+    "title": "13",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/13_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q119715791",
+    "title": "The Velvet Lady",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Velvet_Lady",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q5966261",
+    "title": "I'm Getting My Act Together and Taking It on the Road",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/I'm_Getting_My_Act_Together_and_Taking_It_on_the_Road",
+    "split": "tune"
+  },
+  {
+    "qid": "Q30600513",
+    "title": "The Big Life",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Big_Life_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7797920",
+    "title": "Three Wishes for Jamie",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Three_Wishes_for_Jamie",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7081316",
+    "title": "Oil City Symphony",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Oil_City_Symphony",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q116169870",
+    "title": "Boogie Nights",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Boogie_Nights_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q65118677",
+    "title": "Chee-Chee",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Chee-Chee_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q60776051",
+    "title": "The Girl in the Taxi",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Girl_in_the_Taxi_(play)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q23092117",
+    "title": "SpongeBob SquarePants",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q686861",
+    "title": "Mamma Mia!",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Mamma_Mia!_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q5200573",
+    "title": "Cyrano, el musical",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Cyrano,_el_musical",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q116797945",
+    "title": "Baroness Fiddlesticks",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Baroness_Fiddlesticks",
+    "split": "tune"
+  },
+  {
+    "qid": "Q15956394",
+    "title": "Schwestern im Geiste",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Schwestern_im_Geiste",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7306819",
+    "title": "Reefer Madness",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Reefer_Madness_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q5115126",
+    "title": "Chu Chin Chow",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Chu_Chin_Chow",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q117481149",
+    "title": "Magyar Melody",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Magyar_Melody",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7756568",
+    "title": "The Penny Friend",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Penny_Friend",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7415350",
+    "title": "San Toy",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/San_Toy",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7004422",
+    "title": "Nevermore: The Imaginary Life and Mysterious Death of Edgar Allan Poe",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Nevermore:_The_Imaginary_Life_and_Mysterious_Death_of_Edgar_Allan_Poe",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q121335442",
+    "title": "Higgledy-Piggledy",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Higgledy-Piggledy",
+    "split": "tune"
+  },
+  {
+    "qid": "Q124964638",
+    "title": "The Wild Rose",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Wild_Rose_(1902_musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q16975444",
+    "title": "Harrigan 'N Hart",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Harrigan_'N_Hart",
+    "split": "tune"
+  },
+  {
+    "qid": "Q6404431",
+    "title": "Kid Boots",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Kid_Boots",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q65088989",
+    "title": "Passing Strange",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Passing_Strange",
+    "split": "tune"
+  },
+  {
+    "qid": "Q30602377",
+    "title": "Midwestern Gothic",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Midwestern_Gothic_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q124669144",
+    "title": "The Heart of Rock and Roll",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Heart_of_Rock_and_Roll_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7741325",
+    "title": "The Idea",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Idea_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q16844212",
+    "title": "Bombshell",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Bombshell_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q653435",
+    "title": "Blondel",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Blondel_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q1171529",
+    "title": "The Scarlet Pimpernel",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Scarlet_Pimpernel_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q16966131",
+    "title": "Yvonne",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Yvonne_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q6683579",
+    "title": "Loserville",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Loserville",
+    "split": "tune"
+  },
+  {
+    "qid": "Q7859366",
+    "title": "Two by Two",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Two_by_Two_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q55394318",
+    "title": "Song Reader: The Musical",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Song_Reader:_The_Musical",
+    "split": "tune"
+  },
+  {
+    "qid": "Q4952097",
+    "title": "Boy Meets Boy",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Boy_Meets_Boy_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q7762936",
+    "title": "The Second Little Show",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/The_Second_Little_Show",
+    "split": "tune"
+  },
+  {
+    "qid": "Q112107161",
+    "title": "Dog Man: The Musical",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Dog_Man:_The_Musical",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q1164043",
+    "title": "The Hunchback of Notre Dame",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/The_Hunchback_of_Notre_Dame_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q107240552",
+    "title": "Jenny Jones",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Jenny_Jones_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q4747995",
+    "title": "Amour",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Amour_(musical)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q1672988",
+    "title": "Irma La Douce",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Irma_La_Douce_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q96419487",
+    "title": "The Boys from Boise",
+    "label": "other",
+    "source": "https://en.wikipedia.org/wiki/The_Boys_from_Boise_(TV_program)",
+    "split": "tune"
+  },
+  {
+    "qid": "Q673893",
+    "title": "Saturday Night Fever",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Saturday_Night_Fever_(musical)",
+    "split": "holdout"
+  },
+  {
+    "qid": "Q55634071",
+    "title": "Story of Abbey",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Story_of_Abbey",
+    "split": "tune"
+  },
+  {
+    "qid": "Q3492724",
+    "title": "Spartacus le Gladiateur",
+    "label": "musical",
+    "source": "https://en.wikipedia.org/wiki/Spartacus_le_Gladiateur",
+    "split": "holdout"
+  }
+]
