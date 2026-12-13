@@ -8,6 +8,8 @@ export interface HistoryParagraph {
   chapter: string
   /** YYYY, YYYY-MM or YYYY-MM-DD, when the chapter has a single date. */
   dates?: string
+  /** Display range from years the chapter text states: "2016" or "2015 to 2017". */
+  years?: string
   text: string
   source: string
 }
@@ -96,6 +98,11 @@ function validDate(v: string, full: boolean): boolean {
   const day = Number(m[3])
   return day >= 1 && day <= new Date(Date.UTC(Number(m[1]), month, 0)).getUTCDate()
 }
+const YEARS_HINT = '"YYYY" or "YYYY to YYYY", first year not after the second'
+function validYears(v: string): boolean {
+  const m = /^(\d{4})(?: to (\d{4}))?$/.exec(v)
+  return m !== null && (m[2] === undefined || m[1] <= m[2])
+}
 const PARTIAL_HINT = 'YYYY, YYYY-MM or YYYY-MM-DD'
 
 export function parseWriteup(input: unknown): WriteupResult {
@@ -121,6 +128,11 @@ export function parseWriteup(input: unknown): WriteupResult {
     if (v !== undefined && v !== '' && !validDate(v, full)) {
       errors.push(`${path}${key}: must be a real date, ${full ? 'YYYY-MM-DD' : PARTIAL_HINT}`)
     }
+    return v
+  }
+  const years = (o: Obj, path: string) => {
+    const v = optStr(o, 'years', path)
+    if (v !== undefined && v !== '' && !validYears(v)) errors.push(`${path}years: must be ${YEARS_HINT}`)
     return v
   }
   const noExtra = (o: Obj, allowed: string[], path: string) => {
@@ -163,9 +175,10 @@ export function parseWriteup(input: unknown): WriteupResult {
     role: str(c, 'role', p),
     source: url(c, 'source', p),
   }))
-  const history = list<HistoryParagraph>(o, 'history', ['chapter', 'dates', 'text', 'source'], (h, p) => ({
+  const history = list<HistoryParagraph>(o, 'history', ['chapter', 'dates', 'years', 'text', 'source'], (h, p) => ({
     chapter: str(h, 'chapter', p),
     dates: date(h, 'dates', p, false, true),
+    years: years(h, p),
     text: str(h, 'text', p),
     source: url(h, 'source', p),
   }))
