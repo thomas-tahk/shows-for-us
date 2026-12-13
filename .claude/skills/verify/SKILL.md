@@ -22,7 +22,7 @@ npx playwright install chromium     # once; skip if PLAYWRIGHT_BROWSERS_PATH is 
 npx playwright test --project=verify-touch-390 --project=verify-desktop-1280
 ```
 
-The config builds and starts `vite preview` itself (port 4173; reuses a running one outside CI).
+The config builds and starts `vite preview` itself (a per-checkout port derived from the folder path, or `E2E_PORT`; reuses a running one outside CI).
 `npm run e2e` runs these projects plus the older mocked specs.
 
 Screenshots land in `frontend/verify-screenshots/<journey>-<project>.png` (gitignored). Read them: a green
@@ -33,12 +33,13 @@ assertion does not mean it looks right.
 | Name | Steps | Asserts |
 |---|---|---|
 | open Hamilton | Home, type "hamilton", tap result, show page | H1, "Original cast", no horizontal scroll, no console errors; shots `home`, `open-hamilton` |
+| show hero photo (Hamilton + every show with a `hero_file`) | `/show/<slug>` | hero `<img>` is a Commons URL and, for curated shows, contains the `hero_file` name; credit links to the Commons file page; no horizontal scroll; shots `hero-<slug>`. `VERIFY_REAL_IMAGES=1` lets real Commons images through to look at them |
 | theme toggle | Tap "Light mode", reload | `data-theme=light` persists; shot `theme-light` |
 
 ## What is real, what is stubbed
 
 Real: built app, `public/catalog/`, `data/shows.json`, `content/shows/*.yaml`.
-Stubbed: `upload.wikimedia.org` images (1px PNG; no internet needed). `/api/events` (Ticketmaster) is not
+Stubbed: `upload.wikimedia.org` images (1px PNG; no internet needed), (also `thumb.wikimedia.org`), unless `VERIFY_REAL_IMAGES=1` is set for the hero journey. `/api/events` (Ticketmaster) is not
 served by `vite preview`; Playing next falls back to its no-live-dates state (not asserted).
 
 ## Adding a journey

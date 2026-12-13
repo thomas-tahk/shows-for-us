@@ -63,7 +63,7 @@ function FlagshipShowPage({ slug, flagship }: { slug: string; flagship: NonNulla
       {writeup && (
         <>
           <History paragraphs={writeup.history} />
-          <OriginalCast cast={writeup.original_cast} />
+          <OriginalCast slug={slug} cast={writeup.original_cast} />
           <Productions productions={writeup.productions} />
         </>
       )}
