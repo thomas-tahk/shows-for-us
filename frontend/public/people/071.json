@@ -142,6 +142,30 @@
         }
       ]
     },
+    "Q20973972": {
+      "qid": "Q20973972",
+      "name": "Christopher Jackson",
+      "enwiki": "Christopher Jackson (actor)",
+      "description": "American actor, singer, musician, and composer",
+      "image": {
+        "commons_file": "Christopher Jackson in Hamilton costume, July 2015.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Christopher_Jackson_in_Hamilton_costume%2C_July_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Pete Souza",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christopher_Jackson_in_Hamilton_costume,_July_2015.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q20973972",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Christopher_Jackson_(actor)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hamilton",
+          "role": "cast",
+          "character": "George Washington"
+        }
+      ]
+    },
     "Q21000608": {
       "qid": "Q21000608",
       "name": "Aubrey Hopwood",
@@ -155,6 +179,30 @@
         {
           "slug": "alice-in-wonderland",
           "role": "lyricist"
+        }
+      ]
+    },
+    "Q29650179": {
+      "qid": "Q29650179",
+      "name": "Mike Faist",
+      "enwiki": "Mike Faist",
+      "description": "American actor (born 1992)",
+      "image": {
+        "commons_file": "Mike Faist 2024 (cropped-J1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mike_Faist_2024_%28cropped-J1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Sam Rubin",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mike_Faist_2024_(cropped-J1).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q29650179",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mike_Faist",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-evan-hansen",
+          "role": "cast",
+          "character": "Connor Murphy"
         }
       ]
     },

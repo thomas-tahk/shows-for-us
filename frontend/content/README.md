@@ -23,7 +23,7 @@ Unknown keys are rejected anywhere, so extra fields cannot slip in unsourced. Ev
 ## License rules
 
 - Write in your own words. Do not paste or lightly reword text from Wikipedia. Quoting Wikipedia is not allowed in write-ups: the schema has no fields for quoted text or its attribution, so history must be in our own words.
-- IBDB, Playbill and BroadwayWorld: never copy their text, cast lists or tables, and never use them as a `source`. They are linked only, through Wikidata IDs, by the pull script.
+- IBDB, Playbill and BroadwayWorld (list in `src/data/bannedSources.ts`): never copy their text, cast lists or tables, and never use them as a `source`. They are linked only, through Wikidata IDs, by the pull script.
 - Sources should be the show's Wikipedia article, another page you actually opened, or the official site.
 - Ticketmaster event data never goes in these files. `runs` come from the show's official site only; if the site lists no run, leave it out.
 - Images come from Commons only (handled by the pull, not here).
@@ -40,3 +40,20 @@ Unknown keys are rejected anywhere, so extra fields cannot slip in unsourced. Ev
 2. Add `runs` from the official site, with `checked:` today's date.
 3. When satisfied, set `sources_opened: true` and `status: owner-checked`.
 4. Run `npm test` (from `frontend/`) and commit. Once `sources_opened` is `true`, sources other than Wikipedia or the official site are allowed; IBDB, Playbill and BroadwayWorld stay banned.
+
+## Original cast -> Wikidata
+
+`npm run pull:cast` (dev machine only; the weekly `pull:people` reads the committed map) reads every `original_cast[].person` (bare name, no qid in the YAML) and resolves it to a Wikidata Q-id: first the name linked from the show's enwiki article (name or its redirect target), then a single exact English-label match. Only human (P31 Q5) performers qualify (actor, singer, dancer, performing artist). Output: `data/cast-qids.json` (`slug -> name as written -> qid`) and `data/cast-unresolved.json` (`slug, name, reason`). Resolved people get a `{ slug, role: "cast", character }` credit in `public/people/`. Renaming a name in the YAML un-resolves it until the next pull; the people tests then fail until the pull is rerun.
+
+# Curated person summaries
+
+One file per person: `content/people/<qid>.yaml`, the file name is the Wikidata Q-id and must be in `public/people/index.json`. Schema and validator: `src/data/curatedPerson.ts`; loader: `src/data/loadPeopleSummaries.ts` (`getCuratedSentences(qid)`, build-time glob like write-ups). `tests/curatedPeople.test.ts` validates every file.
+
+```yaml
+sources_opened: true   # required; you opened every source below
+sentences:
+  - text: One sentence in your own words.
+    source: https://en.wikipedia.org/wiki/...
+```
+
+Rejected: a sentence without `source`, a source on IBDB/Playbill/BroadwayWorld (`src/data/bannedSources.ts`), `sources_opened` missing or not `true`, unknown keys, a Q-id not in the people index.

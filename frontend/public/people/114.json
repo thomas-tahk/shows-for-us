@@ -80,6 +80,30 @@
         }
       ]
     },
+    "Q151814": {
+      "qid": "Q151814",
+      "name": "Sarah Brightman",
+      "enwiki": "Sarah Brightman",
+      "description": "British singer and actress",
+      "image": {
+        "commons_file": "Sarah Brightman (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Sarah_Brightman_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Bill Ingalls",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sarah_Brightman_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q151814",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sarah_Brightman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-phantom-of-the-opera",
+          "role": "cast",
+          "character": "Christine Daaé"
+        }
+      ]
+    },
     "Q2005146": {
       "qid": "Q2005146",
       "name": "Nunnally Johnson",

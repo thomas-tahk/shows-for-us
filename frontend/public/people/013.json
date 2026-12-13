@@ -1,6 +1,30 @@
 {
   "live": true,
   "people": {
+    "Q111820598": {
+      "qid": "Q111820598",
+      "name": "Bonnie Milligan",
+      "enwiki": "Bonnie Milligan",
+      "description": "American actress and singer",
+      "image": {
+        "commons_file": "BonnieMilligan-byPhilipRomano2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/BonnieMilligan-byPhilipRomano2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BonnieMilligan-byPhilipRomano2.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q111820598",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bonnie_Milligan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kimberly-akimbo",
+          "role": "cast",
+          "character": "Aunt Debra"
+        }
+      ]
+    },
     "Q1260972": {
       "qid": "Q1260972",
       "name": "Al Sherman",

@@ -90,6 +90,30 @@
         }
       ]
     },
+    "Q466934": {
+      "qid": "Q466934",
+      "name": "Frances Ruffelle",
+      "enwiki": "Frances Ruffelle",
+      "description": "English theatre actress and singer",
+      "image": {
+        "commons_file": "Frances Ruffelle.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Frances_Ruffelle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Amy Hecht",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Ruffelle.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q466934",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frances_Ruffelle",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "les-miserables",
+          "role": "cast",
+          "character": "Éponine"
+        }
+      ]
+    },
     "Q5522961": {
       "qid": "Q5522961",
       "name": "Gareth Roberts",

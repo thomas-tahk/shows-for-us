@@ -60,6 +60,30 @@
         }
       ]
     },
+    "Q2325177": {
+      "qid": "Q2325177",
+      "name": "Christian Hoff",
+      "enwiki": "Christian Hoff",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Hoff, Christian (2006) cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Hoff%2C_Christian_%282006%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Michael Schamis from New York, NY, USA",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hoff,_Christian_(2006)_cropped.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2325177",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Christian_Hoff",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jersey-boys",
+          "role": "cast",
+          "character": "Tommy DeVito"
+        }
+      ]
+    },
     "Q5334741": {
       "qid": "Q5334741",
       "name": "Ed Dixon",

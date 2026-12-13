@@ -1,6 +1,30 @@
 {
   "live": true,
   "people": {
+    "Q121518781": {
+      "qid": "Q121518781",
+      "name": "Joshua Boone",
+      "enwiki": "Joshua Boone",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Joshua Boone 2 at Newport Beach Film Festival 2026.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Joshua_Boone_2_at_Newport_Beach_Film_Festival_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Janeirohy",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Joshua_Boone_2_at_Newport_Beach_Film_Festival_2026.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q121518781",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joshua_Boone",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-outsiders",
+          "role": "cast",
+          "character": "Dallas Winston"
+        }
+      ]
+    },
     "Q1302178": {
       "qid": "Q1302178",
       "name": "Henry Pettitt",
@@ -64,6 +88,30 @@
         {
           "slug": "elvis",
           "role": "librettist"
+        }
+      ]
+    },
+    "Q3015861": {
+      "qid": "Q3015861",
+      "name": "Daphne Rubin-Vega",
+      "enwiki": "Daphne Rubin-Vega",
+      "description": "Panamanian actress",
+      "image": {
+        "commons_file": "DaphneRubinVega.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/DaphneRubinVega.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Philip Romano",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DaphneRubinVega.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3015861",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Daphne_Rubin-Vega",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rent",
+          "role": "cast",
+          "character": "Mimi Márquez"
         }
       ]
     },

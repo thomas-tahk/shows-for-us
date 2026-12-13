@@ -211,6 +211,23 @@
         }
       ]
     },
+    "Q4678842": {
+      "qid": "Q4678842",
+      "name": "Adam Chanler-Berat",
+      "enwiki": "Adam Chanler-Berat",
+      "description": "American stage and film actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4678842",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Adam_Chanler-Berat",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "next-to-normal",
+          "role": "cast",
+          "character": "Henry"
+        }
+      ]
+    },
     "Q519693": {
       "qid": "Q519693",
       "name": "Vernon Duke",

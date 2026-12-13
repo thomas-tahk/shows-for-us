@@ -9,11 +9,13 @@ export interface CreditedShow {
   composers: { name: string; qid: string }[]
   lyricists: { name: string; qid: string }[]
   librettists: { name: string; qid: string }[]
+  /** Original cast resolved to Q-ids (flagships only; see cast-lib.ts). */
+  cast?: { name: string; qid: string; character: string }[]
 }
 
 export const WIKIDATA_BATCH = 100
 export const COMMONS_BATCH = 40
-const ROLES: [keyof Omit<CreditedShow, 'slug'>, CreditRole][] = [
+const ROLES: [keyof Pick<CreditedShow, 'composers' | 'lyricists' | 'librettists'>, CreditRole][] = [
   ['composers', 'composer'],
   ['lyricists', 'lyricist'],
   ['librettists', 'librettist'],
@@ -25,21 +27,23 @@ export interface Collected {
   credits: Map<string, PersonCredit[]>
 }
 
-/** Reverse credits per qid, de-duplicated and sorted by slug then role. */
+/** Reverse credits per qid, de-duplicated and sorted by slug, role, character. */
 export function collectCredits(shows: CreditedShow[]): Collected {
   const names = new Map<string, string>()
   const credits = new Map<string, PersonCredit[]>()
-  for (const show of shows) {
-    for (const [field, role] of ROLES) {
-      for (const p of show[field]) {
-        if (!names.has(p.qid)) names.set(p.qid, p.name)
-        const list = credits.get(p.qid) ?? []
-        if (!list.some((c) => c.slug === show.slug && c.role === role)) list.push({ slug: show.slug, role })
-        credits.set(p.qid, list)
-      }
-    }
+  const add = (qid: string, name: string, credit: PersonCredit) => {
+    if (!names.has(qid)) names.set(qid, name)
+    const list = credits.get(qid) ?? []
+    if (!list.some((c) => c.slug === credit.slug && c.role === credit.role && c.character === credit.character)) list.push(credit)
+    credits.set(qid, list)
   }
-  for (const list of credits.values()) list.sort((a, b) => cmp(a.slug, b.slug) || cmp(a.role, b.role))
+  for (const show of shows) {
+    for (const [field, role] of ROLES) for (const p of show[field]) add(p.qid, p.name, { slug: show.slug, role })
+    for (const c of show.cast ?? []) add(c.qid, c.name, { slug: show.slug, role: 'cast', character: c.character })
+  }
+  for (const list of credits.values()) {
+    list.sort((a, b) => cmp(a.slug, b.slug) || cmp(a.role, b.role) || cmp(a.character ?? '', b.character ?? ''))
+  }
   return { names, credits }
 }
 

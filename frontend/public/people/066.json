@@ -192,6 +192,30 @@
           "role": "librettist"
         }
       ]
+    },
+    "Q6833594": {
+      "qid": "Q6833594",
+      "name": "Michael Potts",
+      "enwiki": "Michael Potts (actor)",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Michael Potts (2018 crop).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Michael_Potts_%282018_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "greg2600",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Potts_(2018_crop).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6833594",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Potts_(actor)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-book-of-mormon",
+          "role": "cast",
+          "character": "Mafala Hatimbi"
+        }
+      ]
     }
   }
 }

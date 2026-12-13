@@ -1,6 +1,30 @@
 {
   "live": true,
   "people": {
+    "Q112291617": {
+      "qid": "Q112291617",
+      "name": "Jaquel Spivey",
+      "enwiki": "Jaquel Spivey",
+      "description": "American actor",
+      "image": {
+        "commons_file": "JaquelSpivey-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/JaquelSpivey-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JaquelSpivey-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q112291617",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jaquel_Spivey",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-strange-loop",
+          "role": "cast",
+          "character": "Usher"
+        }
+      ]
+    },
     "Q154556": {
       "qid": "Q154556",
       "name": "Karlheinz Stockhausen",

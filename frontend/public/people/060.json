@@ -119,6 +119,30 @@
         }
       ]
     },
+    "Q270324": {
+      "qid": "Q270324",
+      "name": "Patti LuPone",
+      "enwiki": "Patti LuPone",
+      "description": "American actress and singer (born 1949)",
+      "image": {
+        "commons_file": "Patti LuPone Agatha All Along Premiere (cropped).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Patti_LuPone_Agatha_All_Along_Premiere_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Our Movie Guide",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Patti_LuPone_Agatha_All_Along_Premiere_(cropped).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q270324",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Patti_LuPone",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "les-miserables",
+          "role": "cast",
+          "character": "Fantine"
+        }
+      ]
+    },
     "Q5006692": {
       "qid": "Q5006692",
       "name": "C. M. S. McLellan",
@@ -210,6 +234,30 @@
         {
           "slug": "reefer-madness",
           "role": "lyricist"
+        }
+      ]
+    },
+    "Q7366932": {
+      "qid": "Q7366932",
+      "name": "Rory O'Malley",
+      "enwiki": "Rory O'Malley",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Rory O'Malley 2011.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Rory_O%27Malley_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Nick Step",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rory_O%27Malley_2011.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7366932",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rory_O'Malley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-book-of-mormon",
+          "role": "cast",
+          "character": "Elder McKinley"
         }
       ]
     }

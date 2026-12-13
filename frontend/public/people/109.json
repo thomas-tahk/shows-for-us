@@ -83,6 +83,11 @@
         },
         {
           "slug": "hamilton",
+          "role": "cast",
+          "character": "Alexander Hamilton"
+        },
+        {
+          "slug": "hamilton",
           "role": "composer"
         },
         {

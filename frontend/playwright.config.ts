@@ -1,6 +1,9 @@
+import { createHash } from 'node:crypto'
 import { defineConfig, devices } from '@playwright/test'
 
-const PORT = 4173
+// One preview port per checkout: worktrees running e2e at once must not reuse each other's server
+// (reuseExistingServer would silently test another branch's build). E2E_PORT overrides.
+const PORT = Number(process.env.E2E_PORT) || 4200 + (createHash('sha1').update(import.meta.dirname).digest().readUInt16BE(0) % 700)
 
 export default defineConfig({
   testDir: './e2e',

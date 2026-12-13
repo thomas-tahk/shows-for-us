@@ -8,6 +8,7 @@
     "pull": "tsx scripts/pull.ts",
     "pull:catalog": "tsx scripts/pull-catalog.ts",
     "pull:people": "tsx scripts/pull-people.ts",
+    "pull:cast": "tsx scripts/pull-people.ts --resolve-cast",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",

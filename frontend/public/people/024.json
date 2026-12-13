@@ -129,6 +129,30 @@
         }
       ]
     },
+    "Q4726067": {
+      "qid": "Q4726067",
+      "name": "Alice Ripley",
+      "enwiki": "Alice Ripley",
+      "description": "American actress, singer-songwriter",
+      "image": {
+        "commons_file": "Alice-Ripley 02.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Alice-Ripley_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Alice Ripley",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alice-Ripley_02.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4726067",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alice_Ripley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "next-to-normal",
+          "role": "cast",
+          "character": "Diana Goodman"
+        }
+      ]
+    },
     "Q5318139": {
       "qid": "Q5318139",
       "name": "Dwight Deere Wiman",
@@ -142,6 +166,30 @@
         {
           "slug": "the-second-little-show",
           "role": "librettist"
+        }
+      ]
+    },
+    "Q6245076": {
+      "qid": "Q6245076",
+      "name": "John Lloyd Young",
+      "enwiki": "John Lloyd Young",
+      "description": "American actor (born 1975)",
+      "image": {
+        "commons_file": "John Lloyd Young.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/John_Lloyd_Young.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Josh_Sussman_and_John_Lloyd_Young.jpg: Greg Hernandez derivative work: Frickative (talk)",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Lloyd_Young.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6245076",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Lloyd_Young",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jersey-boys",
+          "role": "cast",
+          "character": "Frankie Valli"
         }
       ]
     },

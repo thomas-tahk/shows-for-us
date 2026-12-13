@@ -1,0 +1,23 @@
+{
+  "head": {
+    "vars": [
+      "name",
+      "item"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "name": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Sky Lakota-Lynch"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q136086808"
+        }
+      }
+    ]
+  }
+}

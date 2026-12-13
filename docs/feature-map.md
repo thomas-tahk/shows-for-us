@@ -18,6 +18,7 @@ Paths are under `frontend/`. Update this file when a feature is added, renamed o
 | Light / dark theme toggle | `src/components/ThemeToggle.tsx` | theme toggle |
 | Navbar, footer | `src/components/Navbar.tsx`, `Footer.tsx` | every journey |
 | Not-found page | `src/pages/NotFoundPage.tsx` | not yet (`e2e/show.spec.ts`) |
+| Show hero photo (curated Commons photo via `hero_file`, credit shown) | `content/shows/*.yaml` `hero_file`, `scripts/pull-lib.ts`, `src/components/show/ShowHero.tsx` | show hero photo |
 | Weekly data refresh | `scripts/pull*.ts`, `.github/workflows` | out of scope for verify |
 
-Planned in M3 (docs/chief/plan-M3.md), not built: person pages, poster wall, marquee, show hero photo, story chapters.
+Planned in M3 (docs/chief/plan-M3.md), not built: person pages, poster wall, marquee, story chapters.

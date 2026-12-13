@@ -98,6 +98,30 @@
         }
       ]
     },
+    "Q321770": {
+      "qid": "Q321770",
+      "name": "Aaron Tveit",
+      "enwiki": "Aaron Tveit",
+      "description": "American singer actor",
+      "image": {
+        "commons_file": "AaronTveit-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/AaronTveit-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AaronTveit-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q321770",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Aaron_Tveit",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "next-to-normal",
+          "role": "cast",
+          "character": "Gabe"
+        }
+      ]
+    },
     "Q3218086": {
       "qid": "Q3218086",
       "name": "Larry Morey",
@@ -214,6 +238,30 @@
         {
           "slug": "war-paint",
           "role": "composer"
+        }
+      ]
+    },
+    "Q7926640": {
+      "qid": "Q7926640",
+      "name": "Victoria Clark",
+      "enwiki": "Victoria Clark",
+      "description": "American actor, director, and singer",
+      "image": {
+        "commons_file": "Victoria Clark.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Victoria_Clark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Nick Step",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Victoria_Clark.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7926640",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Victoria_Clark",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kimberly-akimbo",
+          "role": "cast",
+          "character": "Kimberly Levaco"
         }
       ]
     }

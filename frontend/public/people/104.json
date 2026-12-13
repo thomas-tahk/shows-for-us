@@ -116,6 +116,30 @@
         }
       ]
     },
+    "Q20973977": {
+      "qid": "Q20973977",
+      "name": "Daveed Diggs",
+      "enwiki": "Daveed Diggs",
+      "description": "American actor and rapper",
+      "image": {
+        "commons_file": "Daveed Diggs at the 2026 Sundance Film Festival for In the Blink of an Eye (02) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Daveed_Diggs_at_the_2026_Sundance_Film_Festival_for_In_the_Blink_of_an_Eye_%2802%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Sarah K Joyce",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Daveed_Diggs_at_the_2026_Sundance_Film_Festival_for_In_the_Blink_of_an_Eye_(02)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q20973977",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Daveed_Diggs",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hamilton",
+          "role": "cast",
+          "character": "Lafayette / Thomas Jefferson"
+        }
+      ]
+    },
     "Q28806123": {
       "qid": "Q28806123",
       "name": "Bruce Sussman",

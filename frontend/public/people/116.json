@@ -75,6 +75,30 @@
         }
       ]
     },
+    "Q19588975": {
+      "qid": "Q19588975",
+      "name": "Laura Dreyfuss",
+      "enwiki": "Laura Dreyfuss",
+      "description": "American actress",
+      "image": {
+        "commons_file": "Laura Dreyfuss by Patrick Lovell, September 2019 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Laura_Dreyfuss_by_Patrick_Lovell%2C_September_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Patrick L.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Laura_Dreyfuss_by_Patrick_Lovell,_September_2019_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q19588975",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Laura_Dreyfuss",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-evan-hansen",
+          "role": "cast",
+          "character": "Zoe Murphy"
+        }
+      ]
+    },
     "Q364124": {
       "qid": "Q364124",
       "name": "Leo Robin",

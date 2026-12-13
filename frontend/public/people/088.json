@@ -40,6 +40,23 @@
         }
       ]
     },
+    "Q320793": {
+      "qid": "Q320793",
+      "name": "Steve Barton",
+      "enwiki": "Steve Barton",
+      "description": "American actor/singer (1954-2001)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q320793",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Steve_Barton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-phantom-of-the-opera",
+          "role": "cast",
+          "character": "Raoul"
+        }
+      ]
+    },
     "Q4652092": {
       "qid": "Q4652092",
       "name": "AJ Carothers",
@@ -53,6 +70,30 @@
         {
           "slug": "busker-alley",
           "role": "librettist"
+        }
+      ]
+    },
+    "Q4767815": {
+      "qid": "Q4767815",
+      "name": "Annaleigh Ashford",
+      "enwiki": "Annaleigh Ashford",
+      "description": "American actress",
+      "image": {
+        "commons_file": "AnnaleighAshford-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/AnnaleighAshford-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AnnaleighAshford-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4767815",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Annaleigh_Ashford",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kinky-boots",
+          "role": "cast",
+          "character": "Lauren"
         }
       ]
     },
