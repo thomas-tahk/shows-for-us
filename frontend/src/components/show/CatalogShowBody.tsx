@@ -1,4 +1,5 @@
 import type { CatalogShow } from '../../data/catalogShow'
+import { joinNames } from '../../data/byline'
 import { formatPremiereDate } from '../../data/catalogShard'
 import { personPath } from '../../data/personPath'
 import PersonHoverCard from '../PersonHoverCard'
@@ -58,7 +59,7 @@ export default function CatalogShowBody({ show, live }: { show: CatalogShow; liv
     { role: 'Book', people: show.librettists },
   ]
     .filter(g => g.people.length > 0)
-    .map(g => `${g.role} by ${g.people.map(p => p.name).join(', ')}`)
+    .map(g => `${g.role} by ${joinNames(g.people.map(p => p.name))}`)
     .join(' · ')
   const subtitle = [year, show.premiere.venue].filter(Boolean).join(' · ')
 

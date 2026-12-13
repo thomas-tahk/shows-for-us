@@ -57,3 +57,17 @@ sentences:
 ```
 
 Rejected: a sentence without `source`, a source on IBDB/Playbill/BroadwayWorld (`src/data/bannedSources.ts`), `sources_opened` missing or not `true`, unknown keys, a Q-id not in the people index.
+
+## Catalogue filter labels (data/catalog-labels.json)
+
+Hand labels for measuring the musical filter (`npm test` prints precision/recall per split).
+Each label: `{qid, title, label, source, split}`; `source` must be an http(s) URL.
+
+- `musical`: stage musical (incl. musical comedy, Victorian burlesque, jukebox).
+- `opera`: opera, operetta, zarzuela, singspiel, oratorio and similar.
+- `other`: ballet, revue, film, play, song, person, concert piece, and one-act "musical entertainments" and sketches (the German Reed pieces: Ages Ago, Our Island Home, No Cards, A Sensation Novel; Cups and Saucers).
+
+Operetta vs musical rule (one rule, applied to every borderline piece): follow how the article's intro describes the piece. "operetta" or "comic opera" gives `opera`; "musical", "musical comedy" or "musical play" gives `musical`; when it names both, the first-named term wins (The White Horse Inn: operetta). Marcelle, Maytime, The Blue Paradise, Das Feuerwerk, Meine Schwester und ich: musical. Apple Blossoms, Babette, Eileen, The Charlatan, Yes: opera.
+
+The labels were rule-assisted: article categories/infobox/body (not the intro sentence) fed a rule, then about 90 were hand-overridden. The override script is not kept; the labels file is the record.
+`fixtures/catalog-labels/candidates.json` holds only the labelled candidate records (the full `data/catalog-candidates.json` is gitignored). Rebuild it after a fresh `npm run pull:catalog` with `npm run labels:fixture`.

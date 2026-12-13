@@ -7,7 +7,7 @@ export default function ShowImage({ image, title, onFail }: { image: Img; title:
       src={image.url}
       alt={`${title}, promotional image`}
       onError={onFail}
-      className="h-full w-full object-cover"
+      className="h-full w-full object-cover object-[60%_20%]"
     />
   )
 }

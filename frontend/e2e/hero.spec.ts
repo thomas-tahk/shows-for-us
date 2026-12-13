@@ -4,7 +4,10 @@ import { test, expect } from './catalogFixture'
 const layerTransform = (page: import('@playwright/test').Page) =>
   page.evaluate(`getComputedStyle(document.querySelector('[data-parallax]')).transform`)
 
-for (const [width, height] of [[390, 844], [1280, 800]]) {
+// No DOM lib in the e2e tsconfig: build the in-page function from a string.
+const colorOf = new Function('el', 'return getComputedStyle(el).color') as (el: unknown) => string
+
+for (const [width, height] of [[390, 844], [640, 800], [768, 800], [1280, 800]]) {
   test.describe(`show hero (${width}px)`, () => {
     test.use({ viewport: { width, height } })
 
@@ -20,34 +23,51 @@ for (const [width, height] of [[390, 844], [1280, 800]]) {
       await page.screenshot({ path: test.info().outputPath(`hero-hamilton-${width}.png`) })
     })
 
-    test('hero text keeps contrast over a bright photo', async ({ page }) => {
-      await page.goto('/show/hamilton')
-      const hero = page.locator('header[data-hero="photo"]')
-      await expect(hero.getByRole('img')).toBeVisible()
-      await page.evaluate('window.scrollTo(0, 0)')
-      for (const [label, locator, ink] of [
-        ['eyebrow', hero.getByText('Featured musical'), [240, 205, 110]],
-        ['title', hero.getByRole('heading', { level: 1 }), [251, 247, 234]],
-        ['byline', hero.getByText(/by Lin-Manuel Miranda/), [227, 236, 230]],
-      ] as const) {
-        const box = (await locator.boundingBox())!
-        // Strip of pure background just left of the text column (the page padding), at the text's height.
-        const strip = await page.screenshot({ clip: { x: Math.max(box.x - 14, 0), y: box.y, width: 10, height: box.height } })
-        const bg = (await page.evaluate(
-          `(async b64 => { const i = new Image(); i.src = 'data:image/png;base64,' + b64; await i.decode();
-            const c = document.createElement('canvas'); c.width = i.width; c.height = i.height;
-            const x = c.getContext('2d'); x.drawImage(i, 0, 0); const d = x.getImageData(0, 0, c.width, c.height).data;
-            let r = 0, g = 0, bl = 0, n = d.length / 4; for (let k = 0; k < d.length; k += 4) { r += d[k]; g += d[k+1]; bl += d[k+2] }
-            return [r / n, g / n, bl / n] })('${strip.toString('base64')}')`,
-        )) as number[]
+    {
+      test('hero text keeps AA contrast over the bright stub photo', async ({ page }) => {
+        await page.goto('/show/hamilton')
+        const hero = page.locator('header[data-hero="photo"]')
+        await expect(hero.getByRole('img')).toBeVisible()
+        await page.evaluate('window.scrollTo(0, 0)')
+        const elements = [
+          ['eyebrow', hero.getByText('Featured musical')],
+          ['title', hero.getByRole('heading', { level: 1 })],
+          ['byline', hero.getByText(/by Lin-Manuel Miranda/)],
+          ['chip', hero.getByRole('listitem').first()],
+          ['draft note', hero.getByRole('note')],
+          ['credit', hero.getByText(/Image by/)],
+        ] as const
+        // Real text colours, read before the glyphs are hidden.
+        const inks = new Map<string, number[]>()
+        for (const [label, locator] of elements) {
+          const css = (await locator.evaluate(colorOf)) as string
+          inks.set(label, css.match(/[\d.]+/g)!.slice(0, 3).map(Number))
+        }
+        // Hide glyphs and borders so a screenshot of each element's box is pure background (photo + scrim).
+        await page.addStyleTag({ content: 'header[data-hero] * { color: transparent !important; border-color: transparent !important; text-decoration-color: transparent !important }' })
         const lum = (c: readonly number[]) => {
           const [r, g, b] = c.map(v => { const s = v / 255; return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4 })
           return 0.2126 * r + 0.7152 * g + 0.0722 * b
         }
-        const [hi, lo] = [lum(ink), lum(bg)].sort((a, b) => b - a)
-        expect((hi + 0.05) / (lo + 0.05), label).toBeGreaterThanOrEqual(4.5)
-      }
-    })
+        for (const [label, locator] of elements) {
+          const box = (await locator.boundingBox())!
+          const shot = await page.screenshot({ clip: { x: box.x, y: box.y, width: box.width, height: box.height } })
+          // Brightest-5% pixel luminance: the worst spot under the text.
+          const worst = (await page.evaluate(
+            `(async b64 => { const i = new Image(); i.src = 'data:image/png;base64,' + b64; await i.decode();
+              const c = document.createElement('canvas'); c.width = i.width; c.height = i.height;
+              const x = c.getContext('2d'); x.drawImage(i, 0, 0); const d = x.getImageData(0, 0, c.width, c.height).data;
+              const ls = []; for (let k = 0; k < d.length; k += 4) ls.push([d[k], d[k+1], d[k+2]]);
+              return ls })('${shot.toString('base64')}')`,
+          )) as number[][]
+          const lums = worst.map(lum).sort((a, b) => a - b)
+          const bright = lums[Math.floor(lums.length * 0.95)]
+          const ratio = (lum(inks.get(label)!) + 0.05) / (bright + 0.05)
+          console.log(`contrast ${width}px ${label}: ${ratio.toFixed(2)}`)
+          expect(ratio, `${label} ${width}px`).toBeGreaterThanOrEqual(4.5)
+        }
+      })
+    }
 
     test('a photo that fails to load hides the photo and its credit', async ({ page }) => {
       await page.route('https://upload.wikimedia.org/**', route => route.abort())

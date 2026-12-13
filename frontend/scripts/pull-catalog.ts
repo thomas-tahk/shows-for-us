@@ -32,6 +32,7 @@ process.exitCode = await runCatalog({
   diagnosticFetcher,
   flagships: JSON.parse(await readFile(join(root, 'data/flagships.json'), 'utf8')) as Flagship[],
   outDir: join(root, 'public/catalog'),
+  candidatesPath: join(root, 'data/catalog-candidates.json'),
   mode: offline ? 'offline-fixtures' : record ? 'recorded-live' : 'live',
   now: () => new Date().toISOString(),
   log: (m) => console.log(m),

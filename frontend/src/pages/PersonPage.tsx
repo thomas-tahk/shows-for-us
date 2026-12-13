@@ -145,7 +145,7 @@ export function Summary({ qid }: { qid: string }) {
 export function PersonBody({ person }: { person: Person }) {
   return (
     <>
-      <ShowHero title={person.name} eyebrow={rolesLine(person.credits)} subtitle={person.description ?? undefined} lead={<Photo person={person} />}>
+      <ShowHero compact title={person.name} eyebrow={rolesLine(person.credits)} subtitle={person.description ?? undefined} lead={<Photo person={person} />}>
         <p className="mt-3 flex flex-wrap gap-x-5">
           {person.wikipedia_url && (
             <a className={`inline-flex min-h-11 items-center ${heroLink}`} href={person.wikipedia_url} rel="noopener noreferrer">Wikipedia</a>
