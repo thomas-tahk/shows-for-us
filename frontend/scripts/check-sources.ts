@@ -1,5 +1,6 @@
 // npm run check:sources: every source URL in content/shows and content/people must resolve (HTTP 200 after
 // redirects) and its page text must contain the person's name (people) or the show title (write-ups).
+// Curated text with a source must also not share a run of 7+ words with the page (own words, fresh structure).
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { checkSources, personSources, showSources, type PageFetcher } from './check-sources-lib.ts'

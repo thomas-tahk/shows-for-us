@@ -6,9 +6,17 @@ import { load } from 'js-yaml'
 export interface SourceRef {
   file: string
   url: string
+  /** Curated prose to compare with the page (person sentence or show history chapter). */
+  texts?: CuratedText[]
   /** Text the page must contain: the person's name, or the show title. */
   /** null when there is no name to look for (qid missing from the people index). */
   needle: string | null
+}
+
+export interface CuratedText {
+  /** Chapter name, for reports. */
+  label?: string
+  text: string
 }
 
 /** Lowercase, drop diacritics and punctuation, collapse whitespace. */
@@ -38,6 +46,22 @@ const urlsIn = (v: unknown): string[] => {
   return Object.entries(v).flatMap(([k, x]) => (k === 'source' && typeof x === 'string' ? [x] : urlsIn(x)))
 }
 
+/** Curated prose attached to a source: people `sentences`, show `history` chapters. */
+function textsBySource(doc: unknown): Map<string, CuratedText[]> {
+  const out = new Map<string, CuratedText[]>()
+  const d = (doc ?? {}) as Record<string, unknown>
+  for (const key of ['sentences', 'history']) {
+    const items = Array.isArray(d[key]) ? (d[key] as Record<string, unknown>[]) : []
+    for (const it of items) {
+      if (typeof it?.text !== 'string' || typeof it.source !== 'string') continue
+      const list = out.get(it.source) ?? []
+      list.push(typeof it.chapter === 'string' ? { text: it.text, label: it.chapter } : { text: it.text })
+      out.set(it.source, list)
+    }
+  }
+  return out
+}
+
 const NAMED_LISTS = { creators: 'name', original_cast: 'person' } as const
 
 /** Creators and original cast are checked against the person's name; everything else against the show title. */
@@ -47,9 +71,10 @@ export function showSources(dir: string): SourceRef[] {
     .flatMap((f) => {
       const doc = load(readFileSync(join(dir, f), 'utf8')) as Record<string, unknown> & { title: string }
       const file = `shows/${f}`
+      const texts = textsBySource(doc)
       return Object.entries(doc).flatMap(([key, value]) => {
         const nameKey = NAMED_LISTS[key as keyof typeof NAMED_LISTS]
-        if (!nameKey || !Array.isArray(value)) return urlsIn(value).map((url) => ({ file, url, needle: doc.title }))
+        if (!nameKey || !Array.isArray(value)) return urlsIn(value).map((url) => ({ file, url, needle: doc.title, texts: texts.get(url) }))
         return value.flatMap((item: Record<string, unknown>) =>
           urlsIn(item).map((url) => ({ file, url, needle: String(item[nameKey]) })),
         )
@@ -63,8 +88,72 @@ export function personSources(dir: string, names: Record<string, string>): Sourc
     .flatMap((f) => {
       const qid = f.replace(/\.yaml$/, '')
       const name = names[qid] ?? null
-      return urlsIn(load(readFileSync(join(dir, f), 'utf8'))).map((url) => ({ file: `people/${f}`, url, needle: name }))
+      const doc = load(readFileSync(join(dir, f), 'utf8'))
+      const texts = textsBySource(doc)
+      return urlsIn(doc).map((url) => ({ file: `people/${f}`, url, needle: name, texts: texts.get(url) }))
     })
+}
+
+/** Shared runs of this many normalised words or more count as copying. Chosen from the real data: see content/README.md. */
+export const COPY_RUN_WORDS = 7
+
+const CONNECTORS = new Set(['of', 'the', 'for', 'and', 'in', 'a', 'an', 'to', 'on', 'at', 'de', 'von', 'van'])
+
+interface Word {
+  w: string
+  /** Index of the token this word belongs to once each proper-noun sequence is collapsed to one token. */
+  token: number
+}
+
+const isCapital = (raw: string) => /^[^\p{L}\p{N}]*[\p{Lu}\p{N}]/u.test(raw)
+
+/**
+ * Words with a token id. A name or title ("The Phantom of the Opera", "Tony Award for Best Original Score")
+ * is a capitalised sequence, optionally joined by connectors, and counts as one token, so it cannot make a run long.
+ */
+function wordsOf(text: string): Word[] {
+  const raws = text.split(/\s+/).filter((r) => normalize(r) !== '')
+  const inName: boolean[] = []
+  const out: Word[] = []
+  let token = -1
+  raws.forEach((raw, i) => {
+    const cap = isCapital(raw)
+    const nextWord = raws.slice(i + 1).find((r) => !CONNECTORS.has(normalize(r)))
+    const bridge = !cap && CONNECTORS.has(normalize(raw)) && inName[i - 1] === true && nextWord !== undefined && isCapital(nextWord)
+    inName[i] = cap || bridge
+    if (!((cap || bridge) && inName[i - 1])) token++
+    for (const w of normalize(raw).split(' ')) out.push({ w, token })
+  })
+  return out
+}
+
+/** Runs of `minWords` or more consecutive words shared with the page that still span `minWords` tokens. */
+export function copiedRuns(text: string, pageHtml: string, minWords = COPY_RUN_WORDS): string[] {
+  const page = normalize(visibleText(pageHtml)).split(' ')
+  const grams = new Set<string>()
+  for (let i = 0; i + minWords <= page.length; i++) grams.add(page.slice(i, i + minWords).join(' '))
+  const words = wordsOf(text)
+  const runs: string[] = []
+  let i = 0
+  while (i + minWords <= words.length) {
+    if (!grams.has(words.slice(i, i + minWords).map((x) => x.w).join(' '))) { i++; continue }
+    let end = i + minWords
+    while (end < words.length && grams.has(words.slice(end - minWords + 1, end + 1).map((x) => x.w).join(' '))) end++
+    const run = words.slice(i, end)
+    if (new Set(run.map((x) => x.token)).size >= minWords) runs.push(run.map((x) => x.w).join(' '))
+    i = end
+  }
+  return runs
+}
+
+const snippet = (t: string) => t.split(/\s+/).slice(0, 6).join(' ')
+
+function copyFailure(ref: SourceRef, body: string): string | null {
+  for (const t of ref.texts ?? []) {
+    const runs = copiedRuns(t.text, body)
+    if (runs.length > 0) return `copied from page in "${t.label ? t.label + ': ' : ''}${snippet(t.text)}...": "${runs[0]}"`
+  }
+  return null
 }
 
 export interface PageResult {
@@ -119,7 +208,10 @@ export async function checkSources(refs: SourceRef[], fetchPage: PageFetcher): P
       out.push({ ref, ok: true, skipped: true, reason: `skipped (bot-blocked, ${botBlockNote(ref.url)})` })
     } else if (page.status !== 200) out.push({ ref, ok: false, reason: `HTTP ${page.status}` })
     else if (!pageContains(page.body, ref.needle)) out.push({ ref, ok: false, reason: `page lacks "${ref.needle}"` })
-    else out.push({ ref, ok: true, reason: 'ok' })
+    else {
+      const copied = copyFailure(ref, page.body)
+      out.push(copied ? { ref, ok: false, reason: copied } : { ref, ok: true, reason: 'ok' })
+    }
   }
   return out
 }
