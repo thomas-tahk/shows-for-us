@@ -1,6 +1,6 @@
 import type { Flagship, PersonCredit, Show, ShowAward, ShowImage, ShowLinks, ShowSummary } from '../src/data/show.ts'
 
-export const USER_AGENT = 'shows-for-us/0.1 (https://github.com/thomas-tahk/shows-for-us; bot)'
+export const USER_AGENT = 'catalog-bot/0.1'
 export const MUSICAL_CLASS = 'Q58483083'
 
 /** One request the pull makes. `path` is its fixture path under fixtures/. */
