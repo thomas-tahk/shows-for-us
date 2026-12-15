@@ -61,3 +61,14 @@ test('done-gate: Hamilton, tap Miranda, photo and two sourced lines, full page, 
   await expect.poll(() => page.evaluate('window.scrollY')).toBeGreaterThan(300)
   await expect(page.getByRole('link', { name: 'In the Heights', exact: true })).toBeInViewport()
 })
+
+test('done-gate: home posters paint real show photos', async ({ page }) => {
+  await page.goto('/')
+  const imgs = page.getByRole('region', { name: 'Featured shows' }).locator('img')
+  await expect(imgs).toHaveCount(11)
+  for (const img of await imgs.all()) {
+    await img.scrollIntoViewIfNeeded()
+    await expect.poll(() => img.evaluate((el: { complete: boolean; naturalWidth: number }) => (el.complete ? el.naturalWidth : 0)), { timeout: 20_000 }).toBeGreaterThan(0)
+  }
+  await page.screenshot({ path: join(SHOTS, 'done-gate-home-posters.png'), fullPage: true })
+})

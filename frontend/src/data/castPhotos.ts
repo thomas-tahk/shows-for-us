@@ -26,9 +26,9 @@ export function initialsOf(name: string): string {
 /** Thumbnail widths upload.wikimedia.org serves; any other width gets HTTP 400 and the image never paints. */
 const WIKIMEDIA_WIDTHS = [20, 40, 60, 120, 250, 330, 500, 960, 1280, 1920]
 
-/** upload.wikimedia.org/wikipedia/commons/a/ab/F.jpg -> .../commons/thumb/a/ab/F.jpg/120px-F.jpg (svg: .../F.svg/120px-F.svg.png), width snapped up to a served size; anything else is kept as is. */
+/** upload.wikimedia.org/wikipedia/commons/a/ab/F.jpg (or an existing .../thumb/a/ab/F.jpg/NNNpx-F.jpg) -> .../commons/thumb/a/ab/F.jpg/120px-F.jpg (svg: .../F.svg/120px-F.svg.png), width snapped up to a served size; anything else is kept as is. */
 export function thumbUrl(url: string, width = 112): string {
-  const m = /^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons)\/([0-9a-f]\/[0-9a-f]{2}\/([^/?]+))(?:\?.*)?$/.exec(url)
+  const m = /^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons)\/(?:thumb\/)?([0-9a-f]\/[0-9a-f]{2}\/([^/?]+))(?:\/\d+px-[^/?]+)?(?:\?.*)?$/.exec(url)
   if (!m) return url
   const served = WIKIMEDIA_WIDTHS.find(w => w >= width) ?? WIKIMEDIA_WIDTHS[WIKIMEDIA_WIDTHS.length - 1]
   return `${m[1]}/thumb/${m[2]}/${served}px-${m[3]}${/\.svg$/i.test(m[3]) ? '.png' : ''}`

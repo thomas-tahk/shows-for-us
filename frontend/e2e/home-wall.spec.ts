@@ -89,3 +89,11 @@ test('light theme: poster titles stay cream on the dark gradient', async ({ page
   await expect(title).toHaveCSS('color', 'rgb(251, 247, 234)')
   await page.screenshot({ path: test.info().outputPath('home-light.png'), fullPage: true })
 })
+
+test('posters show the show photo when there is one, the green card when not', async ({ page }) => {
+  await page.route('**/api/events?slugs=*', r => r.fulfill({ json: { events: [], failed: [] } }))
+  await page.goto('/')
+  const wall = page.getByRole('region', { name: 'Featured shows' })
+  await expect(wall.getByRole('link', { name: 'Hamilton' }).locator('img')).toHaveAttribute('src', /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/.+\/960px-/)
+  await expect(wall.getByRole('link', { name: 'A Strange Loop' }).locator('img')).toHaveCount(0)
+})
