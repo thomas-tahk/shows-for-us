@@ -40,9 +40,11 @@
   --font-sans: 'Lora', Georgia, 'Times New Roman', serif;
 }
 
-/* Dark: the house lights down, deep emerald with cream text and brass. */
+/* Dark: the house lights down, deep emerald with cream text and brass.
+   .stage (navbar, home search card, footer) keeps these colours in light mode too, so both themes read as one site. */
 :root,
-:root[data-theme='dark'] {
+:root[data-theme='dark'],
+:root[data-theme='light'] .stage {
   color-scheme: dark;
   --color-white: #fbf7ea;
   --color-neutral-50: #f6f3e8;
@@ -65,7 +67,7 @@
   --color-amber-950: #4a3708;
 }
 
-/* Light: the lobby, warm cream paper with emerald ink and dark brass (accent text stays at 4.5:1 or better). */
+/* Light: pale-green paper with emerald ink and dark brass (accent text stays at 4.5:1 or better). */
 :root[data-theme='light'] {
   color-scheme: light;
   --color-white: #06231b;
@@ -76,10 +78,10 @@
   --color-neutral-400: #2c5a49;
   --color-neutral-500: #46705f;
   --color-neutral-600: #7d9a8b;
-  --color-neutral-700: #6f9382;
-  --color-neutral-800: #4a7565;
-  --color-neutral-900: #fffdf6;
-  --color-neutral-950: #e6dcb8;
+  --color-neutral-700: #5f8f7a;
+  --color-neutral-800: #3f7d66;
+  --color-neutral-900: #eef5ef;
+  --color-neutral-950: #d3e3d8;
   --color-amber-50: #2e2003;
   --color-amber-100: #2e2003;
   --color-amber-200: #4d3604;

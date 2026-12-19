@@ -3,7 +3,7 @@ import ThemeToggle from './ThemeToggle'
 
 export default function Navbar() {
   return (
-    <header className="relative border-b-2 border-amber-400 bg-neutral-900">
+    <header data-testid="site-nav" className="stage relative border-b-2 border-amber-400 bg-neutral-900">
       <nav aria-label="Main" className="mx-auto flex max-w-5xl items-center gap-3 px-4 py-2 sm:px-6">
         <Link
           to="/"

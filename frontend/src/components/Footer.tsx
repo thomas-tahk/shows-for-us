@@ -3,7 +3,7 @@ export default function Footer() {
   return (
     <footer
       data-testid="site-footer"
-      className="mt-10 border-t-2 border-amber-400 bg-neutral-900 px-4 py-8 text-sm leading-relaxed text-neutral-300 break-words"
+      className="stage mt-10 border-t-2 border-amber-400 bg-neutral-900 px-4 py-8 text-sm leading-relaxed text-neutral-300 break-words"
     >
       <div className="mx-auto max-w-3xl space-y-3">
         <p className="font-display text-lg tracking-wide text-amber-400">Shows For Us</p>

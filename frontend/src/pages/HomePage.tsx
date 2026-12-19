@@ -30,7 +30,7 @@ export default function HomePage() {
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-6 sm:py-10">
-      <header className="rounded-2xl border border-neutral-800 bg-gradient-to-br from-neutral-900 via-neutral-900 to-amber-950/50 p-5 sm:p-8">
+      <header className="stage rounded-2xl border border-neutral-800 bg-gradient-to-br from-neutral-900 via-neutral-900 to-amber-950/50 p-5 sm:p-8">
         <h1 className="text-4xl font-extrabold leading-tight text-white sm:text-5xl">Find a musical</h1>
         <p className="mt-3 max-w-prose text-lg text-neutral-200">
           History, the people who made it, and who starred in it. Start typing a title or a creator.
