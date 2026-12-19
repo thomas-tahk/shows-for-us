@@ -1,0 +1,229 @@
+{
+  "live": true,
+  "people": {
+    "Q1620897": {
+      "qid": "Q1620897",
+      "name": "Paul Francis Webster",
+      "enwiki": "Paul Francis Webster",
+      "description": "American lyricist (1907–1984)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1620897",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Francis_Webster",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "calamity-jane",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q16211398": {
+      "qid": "Q16211398",
+      "name": "Jack Feldman",
+      "enwiki": "Jack Feldman (songwriter)",
+      "description": "American lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16211398",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jack_Feldman_(songwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "copacabana",
+          "role": "librettist"
+        },
+        {
+          "slug": "copacabana",
+          "role": "lyricist"
+        },
+        {
+          "slug": "newsies",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q16855626": {
+      "qid": "Q16855626",
+      "name": "H. Maurice Jacquet",
+      "enwiki": "H. Maurice Jacquet",
+      "description": "French composer and conductor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16855626",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/H._Maurice_Jacquet",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-well-of-romance",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3194044": {
+      "qid": "Q3194044",
+      "name": "Katherine Thomson",
+      "enwiki": "Katherine Thomson (Australian writer)",
+      "description": "Australian playwright and screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3194044",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Katherine_Thomson_(Australian_writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "darlinghurst-nights",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q435135": {
+      "qid": "Q435135",
+      "name": "Mary Rodgers",
+      "enwiki": "Mary Rodgers",
+      "description": "American composer, screenwriter, children's writer (1931–2014)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q435135",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mary_Rodgers",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hot-spot",
+          "role": "composer"
+        },
+        {
+          "slug": "once-upon-a-mattress",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q506592": {
+      "qid": "Q506592",
+      "name": "John Phillips",
+      "enwiki": "John Phillips (musician)",
+      "description": "American musician (1935–2001)",
+      "image": {
+        "commons_file": "Mamas and the Papas' John Phillips in 1967.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Mamas_and_the_Papas%27_John_Phillips_in_1967.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "ABC Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mamas_and_the_Papas%27_John_Phillips_in_1967.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506592",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Phillips_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "man-on-the-moon",
+          "role": "composer"
+        },
+        {
+          "slug": "man-on-the-moon",
+          "role": "librettist"
+        },
+        {
+          "slug": "man-on-the-moon",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5486749": {
+      "qid": "Q5486749",
+      "name": "Frank Gabrielson",
+      "enwiki": "Frank Gabrielson",
+      "description": "American writer (1910-1980)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5486749",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frank_Gabrielson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-wizard-of-oz-1942-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6490033": {
+      "qid": "Q6490033",
+      "name": "Larry Buttrose",
+      "enwiki": "Larry Buttrose",
+      "description": "Australian writer",
+      "image": {
+        "commons_file": "Larry Buttrose in Leura, NSW January-2024.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Larry_Buttrose_in_Leura%2C_NSW_January-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "Simon.rashleigh",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Larry_Buttrose_in_Leura,_NSW_January-2024.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6490033",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Larry_Buttrose",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hot-shoe-shuffle",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6523601": {
+      "qid": "Q6523601",
+      "name": "Leo Butler",
+      "enwiki": "Leo Butler",
+      "description": "British playwright",
+      "image": {
+        "commons_file": "Butler Leo.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Butler_Leo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "MattyGardener",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Butler_Leo.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6523601",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leo_Butler",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "alison-a-rock-opera",
+          "role": "composer"
+        },
+        {
+          "slug": "alison-a-rock-opera",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7966157": {
+      "qid": "Q7966157",
+      "name": "Walter Slaughter",
+      "enwiki": "Walter Slaughter",
+      "description": "British composer (1860–1908)",
+      "image": {
+        "commons_file": "Walter Slaughter 001.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Walter_Slaughter_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Thomas Henry Soper (1870–1903)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Walter_Slaughter_001.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7966157",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Walter_Slaughter",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "alice-in-wonderland",
+          "role": "composer"
+        },
+        {
+          "slug": "bluebell-in-fairyland",
+          "role": "composer"
+        },
+        {
+          "slug": "gentleman-joe",
+          "role": "composer"
+        },
+        {
+          "slug": "the-french-maid",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

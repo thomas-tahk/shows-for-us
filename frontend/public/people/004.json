@@ -1,0 +1,142 @@
+{
+  "live": true,
+  "people": {
+    "Q1691522": {
+      "qid": "Q1691522",
+      "name": "Joe Masteroff",
+      "enwiki": "Joe Masteroff",
+      "description": "American writer (1919-2018)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1691522",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joe_Masteroff",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cabaret",
+          "role": "librettist"
+        },
+        {
+          "slug": "she-loves-me",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3047424": {
+      "qid": "Q3047424",
+      "name": "Edgar Allan Woolf",
+      "enwiki": "Edgar Allan Woolf",
+      "description": "American screenwriter",
+      "image": {
+        "commons_file": "Edgar Allan Woolf.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Edgar_Allan_Woolf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Edgar_Allan_Woolf.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3047424",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edgar_Allan_Woolf",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "love-birds-romberg-and-macdonald",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4353485": {
+      "qid": "Q4353485",
+      "name": "Ballard MacDonald",
+      "enwiki": "Ballard MacDonald",
+      "description": "American lyricist (1882–1935)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4353485",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ballard_MacDonald",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "love-birds-romberg-and-macdonald",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5238035": {
+      "qid": "Q5238035",
+      "name": "David Niles",
+      "enwiki": "David Niles",
+      "description": "American political advisor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5238035",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Niles",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dreamtime",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q539155": {
+      "qid": "Q539155",
+      "name": "Marius de Vries",
+      "enwiki": "Marius de Vries",
+      "description": "English music producer and composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q539155",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marius_de_Vries",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "king-kong-2013-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q706168": {
+      "qid": "Q706168",
+      "name": "Conrad Helfrich",
+      "enwiki": "Conrad Helfrich",
+      "description": "Dutch Luitenant-Admiraal of World War II (1886–1962)",
+      "image": {
+        "commons_file": "Luitenant-admiraal Helfrich (1946).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Luitenant-admiraal_Helfrich_%281946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Willem van de Poll",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Luitenant-admiraal_Helfrich_(1946).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q706168",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Conrad_Helfrich",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dirty-dancing",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q967761": {
+      "qid": "Q967761",
+      "name": "John Sebastian",
+      "enwiki": "John Sebastian",
+      "description": "American singer-songwriter and musician (born 1944)",
+      "image": {
+        "commons_file": "John Sebastian playing in East Lansing MI in 1970.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/John_Sebastian_playing_in_East_Lansing_MI_in_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Jim McClear",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Sebastian_playing_in_East_Lansing_MI_in_1970.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q967761",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Sebastian",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jimmy-shine",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

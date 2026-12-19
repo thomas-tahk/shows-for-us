@@ -1,0 +1,3729 @@
+{
+  "parse": {
+    "title": "The Lion King (musical)",
+    "pageid": 3234366,
+    "redirects": [],
+    "links": [
+      {
+        "ns": 4,
+        "title": "Wikipedia:Protection policy",
+        "exists": true
+      },
+      {
+        "ns": 4,
+        "title": "Wikipedia:Citation needed",
+        "exists": true
+      },
+      {
+        "ns": 4,
+        "title": "Wikipedia:Verifiability",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "17-11-70",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "1776 (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "1980 World Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "1984 (Rick Wakeman album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "2000 Laurence Olivier Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "21 at 33",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "40th Anniversary of the Rocket Man",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "42nd Street (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "52nd Tony Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Change in Me",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Chorus Line",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Funny Thing Happened on the Way to the Forum",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Gentleman's Guide to Love and Murder",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Journey Through Time",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Little Night Music",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Little Night Music (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Single Man (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Strange Loop",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Whole New World",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Winter's Tale (David Essex song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Abu Dhabi",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Adansonia",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Adventureland (Disney)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Agustin Arguello",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Aida (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ain't Misbehavin' (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ain't Misbehavin' (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Aladdin (1992 Disney film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Aladdin (1992 soundtrack)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Aladdin (2011 musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Aladdin (2019 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Aladdin (2019 soundtrack)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alan Menken",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Aleks Syntek",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alice's Curious Labyrinth",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "All Time High",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "All the Hits Tour (Elton John)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Already (song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alto",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "American Idiot: The Original Broadway Cast Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "An Evening with Elton John",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Andile Gumbi",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Andrew Lloyd Webber",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Animation Academy",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Annie (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Annie (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Annie Get Your Gun (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Another Suitcase in Another Hall",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Any Dream Will Do (song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Applause (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Armando Manzanero",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Australia",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Avenue Q",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Barbara and the Camp Dogs",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Baritone",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Basel",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bass (voice)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Be Prepared (song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Beautiful: The Carole King Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Beautiful: The Carole King Musical (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Beauty and the Beast (2017 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Beauty and the Beast (2017 soundtrack)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Beauty and the Beast (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bedknobs and Broomsticks (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Beijing",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bernie Taupin",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Big River (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bigger (Beyoncé song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Billy Elliot the Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Birmingham",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Black Is King",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Black Parade (song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Blondel (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Blue Moves",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bluesology",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Book (musical theatre)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Boy soprano",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bradford",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Brand South Africa",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Brandon Victor Dixon",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Brazil",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Brazilian people",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Breaking Hearts",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Breaking Hearts Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bristol",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "British Hit Singles & Albums",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "British royal family",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Broadway World",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Broadway theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Brown Skin Girl",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bruce Fowler",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bubbling Brown Sugar (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Buena Vista Social Club (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Buzz Lightyear's Space Ranger Spin",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bye Bye Birdie",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "COVID-19 pandemic",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "COVID-19 pandemic in New Zealand",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "COVID-19 pandemic in the United Kingdom",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cabaret (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cabaret (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Can You Feel the Love Tonight",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Capitol Theatre, Sydney",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Captain Fantastic and the Brown Dirt Cowboy",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cardiff",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Caribou (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Carlos Rivera",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cast recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cats: Complete Original Broadway Cast Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cats (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Charleston (dance)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chartbusters Go Pop",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chess (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chicago (1996 Broadway revival cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chip 'n Dale: Rescue Rangers (film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Circle of Life",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Circle of Life: An Environmental Fable",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Circustheater",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "City of Angels (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Classic Elton John",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Close Every Door",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Company (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Company (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Contact (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cornell John",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cost of Living (Rick Wakeman album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Crazy for You (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cricket (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "DJM Records",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Damn Yankees",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dancing With the Stars",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dancing with the Stars (U.S. season 9)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Daniel Anthony (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "David Furnish",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "David Mirvish",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Davy Crockett Explorer Canoes",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Days in the Sun",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dear Evan Hansen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dear Evan Hansen: Original Broadway Cast Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Degrassi: The Next Generation",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Diamond Jubilee Pageant",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Diamonds (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dick James",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Disney's Adventures in Typing With Timon and Pumbaa",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Disney's Aladdin: A Musical Spectacular",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Disney's Extreme Skate Adventure",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Disney Dreamlight Valley",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Disney Friends",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Disney Magic Kingdoms",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Disney Mirrorverse",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Disney Renaissance",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Disney Theatrical Productions",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Disney Universe",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dominique Moore",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Don't Bother Me, I Can't Cope (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Don't Cry for Me Argentina",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Don't Shoot Me I'm Only the Piano Player",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Donald Holder",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Choreography",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Costume Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Director",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Featured Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Featured Actress in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Lighting Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Orchestrations",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Puppet Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Set Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Sound Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dream Ticket (video)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dreamgirls: Original Broadway Cast Album",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dublin",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Duets (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dumbo the Flying Elephant",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "EU-Japan Centre for Industrial Cooperation",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "East Room",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Edinburgh",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elaine Paige",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton: Jewel Box",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton 60 – Live at Madison Square Garden",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John's 1979 tour of the Soviet Union",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John's Christmas Party",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John's Greatest Hits Vol. 3",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John's Greatest Hits Volume II",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John: Me, Myself & I",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John: Never Too Late",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John: Tantrums & Tiaras",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John: The Classic Years",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John 1970 World Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John 2003 Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John 2004 Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John 2006 European Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John 2010 European Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John AIDS Foundation",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John Band",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John One Night Only – The Greatest Hits",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John albums discography",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John and Tim Rice's Aida",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John singles discography",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John videography",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Empty Sky",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Enchanted Storybook Castle",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Endless Night (The Lion King song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Entertainment Artistes' Benevolent Fund",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Entertainment Tonight",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Entertainment Weekly",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Esquire (magazine)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Etihad Arena",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "European Express Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Evermore (Beauty and the Beast song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Everything's Alright (Jesus Christ Superstar song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Evita: Premiere American Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Evita (1996 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Evita (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Evita (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Face to Face 1994",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Face to Face 1995",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Face to Face 1998",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Face to Face 2001",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Face to Face 2002",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Face to Face 2003",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Face to Face 2009",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Face to Face 2010",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fantasyland",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Farewell Yellow Brick Road",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fiddler on the Roof",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Find Your Way Back (Beyoncé song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fiorello!",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Follies in Concert",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Follow the Yellow Brick Road Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "For the First Time in Forever: A Frozen Sing-Along Celebration",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fosse (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Freaky Friday (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fredi Walker",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Friday Night, Saturday Morning",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Friends (film soundtrack)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "From Here to Eternity the Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Frozen (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fun Home (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Funny Girl (Original Broadway Cast Recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Garth Fagan",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Geoff Hoyle",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gilberto Gil",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gina Breedlove",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gnomeo & Juliet (soundtrack)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Godspell (1971 Off-Broadway Cast)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Good Morning to the Night",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Goodbye Yellow Brick Road",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Grammy Award for Best Musical Theater Album",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Greatest Hits (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Greatest Hits 1970–2002",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Greatest Hits 1976–1986",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Greatest Hits Tour (Elton John)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Green Day",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Guardian Australia",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gus Dudgeon",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Guys and Dolls",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gypsy (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gypsy (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hadestown",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hadestown cast recordings",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hair (Original Broadway Cast Recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hairspray (2002 album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hairspray (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hakuna Matata (song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hakuna Matata Restaurant",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hallelujah, Baby!",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hamilton (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hamilton (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hans Zimmer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "He Lives in You",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Heat exhaustion",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Heathcliff (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Heather Headley",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hell's Kitchen (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hello, Dolly! (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Choreography in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Direction of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Female Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Female Actor in a Supporting Role in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Male Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Male Actor in a Supporting Role in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Original Score",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hercules (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Here and There (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "High School Musical 2: On Stage!",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "High School Musical on Stage!",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Honky Château",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hookfoot",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hornbill",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "How Does a Moment Last Forever",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "How to Succeed in Business Without Really Trying (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "How to Succeed in Business Without Really Trying (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "I've Been Loving You",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "ISBN (identifier)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "ISSN (identifier)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "I Don't Know How to Love Him",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "I Just Can't Wait to Be King",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "I Know Them So Well – The Best of Tim Rice",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ice on Fire",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ice on Fire Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "If I Can't Love Her",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "In the Heights",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "In the Heights (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Internet Broadway Database",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Into the Woods (2022 Broadway Cast Recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Into the Woods (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ireland",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Irene Mecchi",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jagged Little Pill (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jason Raize",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jay Rifkin",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jerome Robbins' Broadway",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jersey Boys",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jersey Boys: Original Broadway Cast Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jesus Christ Superstar",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jesus Christ Superstar (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jesus Christ Superstar (film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jesus Christ Superstar Live in Concert",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jet Packs",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jock the Hero Dog",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Johannesburg",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "John Reid (music manager)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "John Vickery (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jonathan Roberts (writer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Joseph Church",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Joseph and the Amazing Technicolor Dreamcoat",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Joseph and the Amazing Technicolor Dreamcoat (film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Josette Bushell-Mingo",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Julie Taymor",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jump Up! (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jump Up Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Keating!",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kevin Cahoon",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kiara (The Lion King)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kiki Dee",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kimba the White Lion",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kimberly Akimbo (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "King David (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kingdom Hearts",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kingdom Hearts II",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kinky Boots (Broadway cast album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kinky Boots (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kismet (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kiss Me, Kate",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kiss of the Spider Woman (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kissy Simmons",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kovu (The Lion King)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "La Cage aux Folles (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lady Samantha (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Las Vegas Strip",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award for Best Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award for Best Actress in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award for Best Costume Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award for Best Director",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award for Best Lighting Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award for Best New Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award for Best Set Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award for Best Theatre Choreographer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Leather Jackets (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lebo M",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Legally Blonde (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lena Horne: The Lady and Her Music (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Leonard Bernstein Conducts West Side Story",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables: The Complete Symphonic Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lestat (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Linda Woolverton",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of Elton John and Ray Cooper concert tours",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of Shanghai Disneyland Park attractions",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of The Lion Guard episodes",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of The Lion King (franchise) characters",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of Timon & Pumbaa episodes",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of awards and nominations received by Elton John",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of awards and nominations received by Tim Rice",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of concert tours by Elton John",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of highest-grossing musical theatre productions",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of highest-grossing musicals",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of songs recorded by Elton John",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of the longest-running Broadway shows",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Live from Moscow 1979",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Live from the Rainbow Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Live in Australia with the Melbourne Symphony Orchestra",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Live in Barcelona (Elton John video)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Liverpool",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lope de Vega Theatre (Madrid)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Los Angeles",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Louder Than Concorde Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Love Songs (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Love Will Find a Way (Disney song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Luke Youngblood",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lyceum Theatre, London",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lyceum Theatre (London)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Made in England (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Made in England Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Madman Across the Water",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Madrid",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mame (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mamma Mia! (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Man of La Mancha",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Manchester",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mandalay Bay",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mandrill",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Manila",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mark Mancina",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mary Poppins (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Matilda the Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Max Casella",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Maybe Happy Ending",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Me (book)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Medusa Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Melbourne",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Memphis (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mexico City",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mezzo-soprano",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Michael Curry (puppet designer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Michelle Obama",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Middle East",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Minneapolis",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Minnesota",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Minskoff Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mirvish Productions",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Molière Award",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Molière Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mood 4 Eva",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Moulin Rouge! (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mufasa",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mufasa: The Lion King",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mufasa: The Lion King (soundtrack)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Music recording sales certification",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Musical theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "My Fair Lady",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nala (The Lion King)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nathalie Emmanuel",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "New Amsterdam Theater",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "New Amsterdam Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "New York Drama Critics' Circle",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "New Zealand",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Newsies (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Night and Day Concert",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nine (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "No Strings (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "North America",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "OCLC (identifier)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Oh What a Circus",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "On a Clear Day You Can See Forever (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "On the Record (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Once (cast album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Once (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Once Upon a Studio",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "One Jump Ahead (song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Oprah Winfrey",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Orpheum Theatre (Minneapolis)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Pantages Theatre (Hollywood)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Paris",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Passion (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Passion (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Patrick Page",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Paul Buckmaster",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Paul J. Medford",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Peachtree Road (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Peachtree Road Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Peter Pan's Flight",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Peter and the Starcatcher",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Pinocchio (play)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Pippa Bennett-Warner",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Pirates of the Caribbean: Battle for the Sunken Treasure",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Pit orchestra",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Platinum Jubilee of Elizabeth II",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Playbill",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Plymouth",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Prince",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Prince Ali (song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Princess of Wales Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Promises, Promises (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Puppet",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "RC Racer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "RIAA",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rafiki (The Lion King)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Raisin (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Raisin (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rare Masters",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ray Williams (producer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Raymond Ablack",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Redhead (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Redhead (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Reg Strikes Back",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Regimental Sgt. Zippo",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Remixed (EP)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rent (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Return to Pride Rock",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Revamp & Restoration",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rhythm of the Pride Lands",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Richard Hudson (musician)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Richard Hudson (stage designer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Riverdance: Music from the Show",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Roaring Rapids (Disney)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rob Edwards (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rock of the Westies",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rock of the Westies Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rocket Man: Greatest Hits Live",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rocket Man: The Definitive Hits",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rocket Pictures",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rocketman: Music from the Motion Picture",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rocketman (film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Roger Allers",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Royal Variety Performance",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Samuel E. Wright",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sarabi",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Scar (The Lion King)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Scheveningen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Schmigadoon! (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Scott Irby-Ranniar",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Seven Dwarfs Mine Train",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shadowland (The Lion King)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shadowland (song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shakespeare in Love (play)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shanghai Disney Resort",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shanghai Disneyland",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shanghai Grand Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sharon D. Clarke",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "She Loves Me (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shenzi, Banzai and Ed",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sherlock Holmes and The 12 Days of Christmas",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shiki Theatre Company",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Simba",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sister Act (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sixty-Six Books",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sleeping with the Past",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sleeping with the Past Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Slinky Dog Spin",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Smokey Joe's Cafe (revue)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Soarin'",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Solaire Resort & Casino",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Some Like It Hot (cast album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Someday Out of the Blue",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Songs from the West Coast",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Songs from the West Coast Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Soprano",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "South Africa",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "South Pacific (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Southampton",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Spain",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Spamalot",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Spanish language",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Spider-Man",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Spirit (Beyoncé song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Spring Awakening (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Stage Entertainment",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Stage musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Stanley Wayne Mathis",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Starmania (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Stately Home Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Stitch Encounter",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Storytellers (statue)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Strictly Come Dancing",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Stuff (website)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sunday in the Park with George (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sunderland",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sunset Boulevard (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Superstar (Jesus Christ Superstar song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sweeney Todd: The Demon Barber of Fleet Street",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sweeney Todd: The Demon Barber of Fleet Street (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Switzerland",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sydney",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "São Paulo",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Taipei",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Taiwan",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tammy Faye (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tarzan (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Teatro Paramount",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tenor",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The 25th Annual Putnam County Spelling Bee",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Band's Visit (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Big Picture (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Book of Mormon: Original Broadway Cast Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Book of Mormon (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Boy from Oz",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Captain & the Kid",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Captain and the Kid Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Color Purple (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Complete Thom Bell Sessions",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Devil Wears Prada (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Diving Board",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Diving Board Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Enchanted Tiki Room (Under New Management)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Final Curtain Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Fox (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Golden Boy",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Greatest Showman (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Hague",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Hollywood Reporter",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Hunchback of Notre Dame (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The King and I",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Likes of Us",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion Guard",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King: Friends in Need",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King: Simba's Mighty Adventure",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King: The Gift",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King (1994 soundtrack)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King (2019 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King (2019 soundtrack)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King (franchise)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King (video game)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King 1½",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King 1½ (video game)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King II: Simba's Pride",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion Sleeps Tonight",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Little Mermaid (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lockdown Sessions (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Madness of King Scar",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Many Adventures of Winnie the Pooh (attraction)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Million Dollar Piano",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Muse (soundtrack)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Music Man",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Music Man (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Mystery of Edwin Drood (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Nutcracker in 3D",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The One (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The One Tour (Elton John)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Outsiders (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Pajama Game",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Phantom of the Opera (1986 musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Producers (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Red Piano",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Road to El Dorado",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Road to El Dorado (soundtrack)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Sound of Music",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Sound of Music (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Sydney Morning Herald",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Thom Bell Sessions",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Tonight Show with Jay Leno",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Union (2011 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Union (Elton John and Leon Russell album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Union Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Unofficial Bridgerton Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Very Best of Elton John",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Walt Disney Company",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Who's Tommy (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Will Rogers Follies",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Wiz",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Wiz (original cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Wizard of Oz (2011 musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Theatre World Award",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Theme park live adaptations of The Lion King",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "This Jesus Must Die",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Thoroughly Modern Millie (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Théâtre Mogador",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tim Rice",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Timon & Pumbaa's Jungle Games",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Timon & Pumbaa (TV series)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Timon and Pumbaa",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Timon and Pumbaa's Virtual Safari",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Titanic (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "To Be Continued... (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tokyo",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tom Alan Robbins",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tomorrowland (Disney Parks)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Book of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Choreography",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Costume Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Direction of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Lighting Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Orchestrations",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Original Score",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Performance by a Featured Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Performance by a Featured Actress in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Scenic Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Meola",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Too Low for Zero",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Too Low for Zero Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Toronto",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tour De Force (tour)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Toy Story Land",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tracy Nicole Chapman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tron Lightcycle Power Run",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tsidii Le Loka",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tumbleweed Connection",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Two Gentlemen of Verona (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Two Rooms: Celebrating the Songs of Elton John & Bernie Taupin",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "United Kingdom",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Universo Online",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Victim of Love (Elton John album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Voyage to the Crystal Grotto",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Waking Sleeping Beauty",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Walt Disney Animation Studios",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Watford F.C.",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wayback Machine",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "We Are One (Disney song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "West End theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "West Side Story",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Who Believes in Angels?",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Who Believes in Angels? (Live at the London Palladium)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wicked (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wicked (musical album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wild About Safety",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wildebeest",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Winnie the Pooh: The New Musical Adaptation",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wonderful Crazy Night",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wonderful Crazy Night Tour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wonderful Town",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Woodside, Old Windsor",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Woody's Roundup",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Written in the Stars (Elton John and LeAnn Rimes song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wuhan",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "You Must Love Me",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Zama Magudulela",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Zazu (Disney character)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Zazu (The Lion King)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Zootopia: Hot Pursuit",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fantasia Carousel",
+        "exists": false
+      },
+      {
+        "ns": 0,
+        "title": "Hunny Pot Spin",
+        "exists": false
+      },
+      {
+        "ns": 10,
+        "title": "Template:The Lion King",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Grammy Award for Best Musical Theater Album",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:HelpmannAward Musical",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:TonyAward Musical",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Elton John",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Tim Rice",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Shanghai Disneyland",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Disney Theatrical Productions",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:Disney Theatrical Productions",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:Elton John",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:Grammy Award for Best Musical Theater Album",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:HelpmannAward Musical",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:Shanghai Disneyland",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:The Lion King",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:Tim Rice",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:TonyAward Musical",
+        "exists": true
+      },
+      {
+        "ns": 12,
+        "title": "Help:Authority control",
+        "exists": true
+      },
+      {
+        "ns": 12,
+        "title": "Help:Maintenance template removal",
+        "exists": true
+      },
+      {
+        "ns": 12,
+        "title": "Help:Referencing for beginners",
+        "exists": true
+      },
+      {
+        "ns": 14,
+        "title": "Category:Elton John",
+        "exists": true
+      },
+      {
+        "ns": 14,
+        "title": "Category:The Lion King (franchise)",
+        "exists": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "live": true,
+  "people": {
+    "Q1261012": {
+      "qid": "Q1261012",
+      "name": "Noel Gay",
+      "enwiki": "Noel Gay",
+      "description": "British composer (1898-1954)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1261012",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Noel_Gay",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "me-and-my-girl",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1334295": {
+      "qid": "Q1334295",
+      "name": "Howard Ashman",
+      "enwiki": "Howard Ashman",
+      "description": "American playwright and lyricist (1950-1991)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1334295",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Howard_Ashman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "aladdin-2011-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "aladdin-jr",
+          "role": "lyricist"
+        },
+        {
+          "slug": "beauty-and-the-beast",
+          "role": "lyricist"
+        },
+        {
+          "slug": "disney-s-aladdin-a-musical-spectacular",
+          "role": "lyricist"
+        },
+        {
+          "slug": "little-shop-of-horrors",
+          "role": "librettist"
+        },
+        {
+          "slug": "little-shop-of-horrors",
+          "role": "lyricist"
+        },
+        {
+          "slug": "smile",
+          "role": "librettist"
+        },
+        {
+          "slug": "smile",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-little-mermaid",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-little-mermaid-jr",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q17856008": {
+      "qid": "Q17856008",
+      "name": "Julian More",
+      "enwiki": "Julian More",
+      "description": "British lyrics writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17856008",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Julian_More",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "expresso-bongo",
+          "role": "librettist"
+        },
+        {
+          "slug": "expresso-bongo",
+          "role": "lyricist"
+        },
+        {
+          "slug": "roza",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2557868": {
+      "qid": "Q2557868",
+      "name": "Welly Yang",
+      "enwiki": "Welly Yang",
+      "description": "Taiwanese American actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2557868",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Welly_Yang",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "making-tracks",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q503720": {
+      "qid": "Q503720",
+      "name": "Andrew Bergman",
+      "enwiki": "Andrew Bergman",
+      "description": "American film director and screenwriter (born 1945)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q503720",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Andrew_Bergman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "honeymoon-in-vegas",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5076829": {
+      "qid": "Q5076829",
+      "name": "Charles Dennée",
+      "enwiki": "Charles Dennée",
+      "description": "American composer",
+      "image": {
+        "commons_file": "Charles Dennée.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Charles_Denn%C3%A9e.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Denn%C3%A9e.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5076829",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Denn%C3%A9e",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-defender",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5667065": {
+      "qid": "Q5667065",
+      "name": "Harry B. Smith",
+      "enwiki": "Harry B. Smith",
+      "description": "U.S. writer, lyricist and composer (1860–1936)",
+      "image": {
+        "commons_file": "Harry B. Smith 001.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Harry_B._Smith_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "uncredited",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harry_B._Smith_001.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5667065",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_B._Smith",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "miss-dolly-dollars",
+          "role": "librettist"
+        },
+        {
+          "slug": "sinbad-1891-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "stop-look-listen",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-billionaire",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-silver-star",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-siren",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-strollers",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-strollers",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-wild-rose-1902-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-wild-rose-1902-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "watch-your-step",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q719228": {
+      "qid": "Q719228",
+      "name": "Ogden Nash",
+      "enwiki": "Ogden Nash",
+      "description": "American poet (1902–1971)",
+      "image": {
+        "commons_file": "Ogden Nash Dagmar Masquerade Party 1955 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Ogden_Nash_Dagmar_Masquerade_Party_1955_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "ABC Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ogden_Nash_Dagmar_Masquerade_Party_1955_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q719228",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ogden_Nash",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "one-touch-of-venus",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q734207": {
+      "qid": "Q734207",
+      "name": "Conor McPherson",
+      "enwiki": "Conor McPherson",
+      "description": "Irish playwright and director (born 1971)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q734207",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Conor_McPherson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "girl-from-the-north-country",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q9695": {
+      "qid": "Q9695",
+      "name": "Henry Purcell",
+      "enwiki": "Henry Purcell",
+      "description": "English composer (1659–1695)",
+      "image": {
+        "commons_file": "Henry Purcell by John Closterman.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Henry_Purcell_by_John_Closterman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "anonymous",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Purcell_by_John_Closterman.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q9695",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Henry_Purcell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-comical-history-of-don-quixote",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

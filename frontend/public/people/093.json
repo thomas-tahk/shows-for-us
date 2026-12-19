@@ -1,0 +1,158 @@
+{
+  "live": true,
+  "people": {
+    "Q157400": {
+      "qid": "Q157400",
+      "name": "Idina Menzel",
+      "enwiki": "Idina Menzel",
+      "description": "American actress and singer",
+      "image": {
+        "commons_file": "IdinaMenzel-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/IdinaMenzel-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IdinaMenzel-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q157400",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Idina_Menzel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rent",
+          "role": "cast",
+          "character": "Maureen Johnson"
+        }
+      ]
+    },
+    "Q16198093": {
+      "qid": "Q16198093",
+      "name": "Neil Bartram",
+      "enwiki": "Neil Bartram",
+      "description": "Canadian composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16198093",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Neil_Bartram",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-story-of-my-life",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q366756": {
+      "qid": "Q366756",
+      "name": "Leroy Anderson",
+      "enwiki": "Leroy Anderson",
+      "description": "American composer (1908-1975)",
+      "image": {
+        "commons_file": "Leroy Anderson - Cambridge High and Latin School yearbook 1925.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Leroy_Anderson_-_Cambridge_High_and_Latin_School_yearbook_1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown (yearbook staff or photographer)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Leroy_Anderson_-_Cambridge_High_and_Latin_School_yearbook_1925.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q366756",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leroy_Anderson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "goldilocks",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q38803717": {
+      "qid": "Q38803717",
+      "name": "Michael Mitnick",
+      "enwiki": "Michael Mitnick",
+      "description": "American screenwriter",
+      "image": {
+        "commons_file": "Current War 17 (37043599886).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Current_War_17_%2837043599886%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "GabboT",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Current_War_17_(37043599886).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q38803717",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Mitnick",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "king-kong-2013-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4357464": {
+      "qid": "Q4357464",
+      "name": "Jon English",
+      "enwiki": "Jon English",
+      "description": "English-born Australian singer, musician and actor (1949-2016)",
+      "image": {
+        "commons_file": "Jon English at Celebrate Australia.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Jon_English_at_Celebrate_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Horst Günther Burkhardt III",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jon_English_at_Celebrate_Australia.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4357464",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jon_English",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "paris-jon-english-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "paris-jon-english-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "paris-jon-english-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q514210": {
+      "qid": "Q514210",
+      "name": "Eleanor Bergstein",
+      "enwiki": "Eleanor Bergstein",
+      "description": "American screenwriter (born 1938)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q514210",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eleanor_Bergstein",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dirty-dancing",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6186084": {
+      "qid": "Q6186084",
+      "name": "Jesse A. Shipp",
+      "enwiki": "Jesse A. Shipp",
+      "description": "American writer (1864–1934)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6186084",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jesse_A._Shipp",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bandanna-land",
+          "role": "lyricist"
+        },
+        {
+          "slug": "in-dahomey",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

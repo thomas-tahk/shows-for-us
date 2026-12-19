@@ -159,65 +159,6 @@
         "modified": false
       }
     },
-    "blackbirds-of-1933": {
-      "slug": "blackbirds-of-1933",
-      "title": "Blackbirds of 1933",
-      "qid": "Q4922598",
-      "enwiki": "Blackbirds of 1933",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/2074",
-        "wikipedia": "https://en.wikipedia.org/wiki/Blackbirds_of_1933",
-        "wikidata": "https://www.wikidata.org/wiki/Q4922598"
-      },
-      "summary": {
-        "text": "Blackbirds of 1933 is a musical revue with a book by Nat N. Dorfman, Mann Holiner, and Lew Leslie. It is a sequel to Blackbirds of 1928. The original production premiered on December 2, 1933 at the Apollo Theatre in New York. \nThe musical features music and lyrics by Mann Holiner, Alberta Nichols, Ned Washington, Joseph Young and Victor Young. It also featured the premiere of the Joseph Young/Ned Washington's standard \"A Hundred Years From Today.\"",
-        "source_url": "https://en.wikipedia.org/wiki/Blackbirds_of_1933",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "boobs-the-musical": {
-      "slug": "boobs-the-musical",
-      "title": "Boobs! The Musical",
-      "qid": "Q4942768",
-      "enwiki": "Boobs! The Musical",
-      "composers": [
-        {
-          "name": "Ruth Wallis",
-          "qid": "Q7383255"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Ruth Wallis",
-          "qid": "Q7383255"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Boobs!_The_Musical",
-        "wikidata": "https://www.wikidata.org/wiki/Q4942768"
-      },
-      "summary": {
-        "text": "Boobs! The Musical: The World According to Ruth Wallis is a musical revue with lyrics and music by 1950s and 1960s star Ruth Wallis. Using 20 of Wallis' songs, Boobs! tells the story of Ruth Wallis' international career and struggles in performing her naughty songs. Boobs! The Musical opened at the Triad Theater in New York City on May 19, 2003, to critical praise.\nThe New York Times review noted that Boobs! The Musical \"exudes a joyous innocence\" and featured \"a lot of talent onstage. The six-person cast, which also includes the talented and good-looking Kristy Cates and Robert Hunt, is expertly directed by Donna Drake and choreographed by Lawrence Leritz.\"  Boobs! eventually transferred to Dillon's Reprise Room; by closing date it had played nearly 300 performances. It had subsequent long runs in New Orleans, Louisiana, in 2004, and in Wichita, Kansas, in 2005, with international productions beginning in New Zealand 2017. Broadway vets Lawrence Leritz was producer/choreographer and Donna Drake, director.  Also notable  were the costumes by J. Kevin Draves and Robert Pease and set by two-time Emmy award-winning set designer Eric Harriz. The book adaptation was written by Steve Mackes and Michael Whaley.\nBoobs! originally had a workshop at The Pulse Ensemble Theatre on the Off Broadway 42nd Street Theatre Row in December 2000.  Various notable cast members from the three New York productions included J. Robert Spencer, Jenny-Lynn Suckling, Robert Hunt, Kristy Cates, Clyde Alves, Alena Watters, Brad Bradley, Tony Falcon, Benjie Randall, David Villella and the New York theatre debut of Gennifer Flowers.",
-        "source_url": "https://en.wikipedia.org/wiki/Boobs!_The_Musical",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "chris-mrs": {
       "slug": "chris-mrs",
       "title": "Chris, Mrs.",
@@ -712,42 +653,6 @@
         "modified": false
       }
     },
-    "the-look-of-love": {
-      "slug": "the-look-of-love",
-      "title": "The Look of Love",
-      "qid": "Q7748370",
-      "enwiki": "The Look of Love (musical)",
-      "composers": [
-        {
-          "name": "Burt Bacharach",
-          "qid": "Q212762",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11332"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Hal David",
-          "qid": "Q449030",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12841"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": "2003-04-04",
-        "venue": "Lena Horne Theatre"
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Look_of_Love_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q7748370"
-      },
-      "summary": {
-        "text": "The Look of Love is a musical revue of the songs of Burt Bacharach and Hal David. The revue was conceived by David Thompson, Scott Ellis, David Loud and Ann Reinking.  It had a limited engagement on Broadway in 2003.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Look_of_Love_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "the-man-in-the-moon": {
       "slug": "the-man-in-the-moon",
       "title": "The Man in the Moon",
@@ -785,31 +690,6 @@
       "summary": {
         "text": "The Man in the Moon is a musical in three acts with music by composers Ludwig Engländer, Gustav Kerker and Reginald De Koven, and both book and lyrics by Louis Harrison and Stanislaus Stange. The work premiered on Broadway at the New York Theatre on April 24, 1899. The production closed after 192 performances on November 4, 1899. Produced and directed by George W. Lederer, the show used choreography by Carl Marwig, costumes by Caroline Siedle, and sets created by D. Frank Dodge, Henry E. Hoyt, St. John Lewis and Ernest Albert. The cast included Sam Bernard as Conan Doyle, Marie Dressler as Viola Alum, and Christie MacDonald as Diana.\nUniversity of Chicago academic Cecil Michener Smith, wrote that The Man in the Moon was \"the last successful extravaganza of the 1890s\", and that \"the extent of popular interest in The Man in the Moon was indicated by the production of a burlesque version, The Maid in the Moon, which soon opened on the Casino Roof, and by the fact that it prompted a sequel, The Man in the Moon, Jr., for which De Koven provided the entire score.\"",
         "source_url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moon_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "the-mimic-world": {
-      "slug": "the-mimic-world",
-      "title": "The Mimic World",
-      "qid": "Q124795534",
-      "enwiki": "The Mimic World",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/10408",
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Mimic_World",
-        "wikidata": "https://www.wikidata.org/wiki/Q124795534"
-      },
-      "summary": {
-        "text": "The Mimic World is a musical revue in two acts and a prologue with music by Jean Schwartz, Lew Pollack, and Owen Murphy; and both book and lyrics by Harold Atteridge, Jimmy Hussey, and Murphy. Produced by the Shubert family, the revue premiered on Broadway at the Century Promenade (located on the roof of the Century Theatre ) on August 17, 1921; closing after 26 performances on September 10, 1921.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Mimic_World",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

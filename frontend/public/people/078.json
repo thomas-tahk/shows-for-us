@@ -1,0 +1,185 @@
+{
+  "live": true,
+  "people": {
+    "Q15072791": {
+      "qid": "Q15072791",
+      "name": "Alan McHugh",
+      "enwiki": "Alan McHugh",
+      "description": "Scottish actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15072791",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_McHugh",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-dreamed-a-dream",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q16019153": {
+      "qid": "Q16019153",
+      "name": "Sidney Michaels",
+      "enwiki": "Sidney Michaels",
+      "description": "American playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16019153",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sidney_Michaels",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ben-franklin-in-paris",
+          "role": "librettist"
+        },
+        {
+          "slug": "ben-franklin-in-paris",
+          "role": "lyricist"
+        },
+        {
+          "slug": "goodtime-charley",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1741508": {
+      "qid": "Q1741508",
+      "name": "Roger McGough",
+      "enwiki": "Roger McGough",
+      "description": "British writer and poet",
+      "image": {
+        "commons_file": "Roger McGough.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Roger_McGough.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Serine Ben Brahim",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roger_McGough.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1741508",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roger_McGough",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "wind-in-the-willows",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q21192283": {
+      "qid": "Q21192283",
+      "name": "Jerome Kass",
+      "enwiki": "Jerome Kass",
+      "description": "American screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q21192283",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jerome_Kass",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ballroom",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q532488": {
+      "qid": "Q532488",
+      "name": "David Lindsay-Abaire",
+      "enwiki": "David Lindsay-Abaire",
+      "description": "American playwright",
+      "image": {
+        "commons_file": "DavidLindsayAbaire-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/DavidLindsayAbaire-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DavidLindsayAbaire-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q532488",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Lindsay-Abaire",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "high-fidelity",
+          "role": "librettist"
+        },
+        {
+          "slug": "kimberly-akimbo",
+          "role": "librettist"
+        },
+        {
+          "slug": "kimberly-akimbo",
+          "role": "lyricist"
+        },
+        {
+          "slug": "shrek-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "shrek-the-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7025282": {
+      "qid": "Q7025282",
+      "name": "Nicholas Dante",
+      "enwiki": "Nicholas Dante",
+      "description": "Dancer, writer (1941-1991)",
+      "image": {
+        "commons_file": "Nicholasdante75.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Nicholasdante75.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "Martha Swope",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nicholasdante75.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7025282",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nicholas_Dante",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jolson-tonight",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q8062341": {
+      "qid": "Q8062341",
+      "name": "Yves Pépin",
+      "enwiki": "Yves Pépin",
+      "description": "creator of multimedia shows and large-scale events",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8062341",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Yves_P%C3%A9pin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "magical-sentosa",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q87821": {
+      "qid": "Q87821",
+      "name": "Rudolf Bernauer",
+      "enwiki": "Rudolf Bernauer",
+      "description": "Austrian writer and filmmaker (1880-1953)",
+      "image": {
+        "commons_file": "Rudolf Bernauer (BerlLeben 1908-09).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Rudolf_Bernauer_%28BerlLeben_1908-09%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unbekannter Fotograf der Epoche.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rudolf_Bernauer_(BerlLeben_1908-09).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q87821",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rudolf_Bernauer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "filmzauber",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

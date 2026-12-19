@@ -1,0 +1,131 @@
+{
+  "live": true,
+  "people": {
+    "Q12406666": {
+      "qid": "Q12406666",
+      "name": "Hillel Mittelpunkt",
+      "enwiki": null,
+      "description": "Israeli playwright and stage director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q12406666",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "mami",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q208869": {
+      "qid": "Q208869",
+      "name": "Frank McCourt",
+      "enwiki": "Frank McCourt",
+      "description": "Irish-American teacher and Pulitzer Prize–winning writer",
+      "image": {
+        "commons_file": "Frank McCourt by David Shankbone cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Frank_McCourt_by_David_Shankbone_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.5",
+        "author": "David Shankbone derivative work: Entheta (talk)",
+        "license_url": "https://creativecommons.org/licenses/by/2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Frank_McCourt_by_David_Shankbone_cropped.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q208869",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frank_McCourt",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-irish-and-how-they-got-that-way",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3857460": {
+      "qid": "Q3857460",
+      "name": "Mike Stoller",
+      "enwiki": "Mike Stoller",
+      "description": "American songwriter and producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3857460",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mike_Stoller",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "beaches",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4096110": {
+      "qid": "Q4096110",
+      "name": "Lew Brown",
+      "enwiki": "Lew Brown",
+      "description": "Russian-American Tin Pan Alley lyricist, songwriter (1893-1958)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4096110",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lew_Brown",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "flying-high",
+          "role": "lyricist"
+        },
+        {
+          "slug": "follow-thru",
+          "role": "lyricist"
+        },
+        {
+          "slug": "hold-everything",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q459814": {
+      "qid": "Q459814",
+      "name": "Marshall Brickman",
+      "enwiki": "Marshall Brickman",
+      "description": "American screenwriter (1939–2024)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q459814",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marshall_Brickman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jersey-boys",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-addams-family",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6524815": {
+      "qid": "Q6524815",
+      "name": "Leon Parris",
+      "enwiki": "Leon Parris",
+      "description": "British Writer & Composer",
+      "image": {
+        "commons_file": "Leon Parris Writer (2010).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Leon_Parris_Writer_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Sanseng",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Leon_Parris_Writer_(2010).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6524815",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leon_Parris",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "wolfboy",
+          "role": "composer"
+        },
+        {
+          "slug": "wolfboy",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

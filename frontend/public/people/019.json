@@ -1,0 +1,308 @@
+{
+  "live": true,
+  "people": {
+    "Q144622": {
+      "qid": "Q144622",
+      "name": "Phil Collins",
+      "enwiki": "Phil Collins",
+      "description": "English drummer, singer, and songwriter (born 1951)",
+      "image": {
+        "commons_file": "Phil Collins - Royal Albert Hall - Wednesday 7th June 2017 PhilCollinsRAH070617-3 (35215802836) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Phil_Collins_-_Royal_Albert_Hall_-_Wednesday_7th_June_2017_PhilCollinsRAH070617-3_%2835215802836%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Raph_PH",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Phil_Collins_-_Royal_Albert_Hall_-_Wednesday_7th_June_2017_PhilCollinsRAH070617-3_(35215802836)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q144622",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Phil_Collins",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "tarzan",
+          "role": "composer"
+        },
+        {
+          "slug": "tarzan",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1514": {
+      "qid": "Q1514",
+      "name": "Janis Joplin",
+      "enwiki": "Janis Joplin",
+      "description": "American singer (1943–1970)",
+      "image": {
+        "commons_file": "Janis Joplin 1970.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Janis_Joplin_1970.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Grossman Glotzer Management Corporation",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Janis_Joplin_1970.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1514",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Janis_Joplin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-night-with-janis-joplin",
+          "role": "composer"
+        },
+        {
+          "slug": "love-janis",
+          "role": "composer"
+        },
+        {
+          "slug": "love-janis",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q19281532": {
+      "qid": "Q19281532",
+      "name": "A.J. Holmes",
+      "enwiki": "A. J. Holmes",
+      "description": "American actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q19281532",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/A._J._Holmes",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "me-and-my-dick",
+          "role": "composer"
+        },
+        {
+          "slug": "me-and-my-dick",
+          "role": "lyricist"
+        },
+        {
+          "slug": "twisted",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q42775": {
+      "qid": "Q42775",
+      "name": "Johnny Cash",
+      "enwiki": "Johnny Cash",
+      "description": "American country singer (1932–2003)",
+      "image": {
+        "commons_file": "Johnny Cash \"The Johnny Cash Spring Special\" (1979 CBS press photo).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Johnny_Cash_%22The_Johnny_Cash_Spring_Special%22_%281979_CBS_press_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "CBS Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Johnny_Cash_%22The_Johnny_Cash_Spring_Special%22_(1979_CBS_press_photo).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q42775",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Johnny_Cash",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ring-of-fire",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q654213": {
+      "qid": "Q654213",
+      "name": "Sandy Wilson",
+      "enwiki": "Sandy Wilson",
+      "description": "composer (1924-2014)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q654213",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sandy_Wilson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "aladdin-1979-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "aladdin-1979-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "aladdin-1979-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "divorce-me-darling",
+          "role": "composer"
+        },
+        {
+          "slug": "divorce-me-darling",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-boy-friend",
+          "role": "composer"
+        },
+        {
+          "slug": "the-boy-friend",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q656035": {
+      "qid": "Q656035",
+      "name": "Michael Crawford",
+      "enwiki": "Michael Crawford",
+      "description": "British actor and singer",
+      "image": {
+        "commons_file": "Michael Crawford.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Michael_Crawford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Eva Rinaldi",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Crawford.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q656035",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Crawford",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-phantom-of-the-opera",
+          "role": "cast",
+          "character": "The Phantom"
+        }
+      ]
+    },
+    "Q7816676": {
+      "qid": "Q7816676",
+      "name": "Tom MacRae",
+      "enwiki": "Tom MacRae",
+      "description": "British screenwriter",
+      "image": {
+        "commons_file": "Tom MacRae (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tom_MacRae_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Lindsay Adams-Riley",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tom_MacRae_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7816676",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_MacRae",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "everybody-s-talking-about-jamie",
+          "role": "librettist"
+        },
+        {
+          "slug": "everybody-s-talking-about-jamie",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q924974": {
+      "qid": "Q924974",
+      "name": "Guy Bolton",
+      "enwiki": "Guy Bolton",
+      "description": "British-American dramatist and playwright (1884-1979)",
+      "image": {
+        "commons_file": "Guy Bolton circa 1917 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Guy_Bolton_circa_1917_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Stanley Green",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Guy_Bolton_circa_1917_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q924974",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Guy_Bolton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ankles-aweigh",
+          "role": "librettist"
+        },
+        {
+          "slug": "anything-goes",
+          "role": "librettist"
+        },
+        {
+          "slug": "blue-eyes",
+          "role": "lyricist"
+        },
+        {
+          "slug": "follow-the-girls",
+          "role": "librettist"
+        },
+        {
+          "slug": "girl-crazy",
+          "role": "librettist"
+        },
+        {
+          "slug": "jackpot",
+          "role": "librettist"
+        },
+        {
+          "slug": "lady-be-good",
+          "role": "librettist"
+        },
+        {
+          "slug": "leave-it-to-jane",
+          "role": "librettist"
+        },
+        {
+          "slug": "leave-it-to-jane",
+          "role": "lyricist"
+        },
+        {
+          "slug": "oh-boy",
+          "role": "librettist"
+        },
+        {
+          "slug": "oh-boy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "oh-kay",
+          "role": "librettist"
+        },
+        {
+          "slug": "oh-lady-lady",
+          "role": "librettist"
+        },
+        {
+          "slug": "primrose",
+          "role": "librettist"
+        },
+        {
+          "slug": "rainbow-square",
+          "role": "lyricist"
+        },
+        {
+          "slug": "rio-rita",
+          "role": "librettist"
+        },
+        {
+          "slug": "rosalie",
+          "role": "librettist"
+        },
+        {
+          "slug": "sally",
+          "role": "librettist"
+        },
+        {
+          "slug": "simple-simon",
+          "role": "librettist"
+        },
+        {
+          "slug": "tangerine",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-five-o-clock-girl",
+          "role": "librettist"
+        },
+        {
+          "slug": "tip-toes",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

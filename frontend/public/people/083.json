@@ -1,0 +1,208 @@
+{
+  "live": true,
+  "people": {
+    "Q1382872": {
+      "qid": "Q1382872",
+      "name": "Russel Crouse",
+      "enwiki": "Russel Crouse",
+      "description": "American playwright (1893-1966)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1382872",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Russel_Crouse",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "call-me-madam",
+          "role": "librettist"
+        },
+        {
+          "slug": "red-hot-and-blue",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-sound-of-music",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q16847236": {
+      "qid": "Q16847236",
+      "name": "Thom Southerland",
+      "enwiki": "Thom Southerland",
+      "description": "British theatre director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16847236",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Thom_Southerland",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-smallest-show-on-earth",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1900506": {
+      "qid": "Q1900506",
+      "name": "Mark Watters",
+      "enwiki": "Mark Watters",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1900506",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mark_Watters",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "my-little-pony-live-the-world-s-biggest-tea-party",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q329849": {
+      "qid": "Q329849",
+      "name": "Adolph Green",
+      "enwiki": "Adolph Green",
+      "description": "American lyricist and playwright (1914-2002)",
+      "image": {
+        "commons_file": "Adolph Green.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Adolph_Green.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "John Mathew Smith & www.celebrity-photos.com",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adolph_Green.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q329849",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Adolph_Green",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "applause",
+          "role": "librettist"
+        },
+        {
+          "slug": "hallelujah-baby",
+          "role": "lyricist"
+        },
+        {
+          "slug": "lorelei",
+          "role": "lyricist"
+        },
+        {
+          "slug": "on-the-town",
+          "role": "librettist"
+        },
+        {
+          "slug": "on-the-town",
+          "role": "lyricist"
+        },
+        {
+          "slug": "on-the-twentieth-century",
+          "role": "librettist"
+        },
+        {
+          "slug": "on-the-twentieth-century",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q369485": {
+      "qid": "Q369485",
+      "name": "Peter Masterson",
+      "enwiki": "Peter Masterson",
+      "description": "American actor, writer, film director/producer (1934–2018)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q369485",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Masterson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-best-little-whorehouse-in-texas",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3990637": {
+      "qid": "Q3990637",
+      "name": "Thomas Hedley",
+      "enwiki": "Thomas Hedley",
+      "description": "British magazine editor and screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3990637",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Thomas_Hedley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "flashdance",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q61999058": {
+      "qid": "Q61999058",
+      "name": "Irene Sankoff",
+      "enwiki": "Irene Sankoff",
+      "description": "Canadian librettist and composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q61999058",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Irene_Sankoff",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "come-from-away",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7154017": {
+      "qid": "Q7154017",
+      "name": "Paul Tietjens",
+      "enwiki": "Paul Tietjens",
+      "description": "American composer (1877–1943)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7154017",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Tietjens",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-wizard-of-oz-1902-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7804110": {
+      "qid": "Q7804110",
+      "name": "Tim Phillips",
+      "enwiki": "Tim Phillips (musician)",
+      "description": "Canadian composer and singer-songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7804110",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tim_Phillips_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-grinning-man",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q8004294": {
+      "qid": "Q8004294",
+      "name": "William Alfred",
+      "enwiki": "William Alfred",
+      "description": "American playwright and Professor of English literature at Harvard University (1922–1999)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8004294",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Alfred",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cry-for-us-all",
+          "role": "librettist"
+        },
+        {
+          "slug": "cry-for-us-all",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

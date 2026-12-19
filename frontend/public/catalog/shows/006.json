@@ -201,36 +201,6 @@
         "modified": false
       }
     },
-    "london-calling": {
-      "slug": "london-calling",
-      "title": "London Calling!",
-      "qid": "Q6670191",
-      "enwiki": "London Calling! (musical)",
-      "composers": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/London_Calling!_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q6670191"
-      },
-      "summary": {
-        "text": "London Calling! was a musical revue, produced by André Charlot with music and lyrics by Noël Coward, which opened at the Duke of York's Theatre, London on 4 September 1923. It was Noël Coward's first publicly produced musical work. The song \"Parisian Pierrot\", sung by Gertrude Lawrence, was his first big hit and became one of his signature tunes.",
-        "source_url": "https://en.wikipedia.org/wiki/London_Calling!_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "me-and-my-dick": {
       "slug": "me-and-my-dick",
       "title": "Me and My Dick",
@@ -306,6 +276,49 @@
       "summary": {
         "text": "The Mesa Arizona Easter Pageant (Mesa Pageant) is an annual production of the Church of Jesus Christ of Latter-day Saints (LDS Church) entitled Jesus the Christ and staged on the grounds of the Mesa Arizona Temple. This Latter-day Saint pageant is now the largest annual outdoor Easter pageant in the world.\nWith a 450-member cast, the 65-minute pageant depicts the birth, life, death, and resurrection of Jesus Christ using song and dance.",
         "source_url": "https://en.wikipedia.org/wiki/Mesa_Arizona_Easter_Pageant",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "the-prince-of-pilsen": {
+      "slug": "the-prince-of-pilsen",
+      "title": "The Prince of Pilsen",
+      "qid": "Q104154693",
+      "enwiki": "The Prince of Pilsen",
+      "composers": [
+        {
+          "name": "Gustav Luders",
+          "qid": "Q13648900",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12082"
+        }
+      ],
+      "lyricists": [
+        {
+          "name": "Gustav Luders",
+          "qid": "Q13648900",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12082"
+        }
+      ],
+      "librettists": [
+        {
+          "name": "Frank Pixley",
+          "qid": "Q104154699",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/8185"
+        }
+      ],
+      "premiere": {
+        "date": null,
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/7252",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Prince_of_Pilsen",
+        "wikidata": "https://www.wikidata.org/wiki/Q104154693"
+      },
+      "summary": {
+        "text": "The Prince of Pilsen is a musical in two acts with music and lyrics by Gustav Luders and a book by Frank S. Pixley.",
+        "source_url": "https://en.wikipedia.org/wiki/The_Prince_of_Pilsen",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

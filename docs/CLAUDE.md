@@ -37,8 +37,6 @@ Full-stack web application for tracking traveling musical performances and cast 
 
 ## Development Commands
 - Frontend: `npm run dev` (from frontend/)
-- Backend: `npm run dev` (from backend/)
-- Backend build: `npm run build` (from backend/)
 
 ## Current Session Progress
 - ✅ Project initialized with proper structure

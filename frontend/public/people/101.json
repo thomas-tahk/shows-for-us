@@ -1,0 +1,264 @@
+{
+  "live": true,
+  "people": {
+    "Q13522488": {
+      "qid": "Q13522488",
+      "name": "Charlotte Jones",
+      "enwiki": "Charlotte Jones (writer)",
+      "description": "British actor and playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q13522488",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charlotte_Jones_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-woman-in-white",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2308677": {
+      "qid": "Q2308677",
+      "name": "Toshihiko Sahashi",
+      "enwiki": "Toshihiko Sahashi",
+      "description": "Japanese composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2308677",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Toshihiko_Sahashi",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "musical-the-prince-of-tennis",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q314771": {
+      "qid": "Q314771",
+      "name": "Maurice Sendak",
+      "enwiki": "Maurice Sendak",
+      "description": "American illustrator and writer of children's books (1928-2012)",
+      "image": {
+        "commons_file": "Maurice Sendak (Wichita Falls Times, 1957).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Maurice_Sendak_%28Wichita_Falls_Times%2C_1957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Lotte Jacobi",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Maurice_Sendak_(Wichita_Falls_Times,_1957).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q314771",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Maurice_Sendak",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "really-rosie",
+          "role": "librettist"
+        },
+        {
+          "slug": "really-rosie",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3641319": {
+      "qid": "Q3641319",
+      "name": "Bob Merrill",
+      "enwiki": "Bob Merrill",
+      "description": "American songwriter, theatrical composer, lyricist, and screenwriter (1921-1998)",
+      "image": {
+        "commons_file": "Mary Tyler Moore Richard Chamberlain Holly Golightly musical 1966.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Mary_Tyler_Moore_Richard_Chamberlain_Holly_Golightly_musical_1966.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photographer:Friedman-Abeles, New York",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mary_Tyler_Moore_Richard_Chamberlain_Holly_Golightly_musical_1966.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3641319",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Merrill",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "breakfast-at-tiffany-s",
+          "role": "composer"
+        },
+        {
+          "slug": "breakfast-at-tiffany-s",
+          "role": "lyricist"
+        },
+        {
+          "slug": "carnival",
+          "role": "composer"
+        },
+        {
+          "slug": "carnival",
+          "role": "lyricist"
+        },
+        {
+          "slug": "funny-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "henry-sweet-henry",
+          "role": "composer"
+        },
+        {
+          "slug": "henry-sweet-henry",
+          "role": "lyricist"
+        },
+        {
+          "slug": "new-girl-in-town",
+          "role": "composer"
+        },
+        {
+          "slug": "new-girl-in-town",
+          "role": "lyricist"
+        },
+        {
+          "slug": "prettybelle",
+          "role": "librettist"
+        },
+        {
+          "slug": "prettybelle",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sugar",
+          "role": "lyricist"
+        },
+        {
+          "slug": "take-me-along",
+          "role": "composer"
+        },
+        {
+          "slug": "take-me-along",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q460908": {
+      "qid": "Q460908",
+      "name": "Jake Shears",
+      "enwiki": "Jake Shears",
+      "description": "American singer (born 1978)",
+      "image": {
+        "commons_file": "Jake Shears of the Scissor Sisters.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Jake_Shears_of_the_Scissor_Sisters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Steven Anthony Hammock",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jake_Shears_of_the_Scissor_Sisters.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q460908",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jake_Shears",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "tammy-faye",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q545362": {
+      "qid": "Q545362",
+      "name": "Marsha Norman",
+      "enwiki": "Marsha Norman",
+      "description": "American playwright, screenwriter and novelist (born 1947)",
+      "image": {
+        "commons_file": "Marsha norman.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marsha_norman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Norman-safier_copy.jpg: Alansafe5 derivative work: Kmhkmh",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Marsha_norman.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q545362",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marsha_Norman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-bridges-of-madison-county",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-color-purple",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-red-shoes",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-red-shoes",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-secret-garden",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-secret-garden",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6255535": {
+      "qid": "Q6255535",
+      "name": "John Romeril",
+      "enwiki": "John Romeril",
+      "description": "Contemporary Australian playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6255535",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Romeril",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jonah",
+          "role": "librettist"
+        },
+        {
+          "slug": "jonah",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q795022": {
+      "qid": "Q795022",
+      "name": "Julius J. Epstein",
+      "enwiki": "Julius J. Epstein",
+      "description": "American screenwriter (1909-2000)",
+      "image": {
+        "commons_file": "Julius Epstein.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Julius_Epstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Julius_Epstein.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q795022",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Julius_J._Epstein",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "saturday-night",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q971219": {
+      "qid": "Q971219",
+      "name": "Charles Lederer",
+      "enwiki": "Charles Lederer",
+      "description": "American film director and screenwriter (1906–1976)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q971219",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Lederer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kismet",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

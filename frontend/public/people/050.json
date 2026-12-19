@@ -1,0 +1,208 @@
+{
+  "live": true,
+  "people": {
+    "Q1010077": {
+      "qid": "Q1010077",
+      "name": "Péter Geszti",
+      "enwiki": null,
+      "description": "Hungarian lyricist, singer, advertising professional, and voice actor (1964–)",
+      "image": {
+        "commons_file": "Geszti Péter (2010).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Geszti_P%C3%A9ter_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Pellinger Attila",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Geszti_P%C3%A9ter_(2010).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1010077",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-dzsungel-konyve",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q15053848": {
+      "qid": "Q15053848",
+      "name": "William Archibald",
+      "enwiki": "William Archibald (playwright)",
+      "description": "Trinidad and Tobago playwright",
+      "image": {
+        "commons_file": "Portrait of William Archibald LCCN2004662520.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Portrait_of_William_Archibald_LCCN2004662520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Carl Van Vechten",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_William_Archibald_LCCN2004662520.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15053848",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Archibald_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carib-song",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q299679": {
+      "qid": "Q299679",
+      "name": "Ellie Greenwich",
+      "enwiki": "Ellie Greenwich",
+      "description": "American pop music singer, songwriter, and record producer (1940-2009)",
+      "image": {
+        "commons_file": "Lynley Fuller as Ellie Greenwich in the musical Leader of the Pack - 20100214.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Lynley_Fuller_as_Ellie_Greenwich_in_the_musical_Leader_of_the_Pack_-_20100214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Tynasha",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lynley_Fuller_as_Ellie_Greenwich_in_the_musical_Leader_of_the_Pack_-_20100214.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q299679",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ellie_Greenwich",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "leader-of-the-pack",
+          "role": "composer"
+        },
+        {
+          "slug": "leader-of-the-pack",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q313256": {
+      "qid": "Q313256",
+      "name": "Bob Fosse",
+      "enwiki": "Bob Fosse",
+      "description": "American choreographer, dancer, and director (1927–1987)",
+      "image": {
+        "commons_file": "Bob Fosse 1963 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bob_Fosse_1963_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Alix Jeffry",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bob_Fosse_1963_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q313256",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Fosse",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "big-deal",
+          "role": "librettist"
+        },
+        {
+          "slug": "chicago",
+          "role": "librettist"
+        },
+        {
+          "slug": "pippin",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4934165": {
+      "qid": "Q4934165",
+      "name": "Bob Telson",
+      "enwiki": "Bob Telson",
+      "description": "American composer, songwriter and pianist (born 1949)",
+      "image": {
+        "commons_file": "Bob Telson singing at La Trastienda.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Bob_Telson_singing_at_La_Trastienda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Beatrice Murch",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bob_Telson_singing_at_La_Trastienda.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4934165",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Telson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "chronicle-of-a-death-foretold",
+          "role": "composer"
+        },
+        {
+          "slug": "the-gospel-at-colonus",
+          "role": "composer"
+        },
+        {
+          "slug": "the-gospel-at-colonus",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5239658": {
+      "qid": "Q5239658",
+      "name": "David Shaber",
+      "enwiki": "David Shaber",
+      "description": "American screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5239658",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Shaber",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "an-american-tragedy",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6687388": {
+      "qid": "Q6687388",
+      "name": "Louis Hirsch",
+      "enwiki": "Louis Hirsch",
+      "description": "American musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6687388",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Louis_Hirsch",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "going-up",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7326457": {
+      "qid": "Q7326457",
+      "name": "Richard Hill",
+      "enwiki": "Richard Hill (composer)",
+      "description": "British composer (1942-2026)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7326457",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Hill_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "canterbury-tales",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7328208": {
+      "qid": "Q7328208",
+      "name": "Richard Ouzounian",
+      "enwiki": "Richard Ouzounian",
+      "description": "Canadian theatre artist and journalist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7328208",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Ouzounian",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dracula-a-chamber-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "dracula-a-chamber-musical",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

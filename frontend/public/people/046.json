@@ -1,0 +1,472 @@
+{
+  "live": true,
+  "people": {
+    "Q112716": {
+      "qid": "Q112716",
+      "name": "Leo Stein",
+      "enwiki": "Leo Stein (writer)",
+      "description": "Austrian operetta librettist (1861–1921)",
+      "image": {
+        "commons_file": "Leo Stein 1896 Vilimek.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Leo_Stein_1896_Vilimek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Jan Vilímek",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Leo_Stein_1896_Vilimek.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q112716",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leo_Stein_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-siren",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1190319": {
+      "qid": "Q1190319",
+      "name": "Josh Gad",
+      "enwiki": "Josh Gad",
+      "description": "American actor (born 1981)",
+      "image": {
+        "commons_file": "Josh Gad at San Diego Comic Con 2026-2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Josh_Gad_at_San_Diego_Comic_Con_2026-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Kevin Paul",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Josh_Gad_at_San_Diego_Comic_Con_2026-2.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1190319",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Josh_Gad",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-book-of-mormon",
+          "role": "cast",
+          "character": "Elder Cunningham"
+        }
+      ]
+    },
+    "Q1374517": {
+      "qid": "Q1374517",
+      "name": "Howard Lindsay",
+      "enwiki": "Howard Lindsay",
+      "description": "American theatrical producer, director, playwright, librettist and actor (1889–1968)",
+      "image": {
+        "commons_file": "Howard Lindsay, 1935.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Howard_Lindsay%2C_1935.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Los Angeles Times",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Howard_Lindsay,_1935.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1374517",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Howard_Lindsay",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "call-me-madam",
+          "role": "librettist"
+        },
+        {
+          "slug": "happy-hunting",
+          "role": "librettist"
+        },
+        {
+          "slug": "hooray-for-what",
+          "role": "librettist"
+        },
+        {
+          "slug": "mr-president",
+          "role": "librettist"
+        },
+        {
+          "slug": "red-hot-and-blue",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-sound-of-music",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2893202": {
+      "qid": "Q2893202",
+      "name": "David Ives",
+      "enwiki": "David Ives",
+      "description": "American playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2893202",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Ives",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "here-we-are",
+          "role": "librettist"
+        },
+        {
+          "slug": "white-christmas",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3560523": {
+      "qid": "Q3560523",
+      "name": "Martyn Jacques",
+      "enwiki": "Martyn Jacques",
+      "description": "British musician",
+      "image": {
+        "commons_file": "Martyn1@harPo.sPits.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Martyn1%40harPo.sPits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "harpo spits",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Martyn1@harPo.sPits.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3560523",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Martyn_Jacques",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shockheaded-peter",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3897104": {
+      "qid": "Q3897104",
+      "name": "Pasquale Panella",
+      "enwiki": "Pasquale Panella",
+      "description": "Italian poet, actor and writer",
+      "image": {
+        "commons_file": "Pasquale Panella.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Pasquale_Panella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "SteveR2 at Italian Wikipedia",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pasquale_Panella.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3897104",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pasquale_Panella",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "giulietta-e-romeo",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q432919": {
+      "qid": "Q432919",
+      "name": "Maxwell Anderson",
+      "enwiki": "Maxwell Anderson",
+      "description": "American playwright and writer (1888–1959)",
+      "image": {
+        "commons_file": "Maxwell Anderson NBC press photo (1938).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Maxwell_Anderson_NBC_press_photo_%281938%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "NBC Photo",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Maxwell_Anderson_NBC_press_photo_(1938).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q432919",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Maxwell_Anderson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "knickerbocker-holiday",
+          "role": "librettist"
+        },
+        {
+          "slug": "knickerbocker-holiday",
+          "role": "lyricist"
+        },
+        {
+          "slug": "lost-in-the-stars",
+          "role": "librettist"
+        },
+        {
+          "slug": "lost-in-the-stars",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4757771": {
+      "qid": "Q4757771",
+      "name": "Andrew Lippa",
+      "enwiki": "Andrew Lippa",
+      "description": "American composer (born 1964)",
+      "image": {
+        "commons_file": "AndrewLippa-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/AndrewLippa-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AndrewLippa-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4757771",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Andrew_Lippa",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-little-princess",
+          "role": "composer"
+        },
+        {
+          "slug": "big-fish",
+          "role": "composer"
+        },
+        {
+          "slug": "big-fish",
+          "role": "lyricist"
+        },
+        {
+          "slug": "john-jen",
+          "role": "composer"
+        },
+        {
+          "slug": "john-jen",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-addams-family",
+          "role": "composer"
+        },
+        {
+          "slug": "the-wild-party-lippa-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "the-wild-party-lippa-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4982515": {
+      "qid": "Q4982515",
+      "name": "David Newman",
+      "enwiki": "David Newman (screenwriter)",
+      "description": "American screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4982515",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Newman_(screenwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "it-s-a-bird-it-s-a-plane-it-s-superman",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5181209": {
+      "qid": "Q5181209",
+      "name": "Craig McGregor",
+      "enwiki": "Craig McGregor",
+      "description": "Australian writer and journalist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5181209",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Craig_McGregor",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hero",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5585199": {
+      "qid": "Q5585199",
+      "name": "Gordon Greenberg",
+      "enwiki": "Gordon Greenberg",
+      "description": "American theatre director",
+      "image": {
+        "commons_file": "Me in Brooklyn.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Me_in_Brooklyn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Sheibian",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Me_in_Brooklyn.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5585199",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gordon_Greenberg",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "holiday-inn",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5607691": {
+      "qid": "Q5607691",
+      "name": "Gretchen Cryer",
+      "enwiki": "Gretchen Cryer",
+      "description": "American playwright",
+      "image": {
+        "commons_file": "Gretchen Cryer 2007.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Gretchen_Cryer_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Women in Theater; CUNY TV",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gretchen_Cryer_2007.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5607691",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gretchen_Cryer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-m-getting-my-act-together-and-taking-it-on-the-road",
+          "role": "librettist"
+        },
+        {
+          "slug": "i-m-getting-my-act-together-and-taking-it-on-the-road",
+          "role": "lyricist"
+        },
+        {
+          "slug": "now-is-the-time-for-all-good-men",
+          "role": "librettist"
+        },
+        {
+          "slug": "now-is-the-time-for-all-good-men",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6263373": {
+      "qid": "Q6263373",
+      "name": "John Weidman",
+      "enwiki": "John Weidman",
+      "description": "American dramatist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6263373",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Weidman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "assassins",
+          "role": "librettist"
+        },
+        {
+          "slug": "big",
+          "role": "librettist"
+        },
+        {
+          "slug": "contact",
+          "role": "librettist"
+        },
+        {
+          "slug": "pacific-overtures",
+          "role": "librettist"
+        },
+        {
+          "slug": "road-show",
+          "role": "librettist"
+        },
+        {
+          "slug": "take-flight",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q742896": {
+      "qid": "Q742896",
+      "name": "Sammy Fain",
+      "enwiki": "Sammy Fain",
+      "description": "American composer (1902-1989)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q742896",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sammy_Fain",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ankles-aweigh",
+          "role": "composer"
+        },
+        {
+          "slug": "calamity-jane",
+          "role": "composer"
+        },
+        {
+          "slug": "everybody-s-welcome",
+          "role": "composer"
+        },
+        {
+          "slug": "flahooley",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7792371": {
+      "qid": "Q7792371",
+      "name": "Thomas Meehan",
+      "enwiki": "Thomas Meehan (writer)",
+      "description": "American writer (1929-2017)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7792371",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Thomas_Meehan_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "annie",
+          "role": "librettist"
+        },
+        {
+          "slug": "annie-warbucks",
+          "role": "librettist"
+        },
+        {
+          "slug": "chaplin-2006-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "death-takes-a-holiday",
+          "role": "librettist"
+        },
+        {
+          "slug": "hairspray",
+          "role": "librettist"
+        },
+        {
+          "slug": "i-remember-mama",
+          "role": "librettist"
+        },
+        {
+          "slug": "rocky-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-producers",
+          "role": "librettist"
+        },
+        {
+          "slug": "young-frankenstein",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q94663174": {
+      "qid": "Q94663174",
+      "name": "Will M. Hough",
+      "enwiki": null,
+      "description": "American writer and lyrist",
+      "image": {
+        "commons_file": "Will M. Hough sheet music portrait.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Will_M._Hough_sheet_music_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Chas. K. Harris, publisher",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Will_M._Hough_sheet_music_portrait.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q94663174",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-stubborn-cinderella",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

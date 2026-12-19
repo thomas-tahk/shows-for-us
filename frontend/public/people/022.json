@@ -1,0 +1,267 @@
+{
+  "live": true,
+  "people": {
+    "Q1095834": {
+      "qid": "Q1095834",
+      "name": "Clarke Peters",
+      "enwiki": "Clarke Peters",
+      "description": "American actor, singer, writer and director",
+      "image": {
+        "commons_file": "Clarke Peters Edinburgh 2010.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Clarke_Peters_Edinburgh_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Ausir",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Clarke_Peters_Edinburgh_2010.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1095834",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Clarke_Peters",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "five-guys-named-moe",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q110904461": {
+      "qid": "Q110904461",
+      "name": "Arthur Swanstrom",
+      "enwiki": "Arthur Swanstrom",
+      "description": "American lyricist, playwright (1888–1940)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q110904461",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Swanstrom",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sons-o-guns",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q185312": {
+      "qid": "Q185312",
+      "name": "Giovanni Battista Pergolesi",
+      "enwiki": "Giovanni Battista Pergolesi",
+      "description": "Italian composer, violinist and organist (1710–1736)",
+      "image": {
+        "commons_file": "Giovanni Battista Pergolesi.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Giovanni_Battista_Pergolesi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Domenico Antonio Vaccaro",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Pergolesi.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q185312",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Pergolesi",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "la-conversione-e-morte-di-san-guglielmo",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q27973943": {
+      "qid": "Q27973943",
+      "name": "Iskandar Ismail",
+      "enwiki": "Iskandar Ismail",
+      "description": "Malay musical artist (1956-2014)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q27973943",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Iskandar_Ismail",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "snow-wolf-lake",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3105229": {
+      "qid": "Q3105229",
+      "name": "William Anthony McGuire",
+      "enwiki": "William Anthony McGuire",
+      "description": "American playwright, theatre producer and screenwriter (1881-1940)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3105229",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Anthony_McGuire",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kid-boots",
+          "role": "librettist"
+        },
+        {
+          "slug": "ripples",
+          "role": "librettist"
+        },
+        {
+          "slug": "rosalie",
+          "role": "librettist"
+        },
+        {
+          "slug": "show-girl",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-three-musketeers",
+          "role": "librettist"
+        },
+        {
+          "slug": "whoopee",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q363783": {
+      "qid": "Q363783",
+      "name": "Ted Koehler",
+      "enwiki": "Ted Koehler",
+      "description": "American lyricist (1894-1973)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q363783",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ted_Koehler",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "say-when",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3771952": {
+      "qid": "Q3771952",
+      "name": "Glen MacDonough",
+      "enwiki": "Glen MacDonough",
+      "description": "American writer (1870-1924)",
+      "image": {
+        "commons_file": "Glen MacDonough.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Glen_MacDonough.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Glen_MacDonough.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3771952",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Glen_MacDonough",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-midnight-sons",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q706508": {
+      "qid": "Q706508",
+      "name": "Mischa Spoliansky",
+      "enwiki": "Mischa Spoliansky",
+      "description": "Russian-born German composer",
+      "image": {
+        "commons_file": "Mischa Spolianski ca. 1914.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mischa_Spolianski_ca._1914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mischa_Spolianski_ca._1914.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q706508",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mischa_Spoliansky",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "katharina-knie",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q712592": {
+      "qid": "Q712592",
+      "name": "Billie Joe Armstrong",
+      "enwiki": "Billie Joe Armstrong",
+      "description": "American rock musician (born 1972)",
+      "image": {
+        "commons_file": "RiP2013 GreenDay Billie Joe Armstrong 0021.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/RiP2013_GreenDay_Billie_Joe_Armstrong_0021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Sven-Sebastian Sajak (Sven0705)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:RiP2013_GreenDay_Billie_Joe_Armstrong_0021.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q712592",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "american-idiot",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7807224": {
+      "qid": "Q7807224",
+      "name": "Timothy Gray",
+      "enwiki": "Timothy Gray",
+      "description": "American songwriter, author, singer and director (1926–2007)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7807224",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Timothy_Gray",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "high-spirits",
+          "role": "composer"
+        },
+        {
+          "slug": "high-spirits",
+          "role": "librettist"
+        },
+        {
+          "slug": "high-spirits",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7965339": {
+      "qid": "Q7965339",
+      "name": "Walter Kent",
+      "enwiki": "Walter Kent",
+      "description": "American architect, composer and conductor (1911–1994)",
+      "image": {
+        "commons_file": "Walter Kent Sr portrait in 1936 by De Bellis Studio.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Walter_Kent_Sr_portrait_in_1936_by_De_Bellis_Studio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "De Bellis Studio",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Walter_Kent_Sr_portrait_in_1936_by_De_Bellis_Studio.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7965339",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Walter_Kent",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "seventeen",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q912176": {
+      "qid": "Q912176",
+      "name": "Brian Flemming",
+      "enwiki": "Brian Flemming",
+      "description": "film director, atheist activist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q912176",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brian_Flemming",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bat-boy-the-musical",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

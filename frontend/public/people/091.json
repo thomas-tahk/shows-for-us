@@ -1,0 +1,249 @@
+{
+  "live": true,
+  "people": {
+    "Q104266": {
+      "qid": "Q104266",
+      "name": "Mel Brooks",
+      "enwiki": "Mel Brooks",
+      "description": "American comedian, filmmaker, and actor (born 1926)",
+      "image": {
+        "commons_file": "MelBrooksApr10.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/MelBrooksApr10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Angela George at https://www.flickr.com/photos/sharongraphics/",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MelBrooksApr10.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q104266",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mel_Brooks",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "all-american",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-producers",
+          "role": "composer"
+        },
+        {
+          "slug": "the-producers",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-producers",
+          "role": "lyricist"
+        },
+        {
+          "slug": "young-frankenstein",
+          "role": "composer"
+        },
+        {
+          "slug": "young-frankenstein",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1675635": {
+      "qid": "Q1675635",
+      "name": "Jacques Levy",
+      "enwiki": "Jacques Levy",
+      "description": "American songwriter and theatre director (1935–2004)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1675635",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jacques_Levy",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "fame",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q182655": {
+      "qid": "Q182655",
+      "name": "Rod Stewart",
+      "enwiki": "Rod Stewart",
+      "description": "English singer and songwriter (born 1945)",
+      "image": {
+        "commons_file": "Rod Stewart at Coca-Cola Amphitheater, Birmingham, Alabama 2025.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Rod_Stewart_at_Coca-Cola_Amphitheater%2C_Birmingham%2C_Alabama_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Michael Cohn Photo",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rod_Stewart_at_Coca-Cola_Amphitheater,_Birmingham,_Alabama_2025.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q182655",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rod_Stewart",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "tonight-s-the-night",
+          "role": "composer"
+        },
+        {
+          "slug": "tonight-s-the-night",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1939469": {
+      "qid": "Q1939469",
+      "name": "Mitch Leigh",
+      "enwiki": "Mitch Leigh",
+      "description": "American composer (1928-2014)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1939469",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mitch_Leigh",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "chu-chem",
+          "role": "composer"
+        },
+        {
+          "slug": "cry-for-us-all",
+          "role": "composer"
+        },
+        {
+          "slug": "home-sweet-homer",
+          "role": "composer"
+        },
+        {
+          "slug": "man-of-la-mancha",
+          "role": "composer"
+        },
+        {
+          "slug": "sarava",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q326299": {
+      "qid": "Q326299",
+      "name": "Lionel Bart",
+      "enwiki": "Lionel Bart",
+      "description": "British writer and composer of pop music and musicals",
+      "image": {
+        "commons_file": "Lionel Bart Allan Warren.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Lionel_Bart_Allan_Warren.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Allan warren",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lionel_Bart_Allan_Warren.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q326299",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lionel_Bart",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "blitz",
+          "role": "composer"
+        },
+        {
+          "slug": "blitz",
+          "role": "librettist"
+        },
+        {
+          "slug": "blitz",
+          "role": "lyricist"
+        },
+        {
+          "slug": "fings-ain-t-wot-they-used-t-be",
+          "role": "composer"
+        },
+        {
+          "slug": "la-strada",
+          "role": "composer"
+        },
+        {
+          "slug": "la-strada",
+          "role": "lyricist"
+        },
+        {
+          "slug": "maggie-may",
+          "role": "composer"
+        },
+        {
+          "slug": "maggie-may",
+          "role": "lyricist"
+        },
+        {
+          "slug": "oliver",
+          "role": "composer"
+        },
+        {
+          "slug": "oliver",
+          "role": "librettist"
+        },
+        {
+          "slug": "twang",
+          "role": "composer"
+        },
+        {
+          "slug": "twang",
+          "role": "librettist"
+        },
+        {
+          "slug": "twang",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3469973": {
+      "qid": "Q3469973",
+      "name": "Sally Benson",
+      "enwiki": "Sally Benson",
+      "description": "American writer (1897-1972)",
+      "image": {
+        "commons_file": "Sally Benson.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Sally_Benson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Al Aumuller, World-Telegram staff photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sally_Benson.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3469973",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sally_Benson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "seventeen",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4964534": {
+      "qid": "Q4964534",
+      "name": "Bree Lowdermilk",
+      "enwiki": "Bree Lowdermilk",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4964534",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bree_Lowdermilk",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-woman-upstairs",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6500718": {
+      "qid": "Q6500718",
+      "name": "Laurence Marks",
+      "enwiki": "Laurence Marks (British writer)",
+      "description": "British writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6500718",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Laurence_Marks_(British_writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "save-the-last-dance-for-me",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "live": true,
+  "people": {
+    "Q1072865": {
+      "qid": "Q1072865",
+      "name": "Pietro Garinei",
+      "enwiki": "Pietro Garinei",
+      "description": "Italian playwright, actor, and songwriter (1919–2006)",
+      "image": {
+        "commons_file": "Garinei Scala Giovannini.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Garinei_Scala_Giovannini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Garinei_Scala_Giovannini.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1072865",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pietro_Garinei",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rugantino",
+          "role": "librettist"
+        },
+        {
+          "slug": "rugantino",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1586454": {
+      "qid": "Q1586454",
+      "name": "Harry Chapin",
+      "enwiki": "Harry Chapin",
+      "description": "American singer-songwriter (1942–1981)",
+      "image": {
+        "commons_file": "Harry chapin 1978.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Harry_chapin_1978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Larry D. Moore",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harry_chapin_1978.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1586454",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Chapin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cotton-patch-gospel",
+          "role": "composer"
+        },
+        {
+          "slug": "cotton-patch-gospel",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q16194426": {
+      "qid": "Q16194426",
+      "name": "Roger Bean",
+      "enwiki": "Roger Bean",
+      "description": "American writer, director and producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16194426",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roger_Bean",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-marvelous-wonderettes",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q16199722": {
+      "qid": "Q16199722",
+      "name": "Chris Neal",
+      "enwiki": "Chris Neal (screen composer)",
+      "description": "Australian composer",
+      "image": {
+        "commons_file": "Chris Neal - Australian composer and songwriter.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Chris_Neal_-_Australian_composer_and_songwriter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Thomasthetankmoosh",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chris_Neal_-_Australian_composer_and_songwriter.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16199722",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chris_Neal_(screen_composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "man-child",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1808024": {
+      "qid": "Q1808024",
+      "name": "Laurence Stallings",
+      "enwiki": "Laurence Stallings",
+      "description": "American writer (1894–1968)",
+      "image": {
+        "commons_file": "Laurence Stallings 1918.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Laurence_Stallings_1918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Laurence_Stallings_1918.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1808024",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Laurence_Stallings",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rainbow",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2059146": {
+      "qid": "Q2059146",
+      "name": "Paul Chihara",
+      "enwiki": "Paul Chihara",
+      "description": "American composer (born 1938)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2059146",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Chihara",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shogun-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q235737": {
+      "qid": "Q235737",
+      "name": "Markéta Irglová",
+      "enwiki": "Markéta Irglová",
+      "description": "Czech singer-songwriter, musician and actress",
+      "image": {
+        "commons_file": "Markéta Irglová 2014.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Mark%C3%A9ta_Irglov%C3%A1_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Justin Higuchi",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mark%C3%A9ta_Irglov%C3%A1_2014.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q235737",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mark%C3%A9ta_Irglov%C3%A1",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "once",
+          "role": "composer"
+        },
+        {
+          "slug": "once",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2767887": {
+      "qid": "Q2767887",
+      "name": "Seth Gaaikema",
+      "enwiki": "Seth Gaaikema",
+      "description": "Dutch comedian (1939–2014)",
+      "image": {
+        "commons_file": "Seth Gaaikema maakt TV-opnamen voor Oudejaarsavond programma tijdens optreden me, Bestanddeelnr 923-1103.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Seth_Gaaikema_maakt_TV-opnamen_voor_Oudejaarsavond_programma_tijdens_optreden_me%2C_Bestanddeelnr_923-1103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "Joost Evers / Anefo",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Seth_Gaaikema_maakt_TV-opnamen_voor_Oudejaarsavond_programma_tijdens_optreden_me,_Bestanddeelnr_923-1103.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2767887",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Seth_Gaaikema",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kuifje-de-zonnetempel",
+          "role": "librettist"
+        },
+        {
+          "slug": "kuifje-de-zonnetempel",
+          "role": "lyricist"
+        },
+        {
+          "slug": "tintin-le-temple-du-soleil-le-spectacle-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q310476": {
+      "qid": "Q310476",
+      "name": "Fats Waller",
+      "enwiki": "Fats Waller",
+      "description": "American jazz pianist and composer (1904–1943)",
+      "image": {
+        "commons_file": "Fats Waller edit.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Fats_Waller_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "New York World-Telegram and the Sun staff photographer: Fisher, Alan, photographer.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fats_Waller_edit.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q310476",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fats_Waller",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "early-to-bed",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5344739": {
+      "qid": "Q5344739",
+      "name": "Edward Padula",
+      "enwiki": "Edward Padula",
+      "description": "American theatre director (1916-2001)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5344739",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edward_Padula",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-joyful-noise",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q573709": {
+      "qid": "Q573709",
+      "name": "Anthony Newley",
+      "enwiki": "Anthony Newley",
+      "description": "British actor and musician (1931–1999)",
+      "image": {
+        "commons_file": "Anthony Newley (1967).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Anthony_Newley_%281967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0 nl",
+        "author": "Ron Kroon / Anefo",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_Newley_(1967).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q573709",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Anthony_Newley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-roar-of-the-greasepaint-the-smell-of-the-crowd",
+          "role": "composer"
+        },
+        {
+          "slug": "the-roar-of-the-greasepaint-the-smell-of-the-crowd",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-roar-of-the-greasepaint-the-smell-of-the-crowd",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

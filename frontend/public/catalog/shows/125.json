@@ -63,30 +63,6 @@
         "modified": false
       }
     },
-    "airs-on-a-shoestring": {
-      "slug": "airs-on-a-shoestring",
-      "title": "Airs on a Shoestring",
-      "qid": "Q30692571",
-      "enwiki": "Airs on a Shoestring",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Airs_on_a_Shoestring",
-        "wikidata": "https://www.wikidata.org/wiki/Q30692571"
-      },
-      "summary": {
-        "text": "Airs on a Shoestring was a British musical revue, first staged at the Royal Court Theatre in London on 22 April 1953.\nDescribed as \"an intimate revue\", the show was devised and directed by Laurier Lister. Cast members included Max Adrian, Madeleine Dring, Moyra Fraser, Betty Marsden, and Denis Quilley. Musical numbers featured material by Michael Flanders and Donald Swann.\nThe show toured until March 1955, achieving a total of 772 performances.",
-        "source_url": "https://en.wikipedia.org/wiki/Airs_on_a_Shoestring",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "arms-and-the-girl": {
       "slug": "arms-and-the-girl",
       "title": "Arms and the Girl",
@@ -108,30 +84,6 @@
       "summary": {
         "text": "Arms and the Girl is a 1950 Broadway musical with a book by Herbert Fields, Dorothy Fields, and Rouben Mamoulian, music by Morton Gould, and lyrics by Dorothy Fields. The show is based on the play The Pursuit of Happiness by Lawrence Langner and Armina Marshall. It opened at the 46th Street Theatre on February 2, 1950, and closed on May 27 after 134 performances.",
         "source_url": "https://en.wikipedia.org/wiki/Arms_and_the_Girl_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "cowardy-custard": {
-      "slug": "cowardy-custard",
-      "title": "Cowardy Custard",
-      "qid": "Q5179476",
-      "enwiki": "Cowardy Custard",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Cowardy_Custard",
-        "wikidata": "https://www.wikidata.org/wiki/Q5179476"
-      },
-      "summary": {
-        "text": "Cowardy Custard is a musical revue and was one of the last Noël Coward shows staged during his life. It was devised by Gerald Frow, Alan Strachan and Wendy Toye. A book, also titled Cowardy Custard, was published in connection with the revue, similarly celebrating the Coward image.\nThe biographical revue premiered in London in 1972, running for 405 performances. A revised version toured in the UK in 2011.\nThe term \"cowardy custard\" is a taunt used by children in the UK equivalent to \"scaredy cat\" in the US.",
-        "source_url": "https://en.wikipedia.org/wiki/Cowardy_Custard",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -372,43 +324,6 @@
       "summary": {
         "text": "Scarrie! the Musical (originally s'Carrie the Musical) is an unauthorized musical stage spoof of the 1976 Brian De Palma film Carrie  based on the 1974 novel of the same name by Stephen King, the tale of a high school misfit. The musical had a script by David Cerda with music and lyrics by Cerda, Scott Lamberty and Taylor E. Ross. The musical spoof played in two different productions in Illinois. The musical uses a 1970s influenced score and \"lots of pigs blood\".",
         "source_url": "https://en.wikipedia.org/wiki/Scarrie!_The_Musical",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "set-to-music": {
-      "slug": "set-to-music",
-      "title": "Set to Music",
-      "qid": "Q7456317",
-      "enwiki": "Set to Music",
-      "composers": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/7874",
-        "wikipedia": "https://en.wikipedia.org/wiki/Set_to_Music",
-        "wikidata": "https://www.wikidata.org/wiki/Q7456317"
-      },
-      "summary": {
-        "text": "Set to Music is a musical revue with sketches, music and lyrics by Noël Coward.\nProduced by John C. Wilson, the Broadway production opened on January 15, 1939 at the Music Box Theatre, where it ran for 129 performances. Directed by Coward, the revue starred Beatrice Lillie.\nThis show originated in 1932 under the title of Words and Music, with a London production at the Adelphi Theatre.  It consisted of a series of sketches, some with songs.  Seven years later, it was revised for Broadway as Set to Music.  The song \"Mad Dogs and Englishmen\", one of Coward's best-known songs, was dropped, and four new songs were added.  The sketches included \"A Fragonard Impression\", and \"Midnight Matinée\".",
-        "source_url": "https://en.wikipedia.org/wiki/Set_to_Music",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

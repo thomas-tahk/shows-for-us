@@ -1,0 +1,225 @@
+{
+  "live": true,
+  "people": {
+    "Q129558305": {
+      "qid": "Q129558305",
+      "name": "Malvin M. Franklin",
+      "enwiki": null,
+      "description": "American composer and songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q129558305",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "all-aboard",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q16006764": {
+      "qid": "Q16006764",
+      "name": "Jesse Greer",
+      "enwiki": "Jesse Greer",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16006764",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jesse_Greer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shady-lady",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q28033745": {
+      "qid": "Q28033745",
+      "name": "Eisa Davis",
+      "enwiki": "Eisa Davis",
+      "description": "American playwright, actress, singer-songwriter (born 1971)",
+      "image": {
+        "commons_file": "Eisa Davis sings at NYC Hip-Hop Theater Festival 10th Anniversary (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Eisa_Davis_sings_at_NYC_Hip-Hop_Theater_Festival_10th_Anniversary_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Hip-Hop Theater Festival",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eisa_Davis_sings_at_NYC_Hip-Hop_Theater_Festival_10th_Anniversary_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q28033745",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eisa_Davis",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "warriors",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q39983": {
+      "qid": "Q39983",
+      "name": "Anthony Rapp",
+      "enwiki": "Anthony Rapp",
+      "description": "American actor and singer",
+      "image": {
+        "commons_file": "Anthony Rapp by Gage Skidmore.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Anthony_Rapp_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Gage Skidmore",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_Rapp_by_Gage_Skidmore.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q39983",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Anthony_Rapp",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rent",
+          "role": "cast",
+          "character": "Mark Cohen"
+        }
+      ]
+    },
+    "Q4864509": {
+      "qid": "Q4864509",
+      "name": "Barry Harman",
+      "enwiki": "Barry Harman",
+      "description": "American screenwriter, lyricist, director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4864509",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Barry_Harman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "olympus-on-my-mind",
+          "role": "librettist"
+        },
+        {
+          "slug": "olympus-on-my-mind",
+          "role": "lyricist"
+        },
+        {
+          "slug": "romance-romance",
+          "role": "librettist"
+        },
+        {
+          "slug": "romance-romance",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5213566": {
+      "qid": "Q5213566",
+      "name": "Dan Gillespie Sells",
+      "enwiki": "Dan Gillespie Sells",
+      "description": "British singer",
+      "image": {
+        "commons_file": "DanGillespieSells.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/DanGillespieSells.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Greg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DanGillespieSells.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5213566",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dan_Gillespie_Sells",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "everybody-s-talking-about-jamie",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5669219": {
+      "qid": "Q5669219",
+      "name": "Harry Graham",
+      "enwiki": "Harry Graham (poet)",
+      "description": "British writer (1874–1936)",
+      "image": {
+        "commons_file": "Portrait of Harry Graham.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Portrait_of_Harry_Graham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "not stated",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Harry_Graham.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5669219",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Graham_(poet)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "whirled-into-happiness",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5992748": {
+      "qid": "Q5992748",
+      "name": "Ignatius Jones",
+      "enwiki": "Ignatius Jones",
+      "description": "Filipino-Australian events director, journalist, and musician (1957–2024)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5992748",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ignatius_Jones",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-man-from-snowy-river-arena-spectacular",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6248925": {
+      "qid": "Q6248925",
+      "name": "John Miner",
+      "enwiki": "John Miner (musician)",
+      "description": "American musician",
+      "image": {
+        "commons_file": "John Miner in concert, 1997.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/John_Miner_in_concert%2C_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unknown",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Miner_in_concert,_1997.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6248925",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Miner_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "heavens-cafe",
+          "role": "composer"
+        },
+        {
+          "slug": "heavens-cafe",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q65926767": {
+      "qid": "Q65926767",
+      "name": "Grace McLean",
+      "enwiki": "Grace McLean",
+      "description": "musical artist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q65926767",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Grace_McLean",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "in-the-green",
+          "role": "composer"
+        },
+        {
+          "slug": "in-the-green",
+          "role": "librettist"
+        },
+        {
+          "slug": "in-the-green",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "live": true,
+  "people": {
+    "Q1273413": {
+      "qid": "Q1273413",
+      "name": "Alfi Kabiljo",
+      "enwiki": "Alfi Kabiljo",
+      "description": "Croatian musical theater and film soundtrack composer (1935-2025)",
+      "image": {
+        "commons_file": "Alfi Kabiljo 2014.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Alfi_Kabiljo_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Dalibor1975",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alfi_Kabiljo_2014.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1273413",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alfi_Kabiljo",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jalta-jalta",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q29577568": {
+      "qid": "Q29577568",
+      "name": "Jeff Blim",
+      "enwiki": null,
+      "description": null,
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q29577568",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "nerdy-prudes-must-die",
+          "role": "composer"
+        },
+        {
+          "slug": "nerdy-prudes-must-die",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q295935": {
+      "qid": "Q295935",
+      "name": "John Philip Sousa",
+      "enwiki": "John Philip Sousa",
+      "description": "American conductor and composer (1854–1932)",
+      "image": {
+        "commons_file": "JohnPhilipSousa-Chickering.LOC.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/JohnPhilipSousa-Chickering.LOC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Elmer Chickering",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:JohnPhilipSousa-Chickering.LOC.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q295935",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Philip_Sousa",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "teddy-alice",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q329904": {
+      "qid": "Q329904",
+      "name": "Gerome Ragni",
+      "enwiki": "Gerome Ragni",
+      "description": "American actor, singer and songwriter (1935–1991)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q329904",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gerome_Ragni",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dude",
+          "role": "librettist"
+        },
+        {
+          "slug": "dude",
+          "role": "lyricist"
+        },
+        {
+          "slug": "hair",
+          "role": "librettist"
+        },
+        {
+          "slug": "hair",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4357264": {
+      "qid": "Q4357264",
+      "name": "Ervin Drake",
+      "enwiki": "Ervin Drake",
+      "description": "American songwriter (1919-2015)",
+      "image": {
+        "commons_file": "Ervin Drake.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Ervin_Drake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Rarmin (talk) Robert Armin",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ervin_Drake.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4357264",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ervin_Drake",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "her-first-roman",
+          "role": "composer"
+        },
+        {
+          "slug": "her-first-roman",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q466539": {
+      "qid": "Q466539",
+      "name": "John La Touche",
+      "enwiki": "John La Touche (lyricist)",
+      "description": "American lyricist and bookwriter in musical theater (1914–1956)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q466539",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_La_Touche_(lyricist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "banjo-eyes",
+          "role": "lyricist"
+        },
+        {
+          "slug": "beggar-s-holiday",
+          "role": "lyricist"
+        },
+        {
+          "slug": "cabin-in-the-sky",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-golden-apple",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4777020": {
+      "qid": "Q4777020",
+      "name": "Antonio Velasco Piña",
+      "enwiki": "Antonio Velasco Piña",
+      "description": "writer",
+      "image": {
+        "commons_file": "Antonio Velasco Piña.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Antonio_Velasco_Pi%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Pablo Sotelo",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Velasco_Pi%C3%B1a.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4777020",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Antonio_Velasco_Pi%C3%B1a",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "regina",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6860816": {
+      "qid": "Q6860816",
+      "name": "Milt Larsen",
+      "enwiki": "Milt Larsen",
+      "description": "American businessman (1931–2023)",
+      "image": {
+        "commons_file": "Milt Larsen, October 2016.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Milt_Larsen%2C_October_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Mother Love",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Milt_Larsen,_October_2016.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6860816",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Milt_Larsen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "victory-canteen",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q708963": {
+      "qid": "Q708963",
+      "name": "Allan Sherman",
+      "enwiki": "Allan Sherman",
+      "description": "American musician and comedian (1924-1973)",
+      "image": {
+        "commons_file": "Allen Sherman the Loner 1965.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Allen_Sherman_the_Loner_1965.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "CBS Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Allen_Sherman_the_Loner_1965.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q708963",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Allan_Sherman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-fig-leaves-are-falling",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-fig-leaves-are-falling",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q8011014": {
+      "qid": "Q8011014",
+      "name": "William Hauptman",
+      "enwiki": "William Hauptman",
+      "description": "American writer (born 1942)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8011014",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Hauptman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "big-river",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

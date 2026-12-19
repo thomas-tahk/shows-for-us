@@ -1,9 +1,7 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: kinky-boots
 title: "Kinky Boots"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Cyndi Lauper"
     role: "music and lyrics"
@@ -12,11 +10,17 @@ creators:
     role: "book"
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
 history:
-  - text: "The musical is based on the 2005 British film of the same name, about a struggling shoe factory that turns to making boots for drag performers. Cyndi Lauper wrote the score, her first for the stage, and Harvey Fierstein the book."
+  - chapter: "The story"
+    years: "2006 to 2010"
+    text: "Charlie Price inherits a failing shoe factory in Northampton and, with drag queen Lola, turns it over to high-heeled boots built for men. The idea came from the 2005 British film of the same title. Producer Daryl Roth saw it at Sundance in 2006 and pursued the stage rights. Jerry Mitchell was hired to direct, Harvey Fierstein wrote the book, and Cyndi Lauper joined in June 2010 to write the songs, her first theatre score."
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
-  - text: "After a tryout in Chicago in late 2012, it opened on Broadway at the Al Hirschfeld Theatre in April 2013. A West End production opened at the Adelphi Theatre in 2015."
+  - chapter: "Premiere and transfers"
+    years: "2012 to 2019"
+    text: "A Chicago tryout at the Bank of America Theatre began on 2 October 2012. The Broadway run followed at the Al Hirschfeld Theatre, opening on 4 April 2013 and lasting until 7 April 2019. London's Adelphi Theatre staged a West End version that opened on 15 September 2015 and closed in January 2019."
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
-  - text: "It won the Tony Award for Best Musical in 2013."
+  - chapter: "Awards"
+    years: "2013"
+    text: "Of 13 Tony nominations in 2013, the show won six, among them Best Musical, Best Actor in a Musical for Billy Porter, and Best Original Score for Lauper. The London production later took three Olivier Awards."
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
 original_cast:
   - person: "Billy Porter"
@@ -33,19 +37,22 @@ original_cast:
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
 productions:
   - name: "Pre-Broadway"
+    chapter: "Premiere and transfers"
     venue: "Bank of America Theatre"
     city: "Chicago"
-    opened: "2012"
+    opened: "2012-10-02"
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Al Hirschfeld Theatre"
     city: "New York"
     opened: "2013-04-04"
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
   - name: "West End"
+    chapter: "Premiere and transfers"
     venue: "Adelphi Theatre"
     city: "London"
-    opened: "2015"
+    opened: "2015-09-15"
     source: https://en.wikipedia.org/wiki/Kinky_Boots_(musical)
 awards:
   - name: "Tony Award for Best Musical"
@@ -54,3 +61,4 @@ awards:
 # Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
 # Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
 runs: []
+hero_file: "Musical Kinky Boots in Operettenhaus, Hamburg, Germany (May 2018) - 02.jpg"

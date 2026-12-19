@@ -1,0 +1,384 @@
+{
+  "live": true,
+  "people": {
+    "Q1137066": {
+      "qid": "Q1137066",
+      "name": "Countee Cullen",
+      "enwiki": "Countee Cullen",
+      "description": "American author (1903–1946)",
+      "image": {
+        "commons_file": "Counteecullen.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Counteecullen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Carl Van Vechten",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Counteecullen.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1137066",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Countee_Cullen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "st-louis-woman",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q121507": {
+      "qid": "Q121507",
+      "name": "Alicia Keys",
+      "enwiki": "Alicia Keys",
+      "description": "American singer-songwriter and pianist (born 1981)",
+      "image": {
+        "commons_file": "AliciaKeys-byPhilipRomano2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/AliciaKeys-byPhilipRomano2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AliciaKeys-byPhilipRomano2.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q121507",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alicia_Keys",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hell-s-kitchen",
+          "role": "composer"
+        },
+        {
+          "slug": "hell-s-kitchen",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q128746": {
+      "qid": "Q128746",
+      "name": "Irving Berlin",
+      "enwiki": "Irving Berlin",
+      "description": "American composer and lyricist (1888–1989)",
+      "image": {
+        "commons_file": "Irving Berlin (1907 portrait, NPG.93.388.3 - crop).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Irving_Berlin_%281907_portrait%2C_NPG.93.388.3_-_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Pach Brothers",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Irving_Berlin_(1907_portrait,_NPG.93.388.3_-_crop).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q128746",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Irving_Berlin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "annie-get-your-gun",
+          "role": "composer"
+        },
+        {
+          "slug": "annie-get-your-gun",
+          "role": "lyricist"
+        },
+        {
+          "slug": "call-me-madam",
+          "role": "composer"
+        },
+        {
+          "slug": "face-the-music",
+          "role": "composer"
+        },
+        {
+          "slug": "holiday-inn",
+          "role": "composer"
+        },
+        {
+          "slug": "holiday-inn",
+          "role": "lyricist"
+        },
+        {
+          "slug": "louisiana-purchase",
+          "role": "composer"
+        },
+        {
+          "slug": "louisiana-purchase",
+          "role": "lyricist"
+        },
+        {
+          "slug": "miss-liberty",
+          "role": "composer"
+        },
+        {
+          "slug": "mr-president",
+          "role": "composer"
+        },
+        {
+          "slug": "mr-president",
+          "role": "lyricist"
+        },
+        {
+          "slug": "music-box-revue",
+          "role": "composer"
+        },
+        {
+          "slug": "stop-look-listen",
+          "role": "composer"
+        },
+        {
+          "slug": "stop-look-listen",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-co-optimists",
+          "role": "composer"
+        },
+        {
+          "slug": "the-cocoanuts",
+          "role": "composer"
+        },
+        {
+          "slug": "the-cocoanuts",
+          "role": "lyricist"
+        },
+        {
+          "slug": "top-hat",
+          "role": "composer"
+        },
+        {
+          "slug": "watch-your-step",
+          "role": "composer"
+        },
+        {
+          "slug": "white-christmas",
+          "role": "composer"
+        },
+        {
+          "slug": "white-christmas",
+          "role": "lyricist"
+        },
+        {
+          "slug": "wise-guy",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q214582": {
+      "qid": "Q214582",
+      "name": "Benny Andersson",
+      "enwiki": "Benny Andersson",
+      "description": "Swedish musician and composer",
+      "image": {
+        "commons_file": "Benny Andersson 2012-09-24 001 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Benny_Andersson_2012-09-24_001_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Nicho Södling",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Benny_Andersson_2012-09-24_001_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q214582",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Benny_Andersson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "abbacadabra",
+          "role": "composer"
+        },
+        {
+          "slug": "chess",
+          "role": "composer"
+        },
+        {
+          "slug": "kristina-fran-duvemala",
+          "role": "composer"
+        },
+        {
+          "slug": "mamma-mia",
+          "role": "composer"
+        },
+        {
+          "slug": "mamma-mia",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2373269": {
+      "qid": "Q2373269",
+      "name": "Brenda Russell",
+      "enwiki": "Brenda Russell",
+      "description": "American singer-songwriter",
+      "image": {
+        "commons_file": "Brenda Russell.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Brenda_Russell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Reservoirhill at English Wikipedia",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brenda_Russell.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2373269",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brenda_Russell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-color-purple",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q31552273": {
+      "qid": "Q31552273",
+      "name": "Kirsten Childs",
+      "enwiki": "Kirsten Childs",
+      "description": "American playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q31552273",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kirsten_Childs",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bella-an-american-tall-tale",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q37767": {
+      "qid": "Q37767",
+      "name": "T. S. Eliot",
+      "enwiki": "T. S. Eliot",
+      "description": "US-British poet (1888–1965)",
+      "image": {
+        "commons_file": "Thomas Stearns Eliot by Lady Ottoline Morrell (1934).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Thomas_Stearns_Eliot_by_Lady_Ottoline_Morrell_%281934%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Thomas Stearns Eliot with his sister and his cousin by Lady Ottoline Morrell.jpg: Lady Ottoline Morrell (1873–1938) derivative work: Octave.H",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Stearns_Eliot_by_Lady_Ottoline_Morrell_(1934).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q37767",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/T._S._Eliot",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cats",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4894399": {
+      "qid": "Q4894399",
+      "name": "Bernie Hanighen",
+      "enwiki": "Bernie Hanighen",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4894399",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bernie_Hanighen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lute-song",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5078693": {
+      "qid": "Q5078693",
+      "name": "Charles Hale Hoyt",
+      "enwiki": "Charles H. Hoyt",
+      "description": "American dramatist (1859-1900)",
+      "image": {
+        "commons_file": "Charles-Hoyt-02.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Charles-Hoyt-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photograph well over a century old and believed to be in the Public Domain.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Charles-Hoyt-02.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5078693",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_H._Hoyt",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-trip-to-chinatown",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q543697": {
+      "qid": "Q543697",
+      "name": "John August",
+      "enwiki": "John August",
+      "description": "American film director and screenwriter",
+      "image": {
+        "commons_file": "John August 2018.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/John_August_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Larry D. Moore",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_August_2018.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q543697",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_August",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "big-fish",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6176044": {
+      "qid": "Q6176044",
+      "name": "Jeffrey Hatcher",
+      "enwiki": "Jeffrey Hatcher",
+      "description": "American writer",
+      "image": {
+        "commons_file": "Jeffrey Hatcher 2017-01-15.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Jeffrey_Hatcher_2017-01-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "August Schwerdfeger",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jeffrey_Hatcher_2017-01-15.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6176044",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jeffrey_Hatcher",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "never-gonna-dance",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7495276": {
+      "qid": "Q7495276",
+      "name": "Sherman Yellen",
+      "enwiki": "Sherman Yellen",
+      "description": "American playwright, screenwriter (born 1932)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7495276",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sherman_Yellen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rex",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-rothschilds",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q8029867": {
+      "qid": "Q8029867",
+      "name": "Wolf Mankowitz",
+      "enwiki": "Wolf Mankowitz",
+      "description": "English writer, playwright and screenwriter (1924–1998)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8029867",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wolf_Mankowitz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "expresso-bongo",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

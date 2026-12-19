@@ -1,43 +1,6 @@
 {
   "live": true,
   "shows": {
-    "and-the-world-goes-round": {
-      "slug": "and-the-world-goes-round",
-      "title": "And the World Goes 'Round",
-      "qid": "Q4753455",
-      "enwiki": "And the World Goes 'Round",
-      "composers": [
-        {
-          "name": "John Kander",
-          "qid": "Q1685876",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6837"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Fred Ebb",
-          "qid": "Q1274807",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/5654"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/512052",
-        "wikipedia": "https://en.wikipedia.org/wiki/And_the_World_Goes_'Round",
-        "wikidata": "https://www.wikidata.org/wiki/Q4753455"
-      },
-      "summary": {
-        "text": "And the World Goes 'Round is a musical revue showcasing the songs of John Kander and Fred Ebb.  The revue takes its title from a tune the songwriting team wrote for Liza Minnelli to sing in the film New York, New York (that song, however, is titled \"But the World Goes 'Round\").",
-        "source_url": "https://en.wikipedia.org/wiki/And_the_World_Goes_'Round",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "around-the-world": {
       "slug": "around-the-world",
       "title": "Around the World",

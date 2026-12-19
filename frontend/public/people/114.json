@@ -1,0 +1,360 @@
+{
+  "live": true,
+  "people": {
+    "Q1049934": {
+      "qid": "Q1049934",
+      "name": "Isaac Oliver",
+      "enwiki": "Isaac Oliver",
+      "description": "English painter (c. 1565–1617)",
+      "image": {
+        "commons_file": "Isaac Oliver self-portrait detail.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Isaac_Oliver_self-portrait_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Isaac Oliver",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Isaac_Oliver_self-portrait_detail.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1049934",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Isaac_Oliver",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "easter-rising",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q114119931": {
+      "qid": "Q114119931",
+      "name": "Griffin Matthews",
+      "enwiki": "Griffin Matthews",
+      "description": "American actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q114119931",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Griffin_Matthews",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "invisible-thread",
+          "role": "composer"
+        },
+        {
+          "slug": "invisible-thread",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1282487": {
+      "qid": "Q1282487",
+      "name": "Nacio Herb Brown",
+      "enwiki": "Nacio Herb Brown",
+      "description": "American writer of popular songs, movie scores, and Broadway theatre music (1896–1964)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1282487",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nacio_Herb_Brown",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "singin-in-the-rain",
+          "role": "composer"
+        },
+        {
+          "slug": "take-a-chance",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1406812": {
+      "qid": "Q1406812",
+      "name": "Fernando Rivas",
+      "enwiki": "Fernando Rivas",
+      "description": "Cuban pianist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1406812",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fernando_Rivas",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "selena-forever",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q151814": {
+      "qid": "Q151814",
+      "name": "Sarah Brightman",
+      "enwiki": "Sarah Brightman",
+      "description": "British singer and actress",
+      "image": {
+        "commons_file": "Sarah Brightman (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Sarah_Brightman_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Bill Ingalls",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sarah_Brightman_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q151814",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sarah_Brightman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-phantom-of-the-opera",
+          "role": "cast",
+          "character": "Christine Daaé"
+        }
+      ]
+    },
+    "Q2005146": {
+      "qid": "Q2005146",
+      "name": "Nunnally Johnson",
+      "enwiki": "Nunnally Johnson",
+      "description": "American screenwriter, film director, producer and playwright (1897-1977)",
+      "image": {
+        "commons_file": "Nunnally-Johnson-1939.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Nunnally-Johnson-1939.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "McFadden Publications, Inc.; no photographer credited",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nunnally-Johnson-1939.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2005146",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nunnally_Johnson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "darling-of-the-day",
+          "role": "librettist"
+        },
+        {
+          "slug": "henry-sweet-henry",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3124259": {
+      "qid": "Q3124259",
+      "name": "Empereur Toshiba",
+      "enwiki": "Gérard Presgurvic",
+      "description": "Empereur Toshiba est un entrepreneur, Manger des talents, Expert en communication et en boostage Directeur général de Médias Académie Des Stars",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3124259",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/G%C3%A9rard_Presgurvic",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "romeo-et-juliette",
+          "role": "composer"
+        },
+        {
+          "slug": "romeo-et-juliette",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3127834": {
+      "qid": "Q3127834",
+      "name": "Harry Hill",
+      "enwiki": "Harry Hill",
+      "description": "English comedian",
+      "image": {
+        "commons_file": "Harry Hill (crop).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Harry_Hill_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "phil chappell",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Harry_Hill_(crop).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3127834",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Hill",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-can-t-sing",
+          "role": "librettist"
+        },
+        {
+          "slug": "i-can-t-sing",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q336640": {
+      "qid": "Q336640",
+      "name": "David Byrne",
+      "enwiki": "David Byrne",
+      "description": "Scottish-American musician (born 1952)",
+      "image": {
+        "commons_file": "David Byrne San Diego.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/David_Byrne_San_Diego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Raph_PH",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Byrne_San_Diego.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q336640",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Byrne",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "here-lies-love",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q390356": {
+      "qid": "Q390356",
+      "name": "Pál Békés",
+      "enwiki": null,
+      "description": "writer (1956–2010)",
+      "image": {
+        "commons_file": "Békés Pál.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/B%C3%A9k%C3%A9s_P%C3%A1l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Kaiser Ottó",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A9k%C3%A9s_P%C3%A1l.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q390356",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-dzsungel-konyve",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4028": {
+      "qid": "Q4028",
+      "name": "Paul Simon",
+      "enwiki": "Paul Simon",
+      "description": "American singer-songwriter (born 1941)",
+      "image": {
+        "commons_file": "Paul Simon 2007.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Paul_Simon_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "unknown",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Simon_2007.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4028",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Simon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-capeman",
+          "role": "composer"
+        },
+        {
+          "slug": "the-capeman",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4257369": {
+      "qid": "Q4257369",
+      "name": "Carolyn Leigh",
+      "enwiki": "Carolyn Leigh",
+      "description": "American lyricist for Broadway, film, and popular songs (1926–1983)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4257369",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Carolyn_Leigh",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "how-now-dow-jones",
+          "role": "lyricist"
+        },
+        {
+          "slug": "little-me",
+          "role": "lyricist"
+        },
+        {
+          "slug": "peter-pan-1954-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "wildcat",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4886372": {
+      "qid": "Q4886372",
+      "name": "Ben Roberts",
+      "enwiki": "Ben Roberts (screenwriter)",
+      "description": "American screenwriter (1916–1984)",
+      "image": {
+        "commons_file": "BenRoberts.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/BenRoberts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Bennett Roberts",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BenRoberts.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4886372",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ben_Roberts_(screenwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jackpot",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7367281": {
+      "qid": "Q7367281",
+      "name": "Rosalyn Drexler",
+      "enwiki": "Rosalyn Drexler",
+      "description": "American artist (1926–2025)",
+      "image": {
+        "commons_file": "Rosalyn Drexler at her publisher's office, circa 1960.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Rosalyn_Drexler_at_her_publisher%27s_office%2C_circa_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Rachgarb",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rosalyn_Drexler_at_her_publisher%27s_office,_circa_1960.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7367281",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rosalyn_Drexler",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "home-movies",
+          "role": "librettist"
+        },
+        {
+          "slug": "home-movies",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7613858": {
+      "qid": "Q7613858",
+      "name": "Steve Schalchlin",
+      "enwiki": "Steve Schalchlin",
+      "description": "American composer, musician and actor",
+      "image": {
+        "commons_file": "Steve Schalchlin (2002).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Steve_Schalchlin_%282002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Bev Sykes from Davis, CA, USA",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Steve_Schalchlin_(2002).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7613858",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Steve_Schalchlin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-last-session",
+          "role": "composer"
+        },
+        {
+          "slug": "the-last-session",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

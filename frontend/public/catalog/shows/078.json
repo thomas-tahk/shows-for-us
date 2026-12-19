@@ -1,49 +1,6 @@
 {
   "live": true,
   "shows": {
-    "a-grand-night-for-singing": {
-      "slug": "a-grand-night-for-singing",
-      "title": "A Grand Night for Singing",
-      "qid": "Q4657144",
-      "enwiki": "A Grand Night for Singing",
-      "composers": [
-        {
-          "name": "Richard Rodgers",
-          "qid": "Q269094",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12311"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Oscar Hammerstein II",
-          "qid": "Q319693",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/7965"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Walter Bobbie",
-          "qid": "Q7964331",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/9015"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/10530",
-        "wikipedia": "https://en.wikipedia.org/wiki/A_Grand_Night_for_Singing",
-        "wikidata": "https://www.wikidata.org/wiki/Q4657144"
-      },
-      "summary": {
-        "text": "A Grand Night for Singing is a musical revue showcasing the music of Richard Rodgers and the lyrics of Oscar Hammerstein II.   The show had an original cabaret production and a subsequent Broadway engagement where it was nominated for two Tony® Awards.\nFeaturing songs from Carousel, Oklahoma!, The King and I, South Pacific, Cinderella, The Sound of Music, Allegro, Me and Juliet, State Fair, Pipe Dream and Flower Drum Song, it originally was presented at Rainbow & Stars, the cabaret venue at The Rainbow Room restaurant atop Rockefeller Center.\nThe original production titled, \"A Grand Night For Singing!  The Rodgers & Hammerstein Revue Celebrating the 50th Anniversary of their Historic Collaboration,\" (www.AGrandNightForSinging.com) ran for 1 preview plus 60 performances from March 2, 1993 to April 10, 1993 at Rainbow & Stars where The New York Times called the show a \"radiant new revue\" and a \"musical masterstroke.\"  This original production starred Victoria Clark, Jason Graae, Martin Vidnovic, Lynne Wintersteller, and Karen Ziemba with musical direction by Fred Wells and direction by Walter Bobbie.  It was part of a ten year series of musical revues conceived and produced by Gregory Dawson, Steve Paul, and Scott Perrin which saluted Cole Porter, Rodgers & Hart (starring Elaine Stritch and Margaret Whiting), Irving Berlin (starring Kaye Ballard), the Gershwins (starring JoAnne Worley), Julie Styne, Lerner & Loewe, Leonard Bernstein, and the R&B and pop eras (starring Marianne Faithfull and Darlene Love).\nDuring the six week run at Rainbow & Stars, the United States Postmaster General introduced the Rodgers & Hammerstein 50th Anniversary commemorative postage stamp at a luncheon in The Rainbow Room.  At the start of that luncheon, the original surrey with the fringe on top with two white horses - as described in the lyric of the Broadway musical, Oklahoma!  - greeted guests at the Rockefeller Plaza entrance to The Rainbow Room.  The publicist for the show, David Lotz, created a notable press release for that occasion with the headline, \"Whoa!  Here Come Those High-Steppin' Strutters!\"  In conjunction with all the festivities, there was significant national press attention commemorating the anniversary.\nAfter 41 previews, the Broadway production, directed by Walter Bobbie and choreographed by Pamela Sousa, with vocal arrangements by Fred Wells and orchestrations by Michael Gibson and Jonathan Tunick, opened on November 17, 1993, at the Criterion Center Stage Right, where it ran for 52 performances. Victoria Clark, Jason Graae, Alyson Reed, Martin Vidnovic, and Lynne Wintersteller comprised the cast. Martin Vidnovic was replaced by Gregg Edelman on the cast recording and some later performances.\nThe Broadway engagement was nominated for two Tony Awards:  Best Musical and Best Book of a Musical.  It is the only production in Broadway history to be nominated for Best Book of a Musical that has no script - there are no spoken words.  It is also the only revue in history to be nominated for Best Book of a Musical since revues are generally not eligible for awards that require a narrative framework.  So, the nomination for Best Book of a Musical was in recognition of the sequence of songs.  The show was also nominated for the Drama Desk Award for Outstanding Revue.\nAn original cast archival recording of the Rainbow & Stars production is available at www.AGrandNightForSinging.com.  An original cast recording of the Broadway version was released by Varèse Sarabande.",
-        "source_url": "https://en.wikipedia.org/wiki/A_Grand_Night_for_Singing",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "big-river": {
       "slug": "big-river",
       "title": "Big River",
@@ -107,7 +64,7 @@
       ],
       "librettists": [],
       "premiere": {
-        "date": null,
+        "date": "1988",
         "venue": null
       },
       "awards": [],
@@ -118,30 +75,6 @@
       "summary": {
         "text": "Fame is a stage musical based on the 1980 musical film of the same name, with book by Jose Fernandez, music by Steve Margoshes and lyrics by Jacques Levy. Conceived and developed by David De Silva, it premiered in 1988 in Miami, Florida, and has spawned many stagings worldwide, including an Off-Broadway production at the Little Shubert Theatre from 2003 to 2004, under the title Fame on 42nd Street.\nDe Silva had produced the 1980 film about students at New York City's High School of Performing Arts. The critically and commercially successful film was followed by a six-season television series, and the musical. The musical is significantly rewritten from the previous adaptations, with an almost entirely new score except for the title Academy Award-winning song, \"Fame\". The film is referred to several times in the script and in two songs.\nIt tells the story of several students who attend the school, among them fame-obsessed Carmen, ambitious actress Serena, wisecracking comedian/bad boy Joe, quiet violinist Schlomo, \"talented but dyslexic\" dancer Tyrone, determined actor Nick, overweight dancer Mabel, and a serious dancer, Iris, from a poor family.",
         "source_url": "https://en.wikipedia.org/wiki/Fame_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "floss": {
-      "slug": "floss",
-      "title": "Floss",
-      "qid": "Q19873284",
-      "enwiki": "Floss (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Floss_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q19873284"
-      },
-      "summary": {
-        "text": "Peter Dennis Blandford Townshend (; born 19 May 1945) is an English musician and songwriter. He is the co-founder, guitarist, keyboardist, second lead vocalist, and principal songwriter of the Who, one of the most influential rock bands of the 1960s and 1970s. His aggressive playing style, poetic songwriting techniques and authorship of two rock operas with the Who, as well as other projects, have earned him critical acclaim.\nTownshend has written more than 100 songs for 12 of the Who's studio albums. These include concept albums, the rock operas Tommy (1969) and Quadrophenia (1973), plus popular rock radio staples such as Who's Next (1971); as well as dozens more that appeared as non-album singles, bonus tracks on reissues, and tracks on rarities compilation albums such as Odds & Sods (1974). He has also written more than 100 songs that have appeared on his solo albums, as well as radio jingles and television theme songs.\nWhile known primarily as a guitarist, Townshend also plays keyboards, banjo, accordion, harmonica, ukulele, mandolin, violin, synthesiser, bass guitar, and drums; he is self-taught on all of these instruments and plays on his own solo albums, several Who albums, and as a guest contributor to an array of other artists' recordings. Townshend has also contributed to and authored many newspaper and magazine articles, book reviews, essays, books, and scripts, and he has collaborated as a lyricist and composer for many other musical acts.\nIn 1983, Townshend received the Brit Award for Lifetime Achievement and in 1990 he was inducted into the Rock and Roll Hall of Fame as a member of the Who. Townshend was ranked No. 3 in Dave Marsh's 1994 list of Best Guitarists in The New Book of Rock Lists. In 2001, he received a Grammy Lifetime Achievement Award as a member of the Who; and in 2008 he received Kennedy Center Honors. He was ranked No. 10 in Gibson.com's 2011 list of the top 50 guitarists, and No. 37 on Rolling Stone's 2023 list of 250 greatest guitarists of all time. He and Roger Daltrey received The George and Ira Gershwin Award for Lifetime Musical Achievement at UCLA on 21 May 2016.",
-        "source_url": "https://en.wikipedia.org/wiki/Floss_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

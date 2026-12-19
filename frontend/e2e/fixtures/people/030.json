@@ -1,0 +1,28 @@
+{
+  "live": false,
+  "people": {
+    "Q7271638": {
+      "qid": "Q7271638",
+      "name": "Quiara Alegría Hudes",
+      "enwiki": "Quiara Alegría Hudes",
+      "description": "American playwright and composer",
+      "image": {
+        "commons_file": "Meet Quiara Alegría Hudes with her new book, My Broken Language 15m.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Meet_Quiara_Alegr%C3%ADa_Hudes_with_her_new_book%2C_My_Broken_Language_15m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "GBH Forum Network",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Meet_Quiara_Alegr%C3%ADa_Hudes_with_her_new_book,_My_Broken_Language_15m.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7271638",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Quiara_Alegr%C3%ADa_Hudes",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "in-the-heights",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

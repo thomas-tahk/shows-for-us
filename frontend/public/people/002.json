@@ -1,0 +1,202 @@
+{
+  "live": true,
+  "people": {
+    "Q1284588": {
+      "qid": "Q1284588",
+      "name": "J. Fred Coots",
+      "enwiki": "J. Fred Coots",
+      "description": "American songwriter (1897–1985)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1284588",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/J._Fred_Coots",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sons-o-guns",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q27553642": {
+      "qid": "Q27553642",
+      "name": "Rachel Bay Jones",
+      "enwiki": "Rachel Bay Jones",
+      "description": "American actress",
+      "image": {
+        "commons_file": "Rachel Bay Jones - Los Angeles Comic Con 2025.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rachel_Bay_Jones_-_Los_Angeles_Comic_Con_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Kevin Paul",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rachel_Bay_Jones_-_Los_Angeles_Comic_Con_2025.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q27553642",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rachel_Bay_Jones",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-evan-hansen",
+          "role": "cast",
+          "character": "Heidi Hansen"
+        }
+      ]
+    },
+    "Q2809986": {
+      "qid": "Q2809986",
+      "name": "Louis F. Gottschalk",
+      "enwiki": "Louis F. Gottschalk",
+      "description": "American composer (1864–1934)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2809986",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Louis_F._Gottschalk",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-tik-tok-man-of-oz",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3703386": {
+      "qid": "Q3703386",
+      "name": "David Zippel",
+      "enwiki": "David Zippel",
+      "description": "American musical theatre lyricist, director and producer",
+      "image": {
+        "commons_file": "DavidZippel-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/DavidZippel-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DavidZippel-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3703386",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Zippel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "city-of-angels",
+          "role": "lyricist"
+        },
+        {
+          "slug": "mulan-jr",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-goodbye-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-woman-in-white",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q694658": {
+      "qid": "Q694658",
+      "name": "Sylvester Levay",
+      "enwiki": "Sylvester Levay",
+      "description": "Serbian-born Hungarian recording artist and composer",
+      "image": {
+        "commons_file": "Sylvester levay.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Sylvester_levay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Creencia05",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sylvester_levay.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q694658",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sylvester_Levay",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "elisabeth",
+          "role": "composer"
+        },
+        {
+          "slug": "marie-antoinette",
+          "role": "composer"
+        },
+        {
+          "slug": "mozart",
+          "role": "composer"
+        },
+        {
+          "slug": "rebecca",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q722807": {
+      "qid": "Q722807",
+      "name": "Doug Wright",
+      "enwiki": "Doug Wright",
+      "description": "American playwright and screenwriter (born 1962)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q722807",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Doug_Wright",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "grey-gardens",
+          "role": "librettist"
+        },
+        {
+          "slug": "hands-on-a-hardbody",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-little-mermaid",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-little-mermaid-jr",
+          "role": "librettist"
+        },
+        {
+          "slug": "war-paint",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q8016489": {
+      "qid": "Q8016489",
+      "name": "William P. Perry",
+      "enwiki": "William P. Perry",
+      "description": "American composer and television producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8016489",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_P._Perry",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "wind-in-the-willows",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q976462": {
+      "qid": "Q976462",
+      "name": "Danny Rubin",
+      "enwiki": "Danny Rubin",
+      "description": "American screenwriter and playwright",
+      "image": {
+        "commons_file": "Danny Rubin lectures.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Danny_Rubin_lectures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Ehm2233",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Danny_Rubin_lectures.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q976462",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Danny_Rubin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "groundhog-day",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

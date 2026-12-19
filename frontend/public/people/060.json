@@ -1,0 +1,261 @@
+{
+  "live": true,
+  "people": {
+    "Q1187465": {
+      "qid": "Q1187465",
+      "name": "Denis King",
+      "enwiki": "Denis King",
+      "description": "English composer and singer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1187465",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Denis_King",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-saint-she-ain-t",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q132701": {
+      "qid": "Q132701",
+      "name": "Derek Walcott",
+      "enwiki": "Derek Walcott",
+      "description": "Saint Lucian–Trinidadian poet and playwright (1930–2017)",
+      "image": {
+        "commons_file": "Derek Walcott.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Derek_Walcott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Bert Nienhuis",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Derek_Walcott.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q132701",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Derek_Walcott",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-capeman",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1586611": {
+      "qid": "Q1586611",
+      "name": "Harry Kurnitz",
+      "enwiki": "Harry Kurnitz",
+      "description": "American playwright, novelist, screenwriter (1908-1968)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1586611",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Kurnitz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-girl-who-came-to-supper",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q207515": {
+      "qid": "Q207515",
+      "name": "P. G. Wodehouse",
+      "enwiki": "P. G. Wodehouse",
+      "description": "English author (1881–1975)",
+      "image": {
+        "commons_file": "PGWodehouse.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/PGWodehouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:PGWodehouse.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q207515",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/P._G._Wodehouse",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "anything-goes",
+          "role": "librettist"
+        },
+        {
+          "slug": "leave-it-to-jane",
+          "role": "librettist"
+        },
+        {
+          "slug": "oh-boy",
+          "role": "librettist"
+        },
+        {
+          "slug": "oh-boy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "oh-kay",
+          "role": "librettist"
+        },
+        {
+          "slug": "oh-lady-lady",
+          "role": "librettist"
+        },
+        {
+          "slug": "oh-lady-lady",
+          "role": "lyricist"
+        },
+        {
+          "slug": "rosalie",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sally",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-cabaret-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-three-musketeers",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q270324": {
+      "qid": "Q270324",
+      "name": "Patti LuPone",
+      "enwiki": "Patti LuPone",
+      "description": "American actress and singer (born 1949)",
+      "image": {
+        "commons_file": "Patti LuPone Agatha All Along Premiere (cropped).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Patti_LuPone_Agatha_All_Along_Premiere_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Our Movie Guide",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Patti_LuPone_Agatha_All_Along_Premiere_(cropped).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q270324",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Patti_LuPone",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "les-miserables",
+          "role": "cast",
+          "character": "Fantine"
+        }
+      ]
+    },
+    "Q5006692": {
+      "qid": "Q5006692",
+      "name": "C. M. S. McLellan",
+      "enwiki": "C. M. S. McLellan",
+      "description": "playwright",
+      "image": {
+        "commons_file": "CMS McLellan 01.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/CMS_McLellan_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Illustrated London News",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:CMS_McLellan_01.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5006692",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/C._M._S._McLellan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "marriage-a-la-carte",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-belle-of-new-york",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-belle-of-new-york",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-pink-lady",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-telephone-girl",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6312325": {
+      "qid": "Q6312325",
+      "name": "June Jordan",
+      "enwiki": "June Jordan",
+      "description": "American poet, essayist, playwright, feminist, bisexual activist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6312325",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/June_Jordan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-was-looking-at-the-ceiling-and-then-i-saw-the-sky",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6397054": {
+      "qid": "Q6397054",
+      "name": "Kevin Murphy",
+      "enwiki": "Kevin Murphy (screenwriter)",
+      "description": "American composer and writer",
+      "image": {
+        "commons_file": "LBJ Foundation DIG14037 138 (32601564674).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/LBJ_Foundation_DIG14037_138_%2832601564674%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "LBJ Library from Austin",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:LBJ_Foundation_DIG14037_138_(32601564674).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6397054",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kevin_Murphy_(screenwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "heathers-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "heathers-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "reefer-madness",
+          "role": "librettist"
+        },
+        {
+          "slug": "reefer-madness",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7366932": {
+      "qid": "Q7366932",
+      "name": "Rory O'Malley",
+      "enwiki": "Rory O'Malley",
+      "description": "American actor",
+      "image": {
+        "commons_file": "Rory O'Malley 2011.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Rory_O%27Malley_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Nick Step",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rory_O%27Malley_2011.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7366932",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rory_O'Malley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-book-of-mormon",
+          "role": "cast",
+          "character": "Elder McKinley"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "live": true,
+  "people": {
+    "Q112291617": {
+      "qid": "Q112291617",
+      "name": "Jaquel Spivey",
+      "enwiki": "Jaquel Spivey",
+      "description": "American actor",
+      "image": {
+        "commons_file": "JaquelSpivey-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/JaquelSpivey-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JaquelSpivey-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q112291617",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jaquel_Spivey",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-strange-loop",
+          "role": "cast",
+          "character": "Usher"
+        }
+      ]
+    },
+    "Q154556": {
+      "qid": "Q154556",
+      "name": "Karlheinz Stockhausen",
+      "enwiki": "Karlheinz Stockhausen",
+      "description": "German composer (1928–2007)",
+      "image": {
+        "commons_file": "St. im Garten Mai 2005 RGB.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/St._im_Garten_Mai_2005_RGB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Kathinka Pasveer",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:St._im_Garten_Mai_2005_RGB.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q154556",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Karlheinz_Stockhausen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "herbstmusik",
+          "role": "composer"
+        },
+        {
+          "slug": "originale",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q16230604": {
+      "qid": "Q16230604",
+      "name": "Ira Gasman",
+      "enwiki": "Ira Gasman",
+      "description": "American writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16230604",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ira_Gasman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-life",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2435268": {
+      "qid": "Q2435268",
+      "name": "Timothy Mason",
+      "enwiki": "Timothy Mason (historian)",
+      "description": "British historian (1940–1990)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2435268",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Timothy_Mason_(historian)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dr-seuss-how-the-grinch-stole-christmas-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "dr-seuss-how-the-grinch-stole-christmas-the-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q320816": {
+      "qid": "Q320816",
+      "name": "Ron Grainer",
+      "enwiki": "Ron Grainer",
+      "description": "British composer (1922-1981)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q320816",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ron_Grainer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "robert-and-elizabeth",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6205294": {
+      "qid": "Q6205294",
+      "name": "John-Michael Tebelak",
+      "enwiki": "John-Michael Tebelak",
+      "description": "American theatre director",
+      "image": {
+        "commons_file": "John-Michael Tebelak.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/John-Michael_Tebelak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Knixknax",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John-Michael_Tebelak.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6205294",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John-Michael_Tebelak",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "godspell",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6861445": {
+      "qid": "Q6861445",
+      "name": "Milton Schafer",
+      "enwiki": "Milton Schafer",
+      "description": "American musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6861445",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Milton_Schafer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bravo-giovanni",
+          "role": "composer"
+        },
+        {
+          "slug": "drat-the-cat",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q945042": {
+      "qid": "Q945042",
+      "name": "Oscar Levant",
+      "enwiki": "Oscar Levant",
+      "description": "American comedian, composer, pianist and actor (1906-1972)",
+      "image": {
+        "commons_file": "Oscar Levant in Rhapsody in Blue trailer.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Oscar_Levant_in_Rhapsody_in_Blue_trailer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Trailer screenshot",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oscar_Levant_in_Rhapsody_in_Blue_trailer.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q945042",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Oscar_Levant",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ripples",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q959128": {
+      "qid": "Q959128",
+      "name": "María Irene Fornés",
+      "enwiki": "María Irene Fornés",
+      "description": "American playwright and writer (1930-2018)",
+      "image": {
+        "commons_file": "María Irene Fornés (2012).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Mar%C3%ADa_Irene_Forn%C3%A9s_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Jennifer Lapinel-Spincken",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Irene_Forn%C3%A9s_(2012).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q959128",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Irene_Forn%C3%A9s",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "promenade",
+          "role": "librettist"
+        },
+        {
+          "slug": "promenade",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "live": true,
+  "people": {
+    "Q1056163": {
+      "qid": "Q1056163",
+      "name": "Cerrone",
+      "enwiki": "Cerrone",
+      "description": "French disco drummer, singer-songwriter and record producer",
+      "image": {
+        "commons_file": "CERRONE Marc 02-24x30-2009.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/CERRONE_Marc_02-24x30-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Studio Harcourt",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:CERRONE_Marc_02-24x30-2009.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1056163",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cerrone",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dreamtime",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q11844123": {
+      "qid": "Q11844123",
+      "name": "Samuel and Bella Spewack",
+      "enwiki": "Bella and Samuel Spewack",
+      "description": "American husband-and-wife stage and screenwriter duo",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11844123",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bella_and_Samuel_Spewack",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kiss-me-kate",
+          "role": "librettist"
+        },
+        {
+          "slug": "leave-it-to-me",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1203": {
+      "qid": "Q1203",
+      "name": "John Lennon",
+      "enwiki": "John Lennon",
+      "description": "British musician (1940–1980)",
+      "image": {
+        "commons_file": "John Lennon, 1974 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/John_Lennon%2C_1974_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Tony Barnard, Los Angeles Times",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Lennon,_1974_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1203",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Lennon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lennon",
+          "role": "composer"
+        },
+        {
+          "slug": "lennon",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sgt-pepper-s-lonely-hearts-club-band-on-the-road",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q131328642": {
+      "qid": "Q131328642",
+      "name": "Dennis Watkins",
+      "enwiki": "Dennis Watkins (playwright)",
+      "description": "Australian playwright, producer and actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q131328642",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dennis_Watkins_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "burger-brain-the-fast-food-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1467912": {
+      "qid": "Q1467912",
+      "name": "Anaïs Mitchell",
+      "enwiki": "Anaïs Mitchell",
+      "description": "American singer-songwriter",
+      "image": {
+        "commons_file": "Anaïs Mitchell New Bedford Music Festival Summerfest New Bedford MA July 2010.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Ana%C3%AFs_Mitchell_New_Bedford_Music_Festival_Summerfest_New_Bedford_MA_July_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Reinhard Liess from Somerville, U.S.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ana%C3%AFs_Mitchell_New_Bedford_Music_Festival_Summerfest_New_Bedford_MA_July_2010.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1467912",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ana%C3%AFs_Mitchell",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hadestown",
+          "role": "composer"
+        },
+        {
+          "slug": "hadestown",
+          "role": "librettist"
+        },
+        {
+          "slug": "hadestown",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q16106420": {
+      "qid": "Q16106420",
+      "name": "David Reeves",
+      "enwiki": "David Reeves (composer)",
+      "description": "Australian composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16106420",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Reeves_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "seven-little-australians",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q163662": {
+      "qid": "Q163662",
+      "name": "George S. Kaufman",
+      "enwiki": "George S. Kaufman",
+      "description": "American writer (1889-1961)",
+      "image": {
+        "commons_file": "George S. Kaufman.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/George_S._Kaufman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "The Theatre Magazine Company, photograph by Vandamm",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_S._Kaufman.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163662",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_S._Kaufman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "animal-crackers",
+          "role": "librettist"
+        },
+        {
+          "slug": "hollywood-pinafore",
+          "role": "librettist"
+        },
+        {
+          "slug": "hollywood-pinafore",
+          "role": "lyricist"
+        },
+        {
+          "slug": "i-d-rather-be-right",
+          "role": "librettist"
+        },
+        {
+          "slug": "let-em-eat-cake",
+          "role": "librettist"
+        },
+        {
+          "slug": "of-thee-i-sing",
+          "role": "librettist"
+        },
+        {
+          "slug": "park-avenue",
+          "role": "librettist"
+        },
+        {
+          "slug": "silk-stockings",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-cocoanuts",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q217619": {
+      "qid": "Q217619",
+      "name": "Anthony Burgess",
+      "enwiki": "Anthony Burgess",
+      "description": "English writer and composer (1917–1993)",
+      "image": {
+        "commons_file": "Anthony Burgess (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Anthony_Burgess_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Open Media Ltd.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_Burgess_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q217619",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Anthony_Burgess",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cyrano",
+          "role": "librettist"
+        },
+        {
+          "slug": "cyrano",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2605041": {
+      "qid": "Q2605041",
+      "name": "Albert Hague",
+      "enwiki": "Albert Hague",
+      "description": "American songwriter (1920–2001)",
+      "image": {
+        "commons_file": "Albert Hague (1982 NBC press photo).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Albert_Hague_%281982_NBC_press_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "NBC Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Albert_Hague_(1982_NBC_press_photo).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2605041",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Albert_Hague",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "plain-and-fancy",
+          "role": "composer"
+        },
+        {
+          "slug": "redhead",
+          "role": "composer"
+        },
+        {
+          "slug": "the-fig-leaves-are-falling",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q30323711": {
+      "qid": "Q30323711",
+      "name": "Joshua Schmidt",
+      "enwiki": "Joshua Schmidt",
+      "description": null,
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q30323711",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joshua_Schmidt",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "adding-machine",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4983853": {
+      "qid": "Q4983853",
+      "name": "Bud Green",
+      "enwiki": "Bud Green",
+      "description": "Austrian-American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4983853",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bud_Green",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shady-lady",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5337462": {
+      "qid": "Q5337462",
+      "name": "Edgar Smith",
+      "enwiki": "Edgar Smith (murderer)",
+      "description": "American murderer (1934-2017)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5337462",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edgar_Smith_(murderer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-blue-paradise",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q834621": {
+      "qid": "Q834621",
+      "name": "Bono",
+      "enwiki": "Bono",
+      "description": "Irish singer",
+      "image": {
+        "commons_file": "Bono singing in Indianapolis on Joshua Tree Tour 2017 9-10-17.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Daniel Hazard",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q834621",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bono",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "spider-man-turn-off-the-dark",
+          "role": "composer"
+        },
+        {
+          "slug": "spider-man-turn-off-the-dark",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

@@ -11,7 +11,7 @@ You own what the site says about a show. Your work is right when every fact on a
 
 ## Where things live
 
-The site is `frontend/` (Vercel root). Paths below are relative to it: `scripts/pull.ts`, `data/shows.json`, `data/flagships.json` (slug → Q-ids), `content/shows/<slug>.yaml`, `fixtures/`. Never edit `backend/`.
+The site is `frontend/` (Vercel root). Paths below are relative to it: `scripts/pull.ts`, `data/shows.json`, `data/flagships.json` (slug → Q-ids), `content/shows/<slug>.yaml`, `fixtures/`.
 
 ## Read first
 

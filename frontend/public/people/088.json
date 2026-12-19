@@ -1,0 +1,204 @@
+{
+  "live": true,
+  "people": {
+    "Q267441": {
+      "qid": "Q267441",
+      "name": "Ben Hecht",
+      "enwiki": "Ben Hecht",
+      "description": "American writer, director, and producer (1894–1964)",
+      "image": {
+        "commons_file": "Ben Hecht Billboard.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ben_Hecht_Billboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ben_Hecht_Billboard.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q267441",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ben_Hecht",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jumbo",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q320793": {
+      "qid": "Q320793",
+      "name": "Steve Barton",
+      "enwiki": "Steve Barton",
+      "description": "American actor/singer (1954-2001)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q320793",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Steve_Barton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-phantom-of-the-opera",
+          "role": "cast",
+          "character": "Raoul"
+        }
+      ]
+    },
+    "Q4652092": {
+      "qid": "Q4652092",
+      "name": "AJ Carothers",
+      "enwiki": "A. J. Carothers",
+      "description": "American screenwriter (1931-2007)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4652092",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/A._J._Carothers",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "busker-alley",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4767815": {
+      "qid": "Q4767815",
+      "name": "Annaleigh Ashford",
+      "enwiki": "Annaleigh Ashford",
+      "description": "American actress",
+      "image": {
+        "commons_file": "AnnaleighAshford-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/AnnaleighAshford-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AnnaleighAshford-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4767815",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Annaleigh_Ashford",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kinky-boots",
+          "role": "cast",
+          "character": "Lauren"
+        }
+      ]
+    },
+    "Q587741": {
+      "qid": "Q587741",
+      "name": "Jule Styne",
+      "enwiki": "Jule Styne",
+      "description": "British-born American songwriter (1905-1994)",
+      "image": {
+        "commons_file": "Jule Styne (1961 still).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Jule_Styne_%281961_still%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jule_Styne_(1961_still).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q587741",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jule_Styne",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bar-mitzvah-boy",
+          "role": "composer"
+        },
+        {
+          "slug": "bells-are-ringing",
+          "role": "composer"
+        },
+        {
+          "slug": "darling-of-the-day",
+          "role": "composer"
+        },
+        {
+          "slug": "do-re-mi",
+          "role": "composer"
+        },
+        {
+          "slug": "fade-out-fade-in",
+          "role": "composer"
+        },
+        {
+          "slug": "funny-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "gentlemen-prefer-blondes",
+          "role": "composer"
+        },
+        {
+          "slug": "glad-to-see-you",
+          "role": "composer"
+        },
+        {
+          "slug": "gypsy",
+          "role": "composer"
+        },
+        {
+          "slug": "hallelujah-baby",
+          "role": "composer"
+        },
+        {
+          "slug": "hazel-flagg",
+          "role": "composer"
+        },
+        {
+          "slug": "high-button-shoes",
+          "role": "composer"
+        },
+        {
+          "slug": "look-to-the-lilies",
+          "role": "composer"
+        },
+        {
+          "slug": "lorelei",
+          "role": "composer"
+        },
+        {
+          "slug": "one-night-stand",
+          "role": "composer"
+        },
+        {
+          "slug": "peter-pan-1954-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "prettybelle",
+          "role": "composer"
+        },
+        {
+          "slug": "subways-are-for-sleeping",
+          "role": "composer"
+        },
+        {
+          "slug": "sugar",
+          "role": "composer"
+        },
+        {
+          "slug": "the-red-shoes",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q731258": {
+      "qid": "Q731258",
+      "name": "Gene de Paul",
+      "enwiki": "Gene de Paul",
+      "description": "American pianist, composer and songwriter (1919-1988)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q731258",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gene_de_Paul",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "li-l-abner",
+          "role": "composer"
+        },
+        {
+          "slug": "seven-brides-for-seven-brothers",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

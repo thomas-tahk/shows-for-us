@@ -1,43 +1,6 @@
 {
   "live": true,
   "shows": {
-    "as-thousands-cheer": {
-      "slug": "as-thousands-cheer",
-      "title": "As Thousands Cheer",
-      "qid": "Q4803025",
-      "enwiki": "As Thousands Cheer",
-      "composers": [
-        {
-          "name": "Irving Berlin",
-          "qid": "Q128746",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6452"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "Moss Hart",
-          "qid": "Q728876",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6153"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/1705",
-        "wikipedia": "https://en.wikipedia.org/wiki/As_Thousands_Cheer",
-        "wikidata": "https://www.wikidata.org/wiki/Q4803025"
-      },
-      "summary": {
-        "text": "As Thousands Cheer is a revue with a book by Moss Hart and music and lyrics by Irving Berlin, first performed in 1933. The revue contained satirical sketches and witty or poignant musical numbers, several of which became standards, including \"Heat Wave\", \"Easter Parade\" and \"Harlem on my Mind\". The sketches were loosely based on the news and the lives and affairs of the rich and famous, as well as other prominent personalities of the day, such as Joan Crawford, John D. Rockefeller Jr., Noël Coward, Josephine Baker, and Aimee Semple McPherson.",
-        "source_url": "https://en.wikipedia.org/wiki/As_Thousands_Cheer",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "boys-own-mcbeth": {
       "slug": "boys-own-mcbeth",
       "title": "Boys Own McBeth",
@@ -465,43 +428,6 @@
         "modified": false
       }
     },
-    "the-century-revue": {
-      "slug": "the-century-revue",
-      "title": "The Century Revue",
-      "qid": "Q124795528",
-      "enwiki": "The Century Revue",
-      "composers": [
-        {
-          "name": "Jean Schwartz",
-          "qid": "Q6171492",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12374"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Alfred Bryan",
-          "qid": "Q1273339",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12786"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/2474",
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Century_Revue",
-        "wikidata": "https://www.wikidata.org/wiki/Q124795528"
-      },
-      "summary": {
-        "text": "The Century Revue is a musical revue in two acts with music by Jean Schwartz, lyrics by Alfred Bryan, and a book by Howard Emmett Rogers. The revue was directed by J. J. Shubert and produced on Broadway by the Shubert brothers. It premiered at the Century Grove Theatre (located on the roof of the Century Theatre ) on July 12, 1920; closing after 150 performances on January 1, 1921.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Century_Revue",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "the-immigrant": {
       "slug": "the-immigrant",
       "title": "The Immigrant",
@@ -612,37 +538,6 @@
       "summary": {
         "text": "TV Land, officially known as TV Land: The Musical is a Singaporean musical directed and composed by Dick Lee, who had also been appointed as SPH MediaWorks' creative director. The musical was the central point of the opening night of Channel i on 20 May 2001; it was staged at the Singapore Expo and also served as a preview of the channel's launch slate of programming. It featured four core characters, three of which were the presenters of The Big Buffet, which was set to be the channel's core programme, and the lead actress from Ah Girl.\nThe musical cost S$1.3 million, had an attendance of 2,500 guests and took three weeks to prepare, but its television ratings were very low.",
         "source_url": "https://en.wikipedia.org/wiki/TV_Land_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "wake-up-and-dream": {
-      "slug": "wake-up-and-dream",
-      "title": "Wake Up and Dream",
-      "qid": "Q7960987",
-      "enwiki": "Wake Up and Dream (musical)",
-      "composers": [
-        {
-          "name": "Cole Porter",
-          "qid": "Q215120",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12257"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/9135",
-        "wikipedia": "https://en.wikipedia.org/wiki/Wake_Up_and_Dream_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q7960987"
-      },
-      "summary": {
-        "text": "Wake Up and Dream is a musical revue with a book by John Hastings Turner and music and lyrics by Cole Porter and others. The most famous song from the revue is the Porter standard \"What Is This Thing Called Love?\"\nThe revue opened in London while Porter's Paris was still running on Broadway. Producer Charles B. Cochran asked Porter to write the score, even though in their previous dealings Porter had treated him with some discourtesy. Opening on December 30, 1929, the production was the last to open on Broadway in the 1920s.\nThe title later would be used for unrelated films in 1934, 1942 and 1946.",
-        "source_url": "https://en.wikipedia.org/wiki/Wake_Up_and_Dream_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

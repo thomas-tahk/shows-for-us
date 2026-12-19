@@ -1,0 +1,532 @@
+{
+  "live": true,
+  "people": {
+    "Q125608": {
+      "qid": "Q125608",
+      "name": "Volker Ludwig",
+      "enwiki": null,
+      "description": "German playwright and writer",
+      "image": {
+        "commons_file": "Volker Ludwig.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Volker_Ludwig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0 de",
+        "author": "Axel Lambrette",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volker_Ludwig.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q125608",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "linie-1",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1280205": {
+      "qid": "Q1280205",
+      "name": "Oscar Asche",
+      "enwiki": "Oscar Asche",
+      "description": "Australian actor and director (1871–1936)",
+      "image": {
+        "commons_file": "Oscar Asche LCCN2014717590.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Oscar_Asche_LCCN2014717590.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Bain News Service, publisher",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oscar_Asche_LCCN2014717590.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1280205",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Oscar_Asche",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "chu-chin-chow",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1352656": {
+      "qid": "Q1352656",
+      "name": "Morton Gould",
+      "enwiki": "Morton Gould",
+      "description": "American composer, conductor, arranger, and pianist (1913–1996)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1352656",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Morton_Gould",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "billion-dollar-baby",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q139959530": {
+      "qid": "Q139959530",
+      "name": "Joe Stevens",
+      "enwiki": null,
+      "description": "American singer-songwriter, composer, and trans rights advocate",
+      "image": {
+        "commons_file": "Coyote Grace with fan (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Coyote_Grace_with_fan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "meredithwz",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Coyote_Grace_with_fan_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q139959530",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-civility-of-albert-cashier",
+          "role": "composer"
+        },
+        {
+          "slug": "the-civility-of-albert-cashier",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q15522038": {
+      "qid": "Q15522038",
+      "name": "Michael Brown",
+      "enwiki": "Michael Brown (writer)",
+      "description": "American writer, composer, and musician",
+      "image": {
+        "commons_file": "Michael Brown in New York.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Michael_Brown_in_New_York.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Wusca",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Brown_in_New_York.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15522038",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Brown_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "different-times",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q16856370": {
+      "qid": "Q16856370",
+      "name": "J. Cheever Goodwin",
+      "enwiki": "J. Cheever Goodwin",
+      "description": "American librettist",
+      "image": {
+        "commons_file": "J. Cheever Goodwin photograph.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/J._Cheever_Goodwin_photograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:J._Cheever_Goodwin_photograph.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16856370",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/J._Cheever_Goodwin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "evangeline-1874-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "evangeline-1874-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2319562": {
+      "qid": "Q2319562",
+      "name": "Javed Akhtar",
+      "enwiki": "Javed Akhtar",
+      "description": "Indian writer, poet and lyricist",
+      "image": {
+        "commons_file": "Javed Akhtar at Jaipur Literature Festival 2026.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Javed_Akhtar_at_Jaipur_Literature_Festival_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Vikas Tanwar",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Javed_Akhtar_at_Jaipur_Literature_Festival_2026.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2319562",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Javed_Akhtar",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "zangoora",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2419093": {
+      "qid": "Q2419093",
+      "name": "Robert B. Sherman",
+      "enwiki": "Robert B. Sherman",
+      "description": "American songwriter (1925–2012)",
+      "image": {
+        "commons_file": "Robert Sherman 2002.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Robert_Sherman_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "By Howard352 at English Wikipedia (Transferred from en.wikipedia to Commons by Oxxo.) [Public domain], via Wikimedia Commons",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Sherman_2002.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2419093",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_B._Sherman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "chitty-chitty-bang-bang",
+          "role": "lyricist"
+        },
+        {
+          "slug": "mary-poppins",
+          "role": "composer"
+        },
+        {
+          "slug": "mary-poppins",
+          "role": "lyricist"
+        },
+        {
+          "slug": "over-here",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-slipper-and-the-rose",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q298388": {
+      "qid": "Q298388",
+      "name": "Noël Coward",
+      "enwiki": "Noël Coward",
+      "description": "English playwright, composer, director, actor, and singer (1899–1973)",
+      "image": {
+        "commons_file": "Noel Coward Allan warren edit 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Noel_Coward_Allan_warren_edit_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Allan Warren",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Noel_Coward_Allan_warren_edit_1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q298388",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/No%C3%ABl_Coward",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "after-the-ball",
+          "role": "composer"
+        },
+        {
+          "slug": "after-the-ball",
+          "role": "lyricist"
+        },
+        {
+          "slug": "conversation-piece",
+          "role": "composer"
+        },
+        {
+          "slug": "conversation-piece",
+          "role": "librettist"
+        },
+        {
+          "slug": "pacific-1860",
+          "role": "composer"
+        },
+        {
+          "slug": "sail-away",
+          "role": "composer"
+        },
+        {
+          "slug": "sail-away",
+          "role": "librettist"
+        },
+        {
+          "slug": "sail-away",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-girl-who-came-to-supper",
+          "role": "composer"
+        },
+        {
+          "slug": "the-girl-who-came-to-supper",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q38757": {
+      "qid": "Q38757",
+      "name": "Bertolt Brecht",
+      "enwiki": "Bertolt Brecht",
+      "description": "German poet, playwright, and theatre director (1898–1956)",
+      "image": {
+        "commons_file": "Bundesarchiv Bild 183-W0409-300, Bertolt Brecht.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bundesarchiv_Bild_183-W0409-300%2C_Bertolt_Brecht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0 de",
+        "author": "Kolbe, Jörg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0409-300,_Bertolt_Brecht.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q38757",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "happy-end",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-threepenny-opera",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-threepenny-opera",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5343953": {
+      "qid": "Q5343953",
+      "name": "Edward Kleban",
+      "enwiki": "Edward Kleban",
+      "description": "American composer (1939-1987)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5343953",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edward_Kleban",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-chorus-line",
+          "role": "lyricist"
+        },
+        {
+          "slug": "a-class-act",
+          "role": "composer"
+        },
+        {
+          "slug": "a-class-act",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5693854": {
+      "qid": "Q5693854",
+      "name": "Heather Hach",
+      "enwiki": "Heather Hach",
+      "description": "American screenwriter, librettist and novelist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5693854",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Heather_Hach",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "legally-blonde",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q60477": {
+      "qid": "Q60477",
+      "name": "Georg Kaiser",
+      "enwiki": "Georg Kaiser",
+      "description": "German dramatist (1878-1945)",
+      "image": {
+        "commons_file": "Georg Kaiser.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Georg_Kaiser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "N. und C. Heß, Frankfurt am Main",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Georg_Kaiser.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q60477",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Georg_Kaiser",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "der-silbersee",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6107": {
+      "qid": "Q6107",
+      "name": "Tupac Shakur",
+      "enwiki": "Tupac Shakur",
+      "description": "American rapper and actor (1971–1996)",
+      "image": {
+        "commons_file": "Tupac Shakur driver's license photo (1996) (cropped).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Tupac_Shakur_driver%27s_license_photo_%281996%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "State of California DMV",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tupac_Shakur_driver%27s_license_photo_(1996)_(cropped).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6107",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tupac_Shakur",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "holler-if-ya-hear-me",
+          "role": "composer"
+        },
+        {
+          "slug": "holler-if-ya-hear-me",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6229139": {
+      "qid": "Q6229139",
+      "name": "John Dempsey",
+      "enwiki": "John Dempsey (lyricist)",
+      "description": "American lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6229139",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Dempsey_(lyricist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "saved",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-fix",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-fix",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-witches-of-eastwick",
+          "role": "lyricist"
+        },
+        {
+          "slug": "zombie-prom",
+          "role": "librettist"
+        },
+        {
+          "slug": "zombie-prom",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6246121": {
+      "qid": "Q6246121",
+      "name": "John MacLachlan Gray",
+      "enwiki": "John MacLachlan Gray",
+      "description": "Canadian writer, composer and performer (Born 1946)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6246121",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_MacLachlan_Gray",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "billy-bishop-goes-to-war",
+          "role": "composer"
+        },
+        {
+          "slug": "billy-bishop-goes-to-war",
+          "role": "librettist"
+        },
+        {
+          "slug": "billy-bishop-goes-to-war",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7052273": {
+      "qid": "Q7052273",
+      "name": "Norman Gimbel",
+      "enwiki": "Norman Gimbel",
+      "description": "American lyricist of popular songs, television, and movie themes (1927-2018)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7052273",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Norman_Gimbel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-conquering-hero",
+          "role": "lyricist"
+        },
+        {
+          "slug": "whoop-up",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7176096": {
+      "qid": "Q7176096",
+      "name": "Peter Nichols",
+      "enwiki": "Peter Nichols (playwright)",
+      "description": "English playwright (1927–2019)",
+      "image": {
+        "commons_file": "Peter Richard Nichols 2 (1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Peter_Richard_Nichols_2_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Louisenichols14",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Richard_Nichols_2_(1).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7176096",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Nichols_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "poppy-1982-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "poppy-1982-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q731760": {
+      "qid": "Q731760",
+      "name": "Morton DaCosta",
+      "enwiki": "Morton DaCosta",
+      "description": "American actor, writer and director (1914–1989)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q731760",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Morton_DaCosta",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "saratoga",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7913138": {
+      "qid": "Q7913138",
+      "name": "Van Badham",
+      "enwiki": "Van Badham",
+      "description": "Australian writer and social commentator",
+      "image": {
+        "commons_file": "Van Badham at Bust the Budget Melbourne march.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Van_Badham_at_Bust_the_Budget_Melbourne_march.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Takver",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Van_Badham_at_Bust_the_Budget_Melbourne_march.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7913138",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Van_Badham",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-questions",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

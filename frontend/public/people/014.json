@@ -1,0 +1,366 @@
+{
+  "live": true,
+  "people": {
+    "Q111436": {
+      "qid": "Q111436",
+      "name": "Elmer Bernstein",
+      "enwiki": "Elmer Bernstein",
+      "description": "American composer and conductor (1922-2004)",
+      "image": {
+        "commons_file": "Elmer Bernstein 1981.jpeg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Elmer_Bernstein_1981.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "MSGT Deal Toney",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Elmer_Bernstein_1981.jpeg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q111436",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Elmer_Bernstein",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "how-now-dow-jones",
+          "role": "composer"
+        },
+        {
+          "slug": "merlin",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1377923": {
+      "qid": "Q1377923",
+      "name": "Garson Kanin",
+      "enwiki": "Garson Kanin",
+      "description": "American film and theatre director, playwright, screenwriter (1912-1999)",
+      "image": {
+        "commons_file": "Garson Kanin 1946.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Garson_Kanin_1946.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "photographer-Eileen Darby/Graphic House",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Garson_Kanin_1946.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1377923",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Garson_Kanin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "do-re-mi",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q144166": {
+      "qid": "Q144166",
+      "name": "Zaho",
+      "enwiki": "Zaho",
+      "description": "Algerian-Canadian singer and songwriter",
+      "image": {
+        "commons_file": "Zaho-concert.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Zaho-concert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Zixiid",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zaho-concert.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q144166",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Zaho",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "la-legende-du-roi-arthur",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2418625": {
+      "qid": "Q2418625",
+      "name": "Fredrik Kempe",
+      "enwiki": "Fredrik Kempe",
+      "description": "Swedish singer-songwriter",
+      "image": {
+        "commons_file": "Fredrik-kempe-eurovision-song-contest-2010-oslo.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Fredrik-kempe-eurovision-song-contest-2010-oslo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Matthew Bargo",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fredrik-kempe-eurovision-song-contest-2010-oslo.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2418625",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fredrik_Kempe",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sa-som-i-himmelen",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3605637": {
+      "qid": "Q3605637",
+      "name": "Adrian Ross",
+      "enwiki": "Adrian Ross",
+      "description": "British lyricist, playwright, and fiction writer (1859–1933)",
+      "image": {
+        "commons_file": "Adrian-Ross-1904.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Adrian-Ross-1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adrian-Ross-1904.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3605637",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Adrian_Ross",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-country-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "betty",
+          "role": "lyricist"
+        },
+        {
+          "slug": "havana",
+          "role": "lyricist"
+        },
+        {
+          "slug": "king-of-cadonia",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-boy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-cingalee",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-dollar-princess",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-girls-of-gottenberg",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-happy-day",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-merveilleuses",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-messenger-boy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-new-aladdin",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-orchid",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-spring-chicken",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4104588": {
+      "qid": "Q4104588",
+      "name": "Georgy Leonardovich Vasilyev",
+      "enwiki": null,
+      "description": "Russian singer",
+      "image": {
+        "commons_file": "G.Vasilyev 2017.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/G.Vasilyev_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Evva2207",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:G.Vasilyev_2017.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4104588",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "nord-ost",
+          "role": "composer"
+        },
+        {
+          "slug": "nord-ost",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4708173": {
+      "qid": "Q4708173",
+      "name": "Alana Valentine",
+      "enwiki": "Alana Valentine",
+      "description": "Australian playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4708173",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alana_Valentine",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "barbara-and-the-camp-dogs",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5235597": {
+      "qid": "Q5235597",
+      "name": "David Javerbaum",
+      "enwiki": "David Javerbaum",
+      "description": "American comedy writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5235597",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Javerbaum",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cry-baby",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5982288": {
+      "qid": "Q5982288",
+      "name": "Ian McFarlane",
+      "enwiki": "Ian McFarlane",
+      "description": "Australian music journalist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5982288",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ian_McFarlane",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "betwixt",
+          "role": "composer"
+        },
+        {
+          "slug": "betwixt",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6512930": {
+      "qid": "Q6512930",
+      "name": "Lee Adams",
+      "enwiki": "Lee Adams",
+      "description": "American lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6512930",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lee_Adams",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-broadway-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "all-american",
+          "role": "lyricist"
+        },
+        {
+          "slug": "an-american-tragedy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "applause",
+          "role": "lyricist"
+        },
+        {
+          "slug": "bring-back-birdie",
+          "role": "lyricist"
+        },
+        {
+          "slug": "bye-bye-birdie",
+          "role": "lyricist"
+        },
+        {
+          "slug": "golden-boy",
+          "role": "lyricist"
+        },
+        {
+          "slug": "i-and-albert",
+          "role": "lyricist"
+        },
+        {
+          "slug": "it-s-a-bird-it-s-a-plane-it-s-superman",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7183267": {
+      "qid": "Q7183267",
+      "name": "Philip Braham",
+      "enwiki": "Philip Braham",
+      "description": "British composer (1881–1934)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7183267",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Philip_Braham",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "battling-buttler",
+          "role": "composer"
+        },
+        {
+          "slug": "the-co-optimists",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7542": {
+      "qid": "Q7542",
+      "name": "Prince",
+      "enwiki": "Prince (musician)",
+      "description": "American musician (1958–2016)",
+      "image": {
+        "commons_file": "Prince promo picture (1988; cropped and retouched).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Prince_promo_picture_%281988%3B_cropped_and_retouched%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author, based on File:Prince promo picture (1988; cropped).png",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Prince_promo_picture_(1988;_cropped_and_retouched).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7542",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Prince_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "glam-slam-ulysses",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7659540": {
+      "qid": "Q7659540",
+      "name": "Sybille Pearson",
+      "enwiki": "Sybille Pearson",
+      "description": "American playwright (born 1937)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7659540",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sybille_Pearson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "baby",
+          "role": "librettist"
+        },
+        {
+          "slug": "giant",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

@@ -10,7 +10,8 @@
 //   5. diagnostics (log only, single attempt, each query on its own): class and genre breakdowns
 import type { CatalogIndexEntry, CatalogShard, CatalogShow } from '../src/data/catalogShow.ts'
 import { shardOf } from '../src/data/catalogShow.ts'
-import { classifyEntries, FORM_WORDS, logDecisions, MUSICAL_WORDS } from './catalog-classify.ts'
+import type { Decision } from './catalog-classify.ts'
+import { classifyEntries, explainDecision, FORM_WORDS, logDecisions, MUSICAL_WORDS, TEXT_WINDOW } from './catalog-classify.ts'
 import type { Flagship, ShowAward, ShowSummary } from '../src/data/show.ts'
 import {
   MUSICAL_CLASS,
@@ -43,6 +44,29 @@ interface PullOptions {
   log?: Log
   /** For the log-only class queries: should make one attempt, so a WDQS timeout is not retried. Defaults to the main fetcher. */
   diagnosticFetcher?: Fetcher
+  /** Receives every candidate the classifier saw, kept and dropped. */
+  onCandidates?: (candidates: CandidateRecord[]) => void
+}
+
+/** One row of data/catalog-candidates.json. */
+export interface CandidateRecord {
+  qid: string
+  title: string
+  enwiki: string
+  excludedByClass: boolean
+  decision: Decision
+  kept: boolean
+  reason: string
+  /** The part of the Wikipedia intro the classifier reads (CC BY-SA 4.0, see enwiki), so a run can be re-scored offline. */
+  extract: string
+}
+
+export function candidateRecords(entries: ListEntry[], extracts: Map<string, string>): CandidateRecord[] {
+  return entries.map((e) => {
+    const excludedByClass = e.excludedByClass ?? false
+    const { decision, reason } = explainDecision(extracts.get(e.enwiki), excludedByClass, e.enwiki)
+    return { qid: e.qid, title: displayTitle(e.enwiki), enwiki: e.enwiki, excludedByClass, decision, kept: decision.endsWith('keep'), reason, extract: (extracts.get(e.enwiki) ?? '').slice(0, TEXT_WINDOW) }
+  })
 }
 
 // ---- Slugs -------------------------------------------------------------------
@@ -394,6 +418,7 @@ export async function pullCatalog(flagships: Flagship[], fetcher: Fetcher, opts:
   log(`extracts: ${extracts.size} summaries`)
   const classified = classifyEntries(candidates, extracts)
   logDecisions(classified, log)
+  opts.onCandidates?.(candidateRecords(candidates, extracts))
   const entries = classified.kept
   const slugs = assignSlugs(entries, new Set(flagships.map((f) => f.slug)))
   const rows = await fetchRows(fetcher, entries)

@@ -1,0 +1,370 @@
+{
+  "live": true,
+  "people": {
+    "Q1608254": {
+      "qid": "Q1608254",
+      "name": "Herbert Fields",
+      "enwiki": "Herbert Fields",
+      "description": "American actor, director, and librettist (1897-1958)",
+      "image": {
+        "commons_file": "Herbert Fields.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Herbert_Fields.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Apeda Studio (1924)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Herbert_Fields.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1608254",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Herbert_Fields",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-connecticut-yankee",
+          "role": "librettist"
+        },
+        {
+          "slug": "america-s-sweetheart",
+          "role": "librettist"
+        },
+        {
+          "slug": "annie-get-your-gun",
+          "role": "librettist"
+        },
+        {
+          "slug": "by-the-beautiful-sea",
+          "role": "librettist"
+        },
+        {
+          "slug": "dearest-enemy",
+          "role": "librettist"
+        },
+        {
+          "slug": "du-barry-was-a-lady",
+          "role": "librettist"
+        },
+        {
+          "slug": "fifty-million-frenchmen",
+          "role": "librettist"
+        },
+        {
+          "slug": "let-s-face-it",
+          "role": "librettist"
+        },
+        {
+          "slug": "mexican-hayride",
+          "role": "librettist"
+        },
+        {
+          "slug": "panama-hattie",
+          "role": "librettist"
+        },
+        {
+          "slug": "pardon-my-english",
+          "role": "librettist"
+        },
+        {
+          "slug": "peggy-ann",
+          "role": "librettist"
+        },
+        {
+          "slug": "present-arms",
+          "role": "librettist"
+        },
+        {
+          "slug": "something-for-the-boys",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-girl-friend",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-new-yorkers",
+          "role": "librettist"
+        },
+        {
+          "slug": "up-in-central-park",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q242873": {
+      "qid": "Q242873",
+      "name": "Ingrid Michaelson",
+      "enwiki": "Ingrid Michaelson",
+      "description": "American singer-songwriter (born 1979)",
+      "image": {
+        "commons_file": "Ingrid Michaelson, 2009 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ingrid_Michaelson%2C_2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Martijn van de Streek from The Netherlands",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ingrid_Michaelson,_2009_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q242873",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ingrid_Michaelson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-notebook",
+          "role": "composer"
+        },
+        {
+          "slug": "the-notebook",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3110308": {
+      "qid": "Q3110308",
+      "name": "James Kirkwood, Jr.",
+      "enwiki": "James Kirkwood Jr.",
+      "description": "American playwright, author and actor (1924-1989)",
+      "image": {
+        "commons_file": "James Kirkwood Sr-Lila Lee-James Kirkwood Jr1924.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/James_Kirkwood_Sr-Lila_Lee-James_Kirkwood_Jr1924.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photoplay",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:James_Kirkwood_Sr-Lila_Lee-James_Kirkwood_Jr1924.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3110308",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/James_Kirkwood_Jr.",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-chorus-line",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q313270": {
+      "qid": "Q313270",
+      "name": "Jerome Kern",
+      "enwiki": "Jerome Kern",
+      "description": "American composer of musical theater and popular music (1885-1945)",
+      "image": {
+        "commons_file": "Jerome-Kern-1934-Stage.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Jerome-Kern-1934-Stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "John Hanrahan Publishing Company, Inc., photograph by Alfredo Valente",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jerome-Kern-1934-Stage.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q313270",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jerome_Kern",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "blue-eyes",
+          "role": "composer"
+        },
+        {
+          "slug": "criss-cross",
+          "role": "composer"
+        },
+        {
+          "slug": "leave-it-to-jane",
+          "role": "composer"
+        },
+        {
+          "slug": "love-o-mike",
+          "role": "composer"
+        },
+        {
+          "slug": "music-in-the-air",
+          "role": "composer"
+        },
+        {
+          "slug": "never-gonna-dance",
+          "role": "composer"
+        },
+        {
+          "slug": "oh-boy",
+          "role": "composer"
+        },
+        {
+          "slug": "oh-lady-lady",
+          "role": "composer"
+        },
+        {
+          "slug": "roberta",
+          "role": "composer"
+        },
+        {
+          "slug": "sally",
+          "role": "composer"
+        },
+        {
+          "slug": "show-boat",
+          "role": "composer"
+        },
+        {
+          "slug": "stepping-stones",
+          "role": "composer"
+        },
+        {
+          "slug": "sunny",
+          "role": "composer"
+        },
+        {
+          "slug": "sweet-adeline",
+          "role": "composer"
+        },
+        {
+          "slug": "the-beauty-prize",
+          "role": "composer"
+        },
+        {
+          "slug": "the-bunch-and-judy",
+          "role": "composer"
+        },
+        {
+          "slug": "the-cabaret-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "the-cat-and-the-fiddle",
+          "role": "composer"
+        },
+        {
+          "slug": "the-night-boat",
+          "role": "composer"
+        },
+        {
+          "slug": "three-sisters",
+          "role": "composer"
+        },
+        {
+          "slug": "very-good-eddie",
+          "role": "composer"
+        },
+        {
+          "slug": "very-warm-for-may",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q353788": {
+      "qid": "Q353788",
+      "name": "Bernie Taupin",
+      "enwiki": "Bernie Taupin",
+      "description": "British songwriter (born 1950)",
+      "image": {
+        "commons_file": "Bernie Taupin - Gershwin Prize 2024 (20240321SM1181) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Bernie_Taupin_-_Gershwin_Prize_2024_%2820240321SM1181%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "Shawn Miller/Library of Congress",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bernie_Taupin_-_Gershwin_Prize_2024_(20240321SM1181)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q353788",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bernie_Taupin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lestat",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q357014": {
+      "qid": "Q357014",
+      "name": "Angelo Badalamenti",
+      "enwiki": "Angelo Badalamenti",
+      "description": "American composer (1937–2022)",
+      "image": {
+        "commons_file": "Angelo Badalamenti (yearbook).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Angelo_Badalamenti_%28yearbook%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Lafayette High School",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Angelo_Badalamenti_(yearbook).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q357014",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Angelo_Badalamenti",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "industrial-symphony-no-1",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q43227": {
+      "qid": "Q43227",
+      "name": "James Hilton",
+      "enwiki": "James Hilton (novelist)",
+      "description": "British novelist and screenwriter (1900–1954)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q43227",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/James_Hilton_(novelist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shangri-la",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7328024": {
+      "qid": "Q7328024",
+      "name": "Richard Nelson",
+      "enwiki": "Richard Nelson (playwright)",
+      "description": "American playwright and librettist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7328024",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Nelson_(playwright)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "james-joyce-s-the-dead",
+          "role": "librettist"
+        },
+        {
+          "slug": "paradise-found",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q918538": {
+      "qid": "Q918538",
+      "name": "Neil Innes",
+      "enwiki": "Neil Innes",
+      "description": "English writer, comedian, and musician (1944–2019)",
+      "image": {
+        "commons_file": "Neil Innes by Luke Ford adjust.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Neil_Innes_by_Luke_Ford_adjust.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.5",
+        "author": "Neil_Innes_by_Luke_Ford.jpg: Luke Ford derivative work: Tabercil (talk)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Neil_Innes_by_Luke_Ford_adjust.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q918538",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Neil_Innes",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dogman",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q98549522": {
+      "qid": "Q98549522",
+      "name": "Jeff Underhill",
+      "enwiki": "Jeff Underhill (writer)",
+      "description": "Australian screenwriter, playwright and journalist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q98549522",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jeff_Underhill_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-ballad-of-angel-s-alley",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "live": true,
+  "people": {
+    "Q1563967": {
+      "qid": "Q1563967",
+      "name": "Joseph Meyer",
+      "enwiki": "Joseph Meyer (songwriter)",
+      "description": "American songwriter (1894–1987)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1563967",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_Meyer_(songwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "big-boy",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2359783": {
+      "qid": "Q2359783",
+      "name": "Guy Woolfenden",
+      "enwiki": "Guy Woolfenden",
+      "description": "English composer (1937–2016)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2359783",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Guy_Woolfenden",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-comedy-of-errors",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q43191850": {
+      "qid": "Q43191850",
+      "name": "Max Lambert",
+      "enwiki": "Max Lambert",
+      "description": "Australian composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q43191850",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Lambert",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "darlinghurst-nights",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4352362": {
+      "qid": "Q4352362",
+      "name": "A. P. Herbert",
+      "enwiki": "A. P. Herbert",
+      "description": "British politician (1890–1971)",
+      "image": {
+        "commons_file": "A. P. Herbert.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/A._P._Herbert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:A._P._Herbert.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4352362",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/A._P._Herbert",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bless-the-bride",
+          "role": "librettist"
+        },
+        {
+          "slug": "bless-the-bride",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q458000": {
+      "qid": "Q458000",
+      "name": "Heather Headley",
+      "enwiki": "Heather Headley",
+      "description": "Trinidadian-born singer",
+      "image": {
+        "commons_file": "HeatherHeadley-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/HeatherHeadley-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HeatherHeadley-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q458000",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Heather_Headley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lion-king",
+          "role": "cast",
+          "character": "Nala"
+        }
+      ]
+    },
+    "Q5233862": {
+      "qid": "Q5233862",
+      "name": "David Friedman",
+      "enwiki": "David Friedman (composer)",
+      "description": "American film and theatre composer, songwriter and author (born 1950)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5233862",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Friedman_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "desperate-measures",
+          "role": "composer"
+        },
+        {
+          "slug": "scandalous-the-life-and-trials-of-aimee-semple-mcpherson",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q711473": {
+      "qid": "Q711473",
+      "name": "Arthur Schwartz",
+      "enwiki": "Arthur Schwartz",
+      "description": "American film producer and composer (1900–1984)",
+      "image": {
+        "commons_file": "Arthur Schwartz by Van Vechten.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Arthur_Schwartz_by_Van_Vechten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Creator:Carl Van Vechten",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_Schwartz_by_Van_Vechten.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q711473",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Schwartz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-tree-grows-in-brooklyn",
+          "role": "composer"
+        },
+        {
+          "slug": "between-the-devil",
+          "role": "composer"
+        },
+        {
+          "slug": "by-the-beautiful-sea",
+          "role": "composer"
+        },
+        {
+          "slug": "jennie",
+          "role": "composer"
+        },
+        {
+          "slug": "park-avenue",
+          "role": "composer"
+        },
+        {
+          "slug": "revenge-with-music",
+          "role": "composer"
+        },
+        {
+          "slug": "the-gay-life",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7352422": {
+      "qid": "Q7352422",
+      "name": "Robin Goldwasser",
+      "enwiki": "Robin Goldwasser",
+      "description": "American singer and playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7352422",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robin_Goldwasser",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "people-are-wrong",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q887941": {
+      "qid": "Q887941",
+      "name": "Bob Gaudio",
+      "enwiki": "Bob Gaudio",
+      "description": "American musician",
+      "image": {
+        "commons_file": "Bob Gaudio (cropped).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Bob_Gaudio_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Philips Records",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bob_Gaudio_(cropped).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q887941",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Gaudio",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jersey-boys",
+          "role": "composer"
+        },
+        {
+          "slug": "peggy-sue-got-married",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

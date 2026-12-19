@@ -1,0 +1,586 @@
+{
+  "live": true,
+  "people": {
+    "Q12403865": {
+      "qid": "Q12403865",
+      "name": "Itamar Moses",
+      "enwiki": "Itamar Moses",
+      "description": "American writer",
+      "image": {
+        "commons_file": "Itamar Moses (born 1977) in the video 'Playwrights Panel—Who Do You Write For'.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Itamar_Moses_%28born_1977%29_in_the_video_%27Playwrights_Panel%E2%80%94Who_Do_You_Write_For%27.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "HowlRound Theatre Commons",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Itamar_Moses_(born_1977)_in_the_video_%27Playwrights_Panel%E2%80%94Who_Do_You_Write_For%27.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q12403865",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Itamar_Moses",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-band-s-visit",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-fortress-of-solitude",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1711980": {
+      "qid": "Q1711980",
+      "name": "Julian Eltinge",
+      "enwiki": "Julian Eltinge",
+      "description": "American actor and female impersonator (1881-1941)",
+      "image": {
+        "commons_file": "Julian Eltinge 001.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Julian_Eltinge_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Frank A. Munsey Co.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Julian_Eltinge_001.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1711980",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Julian_Eltinge",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-crinoline-girl",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1790231": {
+      "qid": "Q1790231",
+      "name": "Winnie Holzman",
+      "enwiki": "Winnie Holzman",
+      "description": "American librettist, screenwriter and poet",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1790231",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Winnie_Holzman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "birds-of-paradise",
+          "role": "lyricist"
+        },
+        {
+          "slug": "wicked",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q179682": {
+      "qid": "Q179682",
+      "name": "Björn Ulvaeus",
+      "enwiki": "Björn Ulvaeus",
+      "description": "Swedish musician; member of ABBA",
+      "image": {
+        "commons_file": "Björn Ulvaeus 2023 (53338026438) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Bj%C3%B6rn_Ulvaeus_2023_%2853338026438%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "World Intellectual Property Organization",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bj%C3%B6rn_Ulvaeus_2023_(53338026438)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q179682",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Ulvaeus",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "chess",
+          "role": "composer"
+        },
+        {
+          "slug": "kristina-fran-duvemala",
+          "role": "librettist"
+        },
+        {
+          "slug": "kristina-fran-duvemala",
+          "role": "lyricist"
+        },
+        {
+          "slug": "mamma-mia",
+          "role": "composer"
+        },
+        {
+          "slug": "mamma-mia",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q215120": {
+      "qid": "Q215120",
+      "name": "Cole Porter",
+      "enwiki": "Cole Porter",
+      "description": "American composer and songwriter (1891–1964)",
+      "image": {
+        "commons_file": "Coleporter.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Coleporter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unattributed, see link",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Coleporter.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q215120",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cole_Porter",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-night-out",
+          "role": "composer"
+        },
+        {
+          "slug": "anything-goes",
+          "role": "composer"
+        },
+        {
+          "slug": "anything-goes",
+          "role": "lyricist"
+        },
+        {
+          "slug": "around-the-world",
+          "role": "composer"
+        },
+        {
+          "slug": "can-can",
+          "role": "composer"
+        },
+        {
+          "slug": "du-barry-was-a-lady",
+          "role": "composer"
+        },
+        {
+          "slug": "fifty-million-frenchmen",
+          "role": "composer"
+        },
+        {
+          "slug": "fifty-million-frenchmen",
+          "role": "lyricist"
+        },
+        {
+          "slug": "gay-divorce",
+          "role": "composer"
+        },
+        {
+          "slug": "gay-divorce",
+          "role": "lyricist"
+        },
+        {
+          "slug": "happy-new-year",
+          "role": "composer"
+        },
+        {
+          "slug": "high-society",
+          "role": "composer"
+        },
+        {
+          "slug": "high-society",
+          "role": "lyricist"
+        },
+        {
+          "slug": "jubilee",
+          "role": "composer"
+        },
+        {
+          "slug": "jubilee",
+          "role": "lyricist"
+        },
+        {
+          "slug": "kiss-me-kate",
+          "role": "composer"
+        },
+        {
+          "slug": "kiss-me-kate",
+          "role": "lyricist"
+        },
+        {
+          "slug": "leave-it-to-me",
+          "role": "composer"
+        },
+        {
+          "slug": "leave-it-to-me",
+          "role": "lyricist"
+        },
+        {
+          "slug": "let-s-face-it",
+          "role": "composer"
+        },
+        {
+          "slug": "love-linda-the-life-of-mrs-cole-porter",
+          "role": "composer"
+        },
+        {
+          "slug": "love-linda-the-life-of-mrs-cole-porter",
+          "role": "lyricist"
+        },
+        {
+          "slug": "mexican-hayride",
+          "role": "composer"
+        },
+        {
+          "slug": "mexican-hayride",
+          "role": "lyricist"
+        },
+        {
+          "slug": "nymph-errant",
+          "role": "composer"
+        },
+        {
+          "slug": "out-of-this-world",
+          "role": "composer"
+        },
+        {
+          "slug": "panama-hattie",
+          "role": "composer"
+        },
+        {
+          "slug": "panama-hattie",
+          "role": "lyricist"
+        },
+        {
+          "slug": "paris-1928-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "paris-1928-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "red-hot-and-blue",
+          "role": "composer"
+        },
+        {
+          "slug": "red-hot-and-blue",
+          "role": "lyricist"
+        },
+        {
+          "slug": "silk-stockings",
+          "role": "composer"
+        },
+        {
+          "slug": "silk-stockings",
+          "role": "lyricist"
+        },
+        {
+          "slug": "something-for-the-boys",
+          "role": "composer"
+        },
+        {
+          "slug": "something-for-the-boys",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-new-yorkers",
+          "role": "composer"
+        },
+        {
+          "slug": "you-never-know",
+          "role": "composer"
+        },
+        {
+          "slug": "you-never-know",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4023945": {
+      "qid": "Q4023945",
+      "name": "Zdeněk Borovec",
+      "enwiki": null,
+      "description": "Czech actor, translator and lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4023945",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dracula",
+          "role": "composer"
+        },
+        {
+          "slug": "dracula",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4347021": {
+      "qid": "Q4347021",
+      "name": "John Patrick",
+      "enwiki": "John Patrick (dramatist)",
+      "description": "American playwright and screenwriter (1905-1995)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4347021",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Patrick_(dramatist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lovely-ladies-kind-gentlemen",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q444348": {
+      "qid": "Q444348",
+      "name": "Bert Berns",
+      "enwiki": "Bert Berns",
+      "description": "American songwriter and record producer of the 1960s (1929–1967)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q444348",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bert_Berns",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "piece-of-my-heart-the-bert-berns-story",
+          "role": "composer"
+        },
+        {
+          "slug": "piece-of-my-heart-the-bert-berns-story",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5127240": {
+      "qid": "Q5127240",
+      "name": "Clark Gesner",
+      "enwiki": "Clark Gesner",
+      "description": "American actor and musician (1938-2002)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5127240",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Clark_Gesner",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-utter-glory-of-morrissey-hall",
+          "role": "composer"
+        },
+        {
+          "slug": "you-re-a-good-man-charlie-brown",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q525427": {
+      "qid": "Q525427",
+      "name": "Massimo Franciosa",
+      "enwiki": "Massimo Franciosa",
+      "description": "Italian screenwriter (1924-1998)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q525427",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Massimo_Franciosa",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rugantino",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q546204": {
+      "qid": "Q546204",
+      "name": "Preston Sturges",
+      "enwiki": "Preston Sturges",
+      "description": "American film director and screenwriter (1898-1959)",
+      "image": {
+        "commons_file": "Preston Sturges.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Preston_Sturges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Paramount Pictures",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Preston_Sturges.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q546204",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Preston_Sturges",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carnival-in-flanders",
+          "role": "librettist"
+        },
+        {
+          "slug": "make-a-wish",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-well-of-romance",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-well-of-romance",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6155945": {
+      "qid": "Q6155945",
+      "name": "Janus Cercone",
+      "enwiki": "Janus Cercone",
+      "description": "American screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6155945",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Janus_Cercone",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "leap-of-faith",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6223718": {
+      "qid": "Q6223718",
+      "name": "John Bucchino",
+      "enwiki": "John Bucchino",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6223718",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Bucchino",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-catered-affair",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6795240": {
+      "qid": "Q6795240",
+      "name": "Max Shulman",
+      "enwiki": "Max Shulman",
+      "description": "American writer and humorist (1919-1988)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6795240",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Shulman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "how-now-dow-jones",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q719307": {
+      "qid": "Q719307",
+      "name": "Pascal Obispo",
+      "enwiki": "Pascal Obispo",
+      "description": "French singer, producer and songwriter",
+      "image": {
+        "commons_file": "Pascal Obispo 2011 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Pascal_Obispo_2011_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Georges Biard",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pascal_Obispo_2011_2.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q719307",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pascal_Obispo",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "les-dix-commandements",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q726345": {
+      "qid": "Q726345",
+      "name": "David Greig",
+      "enwiki": "David Greig (dramatist)",
+      "description": "British writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q726345",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Greig_(dramatist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "charlie-and-the-chocolate-factory",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q742945": {
+      "qid": "Q742945",
+      "name": "Sigmund Romberg",
+      "enwiki": "Sigmund Romberg",
+      "description": "Hungarian-born American composer (1887–1951)",
+      "image": {
+        "commons_file": "Sigmund Romberg 1949.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sigmund_Romberg_1949.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Henry D. Squires Agency (management)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sigmund_Romberg_1949.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q742945",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sigmund_Romberg",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bombo",
+          "role": "composer"
+        },
+        {
+          "slug": "love-birds-romberg-and-macdonald",
+          "role": "composer"
+        },
+        {
+          "slug": "may-wine",
+          "role": "composer"
+        },
+        {
+          "slug": "maytime",
+          "role": "composer"
+        },
+        {
+          "slug": "my-maryland",
+          "role": "composer"
+        },
+        {
+          "slug": "poor-little-ritz-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "robinson-crusoe-jr",
+          "role": "composer"
+        },
+        {
+          "slug": "rosalie",
+          "role": "composer"
+        },
+        {
+          "slug": "sinbad-1918-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "the-blue-paradise",
+          "role": "composer"
+        },
+        {
+          "slug": "the-girl-in-pink-tights",
+          "role": "composer"
+        },
+        {
+          "slug": "up-in-central-park",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q8002823": {
+      "qid": "Q8002823",
+      "name": "Will Glickman",
+      "enwiki": "Will Glickman",
+      "description": "American playwright (1910–1983)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8002823",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Will_Glickman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-body-beautiful",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

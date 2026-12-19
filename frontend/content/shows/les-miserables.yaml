@@ -1,9 +1,7 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: les-miserables
 title: "Les Misérables"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Claude-Michel Schönberg"
     role: "music"
@@ -17,13 +15,22 @@ creators:
   - name: "Herbert Kretzmer"
     role: "English lyrics"
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
+  - name: "James Fenton"
+    role: "additional material for the English version"
+    source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
 history:
-  - text: "The musical adapts Victor Hugo's 1862 novel of the same name. It began as a French-language concept recording and stage show in Paris in 1980, before producer Cameron Mackintosh commissioned an English-language version."
+  - chapter: "The story"
+    years: "1980"
+    text: "Alain Boublil watched Oliver! in London, and the Artful Dodger's entrance made him picture Hugo's street urchin Gavroche, which set him on adapting the 1862 novel with composer Claude-Michel Schönberg. Their French concept album appeared in 1980. That September Robert Hossein's staging opened at the Paris Palais des Sports and gave 100 performances. Director Peter Farago later posted the French recording to Cameron Mackintosh, shortly after Cats had arrived on Broadway, and asked for an English-language production; Mackintosh took some persuading before he agreed."
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
-  - text: "The English production, co-produced with the Royal Shakespeare Company, opened at the Barbican in London in October 1985 and soon transferred to the Palace Theatre in the West End. It reached Broadway in March 1987 and has since toured widely and been staged around the world."
+  - chapter: "Premiere and transfers"
+    years: "1985 to 2021"
+    text: "Mackintosh and the Royal Shakespeare Company spent two years developing the English version, with Trevor Nunn and John Caird directing. It opened at the Barbican on 8 October 1985 and moved to the Palace Theatre on 4 December. The Broadway Theatre premiere came on 12 March 1987, running until 18 May 2003. London has staged it continuously since 1985, apart from a closure during the pandemic that ended on 25 September 2021."
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
-  - text: "The Broadway production won the Tony Award for Best Musical in 1987."
-    source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
+  - chapter: "Awards"
+    years: "1987"
+    text: "At the 41st Tony Awards on 7 June 1987 the show won eight awards, more than any other production that night. They included Best Musical, Best Original Score, Best Book (Boublil and Schönberg) and Best Direction (Nunn and Caird)."
+    source: https://en.wikipedia.org/wiki/41st_Tony_Awards
 original_cast:
   - person: "Colm Wilkinson"
     role: "Jean Valjean"
@@ -47,17 +54,20 @@ original_cast:
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
 productions:
   - name: "Original French production"
+    chapter: "The story"
     venue: "Palais des Sports"
     city: "Paris"
-    opened: "1980"
+    opened: "1980-09"
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
   - name: "London (English-language premiere)"
+    chapter: "Premiere and transfers"
     venue: "Barbican Theatre"
     city: "London"
     opened: "1985-10-08"
     note: "Later transferred to the Palace Theatre"
     source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Broadway Theatre"
     city: "New York"
     opened: "1987-03-12"
@@ -65,10 +75,11 @@ productions:
 awards:
   - name: "Tony Award for Best Musical"
     year: 1987
-    source: https://en.wikipedia.org/wiki/Les_Misérables_(musical)
+    source: https://en.wikipedia.org/wiki/41st_Tony_Awards
 # Current and announced runs: none entered yet. Ticketmaster live data covers 'playing next'.
 # Add entries from the official site (name, venue, city, start?, end?, ticket_url, source, checked).
 runs: []
 tickets:
   official_url: https://www.lesmis.com
   source: https://www.lesmis.com
+hero_file: "Les Miserables The Muny 2013.jpg"

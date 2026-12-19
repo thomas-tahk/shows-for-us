@@ -2,6 +2,7 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { cleanup, render, screen } from '@testing-library/react'
 import { matchCredit } from '../../data/matchCredit'
+import { MemoryRouter } from 'react-router-dom'
 import Creators from './Creators'
 
 afterEach(cleanup)
@@ -19,8 +20,8 @@ describe('Creators', () => {
   })
 
   it('gives a matched creator a hover-card link and leaves others as plain text', () => {
-    render(<Creators creators={creators} known={known} />)
-    expect(screen.getByRole('link', { name: 'Lin-Manuel Miranda' }).getAttribute('href')).toBe(known[0].ibdb_url)
+    render(<MemoryRouter><Creators creators={creators} known={known} /></MemoryRouter>)
+    expect(screen.getByRole('link', { name: 'Lin-Manuel Miranda' }).getAttribute('href')).toBe('/person/Q1/lin-manuel-miranda')
     expect(screen.getByText('Someone Else').closest('a, button')).toBeNull()
   })
 })

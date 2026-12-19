@@ -36,3 +36,4 @@ dist-ssr
 test-results
 playwright-report
 data/shows.partial.json
+verify-screenshots/

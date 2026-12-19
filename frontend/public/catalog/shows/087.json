@@ -86,41 +86,6 @@
         "modified": false
       }
     },
-    "blackbirds-of-1926": {
-      "slug": "blackbirds-of-1926",
-      "title": "Blackbirds of 1926",
-      "qid": "Q131913829",
-      "enwiki": "Blackbirds of 1926",
-      "composers": [
-        {
-          "name": "George W. Meyer",
-          "qid": "Q5545696",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12141"
-        },
-        {
-          "name": "Arthur Johnston",
-          "qid": "Q710073",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11951"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Blackbirds_of_1926",
-        "wikidata": "https://www.wikidata.org/wiki/Q131913829"
-      },
-      "summary": {
-        "text": "Blackbirds of 1926, also known as Lew Leslie's Blackbirds of 1926, was a musical revue with an all African American cast created and produced by impresario Lew Leslie that starred Florence Mills, Edith Wilson, and Johnny Hudgins, with music by George W. Meyer and Arthur Johnston, and lyrics by Grant Clarke and Roy Turk. The Blackbirds were a continuation of Leslie's Plantation Revue, and the 1926 show was the first and original of a series of revues that would continue for more than a decade. The show ran for two years, and was succeeded by a new show called Blackbirds of 1928, a Broadway hit. Leslie mounted a series of Blackbirds revues, which ran in 1926, 1928, 1930, 1933 and 1939. The series were named after Mills' theme song, \"I'm a Little Blackbird Looking for a Bluebird,\" a thinly veiled protest against racial injustice, which she first sang in 1924.",
-        "source_url": "https://en.wikipedia.org/wiki/Blackbirds_of_1926",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "christmas-spectacular-starring-the-radio-city-rockettes": {
       "slug": "christmas-spectacular-starring-the-radio-city-rockettes",
       "title": "Christmas Spectacular Starring the Radio City Rockettes",
@@ -219,30 +184,6 @@
       "summary": {
         "text": "Good Times was a popular 1920 Broadway musical extravaganza, with music by Raymond Hubbell and a book by R. H. Burnside.  Produced by Charles Dillingham, it debuted on August 9, 1920 at the Hippodrome in New York City and ran for 456 performances, the longest run for the 1920–21 season.  It was sixth of Dillingham's elaborate spectacles at the Hippodrome.\nThe popular songs of the \"musical spectacle\" were The Valley of Dreams, Colorland, and The Wedding of the Dancing Doll. Featuring among the large cast were Abdullah's Arabian troupe, Nanette Flack, The Poodles Hanneford Family (trick horsemen), Joe Jackson, Joseph Parsons and Belle Story.  The famed clown Marceline, a prior fixture at the Hippodrome, also returned for the show.\nA representative blurb on the show in a theatre listing from 1921 stated: \"Well, there are elephants, and diving girls, and Joe Jackson – and everything.\"  A rave review in The New York Clipper stated that \"the show ... is positively the greatest and most worth-while one of its kind this country has ever seen. ... In pretentiousness it has no equal. Its three acts and fifteen scenes are punched through with riotous color, scenic effects, some of which positively awe the beholder, and rollicking entertainment that has for its motif a horde of capable and versatile entertainers.\"\nA young Cary Grant, just arrived from England, made his American stage debut as a stilt-walker in this production.",
         "source_url": "https://en.wikipedia.org/wiki/Good_Times_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "imagine-tap": {
-      "slug": "imagine-tap",
-      "title": "Imagine Tap",
-      "qid": "Q6002750",
-      "enwiki": "Imagine Tap",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Imagine_Tap",
-        "wikidata": "https://www.wikidata.org/wiki/Q6002750"
-      },
-      "summary": {
-        "text": "Imagine Tap! is a musical revue developed by Derick K. Grant (director/choreographer), Zane Mark (music director/supervisor), Aaron Tolson (associate choreographer/co-creator/asst producer), and Channing Cook Holmes (assistant music director).  It opened at the Harris Theater for Music and Dance in Chicago, IL on July 11, 2006, and closed on August 6, 2006.\nIt is one of the few big-budget all-tap dance revues since Bring in 'da Noise/Bring in 'da Funk, of which Derick K. Grant was dance captain for the original Broadway cast.",
-        "source_url": "https://en.wikipedia.org/wiki/Imagine_Tap",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -364,7 +305,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "2015",
         "venue": null
       },
       "awards": [],
@@ -375,41 +316,6 @@
       "summary": {
         "text": "Lazarus is a jukebox musical featuring the music of David Bowie with a book by Enda Walsh. Inspired by the 1963 novel The Man Who Fell To Earth by Walter Tevis, Lazarus continues the story of Thomas Newton, a humanoid alien who is stuck on Earth, unable to die or return to his home planet. Lazarus had its world premiere Off-Broadway at the New York Theatre Workshop on 18 November 2015 and played until 20 January 2016. The show then made the transfer to the West End at King's Cross Theatre in London, playing from 25 October 2016 to 22 January 2017.",
         "source_url": "https://en.wikipedia.org/wiki/Lazarus_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "le-donne-vendicate": {
-      "slug": "le-donne-vendicate",
-      "title": "Le donne vendicate",
-      "qid": "Q3828695",
-      "enwiki": "Le donne vendicate",
-      "composers": [
-        {
-          "name": "Niccolò Piccinni",
-          "qid": "Q310687"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "Carlo Goldoni",
-          "qid": "Q165534",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4684"
-        }
-      ],
-      "premiere": {
-        "date": "1763",
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Le_donne_vendicate",
-        "wikidata": "https://www.wikidata.org/wiki/Q3828695"
-      },
-      "summary": {
-        "text": "Le donne vendicate (also titled The Revenge of the Women, Il vago disprezzato and Le fat méprisé) is a musical farce that consists of two intermezzi by composer Niccolò Piccinni with an Italian libretto by Carlo Goldoni. Goldoni's text had already been used twice previously, in operas by Gioacchino Cocchi (1751) and Giuseppe Scolari (1757). Piccinni's version was first performed at the Teatro alla Valle in Rome in 1763.",
-        "source_url": "https://en.wikipedia.org/wiki/Le_donne_vendicate",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -504,7 +410,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q7160748"
       },
       "summary": {
-        "text": "Peggy Sue Got Married is a 2001 musical adapted from the 1986 film directed by Francis Ford Coppola. The musical shares the same storyline as the movie, following a 42-year-old woman as she travels back in time to relive certain high school experiences.\nThe book was written by Arlene Sarner and Jerry Leichtling, with music composed by Bob Gaudio, and lyrics by Jerry Leichtling. The musical opened in the West End theatres of London in August 2001, with Ruthie Henshall starring as Peggy Sue; other actors included Tim Howar, Gavin Lee, and Andrew Kennedy. Ruthie Henshall received an Olivier Award nomination for Best Actress in a Musical in the role of Peggy Sue. The production runs for two hours and thirty minutes, with one intermission.",
+        "text": "Peggy Sue Got Married is a 2001 musical adapted from the 1986 film directed by Francis Ford Coppola. The musical shares the same storyline as the movie, following a 42-year-old woman as she travels back in time to relive certain high school experiences.\nThe book was written by Arlene Sarner and Jerry Leichtling, with music composed by Bob Gaudio, and lyrics by Jerry Leichtling. The musical opened in the West End theatres of London in August 2001, with Ruthie Henshall starring as Peggy Sue; other actors included Tim Howar, Gavin Lee, and Andrew Kennedy. Ruthie Henshall received an Olivier Award nomination for Best Actress in a Musical in the role of Peggy Sue. The production runs for two hours and thirty minutes, with one intermission. It had its World Premiere at Marriott Lincolnshire Theatre in Lincolnshire, IL. In 1999.",
         "source_url": "https://en.wikipedia.org/wiki/Peggy_Sue_Got_Married_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false

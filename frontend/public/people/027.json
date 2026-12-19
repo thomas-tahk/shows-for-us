@@ -1,0 +1,289 @@
+{
+  "live": true,
+  "people": {
+    "Q132778643": {
+      "qid": "Q132778643",
+      "name": "Helen J. Shen",
+      "enwiki": "Helen J. Shen",
+      "description": "American actress",
+      "image": {
+        "commons_file": "HelenJShen-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/HelenJShen-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HelenJShen-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q132778643",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Helen_J._Shen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "maybe-happy-ending",
+          "role": "cast",
+          "character": "Claire"
+        }
+      ]
+    },
+    "Q1515364": {
+      "qid": "Q1515364",
+      "name": "Gert Verhulst",
+      "enwiki": "Gert Verhulst",
+      "description": "Belgian actor and film director",
+      "image": {
+        "commons_file": "Gert Verhulst.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Gert_Verhulst.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Mitch S.",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gert_Verhulst.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1515364",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gert_Verhulst",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "de-3-biggetjes",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q164004": {
+      "qid": "Q164004",
+      "name": "Alexander Borodin",
+      "enwiki": "Alexander Borodin",
+      "description": "Russian composer, doctor and chemist (1833–1887)",
+      "image": {
+        "commons_file": "Borodin.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Borodin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "unknown",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Borodin.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q164004",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Borodin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kismet",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q16522494": {
+      "qid": "Q16522494",
+      "name": "Henry Savile Clarke",
+      "enwiki": "Henry Savile Clarke",
+      "description": "British journalist and dramatist",
+      "image": {
+        "commons_file": "Henry Savile Clarke (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Henry_Savile_Clarke_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "'The Theatre' (1889)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Savile_Clarke_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16522494",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Henry_Savile_Clarke",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "alice-in-wonderland",
+          "role": "librettist"
+        },
+        {
+          "slug": "alice-in-wonderland",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q17145759": {
+      "qid": "Q17145759",
+      "name": "Hue Park",
+      "enwiki": "Hue Park",
+      "description": "South Korean lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17145759",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hue_Park",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "maybe-happy-ending",
+          "role": "librettist"
+        },
+        {
+          "slug": "maybe-happy-ending",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q254": {
+      "qid": "Q254",
+      "name": "Wolfgang Amadeus Mozart",
+      "enwiki": "Wolfgang Amadeus Mozart",
+      "description": "Austrian composer of the Classical period (1756–1791)",
+      "image": {
+        "commons_file": "Wolfgang-amadeus-mozart 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Wolfgang-amadeus-mozart_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Barbara Krafft",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q254",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-magic-flute",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q29045881": {
+      "qid": "Q29045881",
+      "name": "William Cary Duncan",
+      "enwiki": "William Cary Duncan",
+      "description": "American lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q29045881",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Cary_Duncan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sunny-days",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-blue-kitten",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q330447": {
+      "qid": "Q330447",
+      "name": "James Rado",
+      "enwiki": "James Rado",
+      "description": "American actor, playwright, director, writer and composer (1932–2022)",
+      "image": {
+        "commons_file": "Red Bank Hair.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Red_Bank_Hair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Anthony D'Amato",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Red_Bank_Hair.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q330447",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/James_Rado",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hair",
+          "role": "librettist"
+        },
+        {
+          "slug": "hair",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3541558": {
+      "qid": "Q3541558",
+      "name": "Tsidii Le Loka",
+      "enwiki": "Tsidii Le Loka",
+      "description": "actress, vocalist and composer from South Africa and The Kingdom of Lesotho.",
+      "image": {
+        "commons_file": "Tsidii Le Loka.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Tsidii_Le_Loka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Tsidii Le Loka",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tsidii_Le_Loka.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3541558",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tsidii_Le_Loka",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lion-king",
+          "role": "cast",
+          "character": "Rafiki"
+        }
+      ]
+    },
+    "Q3948236": {
+      "qid": "Q3948236",
+      "name": "Sandro Giovannini",
+      "enwiki": null,
+      "description": "Italian dramaturge, playwright and writer (1915-1977)",
+      "image": {
+        "commons_file": "Sandro giovannini.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sandro_giovannini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "massimo paparusso",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sandro_giovannini.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3948236",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rugantino",
+          "role": "librettist"
+        },
+        {
+          "slug": "rugantino",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6286700": {
+      "qid": "Q6286700",
+      "name": "Joseph Rumshinsky",
+      "enwiki": "Joseph Rumshinsky",
+      "description": "American composer",
+      "image": {
+        "commons_file": "Joseph-rumshinsky.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Joseph-rumshinsky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Joseph-rumshinsky.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6286700",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_Rumshinsky",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-golden-bride",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7147844": {
+      "qid": "Q7147844",
+      "name": "Patrick Wilde",
+      "enwiki": "Patrick Wilde",
+      "description": "British playwright and screenwriter",
+      "image": {
+        "commons_file": "Photograph of Patrick Wilde.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Photograph_of_Patrick_Wilde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "RoninX999",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_Patrick_Wilde.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7147844",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Patrick_Wilde",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-confession-room",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

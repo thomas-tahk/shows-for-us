@@ -562,42 +562,6 @@
         "modified": false
       }
     },
-    "three-to-make-ready": {
-      "slug": "three-to-make-ready",
-      "title": "Three to Make Ready",
-      "qid": "Q118383172",
-      "enwiki": "Three to Make Ready",
-      "composers": [
-        {
-          "name": "Morgan Lewis",
-          "qid": "Q6911746",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12061"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Nancy Hamilton",
-          "qid": "Q13560398",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/7862"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": "Broadway theatre"
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Three_to_Make_Ready",
-        "wikidata": "https://www.wikidata.org/wiki/Q118383172"
-      },
-      "summary": {
-        "text": "Three to Make Ready is an American revue in two acts with a sketches and lyrics by Nancy Hamilton and music by Morgan Lewis. It was produced on Broadway in 1946.",
-        "source_url": "https://en.wikipedia.org/wiki/Three_to_Make_Ready",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "waltzing-the-wilarra": {
       "slug": "waltzing-the-wilarra",
       "title": "Waltzing the Wilarra",

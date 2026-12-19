@@ -1,0 +1,214 @@
+{
+  "live": true,
+  "people": {
+    "Q1086725": {
+      "qid": "Q1086725",
+      "name": "Christopher Hassall",
+      "enwiki": "Christopher Hassall",
+      "description": "British actor and writer (1912-1963)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1086725",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Christopher_Hassall",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "glamorous-night",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-dancing-years",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1340238": {
+      "qid": "Q1340238",
+      "name": "Enda Walsh",
+      "enwiki": "Enda Walsh",
+      "description": "Irish playwright (born 1967)",
+      "image": {
+        "commons_file": "Enda Walsh at Berlinale 2024.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Enda_Walsh_at_Berlinale_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Elena Ternovaja",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Enda_Walsh_at_Berlinale_2024.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1340238",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Enda_Walsh",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lazarus",
+          "role": "librettist"
+        },
+        {
+          "slug": "once",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1646482": {
+      "qid": "Q1646482",
+      "name": "Lin-Manuel Miranda",
+      "enwiki": "Lin-Manuel Miranda",
+      "description": "American songwriter and composer (born 1980)",
+      "image": {
+        "commons_file": "Lin-Manuel Miranda & James McAvoy (48383681926) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Lin-Manuel_Miranda_%26_James_McAvoy_%2848383681926%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Gage Skidmore from Peoria, AZ, United States of America",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lin-Manuel_Miranda_%26_James_McAvoy_(48383681926)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1646482",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lin-Manuel_Miranda",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "21-chump-street",
+          "role": "composer"
+        },
+        {
+          "slug": "21-chump-street",
+          "role": "librettist"
+        },
+        {
+          "slug": "21-chump-street",
+          "role": "lyricist"
+        },
+        {
+          "slug": "bring-it-on-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "hamilton",
+          "role": "cast",
+          "character": "Alexander Hamilton"
+        },
+        {
+          "slug": "hamilton",
+          "role": "composer"
+        },
+        {
+          "slug": "hamilton",
+          "role": "librettist"
+        },
+        {
+          "slug": "hamilton",
+          "role": "lyricist"
+        },
+        {
+          "slug": "in-the-heights",
+          "role": "composer"
+        },
+        {
+          "slug": "in-the-heights",
+          "role": "lyricist"
+        },
+        {
+          "slug": "warriors",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6254473": {
+      "qid": "Q6254473",
+      "name": "John Reeger",
+      "enwiki": "John Reeger",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6254473",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Reeger",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-christmas-schooner",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6255360": {
+      "qid": "Q6255360",
+      "name": "John Rodgers",
+      "enwiki": "John Rodgers (musician)",
+      "description": "Australian musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6255360",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Rodgers_(musician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-sunshine-club",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7188609": {
+      "qid": "Q7188609",
+      "name": "Phyllis Newman",
+      "enwiki": "Phyllis Newman",
+      "description": "American actress and singer (1933-2019)",
+      "image": {
+        "commons_file": "Phyllis Newman 1966.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Phyllis_Newman_1966.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "ABC Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Phyllis_Newman_1966.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7188609",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Phyllis_Newman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-madwoman-of-central-park-west",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q732252": {
+      "qid": "Q732252",
+      "name": "Laurence Rosenthal",
+      "enwiki": "Laurence Rosenthal",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q732252",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Laurence_Rosenthal",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sherry",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q938810": {
+      "qid": "Q938810",
+      "name": "Harry Warren",
+      "enwiki": "Harry Warren",
+      "description": "American composer and lyricist (1893–1981)",
+      "image": {
+        "commons_file": "HarryWarren1910.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/HarryWarren1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:HarryWarren1910.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q938810",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Warren",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "42nd-street",
+          "role": "composer"
+        },
+        {
+          "slug": "shangri-la",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

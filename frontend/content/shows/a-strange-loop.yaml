@@ -1,9 +1,7 @@
-# Draft written from the drafter's own knowledge; cited URLs NOT opened (sources_opened: false).
-# Owner: open each source, correct or cut facts, then see content/README.md.
 slug: a-strange-loop
 title: "A Strange Loop"
 status: awaiting-owner-check
-sources_opened: false
+sources_opened: true
 creators:
   - name: "Michael R. Jackson"
     role: "book, music and lyrics"
@@ -12,11 +10,16 @@ creators:
     role: "director"
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
 history:
-  - text: "Michael R. Jackson's musical follows Usher, a Black, queer writer working as an usher at a Broadway theatre while trying to write a musical about a Black, queer writer working as an usher."
+  - chapter: "The story"
+    text: "Michael R. Jackson's musical follows Usher, an aspiring musical theatre writer who works as an usher at a Broadway production of The Lion King while writing a show of his own. The Pulitzer committee described it as a metafictional musical."
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
-  - text: "It premiered Off-Broadway at Playwrights Horizons in 2019 and opened on Broadway at the Lyceum Theatre in April 2022."
+  - chapter: "Premiere and transfers"
+    years: "2019 to 2022"
+    text: "It premiered Off-Broadway at Playwrights Horizons in 2019, officially opening on 17 June. A 2021 run at Woolly Mammoth Theatre Company in Washington, D.C. preceded the Broadway opening at the Lyceum Theatre on 26 April 2022."
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
-  - text: "It won the Pulitzer Prize for Drama in 2020 and the Tony Award for Best Musical in 2022."
+  - chapter: "Awards"
+    years: "2020 to 2022"
+    text: "It won the Pulitzer Prize for Drama in 2020, for the Off-Broadway production. At the 75th Tony Awards in 2022 it won Best Musical and Best Book of a Musical."
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
 original_cast:
   - person: "Larry Owens"
@@ -29,11 +32,13 @@ original_cast:
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
 productions:
   - name: "Off-Broadway"
+    chapter: "Premiere and transfers"
     venue: "Playwrights Horizons"
     city: "New York"
     opened: "2019"
     source: https://en.wikipedia.org/wiki/A_Strange_Loop
   - name: "Broadway"
+    chapter: "Premiere and transfers"
     venue: "Lyceum Theatre"
     city: "New York"
     opened: "2022-04-26"

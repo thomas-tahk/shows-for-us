@@ -1,31 +1,6 @@
 {
   "live": true,
   "shows": {
-    "alive-and-kicking": {
-      "slug": "alive-and-kicking",
-      "title": "Alive and Kicking",
-      "qid": "Q4727453",
-      "enwiki": "Alive and Kicking (musical)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/1446",
-        "wikipedia": "https://en.wikipedia.org/wiki/Alive_and_Kicking_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q4727453"
-      },
-      "summary": {
-        "text": "Alive and Kicking is a musical revue with sketches by Ray Golden, I.A.L. Diamond, Henry Morgan, Jerome Chodorov, Joseph Stein, Will Glickman, John Murray, and Michael Stewart; music by Hal Borne, Irma Jurist, Sammy Fain, Hoagy Carmichael, Harold Rome, Sonny Burke, Leo Schumer, and Ray Golden; and lyrics by Paul Francis Webster, Ray Golden, Harold J. Rome, Leonard Gershe, Sid Kuller, and Michael Stewart.",
-        "source_url": "https://en.wikipedia.org/wiki/Alive_and_Kicking_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "back-to-bacharach-and-david": {
       "slug": "back-to-bacharach-and-david",
       "title": "Back to Bacharach and David",
@@ -106,7 +81,7 @@
         }
       ],
       "premiere": {
-        "date": null,
+        "date": "1947",
         "venue": null
       },
       "awards": [],
@@ -143,37 +118,6 @@
       "summary": {
         "text": "Hank Williams: Lost Highway is a stage musical written by Randal Myler and Mark Harelik, featuring the music of country legend Hank Williams and telling stories of his life. The show premiered at the Denver Center Theater in 1987.",
         "source_url": "https://en.wikipedia.org/wiki/Hank_Williams%3A_Lost_Highway_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "jerry-s-girls": {
-      "slug": "jerry-s-girls",
-      "title": "Jerry's Girls",
-      "qid": "Q6183144",
-      "enwiki": "Jerry's Girls",
-      "composers": [
-        {
-          "name": "Jerry Herman",
-          "qid": "Q1363692",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6278"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/4875",
-        "wikipedia": "https://en.wikipedia.org/wiki/Jerry's_Girls",
-        "wikidata": "https://www.wikidata.org/wiki/Q6183144"
-      },
-      "summary": {
-        "text": "Jerry's Girls is a musical revue based on the songs of composer/lyricist Jerry Herman.",
-        "source_url": "https://en.wikipedia.org/wiki/Jerry's_Girls",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
@@ -289,30 +233,6 @@
       "summary": {
         "text": "Rainbow is a musical in two acts with music by Vincent Youmans, lyrics by Oscar Hammerstein II, and a book co-authored by Laurence Stallings and Hammerstein. After flopping on Broadway in 1928, it was adapted by Warner Bros. into the 1930 Western musical film Song of the West.",
         "source_url": "https://en.wikipedia.org/wiki/Rainbow_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "take-five": {
-      "slug": "take-five",
-      "title": "Take Five",
-      "qid": "Q18164198",
-      "enwiki": "Take Five (revue)",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": "1957",
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Take_Five_(revue)",
-        "wikidata": "https://www.wikidata.org/wiki/Q18164198"
-      },
-      "summary": {
-        "text": "Take Five was a musical revue performed in 1957. Its songs included \"Witchcraft\" by Michael Brown, performed by Gerry Matthews.\nJonathan Tunick was credited as a co-composer, and Stephen Sondheim and Julius Monk also participated.\n(There is a different song, also entitled \"Witchcraft\", not associated with this revue. It was performed by Frank Sinatra, and was written by Cy Coleman).",
-        "source_url": "https://en.wikipedia.org/wiki/Take_Five_(revue)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

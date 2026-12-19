@@ -1,0 +1,385 @@
+{
+  "live": true,
+  "people": {
+    "Q111074": {
+      "qid": "Q111074",
+      "name": "John Barry",
+      "enwiki": "John Barry (composer)",
+      "description": "British composer and conductor (1933–2011)",
+      "image": {
+        "commons_file": "John-barry-2006.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/John-barry-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 1.0",
+        "author": "Barry_in_concert.jpg: Geoff Leonard. (The original uploader was Geoffers007 at English Wikipedia.) derivative work: Impy4ever (talk)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John-barry-2006.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q111074",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Barry_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "billy",
+          "role": "composer"
+        },
+        {
+          "slug": "lolita-my-love",
+          "role": "composer"
+        },
+        {
+          "slug": "the-little-prince-and-the-aviator",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1243385": {
+      "qid": "Q1243385",
+      "name": "Sándor Pós",
+      "enwiki": null,
+      "description": "Hungarian theatre director (1936–2011)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1243385",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "an-imaginary-report-on-an-american-rock-festival",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q136086808": {
+      "qid": "Q136086808",
+      "name": "Sky Lakota-Lynch",
+      "enwiki": null,
+      "description": "actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q136086808",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-outsiders",
+          "role": "cast",
+          "character": "Johnny Cade"
+        }
+      ]
+    },
+    "Q16236455": {
+      "qid": "Q16236455",
+      "name": "Ben Platt",
+      "enwiki": "Ben Platt",
+      "description": "American actor and singer (born 1993)",
+      "image": {
+        "commons_file": "BenPlatt-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/BenPlatt-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BenPlatt-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16236455",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ben_Platt",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-evan-hansen",
+          "role": "cast",
+          "character": "Evan Hansen"
+        }
+      ]
+    },
+    "Q203977": {
+      "qid": "Q203977",
+      "name": "Maury Yeston",
+      "enwiki": "Maury Yeston",
+      "description": "American composer, lyricist and music theorist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q203977",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Maury_Yeston",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "death-takes-a-holiday",
+          "role": "composer"
+        },
+        {
+          "slug": "death-takes-a-holiday",
+          "role": "lyricist"
+        },
+        {
+          "slug": "goya-a-life-in-song",
+          "role": "composer"
+        },
+        {
+          "slug": "goya-a-life-in-song",
+          "role": "librettist"
+        },
+        {
+          "slug": "goya-a-life-in-song",
+          "role": "lyricist"
+        },
+        {
+          "slug": "nine",
+          "role": "composer"
+        },
+        {
+          "slug": "nine",
+          "role": "lyricist"
+        },
+        {
+          "slug": "phantom",
+          "role": "composer"
+        },
+        {
+          "slug": "phantom",
+          "role": "lyricist"
+        },
+        {
+          "slug": "titanic",
+          "role": "composer"
+        },
+        {
+          "slug": "titanic",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q20974033": {
+      "qid": "Q20974033",
+      "name": "Phillipa Soo",
+      "enwiki": "Phillipa Soo",
+      "description": "American actress",
+      "image": {
+        "commons_file": "Phillipa Soo, White House, March 2016 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Phillipa_Soo%2C_White_House%2C_March_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Amanda Lucidon",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Phillipa_Soo,_White_House,_March_2016_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q20974033",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Phillipa_Soo",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hamilton",
+          "role": "cast",
+          "character": "Eliza Schuyler"
+        }
+      ]
+    },
+    "Q24262189": {
+      "qid": "Q24262189",
+      "name": "Cinco Paul",
+      "enwiki": "Cinco Paul",
+      "description": "American screenwriter",
+      "image": {
+        "commons_file": "CincoPaul-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/CincoPaul-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:CincoPaul-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q24262189",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cinco_Paul",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "schmigadoon",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3441242": {
+      "qid": "Q3441242",
+      "name": "Romney Brent",
+      "enwiki": "Romney Brent",
+      "description": "Mexican comedian (1902–1976)",
+      "image": {
+        "commons_file": "Romney Brent in Suspense (A Cask of Amontillado).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Romney_Brent_in_Suspense_%28A_Cask_of_Amontillado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "TV episode screenshot (CBS)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Romney_Brent_in_Suspense_(A_Cask_of_Amontillado).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3441242",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Romney_Brent",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "nymph-errant",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4913177": {
+      "qid": "Q4913177",
+      "name": "Billy Porter",
+      "enwiki": "Billy Porter",
+      "description": "American singer and actor",
+      "image": {
+        "commons_file": "Billy Porter Gershwin Prize 2024 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Billy_Porter_Gershwin_Prize_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "UKinUSA",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Billy_Porter_Gershwin_Prize_2024_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4913177",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Billy_Porter",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kinky-boots",
+          "role": "cast",
+          "character": "Lola"
+        }
+      ]
+    },
+    "Q515632": {
+      "qid": "Q515632",
+      "name": "Ossie Davis",
+      "enwiki": "Ossie Davis",
+      "description": "American actor, director, poet, playwright, writer, and social activist (1917-2005)",
+      "image": {
+        "commons_file": "Ossie Davis.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ossie_Davis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ossie_Davis.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q515632",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ossie_Davis",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "purlie",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5544860": {
+      "qid": "Q5544860",
+      "name": "George Stiles",
+      "enwiki": "George Stiles (composer)",
+      "description": "British composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5544860",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Stiles_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "betty-blue-eyes",
+          "role": "composer"
+        },
+        {
+          "slug": "half-a-sixpence-2016-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "honk",
+          "role": "composer"
+        },
+        {
+          "slug": "just-so",
+          "role": "composer"
+        },
+        {
+          "slug": "peter-pan-a-musical-adventure",
+          "role": "composer"
+        },
+        {
+          "slug": "soho-cinders",
+          "role": "composer"
+        },
+        {
+          "slug": "the-wind-in-the-willows",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q65116465": {
+      "qid": "Q65116465",
+      "name": "Pascal Lengagne",
+      "enwiki": null,
+      "description": "French film score composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q65116465",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "magical-sentosa",
+          "role": "composer"
+        },
+        {
+          "slug": "magical-sentosa",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q69773": {
+      "qid": "Q69773",
+      "name": "Michael Kunze",
+      "enwiki": "Michael Kunze",
+      "description": "German writer and lyricist",
+      "image": {
+        "commons_file": "Michael Kunze (librettist).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Michael_Kunze_%28librettist%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Kékesi Miklós PR /PS Produkció",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Kunze_(librettist).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q69773",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Kunze",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dance-of-the-vampires",
+          "role": "librettist"
+        },
+        {
+          "slug": "dance-of-the-vampires",
+          "role": "lyricist"
+        },
+        {
+          "slug": "elisabeth",
+          "role": "librettist"
+        },
+        {
+          "slug": "elisabeth",
+          "role": "lyricist"
+        },
+        {
+          "slug": "marie-antoinette",
+          "role": "librettist"
+        },
+        {
+          "slug": "marie-antoinette",
+          "role": "lyricist"
+        },
+        {
+          "slug": "mozart",
+          "role": "librettist"
+        },
+        {
+          "slug": "mozart",
+          "role": "lyricist"
+        },
+        {
+          "slug": "rebecca",
+          "role": "librettist"
+        },
+        {
+          "slug": "rebecca",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

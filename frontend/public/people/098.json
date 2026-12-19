@@ -1,0 +1,276 @@
+{
+  "live": true,
+  "people": {
+    "Q112429825": {
+      "qid": "Q112429825",
+      "name": "Frederic Ranken",
+      "enwiki": "Frederic Ranken",
+      "description": "American librettist, lyricist and playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q112429825",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frederic_Ranken",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "nancy-brown",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q114336": {
+      "qid": "Q114336",
+      "name": "Fritz Löhner-Beda",
+      "enwiki": "Fritz Löhner-Beda",
+      "description": "Austrian writer, songwriter and librettist (1883-1942)",
+      "image": {
+        "commons_file": "Fritz Löhner-Beda.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Fritz_L%C3%B6hner-Beda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fritz_L%C3%B6hner-Beda.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q114336",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fritz_L%C3%B6hner-Beda",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "giuditta",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1507856": {
+      "qid": "Q1507856",
+      "name": "George Marion, Jr.",
+      "enwiki": "George Marion Jr.",
+      "description": "screenwriter (1899–1968)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1507856",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Marion_Jr.",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "early-to-bed",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q15862": {
+      "qid": "Q15862",
+      "name": "Queen",
+      "enwiki": "Queen (band)",
+      "description": "British musical group; rock band",
+      "image": {
+        "commons_file": "Queen A Night At The Opera (1975 Elektra publicity photo 02).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Koh Hasebe; Distributed by Elektra Records",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15862",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Queen_(band)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "we-will-rock-you",
+          "role": "composer"
+        },
+        {
+          "slug": "we-will-rock-you",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q21598344": {
+      "qid": "Q21598344",
+      "name": "Stanley Silverman",
+      "enwiki": "Stanley Silverman",
+      "description": "American composer, conductor and guitarist",
+      "image": {
+        "commons_file": "Stanley Silverman at Home.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Stanley_Silverman_at_Home.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Sumner Wells Hatch",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stanley_Silverman_at_Home.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q21598344",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stanley_Silverman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "up-from-paradise",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q294773": {
+      "qid": "Q294773",
+      "name": "Tom Stoppard",
+      "enwiki": "Tom Stoppard",
+      "description": "Czech–English playwright (1937–2025)",
+      "image": {
+        "commons_file": "Tom Stoppard.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Tom_Stoppard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Philip Romano",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Stoppard.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q294773",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_Stoppard",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "penelope",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q313281": {
+      "qid": "Q313281",
+      "name": "Michel Legrand",
+      "enwiki": "Michel Legrand",
+      "description": "French film score composer (1932–2019)",
+      "image": {
+        "commons_file": "Michel Legrand Cabourg 2015.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Michel_Legrand_Cabourg_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Georges Biard",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michel_Legrand_Cabourg_2015.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q313281",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michel_Legrand",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "amour",
+          "role": "composer"
+        },
+        {
+          "slug": "marguerite",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3565731": {
+      "qid": "Q3565731",
+      "name": "Walter DeLeon",
+      "enwiki": "Walter DeLeon",
+      "description": "American screenwriter (1884-1947)",
+      "image": {
+        "commons_file": "Democracy The Vision Restored (1920) - Walter DeLeon.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Democracy_The_Vision_Restored_%281920%29_-_Walter_DeLeon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Democracy Photoplay Company",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Democracy_The_Vision_Restored_(1920)_-_Walter_DeLeon.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3565731",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Walter_DeLeon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dew-drop-inn",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q442273": {
+      "qid": "Q442273",
+      "name": "Amy Heckerling",
+      "enwiki": "Amy Heckerling",
+      "description": "American television writer",
+      "image": {
+        "commons_file": "Amy Heckerling.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Amy_Heckerling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Bruce Guthrie",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Amy_Heckerling.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q442273",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Amy_Heckerling",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "clueless",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4768157": {
+      "qid": "Q4768157",
+      "name": "Anne Beatts",
+      "enwiki": "Anne Beatts",
+      "description": "American writer",
+      "image": {
+        "commons_file": "Anne Beatts, 2010 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Anne_Beatts%2C_2010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Vancouver Film School",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anne_Beatts,_2010_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4768157",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Anne_Beatts",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "leader-of-the-pack",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5180808": {
+      "qid": "Q5180808",
+      "name": "Craig Carnelia",
+      "enwiki": "Craig Carnelia",
+      "description": "American musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5180808",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Craig_Carnelia",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "is-there-life-after-high-school",
+          "role": "composer"
+        },
+        {
+          "slug": "sweet-smell-of-success",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q880929": {
+      "qid": "Q880929",
+      "name": "Christopher Gore",
+      "enwiki": "Christopher Gore",
+      "description": "Massachusetts Federalist politician; governor and senator (1758–1827)",
+      "image": {
+        "commons_file": "ChristopherGoreByTrumbull.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/ChristopherGoreByTrumbull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "John Trumbull",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:ChristopherGoreByTrumbull.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q880929",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Christopher_Gore",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "via-galactica",
+          "role": "librettist"
+        },
+        {
+          "slug": "via-galactica",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

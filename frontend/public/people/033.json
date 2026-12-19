@@ -1,0 +1,205 @@
+{
+  "live": true,
+  "people": {
+    "Q141571606": {
+      "qid": "Q141571606",
+      "name": "Safford Waters",
+      "enwiki": null,
+      "description": "American interior designer and songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q141571606",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "tommy-rot",
+          "role": "composer"
+        },
+        {
+          "slug": "tommy-rot",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3338877": {
+      "qid": "Q3338877",
+      "name": "Nevill Coghill",
+      "enwiki": "Nevill Coghill",
+      "description": "English literary scholar (1899–1980)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3338877",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nevill_Coghill",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "canterbury-tales",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5293479": {
+      "qid": "Q5293479",
+      "name": "Don Schlitz",
+      "enwiki": "Don Schlitz",
+      "description": "American country singer-songwriter (1952-2026)",
+      "image": {
+        "commons_file": "Don Schlitz Opry.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Don_Schlitz_Opry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 4.0",
+        "author": "Rahcmander",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Don_Schlitz_Opry.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5293479",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Don_Schlitz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-adventures-of-tom-sawyer",
+          "role": "composer"
+        },
+        {
+          "slug": "the-adventures-of-tom-sawyer",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6699214": {
+      "qid": "Q6699214",
+      "name": "Ludwig Engländer",
+      "enwiki": "Ludwig Engländer",
+      "description": "American composer",
+      "image": {
+        "commons_file": "Ludwig Englander.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ludwig_Englander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Scan by New York Public Library",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ludwig_Englander.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6699214",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ludwig_Engl%C3%A4nder",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-casino-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "the-man-in-the-moon",
+          "role": "composer"
+        },
+        {
+          "slug": "the-strollers",
+          "role": "composer"
+        },
+        {
+          "slug": "the-wild-rose-1902-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6829233": {
+      "qid": "Q6829233",
+      "name": "Michael Chiang",
+      "enwiki": "Michael Chiang",
+      "description": "Singaporean writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6829233",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Chiang",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "beauty-world",
+          "role": "librettist"
+        },
+        {
+          "slug": "beauty-world",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7407557": {
+      "qid": "Q7407557",
+      "name": "Sam H. Stept",
+      "enwiki": "Sam H. Stept",
+      "description": "American songwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7407557",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sam_H._Stept",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shady-lady",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q766468": {
+      "qid": "Q766468",
+      "name": "Alfred Uhry",
+      "enwiki": "Alfred Uhry",
+      "description": "American screenwriter (born 1936)",
+      "image": {
+        "commons_file": "Alfred Uhry headshots-4.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Alfred_Uhry_headshots-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "LizzieMac63",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alfred_Uhry_headshots-4.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q766468",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alfred_Uhry",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "here-s-where-i-belong",
+          "role": "lyricist"
+        },
+        {
+          "slug": "lovemusik",
+          "role": "librettist"
+        },
+        {
+          "slug": "parade",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-robber-bridegroom",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-robber-bridegroom",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q8013564": {
+      "qid": "Q8013564",
+      "name": "William Jerome",
+      "enwiki": "William Jerome",
+      "description": "American songwriter (1865-1932)",
+      "image": {
+        "commons_file": "William Jerome-Jean Schwarz.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/William_Jerome-Jean_Schwarz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "AnonymousUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:William_Jerome-Jean_Schwarz.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8013564",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Jerome",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lifting-the-lid",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-ham-tree",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

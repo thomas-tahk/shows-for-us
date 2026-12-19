@@ -1,0 +1,311 @@
+{
+  "live": true,
+  "people": {
+    "Q118213232": {
+      "qid": "Q118213232",
+      "name": "Justin Cooley",
+      "enwiki": "Justin Cooley",
+      "description": "American actor",
+      "image": {
+        "commons_file": "JustinCooley-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/JustinCooley-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JustinCooley-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q118213232",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Justin_Cooley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kimberly-akimbo",
+          "role": "cast",
+          "character": "Seth Weetis"
+        }
+      ]
+    },
+    "Q1383628": {
+      "qid": "Q1383628",
+      "name": "George Furth",
+      "enwiki": "George Furth",
+      "description": "American actor, playwright and librettist (1932–2008)",
+      "image": {
+        "commons_file": "George Furth \"The Debbie Reynolds Show\" (1969 NBC press photo).JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/George_Furth_%22The_Debbie_Reynolds_Show%22_%281969_NBC_press_photo%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "NBC Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Furth_%22The_Debbie_Reynolds_Show%22_(1969_NBC_press_photo).JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1383628",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Furth",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "company",
+          "role": "librettist"
+        },
+        {
+          "slug": "merrily-we-roll-along",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-act",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q16187095": {
+      "qid": "Q16187095",
+      "name": "David Greenspan",
+      "enwiki": "David Greenspan",
+      "description": "American actor",
+      "image": {
+        "commons_file": "David Greenspan (38504087752).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/David_Greenspan_%2838504087752%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Studio Sarah Lou from USA",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Greenspan_(38504087752).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16187095",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Greenspan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "coraline-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1655589": {
+      "qid": "Q1655589",
+      "name": "Ian McLellan Hunter",
+      "enwiki": "Ian McLellan Hunter",
+      "description": "British-American scenarist (1915-1991)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1655589",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ian_McLellan_Hunter",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "foxy",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2280900": {
+      "qid": "Q2280900",
+      "name": "Paul Jabara",
+      "enwiki": "Paul Jabara",
+      "description": "American actor, singer, songwriter (1948-1992)",
+      "image": {
+        "commons_file": "Paul Jabara Allan Warren.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Paul_Jabara_Allan_Warren.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Allan warren",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Jabara_Allan_Warren.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2280900",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Jabara",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rachael-lily-rosenbloom",
+          "role": "composer"
+        },
+        {
+          "slug": "rachael-lily-rosenbloom",
+          "role": "librettist"
+        },
+        {
+          "slug": "rachael-lily-rosenbloom",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2439753": {
+      "qid": "Q2439753",
+      "name": "Tom Jones",
+      "enwiki": "Tom Jones (lyricist)",
+      "description": "American lyricist and librettist of musical theatre (1928-2023)",
+      "image": {
+        "commons_file": "Tom Jones photo 10.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Tom_Jones_photo_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "unknown",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Jones_photo_10.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2439753",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_Jones_(lyricist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "110-in-the-shade",
+          "role": "lyricist"
+        },
+        {
+          "slug": "celebration",
+          "role": "librettist"
+        },
+        {
+          "slug": "celebration",
+          "role": "lyricist"
+        },
+        {
+          "slug": "i-do-i-do",
+          "role": "librettist"
+        },
+        {
+          "slug": "i-do-i-do",
+          "role": "lyricist"
+        },
+        {
+          "slug": "roadside",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-fantasticks",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q434943": {
+      "qid": "Q434943",
+      "name": "Kathleen Brennan",
+      "enwiki": "Kathleen Brennan",
+      "description": "Irish–American songwriter, musician producer & artist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q434943",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kathleen_Brennan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "woyzeck",
+          "role": "composer"
+        },
+        {
+          "slug": "woyzeck",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5526164": {
+      "qid": "Q5526164",
+      "name": "Gary William Friedman",
+      "enwiki": "Gary William Friedman",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5526164",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gary_William_Friedman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "platinum",
+          "role": "composer"
+        },
+        {
+          "slug": "the-me-nobody-knows",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q591655": {
+      "qid": "Q591655",
+      "name": "Luc Plamondon",
+      "enwiki": "Luc Plamondon",
+      "description": "French-Canadian lyricist, music executive",
+      "image": {
+        "commons_file": "Luc Plamondon Cannes 2012.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Luc_Plamondon_Cannes_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Georges Biard",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Luc_Plamondon_Cannes_2012.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q591655",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Luc_Plamondon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "notre-dame-de-paris",
+          "role": "librettist"
+        },
+        {
+          "slug": "notre-dame-de-paris",
+          "role": "lyricist"
+        },
+        {
+          "slug": "starmania",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5929198": {
+      "qid": "Q5929198",
+      "name": "Jennifer Lee",
+      "enwiki": "Jennifer Lee (filmmaker)",
+      "description": "American film director (born 1971)",
+      "image": {
+        "commons_file": "Jennifer Lee (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Jennifer_Lee_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Original work: Mingle MediaTV on Flickr Derivative work: DrNegative",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jennifer_Lee_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5929198",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jennifer_Lee_(filmmaker)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "frozen",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6799750": {
+      "qid": "Q6799750",
+      "name": "Mbongeni Ngema",
+      "enwiki": "Mbongeni Ngema",
+      "description": "South African playwright and musician (1955–2023)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6799750",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mbongeni_Ngema",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sarafina",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7147440": {
+      "qid": "Q7147440",
+      "name": "Patrick Page",
+      "enwiki": "Patrick Page",
+      "description": "American actor, low bass singer, and playwright",
+      "image": {
+        "commons_file": "PatrickPage-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/PatrickPage-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:PatrickPage-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7147440",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Patrick_Page",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hadestown",
+          "role": "cast",
+          "character": "Hades"
+        }
+      ]
+    }
+  }
+}

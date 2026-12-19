@@ -1,8 +1,9 @@
 import { useParams } from 'react-router-dom'
 import { dataIsLive, getFlagship, getShowData } from '../data/catalog'
 import { getWriteup } from '../data/loadWriteups'
+import { draftNote } from '../data/writeup'
+import { creatorsByline } from '../data/byline'
 import CatalogShowPage from './CatalogShowPage'
-import ShowImage from '../components/show/ShowImage'
 import Creators from '../components/show/Creators'
 import History from '../components/show/History'
 import OriginalCast from '../components/show/OriginalCast'
@@ -11,14 +12,9 @@ import Awards from '../components/show/Awards'
 import ShowLinks from '../components/show/ShowLinks'
 import PlayingNext from '../components/show/PlayingNext'
 import { useShowEvents } from '../data/useShowEvents'
-import ShowHero from '../components/show/ShowHero'
+import ShowHero, { HeroNote, TicketsJump } from '../components/show/ShowHero'
 import WikipediaSummary from '../components/show/WikipediaSummary'
 import WikipediaAttribution from '../components/show/WikipediaAttribution'
-
-/** A write-up is a draft until the owner has opened the sources and signed it off. */
-function isDraft(w: { sources_opened: boolean; status: string }): boolean {
-  return !w.sources_opened || w.status !== 'owner-checked'
-}
 
 export default function ShowPage() {
   const { slug = '' } = useParams()
@@ -31,27 +27,25 @@ function FlagshipShowPage({ slug, flagship }: { slug: string; flagship: NonNulla
   const events = useShowEvents(slug)
 
   const writeup = getWriteup(slug)
+  const note = writeup && draftNote(writeup)
   const data = getShowData(slug)
   // Fixture-built data (meta.live false) has a fake image and placeholder summary: never show it.
   const live = dataIsLive && data !== undefined
   const officialUrl = writeup?.tickets?.official_url ?? (live ? data.links.official_site : undefined)
 
   return (
-    <main className="mx-auto max-w-4xl px-4 py-6 sm:py-10 space-y-6">
+    <>
       <ShowHero
         title={flagship.title}
         eyebrow="Featured musical"
-        image={live && data.image ? <ShowImage image={data.image} title={flagship.title} /> : undefined}
+        byline={writeup ? creatorsByline(writeup.creators) : undefined}
+        chips={writeup?.awards.slice(0, 4).map(a => `${a.name} (${a.year})`)}
+        image={live && data.image ? data.image : undefined}
       >
-        {writeup && isDraft(writeup) && (
-          <p
-            role="note"
-            className="mt-4 rounded-lg border border-amber-400 bg-amber-400/10 px-3 py-2 text-sm text-amber-200"
-          >
-            Draft: these facts haven&apos;t been checked against their sources yet.
-          </p>
-        )}
+        <TicketsJump />
+        {note && <HeroNote>{note}</HeroNote>}
       </ShowHero>
+    <main className="mx-auto max-w-4xl px-4 py-6 sm:py-10 space-y-6">
 
       <div className="grid gap-6 md:grid-cols-2 md:items-start">
         {writeup && <Creators creators={writeup.creators} known={live ? [...data.composers, ...data.lyricists, ...data.librettists] : []} />}
@@ -65,7 +59,7 @@ function FlagshipShowPage({ slug, flagship }: { slug: string; flagship: NonNulla
       {writeup && (
         <>
           <History paragraphs={writeup.history} />
-          <OriginalCast cast={writeup.original_cast} />
+          <OriginalCast slug={slug} cast={writeup.original_cast} />
           <Productions productions={writeup.productions} />
         </>
       )}
@@ -77,5 +71,6 @@ function FlagshipShowPage({ slug, flagship }: { slug: string; flagship: NonNulla
 
       <WikipediaAttribution enwiki={flagship.enwiki} />
     </main>
+    </>
   )
 }

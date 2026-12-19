@@ -1,0 +1,471 @@
+{
+  "live": true,
+  "people": {
+    "Q111952573": {
+      "qid": "Q111952573",
+      "name": "Larry Owens",
+      "enwiki": "Larry Owens (actor)",
+      "description": "American comedian, actor, writer, and singer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q111952573",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Larry_Owens_(actor)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-strange-loop",
+          "role": "cast",
+          "character": "Usher"
+        }
+      ]
+    },
+    "Q122181904": {
+      "qid": "Q122181904",
+      "name": "Edmond Samuels",
+      "enwiki": "Edmond Samuels",
+      "description": "Australian pharmacist, composer and author",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q122181904",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edmond_Samuels",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-highwayman",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2295154": {
+      "qid": "Q2295154",
+      "name": "Bob Crewe",
+      "enwiki": "Bob Crewe",
+      "description": "American songwriter, dancer, singer, manager, and record producer (1931–2014)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2295154",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bob_Crewe",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jersey-boys",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q269094": {
+      "qid": "Q269094",
+      "name": "Richard Rodgers",
+      "enwiki": "Richard Rodgers",
+      "description": "American composer of songs and Broadway musicals (1902–1979)",
+      "image": {
+        "commons_file": "Rodgers.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Rodgers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Rodgers_and_Hammerstein_and_Berlin_and_Tamiris_NYWTS.jpg: Al Aumuller, World Telegram staff photographer derivative work: — The Man in Question (gesprec) · (forðung)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rodgers.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q269094",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Rodgers",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-connecticut-yankee",
+          "role": "composer"
+        },
+        {
+          "slug": "allegro",
+          "role": "composer"
+        },
+        {
+          "slug": "america-s-sweetheart",
+          "role": "composer"
+        },
+        {
+          "slug": "babes-in-arms",
+          "role": "composer"
+        },
+        {
+          "slug": "babes-in-arms",
+          "role": "librettist"
+        },
+        {
+          "slug": "by-jupiter",
+          "role": "composer"
+        },
+        {
+          "slug": "carousel",
+          "role": "composer"
+        },
+        {
+          "slug": "cinderella-rodgers-and-hammerstein-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "dearest-enemy",
+          "role": "composer"
+        },
+        {
+          "slug": "do-i-hear-a-waltz",
+          "role": "composer"
+        },
+        {
+          "slug": "ever-green",
+          "role": "composer"
+        },
+        {
+          "slug": "flower-drum-song",
+          "role": "composer"
+        },
+        {
+          "slug": "higher-and-higher",
+          "role": "composer"
+        },
+        {
+          "slug": "i-d-rather-be-right",
+          "role": "composer"
+        },
+        {
+          "slug": "i-married-an-angel",
+          "role": "composer"
+        },
+        {
+          "slug": "i-remember-mama",
+          "role": "composer"
+        },
+        {
+          "slug": "jumbo",
+          "role": "composer"
+        },
+        {
+          "slug": "me-and-juliet",
+          "role": "composer"
+        },
+        {
+          "slug": "no-strings",
+          "role": "composer"
+        },
+        {
+          "slug": "no-strings",
+          "role": "lyricist"
+        },
+        {
+          "slug": "oklahoma",
+          "role": "composer"
+        },
+        {
+          "slug": "on-your-toes",
+          "role": "composer"
+        },
+        {
+          "slug": "on-your-toes",
+          "role": "librettist"
+        },
+        {
+          "slug": "pal-joey",
+          "role": "composer"
+        },
+        {
+          "slug": "peggy-ann",
+          "role": "composer"
+        },
+        {
+          "slug": "pipe-dream",
+          "role": "composer"
+        },
+        {
+          "slug": "poor-little-ritz-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "present-arms",
+          "role": "composer"
+        },
+        {
+          "slug": "rex",
+          "role": "composer"
+        },
+        {
+          "slug": "rodgers-hammerstein-s-cinderella",
+          "role": "composer"
+        },
+        {
+          "slug": "simple-simon",
+          "role": "composer"
+        },
+        {
+          "slug": "south-pacific",
+          "role": "composer"
+        },
+        {
+          "slug": "state-fair",
+          "role": "composer"
+        },
+        {
+          "slug": "the-boys-from-syracuse",
+          "role": "composer"
+        },
+        {
+          "slug": "the-garrick-gaieties",
+          "role": "composer"
+        },
+        {
+          "slug": "the-girl-friend",
+          "role": "composer"
+        },
+        {
+          "slug": "the-king-and-i",
+          "role": "composer"
+        },
+        {
+          "slug": "the-sound-of-music",
+          "role": "composer"
+        },
+        {
+          "slug": "too-many-girls",
+          "role": "composer"
+        },
+        {
+          "slug": "two-by-two",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q27553608": {
+      "qid": "Q27553608",
+      "name": "Eva Noblezada",
+      "enwiki": "Eva Noblezada",
+      "description": "American actress and singer",
+      "image": {
+        "commons_file": "Eva Noblezada Tribeca 2026 11.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Eva_Noblezada_Tribeca_2026_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Casey \"Poppins\" Nedelka",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eva_Noblezada_Tribeca_2026_11.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q27553608",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eva_Noblezada",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hadestown",
+          "role": "cast",
+          "character": "Eurydice"
+        }
+      ]
+    },
+    "Q3324660": {
+      "qid": "Q3324660",
+      "name": "Coque Malla",
+      "enwiki": "Coque Malla",
+      "description": "Spanish singer and actor",
+      "image": {
+        "commons_file": "Premios Goya 2019 - Coque Malla.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Premios_Goya_2019_-_Coque_Malla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Pedro J Pacheco",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2019_-_Coque_Malla.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3324660",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Coque_Malla",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "el-otro-lado-de-la-cama",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q346285": {
+      "qid": "Q346285",
+      "name": "David Arnold",
+      "enwiki": "David Arnold",
+      "description": "British film composer",
+      "image": {
+        "commons_file": "David Arnold Composer.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/David_Arnold_Composer.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Davidarnold2",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Arnold_Composer.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q346285",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Arnold",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "made-in-dagenham",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5234905": {
+      "qid": "Q5234905",
+      "name": "David Heneker",
+      "enwiki": "David Heneker",
+      "description": "British composer and lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5234905",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Heneker",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "charlie-girl",
+          "role": "composer"
+        },
+        {
+          "slug": "charlie-girl",
+          "role": "lyricist"
+        },
+        {
+          "slug": "expresso-bongo",
+          "role": "composer"
+        },
+        {
+          "slug": "half-a-sixpence",
+          "role": "composer"
+        },
+        {
+          "slug": "half-a-sixpence",
+          "role": "lyricist"
+        },
+        {
+          "slug": "half-a-sixpence-2016-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "half-a-sixpence-2016-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-biograph-girl",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5734313": {
+      "qid": "Q5734313",
+      "name": "Herbert Haines",
+      "enwiki": "Herbert Haines",
+      "description": "British composer (1880–1923)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5734313",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Herbert_Haines",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-beauty-of-bath",
+          "role": "composer"
+        },
+        {
+          "slug": "the-catch-of-the-season",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6791232": {
+      "qid": "Q6791232",
+      "name": "Matthew Sklar",
+      "enwiki": "Matthew Sklar",
+      "description": "Broadway composer",
+      "image": {
+        "commons_file": "M Sklar 2024.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/M_Sklar_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "Keytar8",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:M_Sklar_2024.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6791232",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Matthew_Sklar",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "elf",
+          "role": "composer"
+        },
+        {
+          "slug": "the-prom",
+          "role": "composer"
+        },
+        {
+          "slug": "the-wedding-singer",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7273663": {
+      "qid": "Q7273663",
+      "name": "Robert Hubberthorne Burnside",
+      "enwiki": "R. H. Burnside",
+      "description": "American theatre director (1870–1952)",
+      "image": {
+        "commons_file": "R-H-Burnside.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/R-H-Burnside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Scan by New York Public Library",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:R-H-Burnside.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7273663",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/R._H._Burnside",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "good-times",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q8071800": {
+      "qid": "Q8071800",
+      "name": "Zigmars Liepiņš",
+      "enwiki": "Zigmars Liepiņš",
+      "description": "Latvian musical composer",
+      "image": {
+        "commons_file": "Zigmars Liepiņš.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Zigmars_Liepi%C5%86%C5%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Saeima",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zigmars_Liepi%C5%86%C5%A1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8071800",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Zigmars_Liepi%C5%86%C5%A1",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lacplesis",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q943914": {
+      "qid": "Q943914",
+      "name": "Howard Goodall",
+      "enwiki": "Howard Goodall",
+      "description": "English composer and presenter for television and radio",
+      "image": {
+        "commons_file": "Howardgoodall-johnlucas-2009.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Howardgoodall-johnlucas-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "John Lucas",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Howardgoodall-johnlucas-2009.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q943914",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Howard_Goodall",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bend-it-like-beckham-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "love-story",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

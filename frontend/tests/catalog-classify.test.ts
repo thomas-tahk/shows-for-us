@@ -45,8 +45,8 @@ describe('classifyShow: text first, class as fallback', () => {
     expect(classifyShow(late, false)).toBe('class-keep')
   })
 
-  it('is case-insensitive; folk/pop opera count as musical; accented opéra is a drop word', () => {
-    expect(classifyShow('X is a Folk Opera.', true)).toBe('text-keep')
+  it('is case-insensitive; pop opera counts as musical; accented opéra is a drop word', () => {
+    expect(classifyShow('X is a Pop Opera.', true)).toBe('text-keep')
     expect(classifyShow('X is a pop opera.', true)).toBe('text-keep')
     expect(classifyShow('X is an Opéra comique.', false)).toBe('text-drop')
     expect(classifyShow('X is a Ballet.', false)).toBe('text-drop')
@@ -82,7 +82,7 @@ describe('polish (#18)', () => {
   it.each(['ballets', 'operettas', 'opéras', 'oratorios', 'cantatas', 'masques', 'zarzuelas', 'operas'])('plural %s is a form word', (w) => {
     expect(classifyShow(`X is among the ${w} of Y.`, false)).toBe('text-drop')
   })
-  it.each(['rock opera', 'rock-opera', 'folk operas', 'pop-opera', 'Rock Operas'])('%s counts as musical', (w) => {
+  it.each(['rock opera', 'rock-opera', 'pop-opera', 'Rock Operas'])('%s counts as musical', (w) => {
     expect(classifyShow(`X is a ${w} by Y.`, true)).toBe('text-keep')
   })
   it('one shared form-word regex serves the summary sanity metric', () => {
@@ -97,6 +97,51 @@ const bind = (qid: string, title: string, excluded?: string) => ({
   item: { type: 'uri', value: `http://www.wikidata.org/entity/${qid}` },
   enwiki: { type: 'literal', value: title },
   ...(excluded ? { excludedByClass: { type: 'literal', value: excluded } } : {}),
+})
+
+describe('tuning (#65): general text rules', () => {
+  it.each([
+    ['Foo is a musical composition for choir.', true],
+    ['Foo is a musical setting of a play.', true],
+    ['Foo is a musical entertainment in one act.', true],
+  ])('"musical" naming a non-stage piece is no signal: %s', (text, excluded) => {
+    expect(classifyShow(text, excluded, 'Bar')).toBe(excluded ? 'class-drop' : 'class-keep')
+  })
+  it.each(['Foo is a musical comedy film directed by Bar.', 'Foo is a musical revue with lyrics by Bar.'])('musical film or revue drops: %s', (text) => {
+    expect(classifyShow(text, false, 'Bar')).toBe('text-drop')
+  })
+  it('a real musical still keeps when later text mentions a film', () => {
+    expect(classifyShow('Foo is a musical with music by Bar. A film adaptation followed.', false, 'Baz')).toBe('text-keep')
+  })
+  it.each(['Foo is a revue first staged in 1950.', 'Foo is a 1958 comedy film.', 'Foo is a dance by Bar.', 'Foo was an episode of a television series.'])(
+    'first sentence naming a non-stage form drops, even with class flag unset: %s',
+    (text) => expect(classifyShow(text, false, 'Bar')).toBe('text-drop'),
+  )
+  it('folk opera is an opera; rock opera is still a musical', () => {
+    expect(classifyShow('Foo is a folk opera in one act.', false, 'Bar')).toBe('text-drop')
+    expect(classifyShow('Foo is a rock opera.', true, 'Bar')).toBe('text-keep')
+  })
+})
+
+describe('tuning round 2 (#65)', () => {
+  it('"musical numbers" is no musical signal; a revue is dropped', () => {
+    expect(classifyShow('Foo was a 1922 revue featuring popular musical numbers and comedy acts.', false, 'Bar')).toBe('text-drop')
+  })
+  it('a self-described musical revue/film drops even if a later sentence says "the musical"', () => {
+    expect(classifyShow('Foo is a musical revue in two acts. The musical contained songs by Bar.', false, 'Baz')).toBe('text-drop')
+    expect(classifyShow('Foo is a stage musical based on the 1980 musical film of the same name.', false, 'Baz')).toBe('text-keep')
+  })
+  it.each([
+    'Jo Bloggs (born 1949) is an Australian composer for stage musicals.',
+    'Jo Bloggs (born 1945) is a modern Russian composer. He wrote musicals.',
+    'Jo Bloggs is an English musician and songwriter.',
+  ])('a person intro drops, even if it mentions musicals: %s', (text) => {
+    expect(classifyShow(text, false, 'Foo')).toBe('text-drop')
+  })
+  it('"is a musical by composer X" is not a person intro', () => {
+    expect(classifyShow('Foo is a Hungarian musical by composer Bar.', true, 'Baz')).toBe('text-keep')
+    expect(classifyShow('Foo is a one-act musical by composer Bar and librettist Baz.', false, 'Q')).toBe('text-keep')
+  })
 })
 
 describe('listing keeps everything and reports excludedByClass', () => {

@@ -1,0 +1,382 @@
+{
+  "live": true,
+  "people": {
+    "Q1687860": {
+      "qid": "Q1687860",
+      "name": "Jerry Ross",
+      "enwiki": "Jerry Ross (composer)",
+      "description": "American lyricist and composer (1926-1955)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1687860",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jerry_Ross_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "damn-yankees",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q169341": {
+      "qid": "Q169341",
+      "name": "Walter Donaldson",
+      "enwiki": "Walter Donaldson (songwriter)",
+      "description": "American songwriter (1893-1947)",
+      "image": {
+        "commons_file": "Walter Donaldson, the Tatler 1919.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Walter_Donaldson%2C_the_Tatler_1919.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "AnonymousUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Walter_Donaldson,_the_Tatler_1919.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q169341",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Walter_Donaldson_(songwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "whoopee",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3423039": {
+      "qid": "Q3423039",
+      "name": "Reeve Carney",
+      "enwiki": "Reeve Carney",
+      "description": "American singer-songwriter and actor",
+      "image": {
+        "commons_file": "Reeve Carney.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Reeve_Carney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Nick Step",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Reeve_Carney.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3423039",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Reeve_Carney",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hadestown",
+          "role": "cast",
+          "character": "Orpheus"
+        }
+      ]
+    },
+    "Q369404": {
+      "qid": "Q369404",
+      "name": "Jo Swerling",
+      "enwiki": "Jo Swerling",
+      "description": "American screenwriter and lyricist (1897–1964)",
+      "image": {
+        "commons_file": "Jo-swerling.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Jo-swerling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Steven Swerling",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jo-swerling.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q369404",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jo_Swerling",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "guys-and-dolls",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4797816": {
+      "qid": "Q4797816",
+      "name": "Arthur Anderson",
+      "enwiki": "Arthur Anderson (dramatist)",
+      "description": "English dramatist and lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4797816",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Anderson_(dramatist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-girl-behind-the-counter",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q505141": {
+      "qid": "Q505141",
+      "name": "Joshua Logan",
+      "enwiki": "Joshua Logan",
+      "description": "American stage and film director and writer (1908-1988)",
+      "image": {
+        "commons_file": "Stewart Logan Dana Triangle Club 1930.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Stewart_Logan_Dana_Triangle_Club_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Princeton University Archives",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stewart_Logan_Dana_Triangle_Club_1930.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q505141",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joshua_Logan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "south-pacific",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5497108": {
+      "qid": "Q5497108",
+      "name": "Frederic Norton",
+      "enwiki": "Frederic Norton",
+      "description": "British composer",
+      "image": {
+        "commons_file": "George Frederic Norton (1869–1946).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/George_Frederic_Norton_%281869%E2%80%931946%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Frederic_Norton_(1869%E2%80%931946).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5497108",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frederic_Norton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "chu-chin-chow",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6106960": {
+      "qid": "Q6106960",
+      "name": "J. Robert Spencer",
+      "enwiki": "J. Robert Spencer",
+      "description": "American actor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6106960",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/J._Robert_Spencer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jersey-boys",
+          "role": "cast",
+          "character": "Nick Massi"
+        },
+        {
+          "slug": "next-to-normal",
+          "role": "cast",
+          "character": "Dan Goodman"
+        }
+      ]
+    },
+    "Q6175265": {
+      "qid": "Q6175265",
+      "name": "Jeff Whitty",
+      "enwiki": "Jeff Whitty",
+      "description": "American playwright (born 1971)",
+      "image": {
+        "commons_file": "JeffWhittyLead.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/JeffWhittyLead.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "Glonk",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JeffWhittyLead.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6175265",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jeff_Whitty",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "avenue-q",
+          "role": "librettist"
+        },
+        {
+          "slug": "bring-it-on-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "head-over-heels",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6193034": {
+      "qid": "Q6193034",
+      "name": "Jill Santoriello",
+      "enwiki": "Jill Santoriello",
+      "description": "musician, composer, lyricist, and author",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6193034",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jill_Santoriello",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-tale-of-two-cities",
+          "role": "composer"
+        },
+        {
+          "slug": "a-tale-of-two-cities",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6762292": {
+      "qid": "Q6762292",
+      "name": "Marianne de Pury",
+      "enwiki": "Marianne de Pury",
+      "description": "Swiss theatre director and composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6762292",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marianne_de_Pury",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "viet-rock",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7292086": {
+      "qid": "Q7292086",
+      "name": "Randy Blair",
+      "enwiki": "Randy Blair",
+      "description": "American actor and writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7292086",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Randy_Blair",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gigantic",
+          "role": "librettist"
+        },
+        {
+          "slug": "gigantic",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q746951": {
+      "qid": "Q746951",
+      "name": "Vincent Youmans",
+      "enwiki": "Vincent Youmans",
+      "description": "American composer (1898-1946)",
+      "image": {
+        "commons_file": "Vincent Youmans, 1929.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Vincent_Youmans%2C_1929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "The Philadelphia Inquirer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_Youmans,_1929.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q746951",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Vincent_Youmans",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lollipop",
+          "role": "composer"
+        },
+        {
+          "slug": "no-no-nanette",
+          "role": "composer"
+        },
+        {
+          "slug": "oh-please",
+          "role": "composer"
+        },
+        {
+          "slug": "rainbow",
+          "role": "composer"
+        },
+        {
+          "slug": "take-a-chance",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7819467": {
+      "qid": "Q7819467",
+      "name": "Tommy Greenwald",
+      "enwiki": "Tommy Greenwald",
+      "description": "American writer",
+      "image": {
+        "commons_file": "Tommy Greenwald, 5204238.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Tommy_Greenwald%2C_5204238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Frypie",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tommy_Greenwald,_5204238.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7819467",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tommy_Greenwald",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "john-jen",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q80596": {
+      "qid": "Q80596",
+      "name": "Arthur Miller",
+      "enwiki": "Arthur Miller",
+      "description": "American playwright and essayist (1915–2005)",
+      "image": {
+        "commons_file": "Arthur Miller by Wolfgang Fischer-01.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Arthur_Miller_by_Wolfgang_Fischer-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Wolfgang Fischer",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_Miller_by_Wolfgang_Fischer-01.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q80596",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Miller",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "up-from-paradise",
+          "role": "librettist"
+        },
+        {
+          "slug": "up-from-paradise",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q919632": {
+      "qid": "Q919632",
+      "name": "Eubie Blake",
+      "enwiki": "Eubie Blake",
+      "description": "American jazz pianist (1887–1983)",
+      "image": {
+        "commons_file": "EubieBlake.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/EubieBlake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:EubieBlake.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q919632",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eubie_Blake",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shuffle-along",
+          "role": "composer"
+        },
+        {
+          "slug": "shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed",
+          "role": "composer"
+        },
+        {
+          "slug": "the-chocolate-dandies",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

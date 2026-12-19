@@ -1,0 +1,202 @@
+{
+  "live": true,
+  "people": {
+    "Q212762": {
+      "qid": "Q212762",
+      "name": "Burt Bacharach",
+      "enwiki": "Burt Bacharach",
+      "description": "American pianist, composer, producer (1928–2023)",
+      "image": {
+        "commons_file": "Burt Bacharach 1972.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Burt_Bacharach_1972.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "ABC Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Burt_Bacharach_1972.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q212762",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Burt_Bacharach",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "baby-it-s-you",
+          "role": "composer"
+        },
+        {
+          "slug": "promises-promises",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2354471": {
+      "qid": "Q2354471",
+      "name": "Sheldon Harnick",
+      "enwiki": "Sheldon Harnick",
+      "description": "American lyricist and songwriter (1924–2023)",
+      "image": {
+        "commons_file": "Sheldon Harnick.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Sheldon_Harnick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Rarmin",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sheldon_Harnick.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2354471",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sheldon_Harnick",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-wonderful-life",
+          "role": "librettist"
+        },
+        {
+          "slug": "a-wonderful-life",
+          "role": "lyricist"
+        },
+        {
+          "slug": "fiddler-on-the-roof",
+          "role": "lyricist"
+        },
+        {
+          "slug": "fiorello",
+          "role": "lyricist"
+        },
+        {
+          "slug": "rex",
+          "role": "lyricist"
+        },
+        {
+          "slug": "she-loves-me",
+          "role": "lyricist"
+        },
+        {
+          "slug": "tenderloin",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-apple-tree",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-body-beautiful",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-rothschilds",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q317128": {
+      "qid": "Q317128",
+      "name": "Jelly Roll Morton",
+      "enwiki": "Jelly Roll Morton",
+      "description": "American ragtime and jazz pianist, bandleader and composer (1890–1941)",
+      "image": {
+        "commons_file": "Jelly Roll Morton (c. 1927).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Jelly_Roll_Morton_%28c._1927%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Bloom photograph studio, Chicago",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jelly_Roll_Morton_(c._1927).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q317128",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jelly_Roll_Morton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jelly-s-last-jam",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q4353605": {
+      "qid": "Q4353605",
+      "name": "James F. Hanley",
+      "enwiki": "James F. Hanley",
+      "description": "American songwriter and author (1892–1942)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4353605",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/James_F._Hanley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "big-boy",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q446404": {
+      "qid": "Q446404",
+      "name": "N. Richard Nash",
+      "enwiki": "N. Richard Nash",
+      "description": "American writer (1913–2000)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q446404",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/N._Richard_Nash",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "110-in-the-shade",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-happy-time",
+          "role": "librettist"
+        },
+        {
+          "slug": "wildcat",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q544016": {
+      "qid": "Q544016",
+      "name": "Norman Panama",
+      "enwiki": "Norman Panama",
+      "description": "American film director and screenwriter (1914-2003)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q544016",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Norman_Panama",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "li-l-abner",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6242466": {
+      "qid": "Q6242466",
+      "name": "John Kane",
+      "enwiki": "John Kane (writer)",
+      "description": "British actor and writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6242466",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Kane_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-wizard-of-oz-1987-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6810838": {
+      "qid": "Q6810838",
+      "name": "Mel Shapiro",
+      "enwiki": "Mel Shapiro",
+      "description": "American theatre director (1935–2024)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6810838",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mel_Shapiro",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "two-gentlemen-of-verona",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

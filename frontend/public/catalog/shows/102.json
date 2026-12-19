@@ -1,48 +1,6 @@
 {
   "live": true,
   "shows": {
-    "a-christmas-carol-musical": {
-      "slug": "a-christmas-carol-musical",
-      "title": "A Christmas Carol",
-      "qid": "Q2282956",
-      "enwiki": "A Christmas Carol (musical)",
-      "composers": [
-        {
-          "name": "Alan Menken",
-          "qid": "Q317272",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12135"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Lynn Ahrens",
-          "qid": "Q293323",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/7450"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Mike Ockrent",
-          "qid": "Q6848256",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/15804"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(musical)",
-        "wikidata": "https://www.wikidata.org/wiki/Q2282956"
-      },
-      "summary": {
-        "text": "A Christmas Carol is a musical with music by Alan Menken, lyrics by Lynn Ahrens, and book by Mike Ockrent and Lynn Ahrens. The musical is based on Charles Dickens' 1843 novella of the same name. The show was presented annually at New York City's Theater at Madison Square Garden from December 1, 1994, to December 27, 2003.",
-        "source_url": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "a-day-in-hollywood-a-night-in-the-ukraine": {
       "slug": "a-day-in-hollywood-a-night-in-the-ukraine",
       "title": "A Day in Hollywood / A Night in the Ukraine",
@@ -166,7 +124,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q55639292"
       },
       "summary": {
-        "text": "Beetlejuice The Musical. The Musical. The Musical., or simply Beetlejuice, is a musical with music and lyrics by Eddie Perfect and book by Scott Brown and Anthony King. It is based on the 1988 film of the same name. The story concerns a deceased couple who try to haunt the new inhabitants of their former home and call for help from a devious bio-exorcist ghost named after the star Betelgeuse (which is pronounced, and often spelled, \"Beetlejuice\"), who is summoned by saying his name three times. One of the new inhabitants is a young girl, Lydia, who is dealing with her mother's death and her neglectful father.\nThe musical had a tryout at the National Theatre, Washington, D.C., in October 2018, prior to opening on Broadway at the Winter Garden Theatre on April 25, 2019. It is produced by Warner Bros. Theatre Ventures (a unit of franchise owner Warner Bros.). Due to the COVID-19 pandemic, the show played its final performance at the Winter Garden on March 10, 2020. It reopened at the Marquis Theatre on Broadway on April 8, 2022, and closed on January 8, 2023. The show reopened again at the Palace Theatre on October 8, 2025 in a limited engagement that ran until January 3, 2026. A US national tour of the production ran from 2022 to 2025.",
+        "text": "Beetlejuice The Musical. The Musical. The Musical., or simply Beetlejuice, is a musical with music and lyrics by Eddie Perfect and book by Scott Brown and Anthony King. It is based on the 1988 film of the same name. The story concerns a deceased couple who try to haunt the new inhabitants of their former home and call for help from a devious bio-exorcist ghost named after the star Betelgeuse (which is pronounced, and often spelled, \"Beetlejuice\"), who is summoned by saying his name three times. One of the new inhabitants is a young girl, Lydia, who is dealing with her mother's death and her neglectful father.\nThe musical had a tryout at the National Theatre, Washington, D.C., in October 2018, prior to opening on Broadway at the Winter Garden Theatre on April 25, 2019. It is produced by Warner Bros. Theatre Ventures (a unit of franchise owner Warner Bros.). Due to the COVID-19 pandemic, the show played its final performance at the Winter Garden on March 10, 2020. It reopened at the Marquis Theatre on Broadway on April 8, 2022, and closed on January 8, 2023. The show reopened again at the Palace Theatre on October 8, 2025, in a limited engagement that ran until January 3, 2026. A US national tour of the production ran from 2022 to 2025.",
         "source_url": "https://en.wikipedia.org/wiki/Beetlejuice_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -706,7 +664,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q133445584"
       },
       "summary": {
-        "text": "The Greatest Showman is a 2026 stage musical with music and lyrics by Benj Pasek and Justin Paul and a book by Tim Federle. It is an adaptation of 20th Century Studios's 2017 film of the same name, which is a heavily fictionalized depiction of the life of P. T. Barnum (later of Barnum & Bailey Circus), a showman and entertainer, up to the point when he created his first circus. It premiered in the Bristol Hippodrome on March 15, 2026.",
+        "text": "The Greatest Showman is a 2026 stage musical with music and lyrics by Benj Pasek and Justin Paul and a book by Tim Federle. It is an adaptation of 20th Century Studios's 2017 film of the same name starring Hugh Jackman, Zac Efron, Rebecca Ferguson, Michelle Williams and Zendaya, which is a heavily fictionalized depiction of the life of P. T. Barnum (later of Barnum & Bailey Circus), a showman and entertainer, up to the point when he created his first circus. It premiered in the Bristol Hippodrome on March 15, 2026.",
         "source_url": "https://en.wikipedia.org/wiki/The_Greatest_Showman_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -739,42 +697,6 @@
       "summary": {
         "text": "The Hot Mikado was a musical theatre adaptation of Gilbert and Sullivan's 1885 comic opera The Mikado with an African-American cast. It was first produced by Mike Todd on Broadway in 1939. It starred Bill \"Bojangles\" Robinson in the title role, with musical arrangements by Charles L. Cooke and direction by Hassard Short.",
         "source_url": "https://en.wikipedia.org/wiki/The_Hot_Mikado_(1939_production)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "the-whirl-of-the-world": {
-      "slug": "the-whirl-of-the-world",
-      "title": "The Whirl of the World",
-      "qid": "Q120208282",
-      "enwiki": "The Whirl of the World",
-      "composers": [
-        {
-          "name": "Sigmund Romberg",
-          "qid": "Q742945",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/8686"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Harold R. Atteridge",
-          "qid": "Q5662077",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/24428"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": "Winter Garden Theatre"
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Whirl_of_the_World",
-        "wikidata": "https://www.wikidata.org/wiki/Q120208282"
-      },
-      "summary": {
-        "text": "The Whirl of the World is a musical revue in two acts with music by Sigmund Romberg and both book and lyrics by Harold Atteridge. The work also contained some additional songs by Harry Gifford and Fred Godfrey. The musical premiered on Broadway at the Winter Garden Theatre on January 10, 1914. It closed on May 30, 1914, after 161 performances. Produced by brothers Lee and Jacob J. Shubert, the production was staged by William J. Wilson and used costumes designed by Melville Ellis.\nThe loose plot of the revue centers around the young American Jack Phillips who has audaciously gained admittance into the exclusive Amber Club under an assumed identity. Jack makes a wager with the Marquis Tullyrand that he can get thirty girls in thirty days to write her name and pledge devotion to him in his little red book. The marquis attempts to get Jack to lose through various tricks; including revealing the nature of the wager to Fifi. On hearing the news, Fifi vows never to sign her name in Jack's book, and her hold out means he is one girl short of winning the bet. Eventually, Jack wins her over and she signs; winning his wager with the marquis.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Whirl_of_the_World",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

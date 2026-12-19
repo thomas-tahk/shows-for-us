@@ -1,0 +1,324 @@
+{
+  "live": true,
+  "people": {
+    "Q1283031": {
+      "qid": "Q1283031",
+      "name": "Jimmy McHugh",
+      "enwiki": "Jimmy McHugh",
+      "description": "American composer, songwriter (1894–1969)",
+      "image": {
+        "commons_file": "JimmyMcHugh.PNG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/JimmyMcHugh.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Vaudeville News",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:JimmyMcHugh.PNG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1283031",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jimmy_McHugh",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "as-the-girls-go",
+          "role": "composer"
+        },
+        {
+          "slug": "keep-off-the-grass",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q15485234": {
+      "qid": "Q15485234",
+      "name": "Lisa Lambert",
+      "enwiki": "Lisa Lambert",
+      "description": "Canadian actress",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15485234",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lisa_Lambert",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-drowsy-chaperone",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q16239140": {
+      "qid": "Q16239140",
+      "name": "Alecky Blythe",
+      "enwiki": "Alecky Blythe",
+      "description": "British screenwriter",
+      "image": {
+        "commons_file": "Alecky Blythe 2015.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Alecky_Blythe_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Kit Nicho",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alecky_Blythe_2015.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16239140",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alecky_Blythe",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "london-road",
+          "role": "librettist"
+        },
+        {
+          "slug": "london-road",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q184805": {
+      "qid": "Q184805",
+      "name": "Tom Waits",
+      "enwiki": "Tom Waits",
+      "description": "American singer-songwriter and actor (born 1949)",
+      "image": {
+        "commons_file": "Tom Waits (1974–75 Asylum publicity photo - headshot).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Tom_Waits_%281974%E2%80%9375_Asylum_publicity_photo_-_headshot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Published by Asylum Records. Photographer uncredited and unknown.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Waits_(1974%E2%80%9375_Asylum_publicity_photo_-_headshot).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q184805",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_Waits",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-black-rider",
+          "role": "composer"
+        },
+        {
+          "slug": "woyzeck",
+          "role": "composer"
+        },
+        {
+          "slug": "woyzeck",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2424994": {
+      "qid": "Q2424994",
+      "name": "Roger Allam",
+      "enwiki": "Roger Allam",
+      "description": "British actor",
+      "image": {
+        "commons_file": "Roger Allam La Cage 120909 DSCF1622.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Roger_Allam_La_Cage_120909_DSCF1622.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 3.0",
+        "author": "Sonnenuntergang",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Allam_La_Cage_120909_DSCF1622.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2424994",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roger_Allam",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "les-miserables",
+          "role": "cast",
+          "character": "Javert"
+        }
+      ]
+    },
+    "Q3014471": {
+      "qid": "Q3014471",
+      "name": "Daniel Moyne",
+      "enwiki": null,
+      "description": "French songwriter and record producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3014471",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "belles-belles-belles",
+          "role": "librettist"
+        },
+        {
+          "slug": "belles-belles-belles",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3665712": {
+      "qid": "Q3665712",
+      "name": "Chad Hodge",
+      "enwiki": "Chad Hodge",
+      "description": "American television writer and producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3665712",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chad_Hodge",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "holiday-inn",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3973178": {
+      "qid": "Q3973178",
+      "name": "Stephen Flaherty",
+      "enwiki": "Stephen Flaherty",
+      "description": "American composer",
+      "image": {
+        "commons_file": "StephenFlaherty-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/StephenFlaherty-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:StephenFlaherty-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3973178",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stephen_Flaherty",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-man-of-no-importance",
+          "role": "composer"
+        },
+        {
+          "slug": "anastasia",
+          "role": "composer"
+        },
+        {
+          "slug": "dessa-rose",
+          "role": "composer"
+        },
+        {
+          "slug": "little-dancer",
+          "role": "composer"
+        },
+        {
+          "slug": "lucky-stiff",
+          "role": "composer"
+        },
+        {
+          "slug": "marie-dancing-still",
+          "role": "composer"
+        },
+        {
+          "slug": "my-favorite-year",
+          "role": "composer"
+        },
+        {
+          "slug": "once-on-this-island",
+          "role": "composer"
+        },
+        {
+          "slug": "ragtime",
+          "role": "composer"
+        },
+        {
+          "slug": "rocky-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "seussical",
+          "role": "composer"
+        },
+        {
+          "slug": "the-glorious-ones",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q447951": {
+      "qid": "Q447951",
+      "name": "Alun Owen",
+      "enwiki": "Alun Owen",
+      "description": "British screenwriter (1925-1994)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q447951",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alun_Owen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "maggie-may",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5347995": {
+      "qid": "Q5347995",
+      "name": "Egil Monn-Iversen",
+      "enwiki": "Egil Monn-Iversen",
+      "description": "Norwegian composer, conductor and producer (1928–2017)",
+      "image": {
+        "commons_file": "The Monn Keys (cropped) - Egil Monn-Iversen.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/The_Monn_Keys_%28cropped%29_-_Egil_Monn-Iversen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Sverre Alex Børretzen (1921 - 1993)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Monn_Keys_(cropped)_-_Egil_Monn-Iversen.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5347995",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Egil_Monn-Iversen",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "b-r-b-rson-jr",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5518269": {
+      "qid": "Q5518269",
+      "name": "Gale Edwards",
+      "enwiki": "Gale Edwards",
+      "description": "Australian theatre director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5518269",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gale_Edwards",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "eureka",
+          "role": "lyricist"
+        },
+        {
+          "slug": "whistle-down-the-wind-1996-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q598185": {
+      "qid": "Q598185",
+      "name": "Carl W. Stalling",
+      "enwiki": "Carl W. Stalling",
+      "description": "American composer, voice actor, and arranger (1891–1972)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q598185",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Carl_W._Stalling",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bugs-bunny-on-broadway",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q963015": {
+      "qid": "Q963015",
+      "name": "Keith Waterhouse",
+      "enwiki": "Keith Waterhouse",
+      "description": "British writer (1929–2009)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q963015",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Keith_Waterhouse",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-card",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

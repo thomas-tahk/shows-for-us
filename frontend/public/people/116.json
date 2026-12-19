@@ -1,0 +1,138 @@
+{
+  "live": true,
+  "people": {
+    "Q1399392": {
+      "qid": "Q1399392",
+      "name": "Richard Adler",
+      "enwiki": "Richard Adler",
+      "description": "American lyricist, writer, composer and producer of several Broadway shows (1921-2012)",
+      "image": {
+        "commons_file": "John F. Kennedy visits with composer Richard Adler and Anna M. Rosenberg JFKWHP-ST-A47-6-62.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/John_F._Kennedy_visits_with_composer_Richard_Adler_and_Anna_M._Rosenberg_JFKWHP-ST-A47-6-62.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Cecil W. Stoughton",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy_visits_with_composer_Richard_Adler_and_Anna_M._Rosenberg_JFKWHP-ST-A47-6-62.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1399392",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Adler",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "damn-yankees",
+          "role": "composer"
+        },
+        {
+          "slug": "kwamina",
+          "role": "composer"
+        },
+        {
+          "slug": "kwamina",
+          "role": "lyricist"
+        },
+        {
+          "slug": "music-is",
+          "role": "composer"
+        },
+        {
+          "slug": "the-pajama-game",
+          "role": "composer"
+        },
+        {
+          "slug": "the-pajama-game",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q19588975": {
+      "qid": "Q19588975",
+      "name": "Laura Dreyfuss",
+      "enwiki": "Laura Dreyfuss",
+      "description": "American actress",
+      "image": {
+        "commons_file": "Laura Dreyfuss by Patrick Lovell, September 2019 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Laura_Dreyfuss_by_Patrick_Lovell%2C_September_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Patrick L.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Laura_Dreyfuss_by_Patrick_Lovell,_September_2019_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q19588975",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Laura_Dreyfuss",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dear-evan-hansen",
+          "role": "cast",
+          "character": "Zoe Murphy"
+        }
+      ]
+    },
+    "Q364124": {
+      "qid": "Q364124",
+      "name": "Leo Robin",
+      "enwiki": "Leo Robin",
+      "description": "American composer, lyricist and songwriter (1900-1984)",
+      "image": {
+        "commons_file": "Leo Robin in 1934.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Leo_Robin_in_1934.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Leo Robin.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Leo_Robin_in_1934.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q364124",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leo_Robin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gentlemen-prefer-blondes",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-girl-in-pink-tights",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q54575488": {
+      "qid": "Q54575488",
+      "name": "Pippa Cleary",
+      "enwiki": "Pippa Cleary",
+      "description": "screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q54575488",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pippa_Cleary",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bank-of-dave-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q8068709": {
+      "qid": "Q8068709",
+      "name": "Zelda Sears",
+      "enwiki": "Zelda Sears",
+      "description": "actress, novelist, screenwriter and businesswoman (1873-1935)",
+      "image": {
+        "commons_file": "Zelda Sears, vaudeville entertainer (SAYRE 9084).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Zelda_Sears%2C_vaudeville_entertainer_%28SAYRE_9084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Studio of Luther S. White",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zelda_Sears,_vaudeville_entertainer_(SAYRE_9084).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8068709",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Zelda_Sears",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lollipop",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

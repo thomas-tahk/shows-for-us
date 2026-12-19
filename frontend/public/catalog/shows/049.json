@@ -1,49 +1,6 @@
 {
   "live": true,
   "shows": {
-    "a-night-in-spain": {
-      "slug": "a-night-in-spain",
-      "title": "A Night in Spain",
-      "qid": "Q4658606",
-      "enwiki": "A Night in Spain",
-      "composers": [
-        {
-          "name": "Jean Schwartz",
-          "qid": "Q6171492",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12374"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Alfred Bryan",
-          "qid": "Q1273339",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12786"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Harold R. Atteridge",
-          "qid": "Q5662077",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/24428"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/1216",
-        "wikipedia": "https://en.wikipedia.org/wiki/A_Night_in_Spain",
-        "wikidata": "https://www.wikidata.org/wiki/Q4658606"
-      },
-      "summary": {
-        "text": "A Night in Spain is a musical revue with a book by Harold R. Atteridge, music by Jean Schwartz and lyrics by Al Bryan.  Additional music and lyrics were contributed by Phil Baker, Sid Silvers and Ted Healy.  The revue was presented on Broadway in 1927 for a total of 174 performances.",
-        "source_url": "https://en.wikipedia.org/wiki/A_Night_in_Spain",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "a-year-with-frog-and-toad": {
       "slug": "a-year-with-frog-and-toad",
       "title": "A Year with Frog and Toad",
@@ -214,42 +171,6 @@
         "modified": false
       }
     },
-    "forbidden-broadway-cleans-up-its-act": {
-      "slug": "forbidden-broadway-cleans-up-its-act",
-      "title": "Forbidden Broadway Cleans Up Its Act",
-      "qid": "Q5467309",
-      "enwiki": "Forbidden Broadway Cleans Up Its Act",
-      "composers": [],
-      "lyricists": [
-        {
-          "name": "Gerard Alessandrini",
-          "qid": "Q5549903",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/406896"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Gerard Alessandrini",
-          "qid": "Q5549903",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/406896"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": "Ellen's Stardust Diner"
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Forbidden_Broadway_Cleans_Up_Its_Act",
-        "wikidata": "https://www.wikidata.org/wiki/Q5467309"
-      },
-      "summary": {
-        "text": "Forbidden Broadway Cleans Up Its Act is the fifth incarnation of Gerard Alessandrini's Forbidden Broadway, his popular off-Broadway musical revue spoofing \"the best of Broadway\". The parody lyrics were written by Gerard Alessandrini. This version was co-directed by Alessandrini and his long-time collaborator Phillip George. George had up till then only been credited with \"Musical Staging\" and as \"Assistant Director\". George also contributed many of the more successful ideas and dialogue sketches to the more recent Forbidden Broadway editions. The show played in the basement of Ellen's Stardust Diner (also known as the Stardust Theatre), and the album is the fifth volume in the series. It was recorded 17 and 18 December 1998 for release in March 1999.\nThe leading premise of the show and album is that, like Times Square, Forbidden Broadway should drop its raunchy demeanor and \"clean up\" its parodies. Naturally, the cast fails spectacularly, meanwhile spoofing new shows like Chicago, The Lion King, Ragtime, Titanic, Jekyll and Hyde, and Footloose.  They also take stabs at personalities like Rudolph Giuliani, Ann Miller, Julie Taymor, Bebe Neuwirth, and Leonardo DiCaprio.",
-        "source_url": "https://en.wikipedia.org/wiki/Forbidden_Broadway_Cleans_Up_Its_Act",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "gatsby-an-american-myth": {
       "slug": "gatsby-an-american-myth",
       "title": "Gatsby: An American Myth",
@@ -309,7 +230,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q5557054"
       },
       "summary": {
-        "text": "Ghost Brothers of Darkland County is a musical by John Mellencamp, Stephen King, and T Bone Burnett. It debuted at the Alliance Theatre in Atlanta, Georgia, in 2012. A touring production began in late 2013 through the South and Midwest. A soundtrack was released featuring country, folk, and rock musicians.\nThe story is a Southern Gothic tale of two brothers who hate each other and are forced by their father to spend time in a haunted cabin, where they are visited by the ghosts of dead brothers who also hated each other.\nHow did the project come together? On a call with his agent at Creative Artists Agency, the agent asked Mellencamp if he was interested in a producer optioning his music rights to develop a stage musical. John and the agent agreed it was a hard pass. Mellencamp asked his agent, \"Did I ever tell you the story about the haunted cabin I bought for my kids to have a place to go in the summer?\" His agent, CAA Talent Agent and Theatre Division Co-Head, Michael Cardonick, responded, \"No, but I want to hear.\" \nJohn told him about the story he'd been enamored with since the 1990s. Mellencamp became fascinated by the haunting backstory of a cabin he purchased in Indiana. At first, John didn't believe what people familiar with the cabin and its history told him. Sensing it would make a phenomenal foundation for a story, Mellencamp told Cardonick, \"That's the story I want to turn into a musical. The problem is, I need someone who gets that genre and tone, someone who writes like Stephen King, you know, gets horror and the supernatural? It has to be someone with familiarity with this. Who's a writer that's like a Stephen King?\" \nOver the phone, John couldn't see his agent's expression. When Mellencamp paused, Michael asked, \"Why get someone like Stephen King, and not just ask Stephen King? See if it sparks his interest?\" Mellencamp's response: \"I don't know how the hell to get to Stephen King.\" Then his agent told John, \"John, you're in luck. I actually represent Stephen King as well.\" John couldn't believe it. His agent said he'd call King and tell him just enough so John could connect with him, hoping they'd meet in a room together, because he recognized that they would work well together. King told Cardonick he could give John his number. The rest is history.",
+        "text": "Ghost Brothers of Darkland County is a musical by John Mellencamp, Stephen King, and T Bone Burnett. It debuted at the Alliance Theatre in Atlanta, Georgia, in 2012. A touring production began in late 2013 through the South and Midwest. A soundtrack was released featuring country, folk, and rock musicians.\nThe story is a Southern Gothic tale of two brothers who hate each other and are forced by their father to spend time in a haunted cabin, where they are visited by the ghosts of dead brothers who also hated each other.\nHow did the project come together?  John Mellencamp was speaking with his talent agent at Creative Artists Agency, Michael Cardonick. The agent hesitantly asked Mellencamp if he was interested in a producer optioning his music rights to develop a stage musical. John and the agent agreed it was a pass. Mellencamp asked his agent, \"Did I ever tell you the story about the haunted cabin I bought for my kids to have a place to go over the summer?\"\nMellencamp proceeded to tell Cardonick about the story he'd been enamored with since the 1990s. John became fascinated by the haunting backstory of a cabin he purchased in Indiana. At first, John didn't believe what people familiar with the cabin and its history told him. But after experiencing supernatural occurrences in the house, Mellencamp began reading old magazine articles, and saw that what people said was actually true. Cardonick, Co-Head of CAA's Theatre Department, told his client, “I think the story is great and would be the foundation for a play or musical.”Mellencamp told Cardonick, \"That's the story I want to turn into a musical. The problem is, I need someone who gets that genre and tone, someone who writes like Stephen King, you know, gets horror and the supernatural? It has to be someone with familiarity with this. Who's a writer that's like a Stephen King?\"\n\nHis agent asked, \"John, why get someone “like” Stephen King, and not ask Stephen King? See if it sparks his interest?\" Mellencamp's response, \"I don't know how the hell to get to Stephen King.\" To Mellencamp's surprise, Cardonick stated, “John, I represent Stephen King as well. I'll call him and call you back.” Cardonick recognized that they would work well together and called his client, Stephen King. He briefly told King about the conversation he had with Mellencamp, which included the haunted cabin story and John's interest in Stephen King collaborating with him. King told Cardonick, “Have John give me a call.” The mutual agent called Mellencamp, told him to call King, and relayed King's phone number. Mellencamp called King, and asked if he could meet with Stephen to pitch him the idea. King invited him to come to his home. The two met, along with King's wife. King thought it was a great idea, and asked his wife what she thought, because he didn't know if the two of them would work well together. His wife's response, “the two of you ought to work together. You’re just alike.” That was all Stephen needed to hear. He told John, he was in, and the two shook hands.",
         "source_url": "https://en.wikipedia.org/wiki/Ghost_Brothers_of_Darkland_County",
         "license": "CC BY-SA 4.0",
         "modified": false
@@ -720,6 +641,66 @@
       "summary": {
         "text": "The Marvelous Land of Oz is a 1981 musical play by Thomas W. Olson (book), Gary Briggle (lyrics), and Richard Dworsky (music), based on the 1904 novel by L. Frank Baum.  Briggle originated the role of the Scarecrow in the original production, directed by John Cark Donahue at The Children's Theatre Company and School of Minneapolis.\nThe production was filmed (videotaped) for television under the direction of John Driver, the first of six such productions with Television Theatre Company and the only one to be strictly bound to the theatre.  The overture in the film depicts the cast and crew getting ready for the performance, while the other five films had openings that were shot on location or in studios.",
         "source_url": "https://en.wikipedia.org/wiki/The_Marvelous_Land_of_Oz_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "the-phantom-of-the-opera-musical": {
+      "slug": "the-phantom-of-the-opera-musical",
+      "title": "The Phantom of the Opera",
+      "qid": "Q382353",
+      "enwiki": "The Phantom of the Opera (musical)",
+      "composers": [
+        {
+          "name": "Andrew Lloyd Webber",
+          "qid": "Q180975",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12073"
+        }
+      ],
+      "lyricists": [
+        {
+          "name": "Richard Stilgoe",
+          "qid": "Q2150690",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/8326"
+        },
+        {
+          "name": "Charles Hart",
+          "qid": "Q4496084",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12947"
+        }
+      ],
+      "librettists": [
+        {
+          "name": "Richard Stilgoe",
+          "qid": "Q2150690",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/8326"
+        },
+        {
+          "name": "Charles Hart",
+          "qid": "Q4496084",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12947"
+        }
+      ],
+      "premiere": {
+        "date": "1986-10-09",
+        "venue": "His Majesty's Theatre"
+      },
+      "awards": [
+        {
+          "name": "Laurence Olivier Awards",
+          "qid": "Q28470"
+        }
+      ],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/7062",
+        "playbill": "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818",
+        "official_site": "http://www.thephantomoftheopera.com",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(musical)",
+        "wikidata": "https://www.wikidata.org/wiki/Q382353"
+      },
+      "summary": {
+        "text": "The Phantom of the Opera is a musical with music by Andrew Lloyd Webber, lyrics by Charles Hart, additional lyrics by Richard Stilgoe, and a libretto by Lloyd Webber and Stilgoe. Based on the 1910 novel by Gaston Leroux, it tells the tragic story of beautiful soprano Christine Daaé, who becomes the obsession of a mysterious and disfigured musical genius living in the subterranean labyrinth beneath the Paris Opera House.\nThe musical opened in London's West End in 1986 and on Broadway in New York in 1988, in a production directed by Harold Prince and starring English classical soprano Sarah Brightman (Lloyd Webber's then-wife) as Christine Daaé, screen and stage star Michael Crawford as the Phantom, and international stage performer Steve Barton as Raoul. It won the 1986 Olivier Award and the 1988 Tony Award for Best Musical, with Crawford winning the Olivier and Tony for Best Actor in a Musical. A film adaptation, directed by Joel Schumacher, was released in 2004.\nThe Phantom of the Opera is the longest running show in Broadway history, and celebrated its 10,000th performance on 11 February 2012, becoming the first Broadway production in history to do so. It is the second longest-running West End musical, after Les Misérables, and the third longest-running West End show overall, after The Mousetrap. With total estimated worldwide gross receipts of over $6 billion and total Broadway gross of over $1 billion, The Phantom of the Opera was the most financially successful entertainment event until The Lion King surpassed it in 2014. By 2019, it had been seen by over 140 million people in 183 cities across 41 countries.\nThe original West End production at His Majesty's Theatre, London, ended its run in March 2020 due to the shutdown of theatres resulting from the COVID-19 pandemic. A scaled-down, revised staging opened in the same theatre in July 2021, with a \"smaller orchestra and redesigned set\". The original Broadway production played its final performance on 16 April 2023.",
+        "source_url": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

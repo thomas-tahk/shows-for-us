@@ -1,0 +1,206 @@
+{
+  "live": true,
+  "people": {
+    "Q1108470": {
+      "qid": "Q1108470",
+      "name": "Colin Graham",
+      "enwiki": "Colin Graham",
+      "description": "British stage director (1931–2007)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1108470",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Colin_Graham",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-golden-vanity",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3810247": {
+      "qid": "Q3810247",
+      "name": "Joseph McCarthy",
+      "enwiki": "Joseph McCarthy (lyricist)",
+      "description": "American lyricist (1885–1943)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3810247",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_McCarthy_(lyricist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "irene",
+          "role": "lyricist"
+        },
+        {
+          "slug": "kid-boots",
+          "role": "lyricist"
+        },
+        {
+          "slug": "rio-rita",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q436712": {
+      "qid": "Q436712",
+      "name": "Ben Elton",
+      "enwiki": "Ben Elton",
+      "description": "British comedian, author, playwright, actor and director",
+      "image": {
+        "commons_file": "Ben Elton cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ben_Elton_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Ingo Hoehn",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ben_Elton_cropped.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q436712",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ben_Elton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-beautiful-game",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-beautiful-game",
+          "role": "lyricist"
+        },
+        {
+          "slug": "tonight-s-the-night",
+          "role": "librettist"
+        },
+        {
+          "slug": "we-will-rock-you",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q462036": {
+      "qid": "Q462036",
+      "name": "David Atkins",
+      "enwiki": "David Atkins",
+      "description": "Australian director, producer and choreographer",
+      "image": {
+        "commons_file": "David Atkins.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/David_Atkins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Doha Stadium Plus Qatar from Doha, Qatar",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Atkins.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q462036",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Atkins",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-man-from-snowy-river-arena-spectacular",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5092791": {
+      "qid": "Q5092791",
+      "name": "Cheryl West",
+      "enwiki": "Cheryl West",
+      "description": "American playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5092791",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cheryl_West",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "play-on",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5246253": {
+      "qid": "Q5246253",
+      "name": "Dean Johnson",
+      "enwiki": "Dean Johnson (politician)",
+      "description": "American politician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5246253",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dean_Johnson_(politician)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bullets-and-daffodils",
+          "role": "composer"
+        },
+        {
+          "slug": "bullets-and-daffodils",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q692": {
+      "qid": "Q692",
+      "name": "William Shakespeare",
+      "enwiki": "William Shakespeare",
+      "description": "English playwright and poet (1564–1616)",
+      "image": {
+        "commons_file": "Shakespeare.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Shakespeare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Attributed to John Taylor",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shakespeare.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q692",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Shakespeare",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "catch-my-soul",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7349190": {
+      "qid": "Q7349190",
+      "name": "Robert Reale",
+      "enwiki": "Robert Reale",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7349190",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Reale",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-year-with-frog-and-toad",
+          "role": "composer"
+        },
+        {
+          "slug": "johnny-baseball",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q920983": {
+      "qid": "Q920983",
+      "name": "Glen Ballard",
+      "enwiki": "Glen Ballard",
+      "description": "American songwriter, lyricist, and record producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q920983",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Glen_Ballard",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "back-to-the-future-the-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "ghost",
+          "role": "composer"
+        },
+        {
+          "slug": "jagged-little-pill",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

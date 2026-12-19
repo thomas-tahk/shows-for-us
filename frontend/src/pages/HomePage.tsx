@@ -2,9 +2,14 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { searchIndex } from '../data/catalog'
 import { search, type SearchableEntry } from '../data/search'
+import PlayingNextMarquee from '../components/PlayingNextMarquee'
+import PosterWall from '../components/PosterWall'
+import { flagships } from '../data/catalog'
+import { useNextEvents } from '../data/useNextEvents'
 import { useCatalogIndex } from '../data/useCatalogIndex'
 
 const RESULT_LIMIT = 50
+const flagshipSlugs = flagships.map(f => f.slug)
 
 const flagshipEntries: SearchableEntry[] = searchIndex.map(f => ({
   slug: f.slug,
@@ -16,6 +21,7 @@ const flagshipEntries: SearchableEntry[] = searchIndex.map(f => ({
 
 export default function HomePage() {
   const [query, setQuery] = useState('')
+  const nextEvents = useNextEvents(flagshipSlugs)
   const catalog = useCatalogIndex()
   // The catalogue never holds a flagship slug (assignSlugs avoids them), so no de-duplication.
   const entries = useMemo(() => [...flagshipEntries, ...catalog.entries], [catalog.entries])
@@ -23,8 +29,8 @@ export default function HomePage() {
   const isEmptyQuery = query.trim() === ''
 
   return (
-    <main className="mx-auto max-w-3xl px-4 py-6 sm:py-10">
-      <header className="rounded-2xl border border-neutral-800 bg-gradient-to-br from-neutral-900 via-neutral-900 to-amber-950/50 p-5 sm:p-8">
+    <main className="mx-auto max-w-5xl px-4 py-6 sm:py-10">
+      <header className="stage rounded-2xl border border-neutral-800 bg-gradient-to-br from-neutral-900 via-neutral-900 to-amber-950/50 p-5 sm:p-8">
         <h1 className="text-4xl font-extrabold leading-tight text-white sm:text-5xl">Find a musical</h1>
         <p className="mt-3 max-w-prose text-lg text-neutral-200">
           History, the people who made it, and who starred in it. Start typing a title or a creator.
@@ -56,8 +62,9 @@ export default function HomePage() {
         </div>
       </header>
 
-      {isEmptyQuery && <h2 className="mt-8 text-xl font-bold text-white">Featured shows</h2>}
-      <p className={`${isEmptyQuery ? 'mt-1' : 'mt-6'} text-sm text-neutral-300`} role="status" aria-live="polite">
+      {isEmptyQuery && <PlayingNextMarquee events={nextEvents} />}
+      {isEmptyQuery && <PosterWall events={nextEvents} />}
+      <p className={`${isEmptyQuery ? 'sr-only' : 'mt-6'} text-sm text-neutral-300`} role="status" aria-live="polite">
         {isEmptyQuery
           ? `${total} featured shows`
           : total > results.length
@@ -71,7 +78,7 @@ export default function HomePage() {
         </p>
       )}
 
-      {results.length === 0 ? (
+      {!isEmptyQuery && (results.length === 0 ? (
         <p className="mt-3 rounded-xl border border-neutral-800 bg-neutral-900 p-5 text-neutral-200">
           No show matches &ldquo;{query.trim()}&rdquo;. Try a shorter title or a creator&apos;s name.
         </p>
@@ -96,7 +103,7 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
-      )}
+      ))}
     </main>
   )
 }

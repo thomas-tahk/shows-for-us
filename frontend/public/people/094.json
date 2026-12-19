@@ -1,0 +1,282 @@
+{
+  "live": true,
+  "people": {
+    "Q113866300": {
+      "qid": "Q113866300",
+      "name": "Baldwin Bergersen",
+      "enwiki": null,
+      "description": "Composer, Arranger, Musical Director, Musician, Writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q113866300",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "carib-song",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q16730993": {
+      "qid": "Q16730993",
+      "name": "Michael Korie",
+      "enwiki": "Michael Korie",
+      "description": "American librettist and lyricist (born 1955)",
+      "image": {
+        "commons_file": "Korie at the Walter Kerr Theater.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Korie_at_the_Walter_Kerr_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Wendall Harrington",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Korie_at_the_Walter_Kerr_Theater.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16730993",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Korie",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "doctor-zhivago",
+          "role": "lyricist"
+        },
+        {
+          "slug": "far-from-heaven",
+          "role": "lyricist"
+        },
+        {
+          "slug": "grey-gardens",
+          "role": "lyricist"
+        },
+        {
+          "slug": "war-paint",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3299805": {
+      "qid": "Q3299805",
+      "name": "Matthew Strachan",
+      "enwiki": "Matthew Strachan",
+      "description": "English composer and singer-songwriter",
+      "image": {
+        "commons_file": "Matthew Strachan.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Matthew_Strachan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Misterrandaculous",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Matthew_Strachan.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3299805",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Matthew_Strachan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "next-door-s-baby",
+          "role": "composer"
+        },
+        {
+          "slug": "next-door-s-baby",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q345431": {
+      "qid": "Q345431",
+      "name": "John Mellencamp",
+      "enwiki": "John Mellencamp",
+      "description": "American singer-songwriter",
+      "image": {
+        "commons_file": "John Mellenkamp 2007 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/John_Mellenkamp_2007_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "DoD photo by Staff Sgt. D. Myles Cullen, U.S. Air Force.",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Mellenkamp_2007_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q345431",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Mellencamp",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ghost-brothers-of-darkland-county",
+          "role": "composer"
+        },
+        {
+          "slug": "ghost-brothers-of-darkland-county",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4759878": {
+      "qid": "Q4759878",
+      "name": "André De Shields",
+      "enwiki": "André De Shields",
+      "description": "American entertainer",
+      "image": {
+        "commons_file": "Andre De Shields in NY2009 photo by Lia Chang.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Andre_De_Shields_in_NY2009_photo_by_Lia_Chang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Lia Chang",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Andre_De_Shields_in_NY2009_photo_by_Lia_Chang.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4759878",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Andr%C3%A9_De_Shields",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hadestown",
+          "role": "cast",
+          "character": "Hermes"
+        }
+      ]
+    },
+    "Q5336403": {
+      "qid": "Q5336403",
+      "name": "Eddie Perfect",
+      "enwiki": "Eddie Perfect",
+      "description": "Australian actor",
+      "image": {
+        "commons_file": "Eddie Perfect.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Eddie_Perfect.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "John Tsiavis",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eddie_Perfect.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5336403",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eddie_Perfect",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shane-warne-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "shane-warne-the-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q66680413": {
+      "qid": "Q66680413",
+      "name": "John J. McNally",
+      "enwiki": "John J. McNally",
+      "description": "American playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q66680413",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_J._McNally",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lifting-the-lid",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6757658": {
+      "qid": "Q6757658",
+      "name": "Marco Pennette",
+      "enwiki": "Marco Pennette",
+      "description": "American television producer and screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6757658",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marco_Pennette",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "death-becomes-her",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7173754": {
+      "qid": "Q7173754",
+      "name": "Peter Duchan",
+      "enwiki": "Peter Duchan",
+      "description": "Film script writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7173754",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Duchan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "dogfight",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q750943": {
+      "qid": "Q750943",
+      "name": "Yuliy Kim",
+      "enwiki": "Yuliy Kim",
+      "description": "Russian poet, bard and composer (born 1936)",
+      "image": {
+        "commons_file": "Yuly Kim.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Yuly_Kim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "unknown",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yuly_Kim.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q750943",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Yuliy_Kim",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "notre-dame-de-paris",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7609079": {
+      "qid": "Q7609079",
+      "name": "Stephen Dolginoff",
+      "enwiki": "Stephen Dolginoff",
+      "description": "American composer",
+      "image": {
+        "commons_file": "Stephen Dolginoff.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Stephen_Dolginoff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Thrillmecd",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stephen_Dolginoff.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7609079",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stephen_Dolginoff",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "thrill-me",
+          "role": "composer"
+        },
+        {
+          "slug": "thrill-me",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q84114": {
+      "qid": "Q84114",
+      "name": "John Adams",
+      "enwiki": "John Adams (composer)",
+      "description": "American composer (born 1947)",
+      "image": {
+        "commons_file": "JA-portrait-1-LW.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/JA-portrait-1-LW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "The original uploader was Macror at English Wikipedia. (Original text: Deborah O'Grady)",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JA-portrait-1-LW.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q84114",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Adams_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-was-looking-at-the-ceiling-and-then-i-saw-the-sky",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

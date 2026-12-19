@@ -1,0 +1,512 @@
+{
+  "live": true,
+  "people": {
+    "Q1449569": {
+      "qid": "Q1449569",
+      "name": "Lee Holdridge",
+      "enwiki": "Lee Holdridge",
+      "description": "Haitian-born, American composer and orchestrator",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1449569",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lee_Holdridge",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "into-the-light",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q15498371": {
+      "qid": "Q15498371",
+      "name": "Michael Weller",
+      "enwiki": "Michael Weller",
+      "description": "American screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15498371",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Weller",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "doctor-zhivago",
+          "role": "librettist"
+        },
+        {
+          "slug": "more-than-you-deserve",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1718449": {
+      "qid": "Q1718449",
+      "name": "Peter Stone",
+      "enwiki": "Peter Stone (writer)",
+      "description": "American screenwriter (1930–2003)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1718449",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Stone_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "1776",
+          "role": "librettist"
+        },
+        {
+          "slug": "death-takes-a-holiday",
+          "role": "librettist"
+        },
+        {
+          "slug": "kean",
+          "role": "librettist"
+        },
+        {
+          "slug": "my-one-and-only",
+          "role": "librettist"
+        },
+        {
+          "slug": "skyscraper",
+          "role": "librettist"
+        },
+        {
+          "slug": "sugar",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-will-rogers-follies",
+          "role": "librettist"
+        },
+        {
+          "slug": "titanic",
+          "role": "librettist"
+        },
+        {
+          "slug": "two-by-two",
+          "role": "librettist"
+        },
+        {
+          "slug": "woman-of-the-year",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q18558481": {
+      "qid": "Q18558481",
+      "name": "Rob Bolland",
+      "enwiki": "Rob Bolland",
+      "description": "Dutch singer, record producer, songwriter",
+      "image": {
+        "commons_file": "Rob Bolland (1981).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Rob_Bolland_%281981%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0 nl",
+        "author": "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2.24.01.05, bestanddeelnummer 931-8880",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rob_Bolland_(1981).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18558481",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rob_Bolland",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "3-musketiers",
+          "role": "composer"
+        },
+        {
+          "slug": "3-musketiers",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q20973977": {
+      "qid": "Q20973977",
+      "name": "Daveed Diggs",
+      "enwiki": "Daveed Diggs",
+      "description": "American actor and rapper",
+      "image": {
+        "commons_file": "Daveed Diggs at the 2026 Sundance Film Festival for In the Blink of an Eye (02) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Daveed_Diggs_at_the_2026_Sundance_Film_Festival_for_In_the_Blink_of_an_Eye_%2802%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Sarah K Joyce",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Daveed_Diggs_at_the_2026_Sundance_Film_Festival_for_In_the_Blink_of_an_Eye_(02)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q20973977",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Daveed_Diggs",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hamilton",
+          "role": "cast",
+          "character": "Lafayette / Thomas Jefferson"
+        }
+      ]
+    },
+    "Q28806123": {
+      "qid": "Q28806123",
+      "name": "Bruce Sussman",
+      "enwiki": "Bruce Sussman",
+      "description": "American lyricist and librettist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q28806123",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bruce_Sussman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "copacabana",
+          "role": "librettist"
+        },
+        {
+          "slug": "copacabana",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q28870971": {
+      "qid": "Q28870971",
+      "name": "Amber Ruffin",
+      "enwiki": "Amber Ruffin",
+      "description": "American comedian",
+      "image": {
+        "commons_file": "AmberRuffin-byPhilipRomano.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/AmberRuffin-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AmberRuffin-byPhilipRomano.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q28870971",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Amber_Ruffin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bigfoot-the-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q4022358": {
+      "qid": "Q4022358",
+      "name": "Scott Wittman",
+      "enwiki": "Scott Wittman",
+      "description": "American director, lyricist and writer",
+      "image": {
+        "commons_file": "Scott Wittman.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Scott_Wittman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "The Drama League photo by © Rob Rich",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Scott_Wittman.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4022358",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Scott_Wittman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bombshell",
+          "role": "composer"
+        },
+        {
+          "slug": "bombshell",
+          "role": "lyricist"
+        },
+        {
+          "slug": "charlie-and-the-chocolate-factory",
+          "role": "lyricist"
+        },
+        {
+          "slug": "hairspray",
+          "role": "lyricist"
+        },
+        {
+          "slug": "smash",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5044449": {
+      "qid": "Q5044449",
+      "name": "Carol Lynn Pearson",
+      "enwiki": "Carol Lynn Pearson",
+      "description": "Mormon writer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5044449",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Carol_Lynn_Pearson",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "my-turn-on-earth",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q51337607": {
+      "qid": "Q51337607",
+      "name": "Edward W. Hardy",
+      "enwiki": "Edward W. Hardy",
+      "description": "American composer, musician and producer",
+      "image": {
+        "commons_file": "Edward W. Hardy in Concert - Joe's Pub At Public Theater 2019.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Edward_W._Hardy_in_Concert_-_Joe%27s_Pub_At_Public_Theater_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "MrM12345",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Edward_W._Hardy_in_Concert_-_Joe%27s_Pub_At_Public_Theater_2019.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q51337607",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edward_W._Hardy",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-woodsman",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5217924": {
+      "qid": "Q5217924",
+      "name": "Daniel Levine",
+      "enwiki": "Daniel Levine (composer)",
+      "description": "composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5217924",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Daniel_Levine_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "anna-karenina",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q529925": {
+      "qid": "Q529925",
+      "name": "Magnús Scheving",
+      "enwiki": "Magnús Scheving",
+      "description": "Icelandic actor and athlete",
+      "image": {
+        "commons_file": "Magnus Scheving 2 cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Magnus_Scheving_2_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Eurofruit from Global",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Magnus_Scheving_2_cropped.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q529925",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Magn%C3%BAs_Scheving",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "afram-latib-r",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5301494": {
+      "qid": "Q5301494",
+      "name": "Douglas Furber",
+      "enwiki": "Douglas Furber",
+      "description": "British musician (1885–1961)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5301494",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Douglas_Furber",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "afgar",
+          "role": "lyricist"
+        },
+        {
+          "slug": "battling-buttler",
+          "role": "lyricist"
+        },
+        {
+          "slug": "me-and-my-girl",
+          "role": "librettist"
+        },
+        {
+          "slug": "me-and-my-girl",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5488698": {
+      "qid": "Q5488698",
+      "name": "Frank Norman",
+      "enwiki": "Frank Norman",
+      "description": "British novelist and playwright",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5488698",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frank_Norman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "fings-ain-t-wot-they-used-t-be",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q563017": {
+      "qid": "Q563017",
+      "name": "George M. Cohan",
+      "enwiki": "George M. Cohan",
+      "description": "American entertainer, composer and playwright (1878–1942)",
+      "image": {
+        "commons_file": "George-m-cohan-1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/George-m-cohan-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:George-m-cohan-1.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q563017",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_M._Cohan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "billie",
+          "role": "composer"
+        },
+        {
+          "slug": "forty-five-minutes-from-broadway",
+          "role": "composer"
+        },
+        {
+          "slug": "forty-five-minutes-from-broadway",
+          "role": "librettist"
+        },
+        {
+          "slug": "forty-five-minutes-from-broadway",
+          "role": "lyricist"
+        },
+        {
+          "slug": "george-m",
+          "role": "composer"
+        },
+        {
+          "slug": "little-johnny-jones",
+          "role": "composer"
+        },
+        {
+          "slug": "little-johnny-jones",
+          "role": "librettist"
+        },
+        {
+          "slug": "little-johnny-jones",
+          "role": "lyricist"
+        },
+        {
+          "slug": "little-nellie-kelly",
+          "role": "composer"
+        },
+        {
+          "slug": "little-nellie-kelly",
+          "role": "librettist"
+        },
+        {
+          "slug": "little-nellie-kelly",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5921014": {
+      "qid": "Q5921014",
+      "name": "Howard Talbot",
+      "enwiki": "Howard Talbot",
+      "description": "American-born, English-raised conductor and composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5921014",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Howard_Talbot",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-chinese-honeymoon",
+          "role": "composer"
+        },
+        {
+          "slug": "the-arcadians",
+          "role": "composer"
+        },
+        {
+          "slug": "the-girl-behind-the-counter",
+          "role": "composer"
+        },
+        {
+          "slug": "the-mousme",
+          "role": "composer"
+        },
+        {
+          "slug": "the-white-chrysanthemum",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q653086": {
+      "qid": "Q653086",
+      "name": "Passenger",
+      "enwiki": "Passenger (singer)",
+      "description": "English singer-songwriter",
+      "image": {
+        "commons_file": "Passenger - Ilosaarirock 2016 - 04 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Passenger_-_Ilosaarirock_2016_-_04_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Tuomas Vitikainen",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Passenger_-_Ilosaarirock_2016_-_04_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q653086",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Passenger_(singer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-unlikely-pilgrimage-of-harold-fry",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7932632": {
+      "qid": "Q7932632",
+      "name": "Vinnette Justine Carroll",
+      "enwiki": "Vinnette Justine Carroll",
+      "description": "American actress and playwright (1922-2002)",
+      "image": {
+        "commons_file": "Vinnette Carroll \"All in the Family\" (1976 CBS press photo).JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Vinnette_Carroll_%22All_in_the_Family%22_%281976_CBS_press_photo%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "CBS Television",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vinnette_Carroll_%22All_in_the_Family%22_(1976_CBS_press_photo).JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7932632",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Vinnette_Justine_Carroll",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "but-never-jam-today",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7965342": {
+      "qid": "Q7965342",
+      "name": "Walter Kerr",
+      "enwiki": "Walter Kerr",
+      "description": "American writer (1913-1996)",
+      "image": {
+        "commons_file": "Helen Hayes and Walter Kerr in Ann Arbor.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Helen_Hayes_and_Walter_Kerr_in_Ann_Arbor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unidentified (Michiganensian is the University of Michigan yearbook published by University of Michigan)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Helen_Hayes_and_Walter_Kerr_in_Ann_Arbor.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7965342",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Walter_Kerr",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "goldilocks",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

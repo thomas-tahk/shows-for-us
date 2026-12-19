@@ -1,0 +1,4229 @@
+{
+  "parse": {
+    "title": "Les Misérables (musical)",
+    "pageid": 237789,
+    "redirects": [],
+    "links": [
+      {
+        "ns": 0,
+        "title": "Les Misérables",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (disambiguation)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (2012 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Long-running musical theatre productions",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Songs from Les Misérables",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables: The Staged Concert",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables: The Dream Cast in Concert",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables in Concert: The 25th Anniversary",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "1776 (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "1985 Laurence Olivier Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "33rd Annual Grammy Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "42nd Street (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Chorus Line",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Funny Thing Happened on the Way to the Forum",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Gentleman's Guide to Love and Murder",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Little Night Music",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Little Night Music (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Strange Loop",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Aaron Lazar",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Aaron Zebede",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Academy Award for Best Picture",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Academy Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Adam Gillen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Adam Jacobs",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Adam Searles",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Adaptations of Les Misérables",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Adrian Lewis Morgan",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Aida (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ain't Misbehavin' (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ain't Misbehavin' (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alain Boublil",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alexander Gemignani",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alexia Khadime",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alfie Boe",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ali Ewoldt",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alice Ripley",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alison Luff",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alistair Brammer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Allison Guinn",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Allyson Brown",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alun Armstrong",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "American Idiot: The Original Broadway Cast Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "American Psycho",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Andrea McArdle",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Andy Mientus",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ann Harada",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Annie (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Annie (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Annie Get Your Gun (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Anthony Crivello",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Anthony Warlow",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Applause (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Arcade Publishing",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Artful Dodger",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Atlanta",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Audience Award for Most Popular Show",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ava Brennan (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ava Della Pietra",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "BBC Radio 2",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Barbara and the Camp Dogs",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Barbican Centre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Barry James",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Beautiful: The Carole King Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Beautiful: The Carole King Musical (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Beedala Patlu",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Belfast",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Belgrade",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ben Davis (singer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Betsy Joslyn",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Billy Elliot the Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Birmingham",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bishop Myriel",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bonnie Langford",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Book (musical theatre)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Braden Danner",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bradley Jaden",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Brisbane",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Broadhurst Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Broadway Across America",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Broadway theater",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Broadway theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bubbling Brown Sugar (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Buena Vista Social Club (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bye Bye Birdie",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "COVID-19 pandemic",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "CTS Studios",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cabaret (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cabaret (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Caissie Levy",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cameron Blakely",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cameron Mackintosh",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Camilla Kerslake",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Capitol Theatre, Sydney",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Carley Stenson",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Carly Rose Sonenclar",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Carmen Cusack",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Carola Häggkvist",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Caroline Sheen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Carrie Hope Fletcher",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Catherine Brunell",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Catherine Hickland",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cats: Complete Original Broadway Cast Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cats (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Celia Graham",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Celia Keenan-Bolger",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Celinde Schoenmaker",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chicago (1996 Broadway revival cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chip Zien",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chris Diamantopoulos",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chris Fountain",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chris Langham",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chris McCarrell",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Christy Baron",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Chuck Wagner",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "City of Angels (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Claire Machin",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Claire Moore (singer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Claude-Michel Schönberg",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cleveland",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Clive Carter",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Colm Wilkinson",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Come from Away",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Company (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Company (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Contact (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cosette",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Crazy for You (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Curve (theatre)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dallas Theater Center",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Damn Yankees",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Daniel Coll",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Daniel Huttlestone",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Danielle Hope",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Daphne Rubin-Vega",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dave Willetts",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "David Burt (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "David Charles Abell",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "David Hersey",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "David Thaxton",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dead Outlaw",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dear Evan Hansen: Original Broadway Cast Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Debbie Gibson",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Debbie Gravitte",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Debra Byrne",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Det Norske Teatret",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Diana Kaarina",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Digne-les-Bains",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Do You Hear the People Sing?",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Don't Bother Me, I Can't Cope (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Donna Kane",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Donna Vivino",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dora Award",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dora Mavor Moore Award for Outstanding Production of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Featured Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Featured Actress in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Music",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Orchestrations",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Revival of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drama Desk Award for Outstanding Set Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dreamgirls: Original Broadway Cast Album",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Drew Sarich",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dubai",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dudu Fisher",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dôme de Paris",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Earl Carpenter (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ed Dixon",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Edinburgh",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Edinburgh Playhouse",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ella Ballentine",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Enjolras",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Eric Kunze",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Erika Henningsen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ethan Freeman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Eva Noblezada",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Evita: Premiere American Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Evita (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ezhai Padum Padu",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fabrizio Faniello",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fantine",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fantine (painting)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fiddler on the Roof",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Financial Times",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fiorello!",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Follies in Concert",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fox Theatre (Atlanta)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fox Theatre (St. Louis)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "France in the long nineteenth century",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Frances Ruffelle",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Friends of the ABC",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Funny Girl (Original Broadway Cast Recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gareth Gates",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gary Beach",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gary Mauer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gary Morris",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gaten Matarazzo",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gavin Lee (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gavroche",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gay Soper",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gerónimo Rauch",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gielgud Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gina Beck",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Glenn Carter",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Glyn Kerslake",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gnana Oli",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Godspell (1971 Off-Broadway Cast)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Graham Bickley",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Grammy Award for Best Musical Theater Album",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Grant Rosenmeyer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Grantaire",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Green Day",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Green Room Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Greenwich Peninsula",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gregg Edelman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gunilla Backman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Guri Schanke",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Guys and Dolls",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gypsy (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gypsy (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hadestown cast recordings",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hadley Fraser",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hair (Original Broadway Cast Recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hairspray (2002 album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hairspray (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hallelujah, Baby!",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hamilton (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hamilton (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Harriet Thorpe",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Harrison Chad",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hayden Tee",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hell's Kitchen (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hello, Dolly! (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Choreography in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Direction of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Female Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Female Actor in a Supporting Role in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Male Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Male Actor in a Supporting Role in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Award for Best Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Helpmann Awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Her Majesty's Theatre, Melbourne",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Herbert Kretzmer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hilton McRae",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "How to Succeed in Business Without Really Trying (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "How to Succeed in Business Without Really Trying (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hugh Panaro",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "ISBN (identifier)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "I Dreamed a Dream",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Imperial Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Imperial Theatre (Broadway)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "In the Heights (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Internet Broadway Database",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Into the Woods",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Into the Woods (2022 Broadway Cast Recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Into the Woods (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Irving Wardle",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jac Yarrow",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jacquelyn Piro Donovan",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jagged Little Pill (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "James Buckley (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "James Byng",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "James Fenton",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jamie Muscato",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jarrod Spector",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jason Forbach",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jason Tam",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Javert",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jean Maximilien Lamarque",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jean Val Jean",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jean Valjean",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jean Vallée",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jenna Russell",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jenny Galloway",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jeremy Secomb",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jerome Robbins' Broadway",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jersey Boys",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jersey Boys: Original Broadway Cast Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jess Folley",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jesse Corti",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jessica Boevers",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Joanna Ampil",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jodie Prenger",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "John Caird (director)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "John Cameron (musician)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "John Napier (designer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "John Owen-Jones",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jon Lee (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jon Robyns",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jonathan Bailey",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Josefina Gabrielle",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Joseph Mahowald",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Joshua Colley",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Judy Kuhn",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "June Rebellion",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jérôme Pradon",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kari Gjærum",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kathleen Rowe McAllen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Katie Hall (actress)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Keala Settle",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Keating!",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ken Billington",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kennedy Center",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kerrie Anne Greenland",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kerry Butler",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kerry Ellis",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kevin Kern (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Killian Donnelly",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kimberly Akimbo (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kinky Boots (Broadway cast album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kismet (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kiss Me, Kate",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kiss of the Spider Woman (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kundan (film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kyle Scatliffe",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lacey Chabert",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laura Michelle Kelly",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lauren Kennedy",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award for Best Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award for Best Actress in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurence Olivier Award for Best New Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Laurie Beechman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lawrence Gray (singer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lea Michele",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lea Salonga",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Legally Blonde (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Leila Benn Harris",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lena Horne: The Lady and Her Music (album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Leo Burmester",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Leonard Bernstein Conducts West Side Story",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Gavroches",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables: Highlights from the Motion Picture Soundtrack",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables: Shōjo Cosette",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables: The Complete Symphonic Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1909 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1917 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1925 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1934 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1935 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1943 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1948 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1952 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1958 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1967 TV series)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1978 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1980 album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1982 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1995 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (1998 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (2000 miniseries)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (2026 film)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (British TV series)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (manga)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (original London cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Les Misérables (radio series)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Linzi Hateley",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of Les Misérables characters",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of the longest-running Broadway shows",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "List of the longest-running West End shows",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lists of musicals",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Little Shop of Horrors (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lizzie Bea",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Los miserables (1973 TV series)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Los miserables (2014 TV series)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Louise Plowright",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lucie Jones",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Luke Kempner",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Madalena Alberto",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Madame Thénardier",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Madlenianum Opera and Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mame (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mamma Mia! (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Man of La Mancha",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Manchester",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Manila",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Marcus Lovett",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Marie-France Dufour",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Marina Prior",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Marius Pontmercy",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Martin Ball",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Martin Crewes",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Martin Koch (orchestrator)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Martin Smith (entertainer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mary Poppins (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Matilda the Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Matt Lucas",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Matthew Porretta",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Maureen Moore",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Maurice Barrier",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Max von Essen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Maybe Happy Ending",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Megan Lawrence",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Megan McGinnis",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Melba Moore",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Melissa O'Neil",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Memphis (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Meredith Braun",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mia Jenkins",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Michael Ball",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Michael Kostroff",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Michael Maguire (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Michael McCarthy (singer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Michael Shulman (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Michael Zeidman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Michel Sardou",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Millburn, New Jersey",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Montego Glover",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Montfermeil",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Montreuil-sur-Mer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Musical theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "My Fair Lady",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Myrra Malmberg",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Na-Young Jeon",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nancy Sullivan (English actress)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Natalie Toro (actress)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nathania Ong",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "National Theatre of Panama",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nebojša Bradić",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "New York Drama Critics' Circle",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nick Jonas",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nick Wyman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nikki M. James",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nikki Renée Daniels",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nine (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "No Strings (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Norm Lewis",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Normie Rowe",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Norwich",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Off-Broadway",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Oliver!",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Oliver Thornton",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "On My Own (Les Misérables song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "On a Clear Day You Can See Forever (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Once (cast album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Once (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "One Day More",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Oslo",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Paige O'Hara",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Palace Theatre, London",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Palace Theatre, Manchester",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Palais des Sports (Paris)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Paper Mill Playhouse",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Parade (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Passing Strange",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Passion (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Passion (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Patrice Tipoki",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Patron-Minette",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Patti LuPone",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Paul Keating (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Paule Constable",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Perry Millward",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Perth",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Peter Corry",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Peter Jöback",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Peter Karrie",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Peter Lockyer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Peter Polycarpou",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Philip Quast",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Playbill",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Point Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Princess of Wales Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Promises, Promises (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Proscenium",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Psychology Press",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rachel York",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rachelle Ann Go",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Radio City Music Hall",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ragtime (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Raisin (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Raisin (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ramin Karimloo",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Randy Graff",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rebecca Caine",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rebecca Storm",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Redhead (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Redhead (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rent (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "René-Louis Baron",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ricky Martin",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Riverdance: Music from the Show",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rob Evan",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rob Guest",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Robert Cuccioli",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Robert Hossein",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Robert Hunt (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Robert Madge (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Robert Marien",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Robert Westenberg",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Roger Allam",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ron Bohmer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rose Laurens",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rosemary Ashe",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Royal Albert Hall",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Royal Alexandra Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Royal Philharmonic Orchestra",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Royal Shakespeare Company",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ruthie Henshall",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Saara Chaudry",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sabrina Aloueche",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Salvatore Adamo",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Samantha Barks",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Samantha Hill (actress)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sarah Uriarte Berry",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Schmigadoon! (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Serrana Su-Ling Bliss",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shan Ako",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shanice",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "She Loves Me (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shonagh Daly",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Show Boat",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shuffle Along, or, the Making of the Musical Sensation of 1921 and All That Followed",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shuler Hensley",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sierra Boggess",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Signature Theatre (Arlington VA)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Silvie Paladino",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Simon Bowman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Simon Burke",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Simon Gleeson",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Siobhán McCarthy",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Siân Reeves",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Smith Center for the Performing Arts",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Smokey Joe's Cafe (revue)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Social distancing",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Société Plon et autres v. Pierre Hugo et autres",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Some Like It Hot (cast album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Some Like It Hot (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sondheim Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sophie-Louise Dann",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "South Pacific (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Spamalot",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "SpongeBob SquarePants (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Spring Awakening (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "St. Louis, Missouri",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Starlight Theatre (Kansas City)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Stephen Tate",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Stig Rossen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Suddenly (Les Misérables song)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sunday in the Park with George",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sunday in the Park with George (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sung-through",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Susan Jane Tanner",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sweeney Todd: The Demon Barber of Fleet Street",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sweeney Todd: The Demon Barber of Fleet Street (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sydney",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tadija Miletić",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tam Mutu",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tamara Jenkins",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Terrence Mann",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The 25th Annual Putnam County Spelling Bee",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Band's Visit (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Book of Mormon: Original Broadway Cast Recording",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Book of Mormon (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Boy from Oz",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Broadway Theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Color Purple (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Drowsy Chaperone",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Fantasticks",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Health Protection (Coronavirus, Restrictions) (All Tiers) (England) Regulations 2020",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The King and I",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Life (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Lion King (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Mousetrap",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Music Man",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Music Man (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Mystery of Edwin Drood (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The O2",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The O2 Arena (London)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Observer",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Pajama Game",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Phantom of the Opera (1986 musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Pirates of Penzance",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Producers (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Prom (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Scotsman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Secret Garden (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Sound of Music",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Sound of Music (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Sunday Telegraph",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Times",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Unofficial Bridgerton Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Who's Tommy (original Broadway cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Will Rogers Follies",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Wiz",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Wiz (original cast recording)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Theatre Royal, Glasgow",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Theatre Royal, Plymouth",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Theatre Royal, Sydney",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Thoroughly Modern Millie (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Thénardier",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Thénardiers",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Théâtre Mogador",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Théâtre du Châtelet",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ticket of leave",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tom Alan Robbins",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tom Hooper",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tom Lowe (performer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tommy Körberg",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Book of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Costume Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Direction of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Featured Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Featured Actress in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Leading Actor in a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Lighting Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Original Score",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Revival of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Scenic Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Sound Design",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony Award for Best Sound Design of a Musical",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tracie Bennett",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Trevor Ashley",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Trevor Nunn",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tréma (record label)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Two Gentlemen of Verona (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "United States Military Academy",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Vicky Entwistle",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Victor Hugo",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Victoria Clark",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Waif",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wales Millennium Centre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wallace Smith (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "We Will Rock You (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wembley",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "West End theatre",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "West Point, New York",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "West Side Story",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wicked (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wicked (musical album)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Will Swenson (actor)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wolf Trap National Park for the Performing Arts",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wonderful Town",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Zachary Borovay",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Zemun",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Émile Bayard",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Éponine",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Éponine Thénardier",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Øivind Blunck",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Øystein Wiik",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "ASIN (identifier)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "A Christmas Carol (2017 play)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Academy of Motion Picture Arts and Sciences",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Adam Guettel",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Adolph Green",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alan Jay Lerner",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alan Menken",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Alfred Uhry",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "AllMusic",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Anaïs Mitchell",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Andrew Lloyd Webber",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Associated Press",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Avenue Q",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Ben Brantley",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Benj Pasek",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Betty Comden",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Big River (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bob Martin (comedian)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Brian Yorkey",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "British Board of Film Classification",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "BroadwayWorld",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Call Me Madam",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Candide (operetta)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Charles Strouse",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Charlie Smalls",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Christopher Hampton",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cinco Paul and Ken Daurio",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cole Porter",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cy Coleman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cyndi Lauper",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "David Bryan",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "David Lindsay-Abaire",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "David Yazbek",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "David Zippel",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dear Evan Hansen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dennis Kelly",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Diablo Cody",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Don Black (lyricist)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Don McKellar",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Dreamgirls",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Duncan Sheik",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Edward Kleban",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Elton John",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Enda Walsh",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Falsettos",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Follies",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fosse (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fred Ebb",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Frederick Loewe",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fun Home (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "George Furth",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gigi (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Greg Kotis",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Greg Morrison",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hadestown",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hal Leonard Corporation",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Harvey Fierstein",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hue Park",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hugh Wheeler",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "In the Heights",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Irving Berlin",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Itamar Moses",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jack Feldman (songwriter)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "James Joyce's The Dead",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "James Kirkwood Jr.",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "James Lapine",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "James Lee Barrett",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jason Robert Brown",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jeanine Tesori",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jeff Marx",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jeff Whitty",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jerry Bock",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jerry Herman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Joe Darion",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Joe DiPietro",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "John Guare",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "John Kander",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jonathan Larson",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Joseph Stein",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Joshua Logan",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jule Styne",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Justin Paul",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kinky Boots (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Kurt Weill",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "La Cage aux Folles (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "La Révolution Française",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Larry Gelbart",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lee Hall (playwright)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lin-Manuel Miranda",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lionel Bart",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lisa Kron",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lisa Lambert",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lucy Moss",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Lynn Ahrens",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Marc Shaiman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Marguerite (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mark Hollmann",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mark O'Donnell",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Marsha Norman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Martin Charnin",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Martin Guerre (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Marvin Hamlisch",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Matt Stone",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Maury Yeston",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mel Brooks",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mel Shapiro",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Michael R. Jackson",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Michael Stewart (playwright)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Miss Saigon",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mitch Leigh",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Moulin Rouge! (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Music Theatre International",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Newsies (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Next to Normal",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nicholas Dante",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "No Strings",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "On the Twentieth Century",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Oscar Hammerstein II",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "PBS",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Pete Townshend",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Peter Stone (writer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Peter Udell",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Philip Rose (theatrical producer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Richard Nelson (playwright)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Richard Rodgers",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Robert Horn (writer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Robert L. Freedman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Robert Lopez",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Roger Miller",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rupert Holmes",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Scott Wittman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shaina Taub",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sheldon Harnick",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Shenandoah (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Six (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Stephen Flaherty",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Stephen Sondheim",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Steven Levenson",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Steven Sater",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Stew (musician)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Street Scene (opera)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Suffs",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sunset Boulevard (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "T. S. Eliot",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Terrence McNally",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Bridges of Madison County (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Buffalo News",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Daily Telegraph",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Light in the Piazza (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The New York Times",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Outsiders (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Pirate Queen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Washington Post",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "The Who's Tommy",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Thomas Meehan (writer)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tim Rice",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Titanic (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Toby Marlow",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tom Eyen",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tom Kitt (musician)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tony awards",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tootsie (musical)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Trey Parker",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Urinetown",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Variety (magazine)",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wayback Machine",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Will Aronson",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "William Finn",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "William Hauptman",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Woman of the Year (musical)",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Les Misérables",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:DramaDesk Musical",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Grammy Award for Best Musical Theater Album",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:HelpmannAward Musical",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:OlivierAward AudienceMostPopular",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:TonyAward Musical",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:TonyAward MusicalBook",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:TonyAward MusicalScore",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Boublil and Schönberg",
+        "exists": true
+      },
+      {
+        "ns": 100,
+        "title": "Portal:Music",
+        "exists": true
+      },
+      {
+        "ns": 100,
+        "title": "Portal:Theatre",
+        "exists": true
+      },
+      {
+        "ns": 4,
+        "title": "Wikipedia:Citation needed",
+        "exists": true
+      },
+      {
+        "ns": 4,
+        "title": "Wikipedia:Verifiability",
+        "exists": true
+      },
+      {
+        "ns": 4,
+        "title": "Wikipedia:Reliable sources",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:DramaDesk Musical",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:Grammy Award for Best Musical Theater Album",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:HelpmannAward Musical",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:Les Misérables",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:OlivierAward AudienceMostPopular",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:TonyAward Musical",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:Boublil and Schönberg",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:TonyAward MusicalBook",
+        "exists": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:TonyAward MusicalScore",
+        "exists": true
+      },
+      {
+        "ns": 12,
+        "title": "Help:IPA/English",
+        "exists": true
+      },
+      {
+        "ns": 12,
+        "title": "Help:IPA/French",
+        "exists": true
+      },
+      {
+        "ns": 12,
+        "title": "Help:Maintenance template removal",
+        "exists": true
+      },
+      {
+        "ns": 12,
+        "title": "Help:Referencing for beginners",
+        "exists": true
+      },
+      {
+        "ns": 12,
+        "title": "Help:Authority control",
+        "exists": true
+      }
+    ]
+  }
+}

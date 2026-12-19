@@ -178,37 +178,6 @@
         "modified": false
       }
     },
-    "lend-an-ear": {
-      "slug": "lend-an-ear",
-      "title": "Lend an Ear",
-      "qid": "Q16981171",
-      "enwiki": "Lend an Ear",
-      "composers": [
-        {
-          "name": "Charles Gaynor",
-          "qid": "Q20707413",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4749"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/5332",
-        "wikipedia": "https://en.wikipedia.org/wiki/Lend_an_Ear",
-        "wikidata": "https://www.wikidata.org/wiki/Q16981171"
-      },
-      "summary": {
-        "text": "Lend an Ear is a musical revue with a book, music, and lyrics by Charles Gaynor and additional sketches by Joseph Stein and Will Glickman.",
-        "source_url": "https://en.wikipedia.org/wiki/Lend_an_Ear",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "look-ma-i-m-dancin": {
       "slug": "look-ma-i-m-dancin",
       "title": "Look, Ma, I'm Dancin'!",
@@ -294,35 +263,6 @@
         "modified": false
       }
     },
-    "oedipus-der-tyrann": {
-      "slug": "oedipus-der-tyrann",
-      "title": "Oedipus der Tyrann",
-      "qid": "Q5818526",
-      "enwiki": "Oedipus der Tyrann",
-      "composers": [
-        {
-          "name": "Carl Orff",
-          "qid": "Q44086"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Oedipus_der_Tyrann",
-        "wikidata": "https://www.wikidata.org/wiki/Q5818526"
-      },
-      "summary": {
-        "text": "Oedipus der Tyrann (Oedipus the Tyrant ) is Carl Orff's musical setting of the drama Oedipus Tyrannos (Ancient Greek: Οἰδίπους Τύραννος) in a prologue and five acts by Sophocles in the German translation by Friedrich Hölderlin (1804). As a direct musical setting of the complete dramatic text in Hölderlin's translation, Orff's score is a prime example of a Literaturoper (\"literary opera\"). It premiered on 11 December 1959 at the Stuttgart Opera House, conducted by Ferdinand Leitner and directed by Günther Rennert, with set and costume design by Caspar Neher.",
-        "source_url": "https://en.wikipedia.org/wiki/Oedipus_der_Tyrann",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "poor-little-ritz-girl": {
       "slug": "poor-little-ritz-girl",
       "title": "Poor Little Ritz Girl",
@@ -392,6 +332,53 @@
       "summary": {
         "text": "Salut les copains, full title Salut les copains: Le Spectacle Musicale is a 2012 French musical comedy written by Pascal Forneri and directed and choreographed by Stéphane Jarny based on the yé-yé generation of music of the period exemplified by the French renowned radio program Salut les copains and the ensuing music magazine of the same title.",
         "source_url": "https://en.wikipedia.org/wiki/Salut_les_copains_(musical)",
+        "license": "CC BY-SA 4.0",
+        "modified": false
+      }
+    },
+    "shady-lady": {
+      "slug": "shady-lady",
+      "title": "Shady Lady",
+      "qid": "Q142213506",
+      "enwiki": "Shady Lady (musical)",
+      "composers": [
+        {
+          "name": "Jesse Greer",
+          "qid": "Q16006764",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11791"
+        },
+        {
+          "name": "Sam H. Stept",
+          "qid": "Q7407557",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/12443"
+        }
+      ],
+      "lyricists": [
+        {
+          "name": "Bud Green",
+          "qid": "Q4983853",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11784"
+        },
+        {
+          "name": "Stanley Adams",
+          "qid": "Q978307",
+          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/11285"
+        }
+      ],
+      "librettists": [],
+      "premiere": {
+        "date": "1933",
+        "venue": null
+      },
+      "awards": [],
+      "links": {
+        "ibdb": "https://www.ibdb.com/broadway-show/7907",
+        "wikipedia": "https://en.wikipedia.org/wiki/Shady_Lady_(musical)",
+        "wikidata": "https://www.wikidata.org/wiki/Q142213506"
+      },
+      "summary": {
+        "text": "Shady Lady is a musical in two acts with a book by Estelle Morando, music by Sam H. Stept and Jesse Greer and lyrics by Bud Green and Stanley Adams. It premiered on Broadway at the Shubert Theatre on July 5, 1933. It ran for a total of 30 performances; closing on July 29, 1933. The cast included Charles Purcell as Richard Brandt, Helen Kane as Millie Mack, Lester Allen as Al Darcy, Max Hoffman, Jr. as Geoffrey Benson, Louise Kirtland as Peggy Stetson, and Audrey Christie as Francine among others. Critic Burns Mantle stated, \"The humor of Shady Lady is of the curbs and the honky-tonks. Common and cheap and course.\" The song \"Everything But My Man\" with music and lyrics by Serge Walter was interpolated into the show.",
+        "source_url": "https://en.wikipedia.org/wiki/Shady_Lady_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

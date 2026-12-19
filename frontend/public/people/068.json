@@ -1,0 +1,221 @@
+{
+  "live": true,
+  "people": {
+    "Q1361175": {
+      "qid": "Q1361175",
+      "name": "Joseph Stein",
+      "enwiki": "Joseph Stein",
+      "description": "American playwright (1912–2010)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1361175",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_Stein",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "all-about-us",
+          "role": "librettist"
+        },
+        {
+          "slug": "carmelina",
+          "role": "librettist"
+        },
+        {
+          "slug": "fiddler-on-the-roof",
+          "role": "librettist"
+        },
+        {
+          "slug": "juno",
+          "role": "librettist"
+        },
+        {
+          "slug": "king-of-hearts",
+          "role": "librettist"
+        },
+        {
+          "slug": "mr-wonderful",
+          "role": "librettist"
+        },
+        {
+          "slug": "plain-and-fancy",
+          "role": "librettist"
+        },
+        {
+          "slug": "rags",
+          "role": "librettist"
+        },
+        {
+          "slug": "so-long-174th-street",
+          "role": "librettist"
+        },
+        {
+          "slug": "take-me-along",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-baker-s-wife",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-body-beautiful",
+          "role": "librettist"
+        },
+        {
+          "slug": "zorba",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q348513": {
+      "qid": "Q348513",
+      "name": "W. S. Gilbert",
+      "enwiki": "W. S. Gilbert",
+      "description": "English dramatist, poet and illustrator (1836–1911)",
+      "image": {
+        "commons_file": "Elliott & Fry - photograph W. S. Gilbert.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Elliott_%26_Fry_-_photograph_W._S._Gilbert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Elliott & Fry; restored by Adam Cuerden",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Elliott_%26_Fry_-_photograph_W._S._Gilbert.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q348513",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/W._S._Gilbert",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-sensation-novel",
+          "role": "librettist"
+        },
+        {
+          "slug": "memphis-bound",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-black-mikado",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-swing-mikado",
+          "role": "lyricist"
+        },
+        {
+          "slug": "thespis",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q47492844": {
+      "qid": "Q47492844",
+      "name": "George V. Hobart",
+      "enwiki": "George V. Hobart",
+      "description": "American writer and lyricist",
+      "image": {
+        "commons_file": "George Vere Hobart.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/George_Vere_Hobart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "H.K. Fly Company, 1915",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Vere_Hobart.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47492844",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_V._Hobart",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "broadway-to-tokio",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-candy-shop",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-wild-rose-1902-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-wild-rose-1902-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5363595": {
+      "qid": "Q5363595",
+      "name": "Elizabeth Swados",
+      "enwiki": "Elizabeth Swados",
+      "description": "American composer (1951-2016)",
+      "image": {
+        "commons_file": "Elizabeth Swados, director, composer, NYC, cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Elizabeth_Swados%2C_director%2C_composer%2C_NYC%2C_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Bernard Gotfryd",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Swados,_director,_composer,_NYC,_cropped.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5363595",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Elizabeth_Swados",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "doonesbury",
+          "role": "composer"
+        },
+        {
+          "slug": "runaways",
+          "role": "composer"
+        },
+        {
+          "slug": "runaways",
+          "role": "librettist"
+        },
+        {
+          "slug": "runaways",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6172167": {
+      "qid": "Q6172167",
+      "name": "Jeanne Napoli",
+      "enwiki": "Jeanne Napoli",
+      "description": "American musician (1938–2010)",
+      "image": {
+        "commons_file": "Jeanne Napoli.JPEG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Jeanne_Napoli.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "The original uploader was Miconian at Wikipedia.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jeanne_Napoli.JPEG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6172167",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jeanne_Napoli",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "marilyn-an-american-fable",
+          "role": "composer"
+        },
+        {
+          "slug": "marilyn-an-american-fable",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7422494": {
+      "qid": "Q7422494",
+      "name": "Sarah Knapp",
+      "enwiki": "Sarah Knapp",
+      "description": "American actress",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7422494",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sarah_Knapp",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-immigrant",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "live": true,
+  "people": {
+    "Q1372878": {
+      "qid": "Q1372878",
+      "name": "Martin Duberman",
+      "enwiki": "Martin Duberman",
+      "description": "American historian, playwright, and gay rights activist (born 1930)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1372878",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Martin_Duberman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "soon",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2056096": {
+      "qid": "Q2056096",
+      "name": "Shuki Levy",
+      "enwiki": "Shuki Levy",
+      "description": "Israeli-American music composer and television producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2056096",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Shuki_Levy",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "imagine-this",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q230445": {
+      "qid": "Q230445",
+      "name": "Sara Bareilles",
+      "enwiki": "Sara Bareilles",
+      "description": "American recording artist; pop rock singer-songwriter and pianist",
+      "image": {
+        "commons_file": "Sara Bareilles Come See Me In The Good Light 2025.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Sara_Bareilles_Come_See_Me_In_The_Good_Light_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Bryan Berlin",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sara_Bareilles_Come_See_Me_In_The_Good_Light_2025.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q230445",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sara_Bareilles",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "waitress",
+          "role": "composer"
+        },
+        {
+          "slug": "waitress",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2402383": {
+      "qid": "Q2402383",
+      "name": "Paul Rubens",
+      "enwiki": "Paul Rubens",
+      "description": "British composer (1875-1917)",
+      "image": {
+        "commons_file": "Betty-score.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Betty-score.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Published by Chappell & Co",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Betty-score.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2402383",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Rubens",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "betty",
+          "role": "composer"
+        },
+        {
+          "slug": "betty",
+          "role": "lyricist"
+        },
+        {
+          "slug": "florodora",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-balkan-princess",
+          "role": "composer"
+        },
+        {
+          "slug": "the-balkan-princess",
+          "role": "lyricist"
+        },
+        {
+          "slug": "to-night-s-the-night",
+          "role": "composer"
+        },
+        {
+          "slug": "to-night-s-the-night",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q27881107": {
+      "qid": "Q27881107",
+      "name": "Amber Gray",
+      "enwiki": "Amber Gray",
+      "description": "American actress",
+      "image": {
+        "commons_file": "Amber Gray Tribeca 2026 7.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Amber_Gray_Tribeca_2026_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Casey \"Poppins\" Nedelka",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Amber_Gray_Tribeca_2026_7.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q27881107",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Amber_Gray",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hadestown",
+          "role": "cast",
+          "character": "Persephone"
+        }
+      ]
+    },
+    "Q4716727": {
+      "qid": "Q4716727",
+      "name": "Alex Bradford",
+      "enwiki": "Alex Bradford",
+      "description": "American musician (1927-1978)",
+      "image": {
+        "commons_file": "Alex Bradford, New York Amsterdam News 1977 12 24 pg43.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Alex_Bradford%2C_New_York_Amsterdam_News_1977_12_24_pg43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alex_Bradford,_New_York_Amsterdam_News_1977_12_24_pg43.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4716727",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Alex_Bradford",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "your-arms-too-short-to-box-with-god",
+          "role": "composer"
+        },
+        {
+          "slug": "your-arms-too-short-to-box-with-god",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5229903": {
+      "qid": "Q5229903",
+      "name": "Dave Stamper",
+      "enwiki": "Dave Stamper",
+      "description": "American composer and songwriter (1883-1963)",
+      "image": {
+        "commons_file": "Dave Stamper portrait photograph.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Dave_Stamper_portrait_photograph.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dave_Stamper_portrait_photograph.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5229903",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dave_Stamper",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "zig-zag",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5236132": {
+      "qid": "Q5236132",
+      "name": "David Kramer",
+      "enwiki": "David Kramer (singer)",
+      "description": "South African musician",
+      "image": {
+        "commons_file": "DavidKramer (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/DavidKramer_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "GertJakobus",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DavidKramer_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5236132",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Kramer_(singer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "district-six-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "kat-and-the-kings",
+          "role": "librettist"
+        },
+        {
+          "slug": "kat-and-the-kings",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5734832": {
+      "qid": "Q5734832",
+      "name": "Herbert Kretzmer",
+      "enwiki": "Herbert Kretzmer",
+      "description": "English journalist and lyricist (1925-2020)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5734832",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Herbert_Kretzmer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "les-miserables",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6143978": {
+      "qid": "Q6143978",
+      "name": "James T. Tanner",
+      "enwiki": "James T. Tanner",
+      "description": "British theatre director (1858–1915)",
+      "image": {
+        "commons_file": "James Tolman Tanner (1858–1915).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/James_Tolman_Tanner_%281858%E2%80%931915%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Hills & Saunders (no individual credited)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:James_Tolman_Tanner_(1858%E2%80%931915).png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6143978",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/James_T._Tanner",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-country-girl",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-cingalee",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-circus-girl",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-messenger-boy",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-orchid",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6171492": {
+      "qid": "Q6171492",
+      "name": "Jean Schwartz",
+      "enwiki": "Jean Schwartz",
+      "description": "Hungarian-born American songwriter",
+      "image": {
+        "commons_file": "William Jerome-Jean Schwarz.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/William_Jerome-Jean_Schwarz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "AnonymousUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:William_Jerome-Jean_Schwarz.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6171492",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jean_Schwartz",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lifting-the-lid",
+          "role": "composer"
+        },
+        {
+          "slug": "piff-paff-pouf",
+          "role": "composer"
+        },
+        {
+          "slug": "sunny-days",
+          "role": "composer"
+        },
+        {
+          "slug": "the-ham-tree",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q630412": {
+      "qid": "Q630412",
+      "name": "Frederick Lonsdale",
+      "enwiki": "Frederick Lonsdale",
+      "description": "Playwright and musician (1881-1954)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q630412",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frederick_Lonsdale",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "betty",
+          "role": "librettist"
+        },
+        {
+          "slug": "king-of-cadonia",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-balkan-princess",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q728876": {
+      "qid": "Q728876",
+      "name": "Moss Hart",
+      "enwiki": "Moss Hart",
+      "description": "American playwright, librettist, and theatre director (1904-1961)",
+      "image": {
+        "commons_file": "Moss Hart 1940.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Moss_Hart_1940.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photographer-Vandamm, New York",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moss_Hart_1940.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q728876",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Moss_Hart",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "face-the-music",
+          "role": "librettist"
+        },
+        {
+          "slug": "i-d-rather-be-right",
+          "role": "librettist"
+        },
+        {
+          "slug": "jubilee",
+          "role": "librettist"
+        },
+        {
+          "slug": "lady-in-the-dark",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

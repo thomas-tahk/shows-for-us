@@ -1,6 +1,6 @@
 import type { Flagship, PersonCredit, Show, ShowAward, ShowImage, ShowLinks, ShowSummary } from '../src/data/show.ts'
 
-export const USER_AGENT = 'shows-for-us/0.1 (https://github.com/thomas-tahk/shows-for-us; bot)'
+export const USER_AGENT = 'catalog-bot/0.1'
 export const MUSICAL_CLASS = 'Q58483083'
 
 /** One request the pull makes. `path` is its fixture path under fixtures/. */
@@ -175,6 +175,7 @@ export function stripHtml(s: string): string {
 interface ImageInfoPage {
   imageinfo?: {
     url: string
+    thumburl?: string
     descriptionurl: string
     extmetadata?: Record<string, { value: string } | undefined>
   }[]
@@ -187,7 +188,7 @@ export function parseImage(file: string, res: unknown): ShowImage | null {
   const meta = info.extmetadata ?? {}
   return {
     commons_file: file,
-    url: info.url,
+    url: info.thumburl ?? info.url,
     license: meta.LicenseShortName?.value ?? 'unknown',
     author: stripHtml(meta.Artist?.value ?? '') || 'unknown',
     license_url: meta.LicenseUrl?.value ?? null,
@@ -286,15 +287,16 @@ export async function pullShows(
       // Image and summary are optional: a missing fixture leaves the field null.
       let image: ShowImage | null = null
       const imgRow = pick(rows, 'image', qids, f.prefer_qid)[0]
-      if (imgRow) {
-        const file = commonsFileName(imgRow.v.value)
+      const imageFile = f.hero_commons_file ?? (imgRow ? commonsFileName(imgRow.v.value) : undefined)
+      if (imageFile) {
+        const file = imageFile
         const url =
-          'https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&formatversion=2&titles=' +
+          'https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=1920&format=json&formatversion=2&titles=' +
           encodeURIComponent(`File:${file}`)
         try {
           image = parseImage(
             file,
-            await fetcher({ path: `commons/${f.slug}.imageinfo.json`, url, accept: 'application/json' }),
+            await fetcher({ path: `commons/${f.slug}${f.hero_commons_file ? '.hero' : ''}.imageinfo.json`, url, accept: 'application/json' }),
           )
         } catch (e) {
           if (!(e instanceof FixtureMissing)) throw e

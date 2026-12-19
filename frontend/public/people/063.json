@@ -1,0 +1,265 @@
+{
+  "live": true,
+  "people": {
+    "Q1305608": {
+      "qid": "Q1305608",
+      "name": "Leslie Bricusse",
+      "enwiki": "Leslie Bricusse",
+      "description": "English composer, lyricist and playwright (1931–2021)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1305608",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leslie_Bricusse",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cyrano-de-bergerac",
+          "role": "librettist"
+        },
+        {
+          "slug": "cyrano-de-bergerac",
+          "role": "lyricist"
+        },
+        {
+          "slug": "doctor-dolittle",
+          "role": "composer"
+        },
+        {
+          "slug": "doctor-dolittle",
+          "role": "librettist"
+        },
+        {
+          "slug": "doctor-dolittle",
+          "role": "lyricist"
+        },
+        {
+          "slug": "jekyll-hyde",
+          "role": "librettist"
+        },
+        {
+          "slug": "jekyll-hyde",
+          "role": "lyricist"
+        },
+        {
+          "slug": "scrooge",
+          "role": "composer"
+        },
+        {
+          "slug": "scrooge",
+          "role": "librettist"
+        },
+        {
+          "slug": "sherlock-holmes-the-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "sherlock-holmes-the-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "sherlock-holmes-the-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "stop-the-world-i-want-to-get-off",
+          "role": "composer"
+        },
+        {
+          "slug": "stop-the-world-i-want-to-get-off",
+          "role": "librettist"
+        },
+        {
+          "slug": "stop-the-world-i-want-to-get-off",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-roar-of-the-greasepaint-the-smell-of-the-crowd",
+          "role": "composer"
+        },
+        {
+          "slug": "the-roar-of-the-greasepaint-the-smell-of-the-crowd",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-roar-of-the-greasepaint-the-smell-of-the-crowd",
+          "role": "lyricist"
+        },
+        {
+          "slug": "victor-victoria",
+          "role": "lyricist"
+        },
+        {
+          "slug": "willy-wonka",
+          "role": "composer"
+        },
+        {
+          "slug": "willy-wonka",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q1334617": {
+      "qid": "Q1334617",
+      "name": "Raymond Scott",
+      "enwiki": "Raymond Scott",
+      "description": "American composer, bandleader, pianist, record producer and inventor (1908-1994)",
+      "image": {
+        "commons_file": "Raymond scott.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Raymond_scott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "William Morris Agency (management)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Raymond_scott.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1334617",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Raymond_Scott",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "lute-song",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q16473": {
+      "qid": "Q16473",
+      "name": "Steve Martin",
+      "enwiki": "Steve Martin",
+      "description": "American comedian, actor, musician and writer (born 1945)",
+      "image": {
+        "commons_file": "Steve Martin by David Shankbone.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Steve_Martin_by_David_Shankbone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "David Shankbone",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Steve_Martin_by_David_Shankbone.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16473",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Steve_Martin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bright-star",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q1680701": {
+      "qid": "Q1680701",
+      "name": "James Lee Barrett",
+      "enwiki": "James Lee Barrett",
+      "description": "Tony Award winner, screenwriter and United States Marine (1929-1989)",
+      "image": {
+        "commons_file": "James Lee Barrett.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/James_Lee_Barrett.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Chris. schmitty",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:James_Lee_Barrett.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1680701",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/James_Lee_Barrett",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shenandoah",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2222247": {
+      "qid": "Q2222247",
+      "name": "Ad van Dijk",
+      "enwiki": null,
+      "description": "Dutch composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2222247",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "cyrano-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2438475": {
+      "qid": "Q2438475",
+      "name": "Todd Matshikiza",
+      "enwiki": "Todd Matshikiza",
+      "description": "South African musician and journalist (1921–1968)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2438475",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Todd_Matshikiza",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "king-kong-1959-musical",
+          "role": "composer"
+        },
+        {
+          "slug": "king-kong-1959-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q24829": {
+      "qid": "Q24829",
+      "name": "Orson Welles",
+      "enwiki": "Orson Welles",
+      "description": "American actor and filmmaker (1915–1985)",
+      "image": {
+        "commons_file": "Orson Welles 1937 cr3-4.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Orson_Welles_1937_cr3-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Carl Van Vechten",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Orson_Welles_1937_cr3-4.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q24829",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Orson_Welles",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "around-the-world",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5298609": {
+      "qid": "Q5298609",
+      "name": "Dorothy Reynolds",
+      "enwiki": "Dorothy Reynolds",
+      "description": "playwright (1913–1977)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5298609",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dorothy_Reynolds",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "free-as-air",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5336219": {
+      "qid": "Q5336219",
+      "name": "Eddie Lawrence",
+      "enwiki": "Eddie Lawrence",
+      "description": "actor, comic and impressionist (1919-2014)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5336219",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eddie_Lawrence",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kelly",
+          "role": "librettist"
+        },
+        {
+          "slug": "kelly",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

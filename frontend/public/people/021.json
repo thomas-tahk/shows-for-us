@@ -1,0 +1,272 @@
+{
+  "live": true,
+  "people": {
+    "Q1507215": {
+      "qid": "Q1507215",
+      "name": "George David Weiss",
+      "enwiki": "George David Weiss",
+      "description": "American songwriter and arranger; President of the Songwriters Guild of America (1921-2010)",
+      "image": {
+        "commons_file": "George David Weiss (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/George_David_Weiss_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "William P. Gottlieb",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_David_Weiss_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1507215",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_David_Weiss",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "first-impressions",
+          "role": "composer"
+        },
+        {
+          "slug": "first-impressions",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q16875389": {
+      "qid": "Q16875389",
+      "name": "Matty Selman",
+      "enwiki": "Matty Selman",
+      "description": "American lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16875389",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Matty_Selman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "goddess-wheel",
+          "role": "librettist"
+        },
+        {
+          "slug": "goddess-wheel",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q180453": {
+      "qid": "Q180453",
+      "name": "Dolly Parton",
+      "enwiki": "Dolly Parton",
+      "description": "American singer-songwriter (1946–2026)",
+      "image": {
+        "commons_file": "Young-Dolly-Parton.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Young-Dolly-Parton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "David Gahr",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Young-Dolly-Parton.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q180453",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dolly_Parton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "9-to-5",
+          "role": "composer"
+        },
+        {
+          "slug": "9-to-5",
+          "role": "lyricist"
+        },
+        {
+          "slug": "dolly-parton-s-smoky-mountain-christmas-carol",
+          "role": "composer"
+        },
+        {
+          "slug": "dolly-parton-s-smoky-mountain-christmas-carol",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q2632": {
+      "qid": "Q2632",
+      "name": "Ringo Starr",
+      "enwiki": "Ringo Starr",
+      "description": "British musician, drummer for the Beatles (born 1940)",
+      "image": {
+        "commons_file": "Ringo 2024 (cropped 2x2).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ringo_2024_%28cropped_2x2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Raph_PH",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ringo_2024_(cropped_2x2).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2632",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ringo_Starr",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sgt-pepper-s-lonely-hearts-club-band-on-the-road",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q291029": {
+      "qid": "Q291029",
+      "name": "Stark Sands",
+      "enwiki": "Stark Sands",
+      "description": "American actor",
+      "image": {
+        "commons_file": "StarkSands.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/StarkSands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Philip Romano",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:StarkSands.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q291029",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stark_Sands",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "kinky-boots",
+          "role": "cast",
+          "character": "Charlie Price"
+        }
+      ]
+    },
+    "Q3176550": {
+      "qid": "Q3176550",
+      "name": "Jeff Marx",
+      "enwiki": "Jeff Marx",
+      "description": "American composer",
+      "image": {
+        "commons_file": "Jeff Marx Tony Awards.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Jeff_Marx_Tony_Awards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Trekkiemonster at English Wikipedia",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jeff_Marx_Tony_Awards.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3176550",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jeff_Marx",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "avenue-q",
+          "role": "composer"
+        },
+        {
+          "slug": "avenue-q",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4496084": {
+      "qid": "Q4496084",
+      "name": "Charles Hart",
+      "enwiki": "Charles Hart (lyricist)",
+      "description": "British lyricist, songwriter and musician",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4496084",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Hart_(lyricist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bend-it-like-beckham-the-musical",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-phantom-of-the-opera",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-phantom-of-the-opera",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-phantom-of-the-opera-musical",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-phantom-of-the-opera-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4772883": {
+      "qid": "Q4772883",
+      "name": "Anthony King",
+      "enwiki": "Anthony King (writer)",
+      "description": "American comedian and writer",
+      "image": {
+        "commons_file": "Anthony King by Gage Skidmore.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Anthony_King_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Gage Skidmore",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_King_by_Gage_Skidmore.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4772883",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Anthony_King_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gutenberg-the-musical",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5543509": {
+      "qid": "Q5543509",
+      "name": "George Posford",
+      "enwiki": "George Posford",
+      "description": "British composer (1906–1976)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5543509",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/George_Posford",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "zip-goes-a-million",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6846436": {
+      "qid": "Q6846436",
+      "name": "Mike Craver",
+      "enwiki": "Mike Craver",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6846436",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mike_Craver",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "oil-city-symphony",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7331243": {
+      "qid": "Q7331243",
+      "name": "Rick Besoyan",
+      "enwiki": "Rick Besoyan",
+      "description": "American musician (1924-1970)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7331243",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rick_Besoyan",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "little-mary-sunshine",
+          "role": "composer"
+        },
+        {
+          "slug": "little-mary-sunshine",
+          "role": "librettist"
+        },
+        {
+          "slug": "little-mary-sunshine",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

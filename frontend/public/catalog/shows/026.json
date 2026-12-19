@@ -30,30 +30,6 @@
         "modified": false
       }
     },
-    "gambols": {
-      "slug": "gambols",
-      "title": "Gambols",
-      "qid": "Q27848484",
-      "enwiki": "Gambols",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Gambols",
-        "wikidata": "https://www.wikidata.org/wiki/Q27848484"
-      },
-      "summary": {
-        "text": "Gambols is an English country dance created by Jenna Simpson for four couples.",
-        "source_url": "https://en.wikipedia.org/wiki/Gambols",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "merlin": {
       "slug": "merlin",
       "title": "Merlin",
@@ -197,42 +173,6 @@
         "modified": false
       }
     },
-    "the-century-girl": {
-      "slug": "the-century-girl",
-      "title": "The Century Girl",
-      "qid": "Q17383398",
-      "enwiki": "The Century Girl",
-      "composers": [
-        {
-          "name": "Victor Herbert",
-          "qid": "Q1275145",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/8949"
-        },
-        {
-          "name": "Irving Berlin",
-          "qid": "Q128746",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6452"
-        }
-      ],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/2473",
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Century_Girl",
-        "wikidata": "https://www.wikidata.org/wiki/Q17383398"
-      },
-      "summary": {
-        "text": "The Century Girl is a musical comedy revue with music by Victor Herbert and Irving Berlin, and lyrics by Henry Blossom and Berlin.\nIt opened November 6, 1916, at the Century Theatre on Broadway and ran until April 28, 1917, totaling 200 performances. Rather than having a cohesive plot, the show was a mixture of musical and vaudeville performances.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Century_Girl",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "the-guy-who-didn-t-like-musicals": {
       "slug": "the-guy-who-didn-t-like-musicals",
       "title": "The Guy Who Didn't Like Musicals",
@@ -275,7 +215,7 @@
         "wikidata": "https://www.wikidata.org/wiki/Q119604552"
       },
       "summary": {
-        "text": "The Only Girl is a \"musical farce in three acts\" with music by Victor Herbert and a book and lyrics by Henry Blossom.  The musical is based on the 1912 play Our Wives by Frank Mandel and Helen Kraft. It opened on Broadway at the 39th Street Theatre on November 2, 1914. During its Broadway run it transferred to the Lyric Theatre where it closed on June 5, 1915, after 240 performances. The Broadway production starred Wilda Bennett as the composer Ruth Wilson; Thurston Hall as her librettist Alan Kimbrough; Adele Rowland as the soubrette Patricia La Montrose, a.k.a. \"Patsy\"; Ernest Torrence as the painter Andrew McMurray, a.k.a. \"Bunkie\"; Vivian Wessell as Bunkie's wife; and Jed Prouty as the lawyer Fresh; Josephine Whittell as Margaret Ayer, Fresh's wife.\nThe London production opened at the Apollo Theatre in the West End on September 25, 1915, and ran for 107 performances.",
+        "text": "The Only Girl is a \"musical farce in three acts\" with music by Victor Herbert and a book and lyrics by Henry Blossom.  The musical is based on the 1912 play Our Wives by Frank Mandel and Helen Kraft. It opened on Broadway at the 39th Street Theatre on November 2, 1914. During its Broadway run it transferred to the Lyric Theatre where it closed on June 5, 1915, after 240 performances. The Broadway production starred Wilda Bennett as the composer Ruth Wilson; Thurston Hall as her librettist Alan Kimbrough; Adele Rowland as the soubrette Patricia La Montrose, a.k.a. \"Patsy\"; Ernest Torrence as the painter Andrew McMurray, a.k.a. \"Bunkie\"; Vivian Wessell as Bunkie's wife; and Jed Prouty as the lawyer Fresh; Josephine Whittell as Margaret Ayer, Fresh's wife.\nThe London production opened at the Apollo Theatre in the West End on September 25, 1915, and ran for 107 performances.\nIt was revived on Broadway in 1934 with Louise Kirtland as Jane McMurray.",
         "source_url": "https://en.wikipedia.org/wiki/The_Only_Girl_(musical)",
         "license": "CC BY-SA 4.0",
         "modified": false

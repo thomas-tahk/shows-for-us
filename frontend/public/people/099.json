@@ -1,0 +1,207 @@
+{
+  "live": true,
+  "people": {
+    "Q125942": {
+      "qid": "Q125942",
+      "name": "Arthur Darvill",
+      "enwiki": "Arthur Darvill",
+      "description": "actor from England",
+      "image": {
+        "commons_file": "Arthur Darvill 2016.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Arthur_Darvill_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Florida Supercon",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_Darvill_2016.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q125942",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Darvill",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "been-so-long",
+          "role": "composer"
+        },
+        {
+          "slug": "been-so-long",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q312883": {
+      "qid": "Q312883",
+      "name": "Boy George",
+      "enwiki": "Boy George",
+      "description": "British musician (born 1961)",
+      "image": {
+        "commons_file": "Boy George by Dean Stockings.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Boy_George_by_Dean_Stockings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Dean Stockings",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boy_George_by_Dean_Stockings.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q312883",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Boy_George",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "taboo",
+          "role": "composer"
+        },
+        {
+          "slug": "taboo",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3169057": {
+      "qid": "Q3169057",
+      "name": "Jean-Pierre Bourtayre",
+      "enwiki": "Jean-Pierre Bourtayre",
+      "description": "French composer (1942–2024)",
+      "image": {
+        "commons_file": "Jean-Pierre Bourtayre, 1962.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Jean-Pierre_Bourtayre%2C_1962.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Photo d'identité",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Pierre_Bourtayre,_1962.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3169057",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jean-Pierre_Bourtayre",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "belles-belles-belles",
+          "role": "composer"
+        },
+        {
+          "slug": "belles-belles-belles",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5739658": {
+      "qid": "Q5739658",
+      "name": "Herman Darewski",
+      "enwiki": "Herman Darewski",
+      "description": "British composer and conductor (1883–1947)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5739658",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Herman_Darewski",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-better-ole",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7325330": {
+      "qid": "Q7325330",
+      "name": "Richard Dworsky",
+      "enwiki": "Richard Dworsky",
+      "description": "American pianist, composer, and music director for A Prairie Home Companion",
+      "image": {
+        "commons_file": "RichardDworsky.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/RichardDworsky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "GFDL 1.2",
+        "author": "Jonathunder",
+        "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+        "source_url": "https://commons.wikimedia.org/wiki/File:RichardDworsky.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7325330",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Dworsky",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-marvelous-land-of-oz",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7970349": {
+      "qid": "Q7970349",
+      "name": "Warren Leight",
+      "enwiki": "Warren Leight",
+      "description": "American playwright, screenwriter, film director",
+      "image": {
+        "commons_file": "Warren Leight (8280669909) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Warren_Leight_%288280669909%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Peabody Awards",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Warren_Leight_(8280669909)_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7970349",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Warren_Leight",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "mayor",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q979312": {
+      "qid": "Q979312",
+      "name": "Marc Shaiman",
+      "enwiki": "Marc Shaiman",
+      "description": "American composer and songwriter (born 1959)",
+      "image": {
+        "commons_file": "Louis Mirabal and Marc Shaiman Blue Moon (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Louis_Mirabal_and_Marc_Shaiman_Blue_Moon_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Bryan Berlin",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Louis_Mirabal_and_Marc_Shaiman_Blue_Moon_(cropped).jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q979312",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marc_Shaiman",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "bombshell",
+          "role": "composer"
+        },
+        {
+          "slug": "bombshell",
+          "role": "lyricist"
+        },
+        {
+          "slug": "catch-me-if-you-can",
+          "role": "composer"
+        },
+        {
+          "slug": "catch-me-if-you-can",
+          "role": "lyricist"
+        },
+        {
+          "slug": "charlie-and-the-chocolate-factory",
+          "role": "composer"
+        },
+        {
+          "slug": "charlie-and-the-chocolate-factory",
+          "role": "lyricist"
+        },
+        {
+          "slug": "hairspray",
+          "role": "composer"
+        },
+        {
+          "slug": "hairspray",
+          "role": "lyricist"
+        },
+        {
+          "slug": "smash",
+          "role": "composer"
+        },
+        {
+          "slug": "smash",
+          "role": "librettist"
+        }
+      ]
+    }
+  }
+}

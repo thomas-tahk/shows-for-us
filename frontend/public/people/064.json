@@ -1,0 +1,445 @@
+{
+  "live": true,
+  "people": {
+    "Q1101276": {
+      "qid": "Q1101276",
+      "name": "Clifford Grey",
+      "enwiki": "Clifford Grey",
+      "description": "English songwriter, actor and screenwriter (1887–1941)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1101276",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Clifford_Grey",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-night-out",
+          "role": "lyricist"
+        },
+        {
+          "slug": "kissing-time",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sally",
+          "role": "lyricist"
+        },
+        {
+          "slug": "sunny-days",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-co-optimists",
+          "role": "composer"
+        },
+        {
+          "slug": "the-three-musketeers",
+          "role": "lyricist"
+        },
+        {
+          "slug": "yes-uncle",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q14540": {
+      "qid": "Q14540",
+      "name": "Tina Fey",
+      "enwiki": "Tina Fey",
+      "description": "American actress, comedian, writer, producer, and playwright",
+      "image": {
+        "commons_file": "TinaFey-byPhilipRomano2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/TinaFey-byPhilipRomano2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "PhilipRomanoPhoto",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TinaFey-byPhilipRomano2.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q14540",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tina_Fey",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "mean-girls",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1631771": {
+      "qid": "Q1631771",
+      "name": "Howard da Silva",
+      "enwiki": "Howard da Silva",
+      "description": "American actor (1909–1986)",
+      "image": {
+        "commons_file": "Howard Da Silva Unconquered trailer.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Howard_Da_Silva_Unconquered_trailer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Trailer screenshot (Paramount Pictures)",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Howard_Da_Silva_Unconquered_trailer.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1631771",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Howard_da_Silva",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-zulu-and-the-zayda",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q21557963": {
+      "qid": "Q21557963",
+      "name": "Philip Bartholomae",
+      "enwiki": "Philip Bartholomae",
+      "description": "American screenwriter (1880–1947)",
+      "image": {
+        "commons_file": "Philip Bartholomae - Jan 1921 EH.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Philip_Bartholomae_-_Jan_1921_EH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Philip_Bartholomae_-_Jan_1921_EH.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q21557963",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Philip_Bartholomae",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "when-dreams-come-true",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q271824": {
+      "qid": "Q271824",
+      "name": "Edgar Wallace",
+      "enwiki": "Edgar Wallace",
+      "description": "British crime writer, journalist and playwright (1875–1932)",
+      "image": {
+        "commons_file": "Bundesarchiv Bild 102-13109, Edgar Wallace.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Bundesarchiv_Bild_102-13109%2C_Edgar_Wallace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0 de",
+        "author": "Unknown authorUnknown author",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-13109,_Edgar_Wallace.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q271824",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Edgar_Wallace",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "are-you-there",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q2865177": {
+      "qid": "Q2865177",
+      "name": "Arthur Kober",
+      "enwiki": "Arthur Kober",
+      "description": "American humorist, author and screenwriter (1900-1975)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2865177",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Kober",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "wish-you-were-here",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q319502": {
+      "qid": "Q319502",
+      "name": "Sufjan Stevens",
+      "enwiki": "Sufjan Stevens",
+      "description": "American singer and musician (born 1975)",
+      "image": {
+        "commons_file": "Sufjan Stevens performing at Pitchfork, 2016.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Sufjan_Stevens_performing_at_Pitchfork%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "https://www.flickr.com/people/51458030@N08 digboston, Nina Corcoran",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sufjan_Stevens_performing_at_Pitchfork,_2016.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q319502",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sufjan_Stevens",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "illinoise",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q3267868": {
+      "qid": "Q3267868",
+      "name": "Luther Davis",
+      "enwiki": "Luther Davis",
+      "description": "American writer (1916-2008)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3267868",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Luther_Davis",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "grand-hotel",
+          "role": "librettist"
+        },
+        {
+          "slug": "kismet",
+          "role": "librettist"
+        },
+        {
+          "slug": "timbuktu",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q3498622": {
+      "qid": "Q3498622",
+      "name": "Stephen Oliver",
+      "enwiki": "Stephen Oliver (composer)",
+      "description": "British composer (1950-1992)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3498622",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Stephen_Oliver_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "blondel",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q365985": {
+      "qid": "Q365985",
+      "name": "Claude François",
+      "enwiki": "Claude François",
+      "description": "French pop singer, songwriter and dancer (1939–1978)",
+      "image": {
+        "commons_file": "Claude Francois 1965-4.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Claude_Francois_1965-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "author": "Joost Evers for Anefo",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Francois_1965-4.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q365985",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Claude_Fran%C3%A7ois",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "belles-belles-belles",
+          "role": "composer"
+        },
+        {
+          "slug": "belles-belles-belles",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4137610": {
+      "qid": "Q4137610",
+      "name": "Leonard Gershe",
+      "enwiki": "Leonard Gershe",
+      "description": "American writer (1922-2002)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4137610",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Leonard_Gershe",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "destry-rides-again",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q482907": {
+      "qid": "Q482907",
+      "name": "Bryan Adams",
+      "enwiki": "Bryan Adams",
+      "description": "Canadian singer-songwriter and musician (born 1959)",
+      "image": {
+        "commons_file": "BryAdamsMargate130624 (39 of 43) (53789411882) Cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/BryAdamsMargate130624_%2839_of_43%29_%2853789411882%29_Cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "author": "Raph_PH",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BryAdamsMargate130624_(39_of_43)_(53789411882)_Cropped.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q482907",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bryan_Adams",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "pretty-woman",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q510208": {
+      "qid": "Q510208",
+      "name": "Walter Kollo",
+      "enwiki": "Walter Kollo",
+      "description": "German composer (1878–1940)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q510208",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Walter_Kollo",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "filmzauber",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q5494440": {
+      "qid": "Q5494440",
+      "name": "Fred Alley",
+      "enwiki": "Fred Alley",
+      "description": "American musical theatre lyricist and librettist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5494440",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fred_Alley",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-spitfire-grill",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q55680695": {
+      "qid": "Q55680695",
+      "name": "Brendan Milburn",
+      "enwiki": null,
+      "description": "composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q55680695",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "sleeping-beauty-wakes",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6182623": {
+      "qid": "Q6182623",
+      "name": "Jerome Chodorov",
+      "enwiki": "Jerome Chodorov",
+      "description": "American playwright and librettist (1911-2004)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6182623",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jerome_Chodorov",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-had-a-ball",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-girl-in-pink-tights",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q64006295": {
+      "qid": "Q64006295",
+      "name": "Austen Hurgon",
+      "enwiki": "Austen Hurgon",
+      "description": "actor, singer, and theatre director",
+      "image": {
+        "commons_file": "Austen Hurgon Portrait.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Austen_Hurgon_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown staff photographer",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Austen_Hurgon_Portrait.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q64006295",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Austen_Hurgon",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "yes-uncle",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q6774901": {
+      "qid": "Q6774901",
+      "name": "Martin Armiger",
+      "enwiki": "Martin Armiger",
+      "description": "British musician (1949-2019)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6774901",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Martin_Armiger",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "illusion",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7027538": {
+      "qid": "Q7027538",
+      "name": "Nick Meglin",
+      "enwiki": "Nick Meglin",
+      "description": "editor",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7027538",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Nick_Meglin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "grumpy-old-men",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q7372159": {
+      "qid": "Q7372159",
+      "name": "Rowland Leigh",
+      "enwiki": "Rowland Leigh",
+      "description": "Lyricist and screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7372159",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rowland_Leigh",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "you-never-know",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q7844029": {
+      "qid": "Q7844029",
+      "name": "Trisha Ward",
+      "enwiki": "Trisha Ward",
+      "description": "English composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7844029",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Trisha_Ward",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "street-of-dreams",
+          "role": "composer"
+        },
+        {
+          "slug": "street-of-dreams",
+          "role": "librettist"
+        },
+        {
+          "slug": "street-of-dreams",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "live": true,
+  "people": {
+    "Q129255922": {
+      "qid": "Q129255922",
+      "name": "Billy Johnson",
+      "enwiki": null,
+      "description": "[William Francis ] (b Charleston, SC, c1858; d Chicago, IL, Sept 12, 1916). American minstrel performer. He joined J.W. Hyatt’s Colored Minstrels in 1881 and later performed with various companies, including Lew Johnson’s Black Baby Boy Minstrels",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q129255922",
+      "wikipedia_url": null,
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-trip-to-coontown",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q2895425": {
+      "qid": "Q2895425",
+      "name": "Ben Foster",
+      "enwiki": "Ben Foster (composer)",
+      "description": "British composer and conductor",
+      "image": {
+        "commons_file": "Ben Foster at Doctor Who Prom.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Ben_Foster_at_Doctor_Who_Prom.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "author": "Tenthdoctor at English Wikipedia",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ben_Foster_at_Doctor_Who_Prom.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2895425",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ben_Foster_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "doctor-who-live",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q6988288": {
+      "qid": "Q6988288",
+      "name": "Neil Berg",
+      "enwiki": "Neil Berg",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6988288",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Neil_Berg",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "grumpy-old-men",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q7365116": {
+      "qid": "Q7365116",
+      "name": "Ronald Millar",
+      "enwiki": "Ronald Millar",
+      "description": "British actor and screenwriter (1919–1998)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7365116",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ronald_Millar",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "robert-and-elizabeth",
+          "role": "librettist"
+        },
+        {
+          "slug": "robert-and-elizabeth",
+          "role": "lyricist"
+        }
+      ]
+    }
+  }
+}

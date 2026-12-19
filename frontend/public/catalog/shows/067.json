@@ -1,30 +1,6 @@
 {
   "live": true,
   "shows": {
-    "along-fifth-avenue": {
-      "slug": "along-fifth-avenue",
-      "title": "Along Fifth Avenue",
-      "qid": "Q118899540",
-      "enwiki": "Along Fifth Avenue",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [],
-      "premiere": {
-        "date": "1949",
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Along_Fifth_Avenue",
-        "wikidata": "https://www.wikidata.org/wiki/Q118899540"
-      },
-      "summary": {
-        "text": "Along Fifth Avenue is a revue in two acts with sketches by Charles Sherman and Nat Hiken; music by Gordon Jenkins, Richard Stutz, Milton Pascal and Hiken; and lyrics by Tom Adair, Stutz, Pascal and Hiken. It was produced on Broadway in 1949.",
-        "source_url": "https://en.wikipedia.org/wiki/Along_Fifth_Avenue",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "becoming-nancy": {
       "slug": "becoming-nancy",
       "title": "Becoming Nancy",
@@ -486,43 +462,6 @@
       "summary": {
         "text": "The Great Waltz is a  musical conceived by Hassard Short with a book by Moss Hart and lyrics by Desmond Carter, using themes by Johann Strauss I and Johann Strauss II.  It is based on a pasticcio by Erich Wolfgang Korngold and Julius Bittner called Walzer aus Wien, first performed in Vienna in 1930.  The story of the musical is loosely based on the real-life feud between the older and younger Strauss, allegedly because of the father's jealousy of his son's greater talent.\nThe Great Waltz debuted on Broadway at the Center Theatre on September 22, 1934 and ran for 289 performances. The production was directed by Hassard Short and presented by Max Gordon, with choreography by Albertina Rasch, settings by Albert Johnson and costumes by Doris Zinkeisen together with Marion Claire, Marie Burke and Guy Robertson.  The musical was made into a motion picture by MGM in 1938 with a screenplay and new lyrics by Oscar Hammerstein II.  \nIn 1949 impresario Edwin Lester hired Robert Wright and George Forrest to adapt Strauss's German lyrics and music for a production at the Los Angeles Civic Light Opera starring Dorothy Kirsten and John Charles Thomas. This version was used for a London revival that opened at the Drury Lane Theatre on July 9, 1970 and ran for 605 performances.  It was also used for a 1972 film remake.",
         "source_url": "https://en.wikipedia.org/wiki/The_Great_Waltz_(musical)",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
-    "the-little-show": {
-      "slug": "the-little-show",
-      "title": "The Little Show",
-      "qid": "Q7747722",
-      "enwiki": "The Little Show",
-      "composers": [
-        {
-          "name": "Arthur Schwartz",
-          "qid": "Q711473",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/4324"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Howard Dietz",
-          "qid": "Q1631780",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6363"
-        }
-      ],
-      "librettists": [],
-      "premiere": {
-        "date": "1929-04-30",
-        "venue": "Music Box Theatre"
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/5483",
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Little_Show",
-        "wikidata": "https://www.wikidata.org/wiki/Q7747722"
-      },
-      "summary": {
-        "text": "The Little Show was a musical revue with lyrics by Howard Dietz and music by Arthur Schwartz. It was the first of 11 musicals that featured the songs of Dietz and Schwartz. The revue opened at the Music Box Theatre on Broadway on April 30, 1929 and ran for 321 performances until February 1930.",
-        "source_url": "https://en.wikipedia.org/wiki/The_Little_Show",
         "license": "CC BY-SA 4.0",
         "modified": false
       }

@@ -1,0 +1,268 @@
+{
+  "live": true,
+  "people": {
+    "Q1072923": {
+      "qid": "Q1072923",
+      "name": "Linda Woolverton",
+      "enwiki": "Linda Woolverton",
+      "description": "American screenwriter (born 1952)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1072923",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Linda_Woolverton",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "aida",
+          "role": "librettist"
+        },
+        {
+          "slug": "lestat",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q1093571": {
+      "qid": "Q1093571",
+      "name": "Donald Driver",
+      "enwiki": "Donald Driver",
+      "description": "American football player (born 1975)",
+      "image": {
+        "commons_file": "Donald Driver, Disney Social Media Moms Conference, 2014.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Donald_Driver%2C_Disney_Social_Media_Moms_Conference%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Josh Hallett",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Donald_Driver,_Disney_Social_Media_Moms_Conference,_2014.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1093571",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Donald_Driver",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "your-own-thing",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q16079665": {
+      "qid": "Q16079665",
+      "name": "Mindi Dickstein",
+      "enwiki": "Mindi Dickstein",
+      "description": "American lyricist and librettist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16079665",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mindi_Dickstein",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "little-women",
+          "role": "lyricist"
+        },
+        {
+          "slug": "toy-story-the-musical",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q249966": {
+      "qid": "Q249966",
+      "name": "Vivian Stanshall",
+      "enwiki": "Vivian Stanshall",
+      "description": "English musician, artist and author",
+      "image": {
+        "commons_file": "Vivian Stanshall and Bones, towpath, Shepperton, England, 1980.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Vivian_Stanshall_and_Bones%2C_towpath%2C_Shepperton%2C_England%2C_1980.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "JiggeryPokery at English Wikipedia",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vivian_Stanshall_and_Bones,_towpath,_Shepperton,_England,_1980.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q249966",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Vivian_Stanshall",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "stinkfoot-a-comic-opera",
+          "role": "composer"
+        },
+        {
+          "slug": "stinkfoot-a-comic-opera",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q3180167": {
+      "qid": "Q3180167",
+      "name": "Joe Raposo",
+      "enwiki": "Joe Raposo",
+      "description": "American composer (1937–1989)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3180167",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joe_Raposo",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "a-wonderful-life",
+          "role": "composer"
+        },
+        {
+          "slug": "raggedy-ann",
+          "role": "composer"
+        },
+        {
+          "slug": "raggedy-ann",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q361523": {
+      "qid": "Q361523",
+      "name": "Richard Ney",
+      "enwiki": "Richard Ney",
+      "description": "American actor (1916-2004)",
+      "image": {
+        "commons_file": "Richard Ney.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Richard_Ney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Samuel Goldwyn Company",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Richard_Ney.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q361523",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Ney",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "portofino",
+          "role": "librettist"
+        },
+        {
+          "slug": "portofino",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q5078653": {
+      "qid": "Q5078653",
+      "name": "Charles H. Taylor",
+      "enwiki": "Charles H. Taylor (lyricist)",
+      "description": "British lyricist (1859-1907)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5078653",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_H._Taylor_(lyricist)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-beauty-of-bath",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-catch-of-the-season",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6773485": {
+      "qid": "Q6773485",
+      "name": "Marshall Barer",
+      "enwiki": "Marshall Barer",
+      "description": "American composer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6773485",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marshall_Barer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "once-upon-a-mattress",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q963035": {
+      "qid": "Q963035",
+      "name": "Cy Feuer",
+      "enwiki": "Cy Feuer",
+      "description": "American musician (1911-2006)",
+      "image": {
+        "commons_file": "Cy Feuer.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cy_Feuer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cy_Feuer.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q963035",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cy_Feuer",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "whoop-up",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q966018": {
+      "qid": "Q966018",
+      "name": "Frank Loesser",
+      "enwiki": "Frank Loesser",
+      "description": "American songwriter (1910–1969)",
+      "image": {
+        "commons_file": "Frank Loesser studio photo, 1936.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Frank_Loesser_studio_photo%2C_1936.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Frank_Loesser_studio_photo,_1936.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q966018",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frank_Loesser",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "greenwillow",
+          "role": "composer"
+        },
+        {
+          "slug": "greenwillow",
+          "role": "lyricist"
+        },
+        {
+          "slug": "guys-and-dolls",
+          "role": "composer"
+        },
+        {
+          "slug": "guys-and-dolls",
+          "role": "lyricist"
+        },
+        {
+          "slug": "how-to-succeed-in-business-without-really-trying",
+          "role": "composer"
+        },
+        {
+          "slug": "how-to-succeed-in-business-without-really-trying",
+          "role": "lyricist"
+        },
+        {
+          "slug": "pleasures-and-palaces",
+          "role": "composer"
+        },
+        {
+          "slug": "senor-discretion-himself",
+          "role": "composer"
+        },
+        {
+          "slug": "the-most-happy-fella",
+          "role": "composer"
+        },
+        {
+          "slug": "the-most-happy-fella",
+          "role": "librettist"
+        },
+        {
+          "slug": "where-s-charley",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

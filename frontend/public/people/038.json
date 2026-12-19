@@ -1,0 +1,271 @@
+{
+  "live": true,
+  "people": {
+    "Q108647": {
+      "qid": "Q108647",
+      "name": "Jason Raize",
+      "enwiki": "Jason Raize",
+      "description": "American actor and singer (1975–2004)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q108647",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jason_Raize",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-lion-king",
+          "role": "cast",
+          "character": "Simba"
+        }
+      ]
+    },
+    "Q2531955": {
+      "qid": "Q2531955",
+      "name": "Melvin Van Peebles",
+      "enwiki": "Melvin Van Peebles",
+      "description": "American filmmaker (1932–2021)",
+      "image": {
+        "commons_file": "Lozupone-melvinvanpeebles2015.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Lozupone-melvinvanpeebles2015.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "author": "Alex Lozupone",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lozupone-melvinvanpeebles2015.png"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2531955",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Melvin_Van_Peebles",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "ain-t-supposed-to-die-a-natural-death",
+          "role": "composer"
+        },
+        {
+          "slug": "ain-t-supposed-to-die-a-natural-death",
+          "role": "librettist"
+        },
+        {
+          "slug": "ain-t-supposed-to-die-a-natural-death",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q4662181": {
+      "qid": "Q4662181",
+      "name": "Aaron Latham",
+      "enwiki": "Aaron Latham",
+      "description": "American journalist, music critic, screenwriter",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4662181",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Aaron_Latham",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "urban-cowboy",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5118922": {
+      "qid": "Q5118922",
+      "name": "Ché Walker",
+      "enwiki": "Ché Walker",
+      "description": "British actor and theatre director",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5118922",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ch%C3%A9_Walker",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "been-so-long",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q5292770": {
+      "qid": "Q5292770",
+      "name": "Don Henderson",
+      "enwiki": "Don Henderson (folk singer)",
+      "description": "Australian singer (1937–1991)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5292770",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Don_Henderson_(folk_singer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "hero",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q563239": {
+      "qid": "Q563239",
+      "name": "Noble Sissle",
+      "enwiki": "Noble Sissle",
+      "description": "African-American jazz musician (1889–1975)",
+      "image": {
+        "commons_file": "Noble Sissle 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Noble_Sissle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "Carl Van Vechten",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Noble_Sissle_2.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q563239",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Noble_Sissle",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "shuffle-along",
+          "role": "lyricist"
+        },
+        {
+          "slug": "the-chocolate-dandies",
+          "role": "librettist"
+        },
+        {
+          "slug": "the-chocolate-dandies",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q6790552": {
+      "qid": "Q6790552",
+      "name": "Matthew Gerrard",
+      "enwiki": "Matthew Gerrard",
+      "description": "Canadian songwriter and record producer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6790552",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Matthew_Gerrard",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "high-school-musical-on-stage",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q693718": {
+      "qid": "Q693718",
+      "name": "Joel Siegel",
+      "enwiki": "Joel Siegel",
+      "description": "American film critic and journalist (1943-2007)",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q693718",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Joel_Siegel",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "the-first",
+          "role": "librettist"
+        }
+      ]
+    },
+    "Q728496": {
+      "qid": "Q728496",
+      "name": "Jesse L. Martin",
+      "enwiki": "Jesse L. Martin",
+      "description": "American stage, musical theatre, film and television actor",
+      "image": {
+        "commons_file": "Jesse L. Martin at Paleyfest 2014.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Jesse_L._Martin_at_Paleyfest_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "author": "Dominick D",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jesse_L._Martin_at_Paleyfest_2014.jpg"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q728496",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jesse_L._Martin",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "rent",
+          "role": "cast",
+          "character": "Tom Collins"
+        }
+      ]
+    },
+    "Q7647576": {
+      "qid": "Q7647576",
+      "name": "Susan Birkenhead",
+      "enwiki": "Susan Birkenhead",
+      "description": "American lyricist",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7647576",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Susan_Birkenhead",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "jelly-s-last-jam",
+          "role": "lyricist"
+        },
+        {
+          "slug": "minsky-s",
+          "role": "lyricist"
+        },
+        {
+          "slug": "triumph-of-love",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q83854804": {
+      "qid": "Q83854804",
+      "name": "Scott Brown",
+      "enwiki": "Scott Brown (writer)",
+      "description": "American screenwriter and theater critic",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q83854804",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Scott_Brown_(writer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "gutenberg-the-musical",
+          "role": "lyricist"
+        }
+      ]
+    },
+    "Q927415": {
+      "qid": "Q927415",
+      "name": "Paul Williams",
+      "enwiki": "Paul Williams (songwriter)",
+      "description": "American composer, singer, songwriter and actor",
+      "image": {
+        "commons_file": "Paul Williams 1974.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Paul_Williams_1974.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "author": "A&M Records",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Williams_1974.JPG"
+      },
+      "wikidata_url": "https://www.wikidata.org/wiki/Q927415",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Williams_(songwriter)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "happy-days",
+          "role": "composer"
+        }
+      ]
+    },
+    "Q993801": {
+      "qid": "Q993801",
+      "name": "Jimmy Roberts",
+      "enwiki": "Jimmy Roberts (composer)",
+      "description": "composer, pianist and entertainer",
+      "image": null,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q993801",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jimmy_Roberts_(composer)",
+      "has_entity": true,
+      "credits": [
+        {
+          "slug": "i-love-you-you-re-perfect-now-change",
+          "role": "composer"
+        },
+        {
+          "slug": "the-thing-about-men",
+          "role": "composer"
+        }
+      ]
+    }
+  }
+}

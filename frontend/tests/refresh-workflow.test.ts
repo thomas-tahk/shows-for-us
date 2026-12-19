@@ -15,6 +15,7 @@ const steps = wf.jobs.refresh.steps
 const idx = (pred: (s: Step) => boolean) => steps.findIndex(pred)
 const runIdx = (cmd: string) => idx((s) => s.run?.trim() === cmd)
 const catalogIdx = () => idx((s) => !!s.run?.includes('pull:catalog'))
+const peopleIdx = () => idx((s) => s.run?.trim() === 'npm run pull:people')
 const filterIdx = () => idx((s) => !!s.run?.includes('generated_at'))
 const prIdx = () => idx((s) => !!s.uses?.startsWith('peter-evans/create-pull-request@'))
 
@@ -40,6 +41,7 @@ describe('refresh-data workflow', () => {
       runIdx('npm ci'),
       runIdx('npm run pull'),
       catalogIdx(),
+      peopleIdx(),
       filterIdx(),
       runIdx('npm run typecheck'),
       runIdx('npm run lint'),
@@ -52,21 +54,24 @@ describe('refresh-data workflow', () => {
     expect([...order].sort((a, b) => a - b)).toEqual(order)
   })
 
-  it('filters timestamps in both data paths', () => {
+  it('filters timestamps in all three data paths', () => {
     const run = steps[filterIdx()].run ?? ''
     expect(run).toContain('data/')
     expect(run).toContain('public/catalog/')
+    expect(run).toContain('public/people/')
   })
 
-  it('opens the PR with both directories, on a per-base branch', () => {
+  it('opens the PR with all three directories, on a per-base branch', () => {
     const pr = steps[prIdx()]
     expect(pr.with!['add-paths']).toContain('frontend/data/')
     expect(pr.with!['add-paths']).toContain('frontend/public/catalog/')
+    expect(pr.with!['add-paths']).toContain('frontend/public/people/')
     expect(pr.with!.branch).toBe('data-refresh-${{ github.ref_name }}')
   })
 
   it('has a timeout that fits the catalogue pull', () => {
     expect(wf.jobs.refresh['timeout-minutes']).toBeGreaterThanOrEqual(45)
+    expect(wf.jobs.refresh['timeout-minutes']).toBeLessThanOrEqual(360)
   })
 })
 
@@ -88,6 +93,8 @@ describe('timestamp filter step (real shell, temp repo)', () => {
     write(workDir + '/data/shows.json', doc('t0'))
     write(workDir + '/public/catalog/index.json', doc('t0'))
     write(workDir + '/public/catalog/shows/a.json', doc('t0'))
+    write(workDir + '/public/people/index.json', doc('t0'))
+    write(workDir + '/public/people/001.json', doc('t0'))
     sh('git init -q . && git add -A && git -c user.name=t -c user.email=t@t commit -qm init')
   }
   const runFilter = () => actionsSh(steps[filterIdx()].run ?? '')
@@ -98,8 +105,19 @@ describe('timestamp filter step (real shell, temp repo)', () => {
     write(workDir + '/data/shows.json', doc('t1'))
     write(workDir + '/public/catalog/index.json', doc('t1'))
     write(workDir + '/public/catalog/shows/a.json', doc('t1'))
+    write(workDir + '/public/people/index.json', doc('t1'))
+    write(workDir + '/public/people/001.json', doc('t1'))
     runFilter()
     expect(status()).toBe('')
+  })
+
+  it('keeps a real change under public/people/ and drops its timestamp-only index', () => {
+    setup()
+    write(workDir + '/public/people/index.json', doc('t1'))
+    write(workDir + '/public/people/001.json', doc('t1', 2))
+    write(workDir + '/public/people/002.json', doc('t1'))
+    runFilter()
+    expect(status().split('\n').map((l) => l.trim()).sort()).toEqual(['A frontend/public/people/002.json', 'M frontend/public/people/001.json'])
   })
 
   it('keeps a real change in a shard file and drops timestamp-only ones', () => {

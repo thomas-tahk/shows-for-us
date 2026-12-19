@@ -284,42 +284,6 @@
         "modified": false
       }
     },
-    "from-a-to-z": {
-      "slug": "from-a-to-z",
-      "title": "From A to Z",
-      "qid": "Q3753559",
-      "enwiki": "From A to Z",
-      "composers": [],
-      "lyricists": [],
-      "librettists": [
-        {
-          "name": "Woody Allen",
-          "qid": "Q25089",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/9226"
-        },
-        {
-          "name": "Herbert Farjeon",
-          "qid": "Q5725520",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/6265"
-        }
-      ],
-      "premiere": {
-        "date": null,
-        "venue": null
-      },
-      "awards": [],
-      "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/3736",
-        "wikipedia": "https://en.wikipedia.org/wiki/From_A_to_Z",
-        "wikidata": "https://www.wikidata.org/wiki/Q3753559"
-      },
-      "summary": {
-        "text": "From A to Z is a musical revue with a book by Woody Allen, Herbert Farjeon, and Nina Warner Hook and songs by Jerry Herman, Fred Ebb, Mary Rodgers, Everett Sloane, Jay Thompson, Dickson Hughes, Jack Holmes, Paul Klein, Norman Martin, William Dyer, and Charles Zwar.",
-        "source_url": "https://en.wikipedia.org/wiki/From_A_to_Z",
-        "license": "CC BY-SA 4.0",
-        "modified": false
-      }
-    },
     "paramour": {
       "slug": "paramour",
       "title": "Paramour",
@@ -456,51 +420,32 @@
         "wikidata": "https://www.wikidata.org/wiki/Q1212880"
       },
       "summary": {
-        "text": "The Geisha, a story of a tea house is an Edwardian musical comedy in two acts. The score was composed by Sidney Jones to a libretto by Owen Hall, with lyrics by Harry Greenbank. Additional songs were written by Lionel Monckton and James Philp.\nThe Geisha opened in 1896 at Daly's Theatre in London's West End, produced by George Edwardes. The original production had the second longest run of any musical up to that time. The cast starred Marie Tempest and C. Hayden Coffin, with dancer Letty Lind and comic Huntley Wright. The show was an immediate success abroad, with an 1896 production starring Dorothy Morton in New York and numerous tours and productions in Europe and beyond. It continued to be popular until World War II and even beyond to some degree. The most famous song from the show is \"The Amorous Goldfish\".",
+        "text": "The Geisha, a story of a tea house is an Edwardian musical comedy in two acts. The score was composed by Sidney Jones to a libretto by Owen Hall, with lyrics by Harry Greenbank. Additional songs were written by Lionel Monckton and James Philp.\n\nThe Geisha opened in 1896 at Daly's Theatre in London's West End, produced by George Edwardes. The original production had the second longest run of any musical up to that time. The cast starred Marie Tempest and C. Hayden Coffin, with dancer Letty Lind and comic Huntley Wright. The show was an immediate success abroad, with an 1896 production starring Dorothy Morton in New York and numerous tours and productions in Europe and beyond. It continued to be popular until World War II and even beyond to some degree. The most famous song from the show is \"The Amorous Goldfish\".",
         "source_url": "https://en.wikipedia.org/wiki/The_Geisha",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
     },
-    "this-year-of-grace": {
-      "slug": "this-year-of-grace",
-      "title": "This Year of Grace",
-      "qid": "Q7786414",
-      "enwiki": "This Year of Grace",
-      "composers": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "lyricists": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
-      "librettists": [
-        {
-          "name": "Noël Coward",
-          "qid": "Q298388",
-          "ibdb_url": "https://www.ibdb.com/broadway-cast-staff/36502"
-        }
-      ],
+    "the-grim-goblin": {
+      "slug": "the-grim-goblin",
+      "title": "The Grim Goblin",
+      "qid": "Q120798927",
+      "enwiki": "The Grim Goblin",
+      "composers": [],
+      "lyricists": [],
+      "librettists": [],
       "premiere": {
         "date": null,
         "venue": null
       },
       "awards": [],
       "links": {
-        "ibdb": "https://www.ibdb.com/broadway-show/8653",
-        "wikipedia": "https://en.wikipedia.org/wiki/This_Year_of_Grace",
-        "wikidata": "https://www.wikidata.org/wiki/Q7786414"
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Grim_Goblin",
+        "wikidata": "https://www.wikidata.org/wiki/Q120798927"
       },
       "summary": {
-        "text": "This Year of Grace is a revue with words and music by Noël Coward, produced by Charles B. Cochran in London in March 1928 and by Cochran and Archie Selwyn in New York in November of that year. The London cast was headed by Sonnie Hale, Jessie Matthews and Maisie Gay, and Tilly Losch choreographed and performed in dance sequences. Coward himself, together with Beatrice Lillie, starred in the New York production. The show was successful both in the West End and on Broadway, earned mostly strong notices, and introduced some of Coward's enduring songs. After an Australian tour in 1929 it was not revived, although several of the songs have been incorporated in later stage compilations of Coward's works and were performed by Coward in his cabaret appearances and recordings.",
-        "source_url": "https://en.wikipedia.org/wiki/This_Year_of_Grace",
+        "text": "The Grim Goblin; or, Harlequin Octopus, the Devil Fish, and the Fairies of the Flowery Dell was a burlesque pantomime first performed at the Royal Grecian Theatre in London in 1876 with George Augustus Conquest and Herbert Campbell in the cast. The pantomime was written by Conquest and Henry Spry while Conquest also directed it. During 1880 the production toured the United States during which Conquest had a serious fall to the stage which ended his acrobatic career.",
+        "source_url": "https://en.wikipedia.org/wiki/The_Grim_Goblin",
         "license": "CC BY-SA 4.0",
         "modified": false
       }
