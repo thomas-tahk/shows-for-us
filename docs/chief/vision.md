@@ -34,3 +34,9 @@ I search a musical I love, read its history and who wrote it and starred in it, 
 - **Curated hover/summary text** instead of raw Wikipedia excerpts, with a deeper per-person and per-musical page to read more.
 - **Narrative layer (the differentiator):** a very short, true story of who made each musical and how their careers connect. Never fabricated: every claim traceable to a source. Needs Shape (what a "narrative" is on this site) before Plan.
 - **Open question:** why Wikipedia/Wikidata/IBDB as the main sources (he asked). Answer: free, structured, linkable and licence-clear; IBDB is the Broadway authority. Revisit in Research for richer narrative sources.
+
+## M4 Shape — narrative layer (started 2026-12-18)
+Questions: https://github.com/thomas-tahk/shows-for-us/issues/70 (my picks: pair stories, ~10 around the featured shows, 3–5 sourced sentences, on both people's pages and the show page, plus a computed "Worked with" list).
+- **Assumption (PARTLY VERIFIED 2026-12-18):** enough real collaborations exist in our data. 200 writer pairs share 2+ shows in `public/people`; 7 distinct pairs touch a featured show. Single-show pairs (Miranda + Kail, Hamilton) need the show credits, not counted yet.
+- **Assumption (OPEN):** Wikipedia and the free sources it cites say how each pair met or started working together, for ~10 pairs.
+- **Assumption (OPEN):** the 7-word copy rule in `check:sources` is enough to keep stories in our own words.

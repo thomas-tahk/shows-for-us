@@ -1,9 +1,9 @@
 # Chief state
-Vision: docs/chief/vision.md
-Plan: docs/chief/plan-M3.md (approved 2026-12-13 with changes: emerald & brass, tickets prominent #46, 3 story options in #33)
-Phase: Build — M3 (branch m3-look-people, PR #26)
-Merged: #27 verify, #28 delete backend/shared, #29 look, #30 schema v2, #31 hero, #44 events API, #46 tickets, #47 Home
-Next action: Mac-only data issues (#49 people pull, #50 cast, #64 filter set, #32 hero photos) -> then #53, #52, #55, #33 (3 story options), #56-62 curation, #65-66, #67 gate
-Waiting on him: needs-you issue "run M3 data pulls at the Mac"
-Cloud limits seen: no Wikidata/Wikipedia/Commons/Ticketmaster; github.io blocked; Impeccable npx denied for workers (judge ran it: clean)
-Updated: 2026-12-13
+Vision: docs/chief/vision.md (M4 Shape section at the bottom)
+Phase: Shape — M4 narrative layer. M3 merged and live 2026-12-18 (3232eda, report docs/milestones/M3.md)
+Next action: when he answers #70, write answers into vision.md, run Research on the open M4 assumptions, then 3 rendered story looks
+Waiting on him: https://github.com/thomas-tahk/shows-for-us/issues/70 (8 Shape questions; `ok` takes my picks)
+Carried over: #65 catalogue filter below target, #69 layout polish
+Cloud limits seen: no Wikidata/Wikipedia/Commons/Ticketmaster; github.io blocked
+Vercel free tier: 100 deploys/day — push in batches
+Updated: 2026-12-18
